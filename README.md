@@ -1,22 +1,18 @@
-# Oddly Enough — The Funny Pages
+# Oddly Enough — Illustrated Edition 4
 
-A retro, mobile-first, continuously scrolling comic-strip feed.
+A mobile-first, installable, one-feed funny-pages application.
 
-## Current version
+## Content
+- **20 illustrated posts:** 12 newly authored multi-panel editorial SVG cartoons and 8 original existing illustrated strip assets from the public `woeman/glowstead` project (linked as original web assets, not copied)
+- Categories: Wasteland, Undersea, Outer Space, PEEVED, Outback, Fantasy and Current Affairs
+- No chapters or book selection; continuous scrolling, random, saved favourites and enlarged art
+- Strongly aged paper design with readable lettering
+- Installable PWA manifest and versioned service worker
 
-- 37 original **scripted sample** three-panel jokes across Fallout-inspired wasteland satire, BioShock-inspired undersea satire, Halo-inspired space satire, PEEVED football pundits, Australian outback humour, Skyrim, Warhammer, domestic and current-affairs categories.
-- Category filter, saved favourites (stored locally on the device), random strip, enlarged viewing.
-- Faded-paper visual styling and installable web-app configuration.
+The new SVG cartoons are **illustrated editorial prototypes**, not polished painterly illustrations. The eight older JPEG assets are actual previously illustrated art. This edition is an honest improvement on the original 37 generic-icon placeholders. More unique fully rendered comic strips are a future art-production priority.
 
-**Editorial status:** These are functioning text-and-symbol sample comics, **not finished illustrated artwork**. This is a public prototype, not a completed illustrated collection. No automatic Sunday Papers sync is configured.
+The existing Sunday Papers source is **not** automatically synced and remains private. Only cleared, verified topical satire should be added.
 
-## Publish
-
-GitHub repository: https://github.com/woeman/oddly-enough
-
-1. Go to **Settings → Pages**.
-2. Source: **Deploy from a branch**.
-3. Branch: **main**. Folder: **/(root)**. Save.
-4. Once deployment succeeds, open https://woeman.github.io/oddly-enough/.
-
-For Android installation, visit the published HTTPS site in Chrome and use the browser's **Install app** or **Add to Home screen** option if offered.
+## Publication
+GitHub Pages → Deploy from main / (root)
+https://woeman.github.io/oddly-enough/

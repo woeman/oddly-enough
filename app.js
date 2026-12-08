@@ -1,0 +1,243 @@
+const SKETCHES=[
+  {
+    "id": "wasteland",
+    "title": "The Appraisal",
+    "category": "Wasteland",
+    "lines": [
+      "Your bunker is worth 400,000 caps.",
+      "Does it have running water?",
+      "No, but it has tremendous character."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "undersea",
+    "title": "Plasmid Performance",
+    "category": "Undersea",
+    "lines": [
+      "Our new tonic doubles productivity!",
+      "I've grown another arm.",
+      "Excellent. Triple it."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "grunt",
+    "title": "Performance Review",
+    "category": "Outer Space",
+    "lines": [
+      "Where do you see yourself next quarter?",
+      "Alive, hopefully.",
+      "That's not a leadership mindset."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "owen",
+    "title": "Advanced Analysis",
+    "category": "PEEVED",
+    "lines": [
+      "They scored two goals.",
+      "And their opponents?",
+      "One. That's why they won."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "glow-0",
+    "title": "The Housing Spiral",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-housing-spiral.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-1",
+    "title": "Liquid Assets",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-liquid-assets.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-2",
+    "title": "After Hours",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-after-hours.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-3",
+    "title": "Assisted Migration",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-assisted-migration.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "neville",
+    "title": "The Same Scarf",
+    "category": "PEEVED",
+    "lines": [
+      "A disgrace! Absolute disgrace!",
+      "You defended that last week.",
+      "Last week I was completely right!"
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "carragher",
+    "title": "The System",
+    "category": "PEEVED",
+    "lines": [
+      "The system is mathematically perfect.",
+      "Why did they concede three?",
+      "Because the players got involved."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "rate",
+    "title": "A Modest Announcement",
+    "category": "Current Affairs",
+    "lines": [
+      "We have decided to hold the rate.",
+      "What does that mean for my mortgage?",
+      "We shall explain at tremendous length."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "chip",
+    "title": "Earnings Season",
+    "category": "Current Affairs",
+    "lines": [
+      "We have built the future of intelligence.",
+      "Can it explain our valuation?",
+      "We haven't trained it on that question."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "glow-4",
+    "title": "The Night Teller",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-night-teller.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-5",
+    "title": "Rates Base",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-rates-base.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-6",
+    "title": "Through Roads",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-through-roads.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "glow-7",
+    "title": "Vacant Possession",
+    "category": "Outback",
+    "art": "https://raw.githubusercontent.com/woeman/glowstead/main/art/paper/post-strip-vacant-possession.jpg",
+    "source": "Existing illustrated artwork · Glowstead",
+    "format": "image"
+  },
+  {
+    "id": "farm",
+    "title": "The Forecast",
+    "category": "Outback",
+    "lines": [
+      "Forty-two degrees tomorrow.",
+      "So, a little cooler?",
+      "The thermometer's taking annual leave."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "guild",
+    "title": "The Interview",
+    "category": "Fantasy",
+    "lines": [
+      "Tell me about your qualifications.",
+      "I defeated an ancient necromancer.",
+      "Have you worked with spreadsheets?"
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "union",
+    "title": "The Robot Union",
+    "category": "Wasteland",
+    "lines": [
+      "We demand a five-minute break!",
+      "Your batteries last three.",
+      "Then we're demanding six."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  },
+  {
+    "id": "leak",
+    "title": "Ocean View",
+    "category": "Undersea",
+    "lines": [
+      "The sea has entered the ballroom.",
+      "Then charge it admission.",
+      "It says it owns the building."
+    ],
+    "format": "illustrated",
+    "source": "Original illustrated satire"
+  }
+];
+const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
+const favorites=new Set(JSON.parse(localStorage.getItem("oddly-v4-favorites")||"[]"));
+let filter="All";
+const categories=["All","Saved","Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+function rect(x,y,w,h,fill,stroke="",rx=0){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"'+(stroke?' stroke="'+stroke+'" stroke-width="3"':'')+'/>'}
+function path(d,fill,stroke="#34312c",width=3){return '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-linecap="round"/>'}
+function ell(x,y,rx,ry,fill,stroke="#34312c"){return '<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="3"/>'}
+function text(x,y,t,size=14,fill="#3e3229"){return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" font-weight="bold" font-family="Georgia,serif" fill="'+fill+'" text-anchor="middle">'+esc(t)+'</text>'}
+function human(x,y,variant,beat){let coat=variant==="exec"?"#6a5446":variant==="farmer"?"#978065":variant==="knight"?"#7b8180":variant==="pundit"?"#4d555a":"#647c7a";let head=variant==="grunt"?"#8b9e7a":variant==="alien"?"#9dada0":"#dcb58e";let hat=variant==="exec"?path("M-36 -42L32 -42L19 -60L-17 -60Z","#47372e"):variant==="knight"?path("M-29 -28L-23 -65Q0 -89 24 -65L28 -29Z","#8e9693"):variant==="farmer"?path("M-39 -42L37 -42L20 -58L-20 -58Z","#76644d"):"";let eyes=variant==="alien"||variant==="grunt"?ell(-10,-8,8,11,"#2d4142")+ell(11,-8,8,11,"#2d4142"):ell(-9,-5,2.3,3.2,"#2c2b29")+ell(10,-5,2.3,3.2,"#2c2b29");return '<g transform="translate('+x+' '+y+') rotate('+((beat-1)*5)+')">'+path("M-32 20Q-45 31 -39 76L39 76Q44 31 30 20Z",coat)+path("M-28 36L-48 66M26 35L49 65","none","#383732",7)+ell(0,-20,31,35,head)+path("M-24 -46Q-6 -63 18 -49L25 -39Q0 -47 -28 -33Z","#40332c")+hat+eyes+path(beat===2?"M-13 0Q1 -16 14 0":"M-13 4Q0 14 13 4","none","#534235",3)+'</g>'}
+function robot(x,y,beat){return '<g transform="translate('+x+' '+y+')">'+path("M-36 -10L34 -10L29 64L-31 64Z","#777b70")+rect(-28,-45,56,39,"#b5b29b","#3b3a34",10)+ell(-12,-25,5,7,"#b96c49")+ell(12,-25,5,7,"#b96c49")+path("M-11 -50L-11 -65M-30 20L-53 41M31 20L50 42M-17 64L-23 83M17 64L24 83","none","#413f39",6)+ell(-11,-69,6,6,"#d4c188")+'</g>'}
+function bg(cat,beat){if(cat==="Undersea")return rect(0,0,330,255,"#74928d")+rect(23,7,83,207,"#4e716c")+rect(128,0,75,218,"#4c6966")+rect(232,0,73,218,"#536b68")+Array.from({length:16},(_,i)=>ell(10+(i*43)%310,10+(i*37)%205,2+i%4,3+i%4,"none","#bdd4c3")).join("")+path("M0 221Q77 204 165 221T330 217V255H0Z","#456965","none",0);if(cat==="Outer Space")return rect(0,0,330,255,"#889c9f")+Array.from({length:20},(_,i)=>ell((i*73)%330,(i*41)%150,1.2,1.2,"#ece2c4","none")).join("")+ell(273,58,37,37,"#c0c1a5")+path("M0 208L44 158L93 190L150 137L200 192L263 139L330 188V255H0Z","#61767b","none",0);if(cat==="PEEVED")return rect(0,0,330,255,"#c2ba9f")+rect(13,28,306,145,"#e1d3ad","#746047",3)+rect(0,200,330,55,"#6d7e69");if(cat==="Outback")return rect(0,0,330,255,"#d3aa80")+ell(265,51,34,34,"#edd093","none")+path("M0 211Q89 162 158 210T330 199V255H0Z","#aa7859","none",0)+path("M0 232Q130 194 230 223L330 218V255H0Z","#b88960","none",0);if(cat==="Fantasy")return rect(0,0,330,255,"#bbb5a1")+path("M0 211L80 84L124 180L179 58L240 175L288 106L330 198V255H0Z","#828a82","none",0)+path("M0 230L80 116L124 206L179 100L240 209L288 148L330 214V255H0Z","#9da69a","none",0);if(cat==="Current Affairs")return rect(0,0,330,255,"#b3ad9d")+Array.from({length:5},(_,i)=>rect(i*71+5,44-(i%3)*17,52,191,"#817f75")).join("")+Array.from({length:16},(_,i)=>rect(i*17+25,(i%4)*24+50,9,10,"#dcd0a9")).join("");return rect(0,0,330,255,"#bdb18e")+path("M0 213L45 175L90 196L130 125L192 196L260 148L330 196V255H0Z","#8e9678","none",0)+rect(0,230,330,25,"#827961")}
+function prop(kind,beat){switch(kind){case"wasteland":return rect(193,80,113,125,"#6d7367","#403d30",6)+rect(214,99,66,50,"#a99b77","#3d3b32")+text(249,130,"VAULT",18)+path("M170 206L309 206","none","#554533",7);case"undersea":return rect(124,158,64,44,"#ac8552","#413b2e",5)+ell(155,141,20,23,"#8bc7b1")+path("M152 119L152 102","none","#c1d8ba",6);case"grunt":return rect(130,178,79,39,"#778c82","#394743")+text(170,201,"HR",21);case"owen":return rect(107,83,118,98,"#4d655f","#3f3a32",5)+text(165,133,beat===2?"2 – 1":"2 : 1",32,"#e8e1c9");case"neville":return path("M130 127L191 97L206 142L134 165Z","#e0cfab")+text(167,136,"VAR",19);case"carragher":return rect(110,65,119,121,"#4c6966","#413a30",4)+path("M119 154L164 105L207 150M120 108L211 108","none","#d9c49e",5);case"rate":return rect(95,166,150,45,"#ded2b4","#5d4f40")+text(170,195,"4.85%",26);case"chip":return rect(116,93,111,117,"#53685f","#342f2a",5)+rect(141,116,62,65,"#c1a66d","#40362c")+text(171,157,"AI",28);case"farm":return rect(214,110,51,92,"#a27e58","#493b30")+path("M239 111L239 49","none","#584832",6)+text(241,143,"42°",16);case"guild":return rect(123,115,98,85,"#846e55","#493e34",4)+text(172,153,"GUILD",15)+text(172,177,"HR",16);case"union":return rect(134,170,79,42,"#b3b098","#514b40")+text(172,199,"BREAK",14);case"leak":return path("M0 232Q55 192 113 222T228 215T330 207V255H0Z","#5b8e91","none",0)+Array.from({length:7},(_,i)=>ell(i*50,210+(i%3)*13,8,6,"none","#b2c6bb")).join("");default:return ""}}
+function scene(strip,beat){let {id,category}=strip;let p=bg(category,beat)+prop(id,beat);
+let left= id==="grunt"?"grunt":id==="union"?"robot":id==="guild"?"knight":id==="farm"?"farmer":id==="wasteland"?"exec":id==="undersea"?"exec":id==="leak"?"exec":id==="owen"||id==="neville"||id==="carragher"?"pundit":"exec";
+let right= id==="grunt"?"alien":id==="undersea"?"robot":id==="union"?"robot":id==="guild"?"knight":id==="farm"?"farmer":id==="wasteland"?"farmer":id==="leak"?"knight":id==="owen"||id==="neville"||id==="carragher"?"pundit":"exec";
+p+=(left==="robot"?robot(83,166,beat):human(74,154,left,beat));
+p+=(right==="robot"?robot(259,167,beat):human(259,154,right,3-beat));
+if(id==="undersea"&&beat===1)p+=path("M226 185Q202 172 199 133L183 119","none","#d6af8c",13)+ell(181,116,13,14,"#d6af8c");
+if(id==="neville"&&beat===2)p+=path("M79 151Q24 101 30 73","none","#af564c",8);
+if(id==="farm"&&beat===2)p+=path("M241 49L267 20","none","#805b49",5);
+return '<svg viewBox="0 0 330 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(strip.title)+' illustration, panel '+(beat+1)+'">'+p+'<rect x="2" y="2" width="326" height="251" fill="none" stroke="#4b443a" stroke-width="2"/><path d="M4 9L26 9M302 245L323 245" stroke="#f2d6a4" stroke-width="2"/></svg>'}
+function content(s){if(s.format==="image")return '<img class="artwork" loading="lazy" src="'+s.art+'" alt="'+esc(s.title)+' · original illustrated comic" onerror="this.parentElement.classList.add(\'art-error\');this.alt=\'Illustrated comic unavailable\';">';return '<div class="panel-grid">'+s.lines.map((line,i)=>'<div class="panel"><div class="caption">'+esc(line)+'</div>'+scene(s,i)+'</div>').join("")+'</div>'}
+function card(s,i){return '<article class="post" id="comic-'+esc(s.id)+'"><div class="post-head"><span class="stamp">'+esc(s.category)+'</span><span class="number">ODDLY / '+String(i+1).padStart(3,"0")+'</span></div><h2>'+esc(s.title)+'</h2><div class="comic-media" data-id="'+esc(s.id)+'">'+content(s)+'</div><div class="post-actions"><span class="source">'+esc(s.source)+'</span><div class="actions"><button data-save="'+esc(s.id)+'" class="'+(favorites.has(s.id)?"saved":"")+'" aria-label="Save strip">'+(favorites.has(s.id)?"♥":"♡")+'</button><button data-zoom="'+esc(s.id)+'" aria-label="Enlarge strip">⤢</button></div></div></article>'}
+function render(){cats.innerHTML=categories.map(c=>'<button data-filter="'+esc(c)+'" class="'+(c===filter?"active":"")+'">'+esc(c)+'</button>').join("");let visible=SKETCHES.map((s,i)=>({s,i})).filter(({s})=>filter==="All"||filter==="Saved"&&favorites.has(s.id)||s.category===filter);feed.innerHTML=visible.length?visible.map(({s,i})=>card(s,i)).join(""):'<p class="empty">No saved funnies yet.</p>';$("#savedTab").classList.toggle("dock-on",filter==="Saved");$("#feedTab").classList.toggle("dock-on",filter!=="Saved")}
+function setFilter(c){filter=c;render();scrollTo({top:0,behavior:"smooth"})}
+function random(){filter="All";render();let s=SKETCHES[Math.floor(Math.random()*SKETCHES.length)];$("#comic-"+s.id)?.scrollIntoView({behavior:"smooth",block:"center"})}
+cats.addEventListener("click",e=>{let b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter)});
+feed.addEventListener("click",e=>{let b=e.target.closest("[data-save]");if(b){favorites.has(b.dataset.save)?favorites.delete(b.dataset.save):favorites.add(b.dataset.save);localStorage.setItem("oddly-v4-favorites",JSON.stringify([...favorites]));render();return}let z=e.target.closest("[data-zoom],.comic-media");if(z){let id=z.dataset.zoom||z.dataset.id;let s=SKETCHES.find(x=>x.id===id);if(!s)return;$("#large").innerHTML=card(s,SKETCHES.indexOf(s));$("#lightbox").hidden=false;document.body.style.overflow="hidden"}});
+$("#large").addEventListener("click",e=>{let b=e.target.closest("[data-save]");if(b){favorites.has(b.dataset.save)?favorites.delete(b.dataset.save):favorites.add(b.dataset.save);localStorage.setItem("oddly-v4-favorites",JSON.stringify([...favorites]));let s=SKETCHES.find(x=>x.id===b.dataset.save);$("#large").innerHTML=card(s,SKETCHES.indexOf(s));render()}});
+function close(){ $("#lightbox").hidden=true;document.body.style.overflow="" }$("#close").onclick=close;$("#lightbox").onclick=e=>{if(e.target.id==="lightbox")close()};document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+$("#randomTop").onclick=random;$("#shuffleTab").onclick=random;$("#savedTab").onclick=()=>setFilter("Saved");$("#feedTab").onclick=()=>setFilter("All");
+render();if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js?v=4").catch(()=>{});
