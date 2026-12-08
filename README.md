@@ -1,18 +1,12 @@
-# Oddly Enough — Illustrated Edition 4
+# Oddly Enough — Edition 5
 
-A mobile-first, installable, one-feed funny-pages application.
+Mobile-first installable vintage funny pages.
 
-## Content
-- **20 illustrated posts:** 12 newly authored multi-panel editorial SVG cartoons and 8 original existing illustrated strip assets from the public `woeman/glowstead` project (linked as original web assets, not copied)
-- Categories: Wasteland, Undersea, Outer Space, PEEVED, Outback, Fantasy and Current Affairs
-- No chapters or book selection; continuous scrolling, random, saved favourites and enlarged art
-- Strongly aged paper design with readable lettering
-- Installable PWA manifest and versioned service worker
+- 5 new captioned editorial cartoons using existing public PRUDENCE illustrations (original art reused with new jokes).
+- 8 botanical photo funnies from the Alas Springs Post-Human with their original captions restored.
+- 12 rough multi-panel script/illustration drafts, labelled and kept in Sketchbook. The default All feed shows captioned pieces, not drafts.
+- 13 local raster assets, verified byte-for-byte against their public source repositories. No runtime cross-repository image hotlinks.
+- Two additional finished illustrated strips are prepared for upload. Put `wasteland-the-appraisal.webp` and `peeved-advanced-analysis.webp` directly into `art/`; the app detects the two image files and replaces their matching sketch cards automatically.
+- PWA service worker and manifest updated to edition 5; existing icon retained.
 
-The new SVG cartoons are **illustrated editorial prototypes**, not polished painterly illustrations. The eight older JPEG assets are actual previously illustrated art. This edition is an honest improvement on the original 37 generic-icon placeholders. More unique fully rendered comic strips are a future art-production priority.
-
-The existing Sunday Papers source is **not** automatically synced and remains private. Only cleared, verified topical satire should be added.
-
-## Publication
-GitHub Pages → Deploy from main / (root)
-https://woeman.github.io/oddly-enough/
+Public app: https://woeman.github.io/oddly-enough/
