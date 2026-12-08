@@ -1,5 +1,101 @@
 const SKETCHES=[
   {
+    "id": "essential-personnel",
+    "title": "Essential Personnel",
+    "category": "Undersea",
+    "lines": [
+      "The lifeboats are for essential personnel.",
+      "Who decided who’s essential?",
+      "The people in the lifeboats."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/essential-personnel.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A hotel director and board members occupy gilded lifeboats while an electrician and other workers stand in a flooded ballroom."
+  },
+  {
+    "id": "the-return",
+    "title": "The Return",
+    "category": "Fantasy",
+    "lines": [
+      "I’ve returned from the dead to finish the quest.",
+      "Your contract ended when you died.",
+      "You may reapply as an unpaid apprentice."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-return.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A resurrected knight finds his guild contract closed and is offered an unpaid apprenticeship alongside novice squires."
+  },
+  {
+    "id": "the-hard-years",
+    "title": "The Hard Years",
+    "category": "Outer Space",
+    "lines": [
+      "Your grandfather earned that berth during the Great Crossing.",
+      "Didn’t he sleep through the entire journey?",
+      "Yes. Your generation has never known hardship."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-hard-years.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An elderly Quen praises an ancestor’s hardship while reclining in an inherited luxury cryogenic berth as a young worker carries heavy luggage."
+  },
+  {
+    "id": "a-greener-future",
+    "title": "A Greener Future",
+    "category": "Outback",
+    "lines": [
+      "Council has approved a greener future for Alas Springs.",
+      "Are we finally getting some trees?",
+      "On the letterhead. The real ones need watering."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/a-greener-future.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An Alas Springs council official presents expensive tree-decorated stationery to a farmer while the street outside remains barren."
+  },
+  {
+    "id": "like-new",
+    "title": "Like New",
+    "category": "Wasteland",
+    "lines": [
+      "You’ve replaced every single part of me.",
+      "So you’re practically a brand-new machine.",
+      "Good. Your probation starts again on Monday."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/like-new.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A workshop manager replaces a rebuilt robot’s twenty-five-year service medal with a probation badge."
+  },
+  {
+    "id": "retirement-income",
+    "title": "Retirement Income",
+    "category": "Current Affairs",
+    "lines": [
+      "Your pension fund now owns this retirement village.",
+      "So I’m finally living off my investments?",
+      "No. Your investments are finally living off you."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/retirement-income.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An adviser explains that a pensioner’s own fund owns her retirement village, then presents an enormous rent bill as she opens her empty purse."
+  },
+  {
     "id": "leak",
     "title": "Ocean View",
     "category": "Undersea",
@@ -678,4 +774,4 @@ $("#shuffleTab").onclick = random;
 $("#savedTab").onclick = () => setFilter("Saved");
 $("#feedTab").onclick = () => setFilter("All");
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=8").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=9").catch(() => {});
