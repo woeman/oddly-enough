@@ -1,15 +1,15 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v7`;
+const CACHE_NAME = `${CACHE_PREFIX}v8`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/"].map(path => new URL(path, APP_URL).pathname);
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=7",
-  "./app.js?v=7",
-  "./icon.svg?v=7",
-  "./manifest.webmanifest?v=7",
+  "./style.css?v=8",
+  "./app.js?v=8",
+  "./icon.svg?v=8",
+  "./manifest.webmanifest?v=8",
 ].map(path => new URL(path, APP_URL).href);
 const SHELL_PATHS = new Set(SHELL_URLS.map(url => new URL(url).pathname));
 
