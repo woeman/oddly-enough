@@ -1,5 +1,164 @@
 const SKETCHES=[
   {
+    "id": "leak",
+    "title": "Ocean View",
+    "category": "Undersea",
+    "lines": [
+      "The sea has entered the ballroom.",
+      "Then charge it admission.",
+      "It says it owns the building."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/ocean-view.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A waiter and hotel manager face a flooded Art Deco ballroom as a personified sea presents the building’s title deed."
+  },
+  {
+    "id": "guild",
+    "title": "The Interview",
+    "category": "Fantasy",
+    "lines": [
+      "Tell me about your qualifications.",
+      "I defeated an ancient necromancer.",
+      "Have you worked with spreadsheets?"
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-interview.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An armoured hero interviews at a medieval guild office, where the recruiter prizes spreadsheet experience over defeating a necromancer."
+  },
+  {
+    "id": "chip",
+    "title": "Earnings Season",
+    "category": "Current Affairs",
+    "lines": [
+      "We have built the future of intelligence.",
+      "Can it explain our valuation?",
+      "We haven’t trained it on that question."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/earnings-season.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An executive presents a glowing brass intelligence machine while a sceptical investor questions the company’s soaring valuation."
+  },
+  {
+    "id": "rate",
+    "title": "A Modest Announcement",
+    "category": "Current Affairs",
+    "lines": [
+      "We have decided to hold the rate.",
+      "What does that mean for my mortgage?",
+      "We shall explain at tremendous length."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/a-modest-announcement.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An Australian official announces unchanged rates, then wheels in an enormous stack of explanations for a worried mortgage holder."
+  },
+  {
+    "id": "union",
+    "title": "The Robot Union",
+    "category": "Wasteland",
+    "lines": [
+      "We demand a five-minute break!",
+      "Your batteries last three.",
+      "Then we’re demanding six."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-robot-union.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "Robots demand longer breaks outside a ruined workshop while their mechanic points out their three-minute battery life."
+  },
+  {
+    "id": "character-features",
+    "title": "Character Features",
+    "category": "Wasteland",
+    "lines": [
+      "Your bunker comes with a natural moat.",
+      "That’s radioactive sludge.",
+      "We prefer “ambient security feature”."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/character-features.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A smiling estate agent markets a ruined bunker surrounded by glowing radioactive sludge as having an ambient security feature."
+  },
+  {
+    "id": "the-replay",
+    "title": "The Replay",
+    "category": "PEEVED",
+    "lines": [
+      "Watch it again in slow motion.",
+      "He definitely touched it.",
+      "With his soul. That’s a foul."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-replay.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "Two football pundits scrutinise a slow-motion replay and declare a foul committed with a player’s soul."
+  },
+  {
+    "id": "the-planning-application",
+    "title": "The Planning Application",
+    "category": "Outback",
+    "lines": [
+      "The fern has lodged a planning application for a second storey. Council is considering the impact on the existing moss."
+    ],
+    "format": "image",
+    "source": "Illustrated cartoon · Alas Springs",
+    "art": "./assets/comics/the-planning-application.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "A fern grows through cracked earth beside moss and a tiny Application Pending sign, with a council file lying nearby.",
+    "transcriptLabel": "Read caption"
+  },
+  {
+    "id": "farm",
+    "title": "The Forecast",
+    "category": "Outback",
+    "lines": [
+      "Forty-two degrees tomorrow.",
+      "So, a little cooler?",
+      "The thermometer’s taking annual leave."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-forecast.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An outback farmer hears a forty-two-degree forecast, then finds that his thermometer has taken annual leave to go fishing."
+  },
+  {
+    "id": "quarterly-targets",
+    "title": "Quarterly Targets",
+    "category": "Outer Space",
+    "lines": [
+      "We need 20% more oxygen this quarter.",
+      "The crew is already blue.",
+      "Then paint them a healthier colour."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/quarterly-targets.webp",
+    "width": 1536,
+    "height": 1024,
+    "description": "An alien commander demands more oxygen while an exhausted blue crew is offered yellow paint to appear healthier."
+  },
+  {
     "id": "wasteland",
     "title": "The Appraisal",
     "category": "Wasteland",
@@ -337,78 +496,6 @@ const SKETCHES=[
     "caption": "The agent described the block as vacant, although the roots appear to have taken most of it with them.",
     "width": 335,
     "height": 502
-  },
-  {
-    "id": "rate",
-    "title": "A Modest Announcement",
-    "category": "Current Affairs",
-    "lines": [
-      "We have decided to hold the rate.",
-      "What does that mean for my mortgage?",
-      "We shall explain at tremendous length."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "chip",
-    "title": "Earnings Season",
-    "category": "Current Affairs",
-    "lines": [
-      "We have built the future of intelligence.",
-      "Can it explain our valuation?",
-      "We haven't trained it on that question."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "farm",
-    "title": "The Forecast",
-    "category": "Outback",
-    "lines": [
-      "Forty-two degrees tomorrow.",
-      "So, a little cooler?",
-      "The thermometer's taking annual leave."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "guild",
-    "title": "The Interview",
-    "category": "Fantasy",
-    "lines": [
-      "Tell me about your qualifications.",
-      "I defeated an ancient necromancer.",
-      "Have you worked with spreadsheets?"
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "union",
-    "title": "The Robot Union",
-    "category": "Wasteland",
-    "lines": [
-      "We demand a five-minute break!",
-      "Your batteries last three.",
-      "Then we're demanding six."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "leak",
-    "title": "Ocean View",
-    "category": "Undersea",
-    "lines": [
-      "The sea has entered the ballroom.",
-      "Then charge it admission.",
-      "It says it owns the building."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
   }
 ];
 const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
@@ -422,7 +509,7 @@ function readFavorites() {
 }
 const favorites = new Set(readFavorites());
 let filter="All";
-const categories=["All","Saved","Satirical Ads","Sketchbook","Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+const categories=["All","Saved","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 function rect(x,y,w,h,fill,stroke="",rx=0){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"'+(stroke?' stroke="'+stroke+'" stroke-width="3"':'')+'/>'}
 function path(d,fill,stroke="#34312c",width=3){return '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-linecap="round"/>'}
@@ -457,7 +544,7 @@ function card(s, i, inReader = false, eager = false) {
     ? `<div class="image-viewport" tabindex="0" role="region" aria-label="Comic artwork; scroll to read when enlarged">${content(s, true)}</div>`
     : `<div class="comic-media" data-id="${esc(s.id)}" role="button" tabindex="0" aria-label="Read ${esc(s.title)}">${content(s, eager)}</div>`;
   const transcript = s.format === "image" && s.lines
-    ? `<details class="transcript"><summary>Read dialogue</summary><ol>${s.lines.map(line => '<li>' + esc(line) + '</li>').join("")}</ol></details>`
+    ? `<details class="transcript"><summary>${esc(s.transcriptLabel || "Read dialogue")}</summary><ol>${s.lines.map(line => '<li>' + esc(line) + '</li>').join("")}</ol></details>`
     : "";
   return `<article class="post"${inReader ? "" : ' id="comic-' + esc(s.id) + '"'}>
     <div class="post-head"><span class="stamp">${esc(s.format === "ad" ? "Advertisement · " + s.category : s.category)}</span><span class="number">ODDLY / ${String(i + 1).padStart(3, "0")}</span></div>
@@ -591,4 +678,4 @@ $("#shuffleTab").onclick = random;
 $("#savedTab").onclick = () => setFilter("Saved");
 $("#feedTab").onclick = () => setFilter("All");
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=7").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=8").catch(() => {});
