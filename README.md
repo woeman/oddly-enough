@@ -71,3 +71,12 @@ This is a static site with no build step. Serve the repository root with a local
 Before publishing an artwork batch, check actual image loading, complete panel composition, phone-size reading at full size, favourites across reload, filtering, random selection and service-worker offline behaviour. Update the edition consistently when the app shell changes.
 
 The separate Sunday publication is not automatically synced into this feed.
+
+## Reading modes (edition 11)
+The bottom dock switches between four modes, routed by hash so Back and deep links work:
+- **COMICS** (`#comics`): the comics-only feed of every strip in `assets/comics/`. The bare address still opens the original mixed feed, and the category chips (All, Saved, …) and the ✧ button work as before.
+- **PROTOTYPES** (`#prototypes`, `#prototypes/<paper>`): the Sunday Papers "thicker papers" prototype, Edition No. 05 (8 Dec 2026), from `data/prototypes.json`: The Kitchen Table, The Sunday Ledger, The Pay Packet and The Last Straw, each with its columns and a "thinkers cited" box.
+- **NEWS** (`#news`, `#news/cedent/<no-1|no-2|no-3>/<page>`): reported stories with sources (`data/news.json`) and the text editions of Sedent/Cedent No. 1–3 (`data/cedent/`).
+- **UPLINK** (`#uplink`): Intergram's business feed, copied from woeman/intergram (`uplink/js/`, `data/uplink/`, scoped styles in `uplink/uplink.css`). It loads only when first opened; its pictures come from Intergram's published `media/` folder on the same site.
+
+The AI disclaimer (`js/disclaimer.js`, `proprietors-note.html`) shows once per visit and stays linked above the dock.
