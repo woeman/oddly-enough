@@ -1,202 +1,5 @@
 const SKETCHES=[
   {
-    "id": "quen-clause",
-    "title": "Clause Twenty-Three",
-    "category": "Outer Space",
-    "format": "image",
-    "art": "./art/quen-clause.webp",
-    "caption": "“The committee has abolished unnecessary meetings. We meet on Thursday to determine the necessary number.”",
-    "source": "Captioned editorial cartoon · art from PRUDENCE"
-  },
-  {
-    "id": "ad-southern-shade",
-    "title": "Southern Shade Co.",
-    "category": "Outback",
-    "format": "ad",
-    "art": "./art/ad-southern-shade.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "ad-harbour-glimpses",
-    "title": "Harbour Glimpses",
-    "category": "Wasteland",
-    "format": "ad",
-    "art": "./art/ad-harbour-glimpses.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "quen-watch",
-    "title": "A Threat to Growth",
-    "category": "Current Affairs",
-    "format": "image",
-    "art": "./art/quen-watch.webp",
-    "caption": "“He repaired his watch. The board had forecast two new watches and a subscription.”",
-    "source": "Captioned editorial cartoon · art from PRUDENCE"
-  },
-  {
-    "id": "ad-magpie-mutual",
-    "title": "Magpie Mutual",
-    "category": "Wasteland",
-    "format": "ad",
-    "art": "./art/ad-magpie-mutual.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "ad-nullarbor-bullet",
-    "title": "The Nullarbor Bullet",
-    "category": "Outback",
-    "format": "ad",
-    "art": "./art/ad-nullarbor-bullet.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "quen-queue",
-    "title": "Continuing Eligibility",
-    "category": "Outer Space",
-    "format": "image",
-    "art": "./art/quen-queue.webp",
-    "caption": "“At the front of the queue, you will be assessed for eligibility to join the queue.”",
-    "source": "Captioned editorial cartoon · art from PRUDENCE"
-  },
-  {
-    "id": "ad-long-paddock-mobile",
-    "title": "Long Paddock Mobile",
-    "category": "Wasteland",
-    "format": "ad",
-    "art": "./art/ad-long-paddock-mobile.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "ad-cockys-pies",
-    "title": "Cocky’s Servo Pies",
-    "category": "Outback",
-    "format": "ad",
-    "art": "./art/ad-cockys-pies.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "quen-light",
-    "title": "The Light Market",
-    "category": "Fantasy",
-    "format": "image",
-    "art": "./art/quen-light.webp",
-    "caption": "“Sunlight is free. It is the convenience of receiving it during the day that incurs the surcharge.”",
-    "source": "Captioned editorial cartoon · art from PRUDENCE"
-  },
-  {
-    "id": "ad-mallee-flywire",
-    "title": "Mallee Flywire",
-    "category": "Wasteland",
-    "format": "ad",
-    "art": "./art/ad-mallee-flywire.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "ad-sunland-plaza",
-    "title": "Sunland Plaza",
-    "category": "Wasteland",
-    "format": "ad",
-    "art": "./art/ad-sunland-plaza.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "quen-log",
-    "title": "The Observation Log",
-    "category": "Outer Space",
-    "format": "image",
-    "art": "./art/quen-log.webp",
-    "caption": "“The human has done nothing for eight hours. The Institute has awarded us a grant to observe the next eight.”",
-    "source": "Captioned editorial cartoon · art from PRUDENCE"
-  },
-  {
-    "id": "ad-border-fry",
-    "title": "Border Fry",
-    "category": "Outback",
-    "format": "ad",
-    "art": "./art/ad-border-fry.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "ad-barra-box",
-    "title": "Barra-Box",
-    "category": "Outback",
-    "format": "ad",
-    "art": "./art/ad-barra-box.jpg",
-    "source": "Fictional advertisement · In the Event of Survival / Glowstead"
-  },
-  {
-    "id": "glow-0",
-    "title": "The Housing Spiral",
-    "category": "Outback",
-    "art": "./art/botanical-housing-spiral.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "The fern has fitted every member of the family into one room and still found space for a rather good staircase."
-  },
-  {
-    "id": "glow-1",
-    "title": "Liquid Assets",
-    "category": "Outback",
-    "art": "./art/botanical-liquid-assets.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "The Trust has frozen the amber dividend pending the arrival of a saucer."
-  },
-  {
-    "id": "glow-2",
-    "title": "After Hours",
-    "category": "Outback",
-    "art": "./art/botanical-after-hours.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "The night flower has left its lavender light on for moths who only want to use the lavatory."
-  },
-  {
-    "id": "glow-3",
-    "title": "Assisted Migration",
-    "category": "Outback",
-    "art": "./art/botanical-assisted-migration.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "Asked how it would bring young families to the district, the dandelion waited for a favourable wind."
-  },
-  {
-    "id": "glow-4",
-    "title": "The Night Teller",
-    "category": "Outback",
-    "art": "./art/botanical-night-teller.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "Three drops banked overnight on the beet’s pink midrib have earned less interest than the news that Nell has three drops."
-  },
-  {
-    "id": "glow-5",
-    "title": "Rates Base",
-    "category": "Outback",
-    "art": "./art/botanical-rates-base.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "The moss has installed street lighting and the lichen has provided cups, so naturally the plank has been revalued as a café."
-  },
-  {
-    "id": "glow-6",
-    "title": "Through Roads",
-    "category": "Outback",
-    "art": "./art/botanical-through-roads.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "Council’s new road map includes a ring road, seven cul-de-sacs and, on the western boundary, the beetle responsible for the bypass."
-  },
-  {
-    "id": "glow-7",
-    "title": "Vacant Possession",
-    "category": "Outback",
-    "art": "./art/botanical-vacant-possession.jpg",
-    "source": "Botanical funny · Alas Springs Post-Human",
-    "format": "photo",
-    "caption": "The agent described the block as vacant, although the roots appear to have taken most of it with them."
-  },
-  {
     "id": "wasteland",
     "title": "The Appraisal",
     "category": "Wasteland",
@@ -205,20 +8,28 @@ const SKETCHES=[
       "Does it have running water?",
       "No, but it has tremendous character."
     ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-appraisal.webp",
+    "width": 1491,
+    "height": 1055,
+    "description": "A cheerful wasteland estate agent sells a crumbling bunker to a skeptical buyer."
   },
   {
     "id": "undersea",
     "title": "Plasmid Performance",
     "category": "Undersea",
     "lines": [
-      "Our new tonic doubles productivity!",
+      "Our tonic doubles productivity!",
       "I've grown another arm.",
       "Excellent. Triple it."
     ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/plasmid-performance.webp",
+    "width": 1491,
+    "height": 1055,
+    "description": "An underwater executive celebrates a worker growing a third arm as a productivity gain."
   },
   {
     "id": "grunt",
@@ -229,32 +40,12 @@ const SKETCHES=[
       "Alive, hopefully.",
       "That's not a leadership mindset."
     ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "owen",
-    "title": "Advanced Analysis",
-    "category": "PEEVED",
-    "lines": [
-      "They scored two goals.",
-      "And their opponents?",
-      "One. That's why they won."
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
-  },
-  {
-    "id": "neville",
-    "title": "The Same Scarf",
-    "category": "PEEVED",
-    "lines": [
-      "A disgrace! Absolute disgrace!",
-      "You defended that last week.",
-      "Last week I was completely right!"
-    ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/performance-review.webp",
+    "width": 1491,
+    "height": 1055,
+    "description": "An imposing alien supervisor conducts a performance review with a frightened small alien."
   },
   {
     "id": "carragher",
@@ -265,8 +56,287 @@ const SKETCHES=[
       "Why did they concede three?",
       "Because the players got involved."
     ],
-    "format": "sketch",
-    "source": "Script & rough layout · artwork pending"
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-system.webp",
+    "width": 1491,
+    "height": 1055,
+    "description": "A football pundit defends an elaborate tactics board while the studio host questions the result."
+  },
+  {
+    "id": "neville",
+    "title": "The Same Scarf",
+    "category": "PEEVED",
+    "lines": [
+      "A disgrace! Absolute disgrace!",
+      "You defended that last week.",
+      "Last week I was completely right!"
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/the-same-scarf.webp",
+    "width": 1491,
+    "height": 1055,
+    "description": "A furious football pundit wearing a red and white scarf insists his contradictory opinions are both correct."
+  },
+  {
+    "id": "owen",
+    "title": "Advanced Analysis",
+    "category": "PEEVED",
+    "lines": [
+      "They scored two goals.",
+      "And their opponents?",
+      "Only one. That's why they won."
+    ],
+    "format": "image",
+    "source": "Illustrated strip",
+    "art": "./assets/comics/advanced-analysis.webp",
+    "width": 2172,
+    "height": 724,
+    "description": "A solemn football pundit explains the obvious arithmetic of a two–one result."
+  },
+  {
+    "id": "quen-clause",
+    "title": "Clause Twenty-Three",
+    "category": "Outer Space",
+    "format": "image",
+    "art": "./art/quen-clause.webp",
+    "caption": "“The committee has abolished unnecessary meetings. We meet on Thursday to determine the necessary number.”",
+    "source": "Captioned editorial cartoon · art from PRUDENCE",
+    "width": 260,
+    "height": 308
+  },
+  {
+    "id": "ad-southern-shade",
+    "title": "Southern Shade Co.",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./art/ad-southern-shade.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "ad-harbour-glimpses",
+    "title": "Harbour Glimpses",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./art/ad-harbour-glimpses.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "quen-watch",
+    "title": "A Threat to Growth",
+    "category": "Current Affairs",
+    "format": "image",
+    "art": "./art/quen-watch.webp",
+    "caption": "“He repaired his watch. The board had forecast two new watches and a subscription.”",
+    "source": "Captioned editorial cartoon · art from PRUDENCE",
+    "width": 260,
+    "height": 308
+  },
+  {
+    "id": "ad-magpie-mutual",
+    "title": "Magpie Mutual",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./art/ad-magpie-mutual.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "ad-nullarbor-bullet",
+    "title": "The Nullarbor Bullet",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./art/ad-nullarbor-bullet.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "quen-queue",
+    "title": "Continuing Eligibility",
+    "category": "Outer Space",
+    "format": "image",
+    "art": "./art/quen-queue.webp",
+    "caption": "“At the front of the queue, you will be assessed for eligibility to join the queue.”",
+    "source": "Captioned editorial cartoon · art from PRUDENCE",
+    "width": 260,
+    "height": 308
+  },
+  {
+    "id": "ad-long-paddock-mobile",
+    "title": "Long Paddock Mobile",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./art/ad-long-paddock-mobile.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "ad-cockys-pies",
+    "title": "Cocky’s Servo Pies",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./art/ad-cockys-pies.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "quen-light",
+    "title": "The Light Market",
+    "category": "Fantasy",
+    "format": "image",
+    "art": "./art/quen-light.webp",
+    "caption": "“Sunlight is free. It is the convenience of receiving it during the day that incurs the surcharge.”",
+    "source": "Captioned editorial cartoon · art from PRUDENCE",
+    "width": 260,
+    "height": 308
+  },
+  {
+    "id": "ad-mallee-flywire",
+    "title": "Mallee Flywire",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./art/ad-mallee-flywire.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "ad-sunland-plaza",
+    "title": "Sunland Plaza",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./art/ad-sunland-plaza.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "quen-log",
+    "title": "The Observation Log",
+    "category": "Outer Space",
+    "format": "image",
+    "art": "./art/quen-log.webp",
+    "caption": "“The human has done nothing for eight hours. The Institute has awarded us a grant to observe the next eight.”",
+    "source": "Captioned editorial cartoon · art from PRUDENCE",
+    "width": 260,
+    "height": 308
+  },
+  {
+    "id": "ad-border-fry",
+    "title": "Border Fry",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./art/ad-border-fry.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "ad-barra-box",
+    "title": "Barra-Box",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./art/ad-barra-box.jpg",
+    "source": "Fictional advertisement · In the Event of Survival / Glowstead",
+    "width": 512,
+    "height": 768
+  },
+  {
+    "id": "glow-0",
+    "title": "The Housing Spiral",
+    "category": "Outback",
+    "art": "./art/botanical-housing-spiral.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "The fern has fitted every member of the family into one room and still found space for a rather good staircase.",
+    "width": 422,
+    "height": 502
+  },
+  {
+    "id": "glow-1",
+    "title": "Liquid Assets",
+    "category": "Outback",
+    "art": "./art/botanical-liquid-assets.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "The Trust has frozen the amber dividend pending the arrival of a saucer.",
+    "width": 549,
+    "height": 502
+  },
+  {
+    "id": "glow-2",
+    "title": "After Hours",
+    "category": "Outback",
+    "art": "./art/botanical-after-hours.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "The night flower has left its lavender light on for moths who only want to use the lavatory.",
+    "width": 549,
+    "height": 502
+  },
+  {
+    "id": "glow-3",
+    "title": "Assisted Migration",
+    "category": "Outback",
+    "art": "./art/botanical-assisted-migration.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "Asked how it would bring young families to the district, the dandelion waited for a favourable wind.",
+    "width": 549,
+    "height": 502
+  },
+  {
+    "id": "glow-4",
+    "title": "The Night Teller",
+    "category": "Outback",
+    "art": "./art/botanical-night-teller.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "Three drops banked overnight on the beet’s pink midrib have earned less interest than the news that Nell has three drops.",
+    "width": 418,
+    "height": 502
+  },
+  {
+    "id": "glow-5",
+    "title": "Rates Base",
+    "category": "Outback",
+    "art": "./art/botanical-rates-base.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "The moss has installed street lighting and the lichen has provided cups, so naturally the plank has been revalued as a café.",
+    "width": 638,
+    "height": 492
+  },
+  {
+    "id": "glow-6",
+    "title": "Through Roads",
+    "category": "Outback",
+    "art": "./art/botanical-through-roads.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "Council’s new road map includes a ring road, seven cul-de-sacs and, on the western boundary, the beetle responsible for the bypass.",
+    "width": 651,
+    "height": 434
+  },
+  {
+    "id": "glow-7",
+    "title": "Vacant Possession",
+    "category": "Outback",
+    "art": "./art/botanical-vacant-possession.jpg",
+    "source": "Botanical funny · Alas Springs Post-Human",
+    "format": "photo",
+    "caption": "The agent described the block as vacant, although the roots appear to have taken most of it with them.",
+    "width": 335,
+    "height": 502
   },
   {
     "id": "rate",
@@ -342,7 +412,15 @@ const SKETCHES=[
   }
 ];
 const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
-let stored=[];try{stored=JSON.parse(localStorage.getItem("oddly-v4-favorites")||"[]");if(!Array.isArray(stored))stored=[]}catch{}const favorites=new Set(stored);function persist(){try{localStorage.setItem("oddly-v4-favorites",JSON.stringify([...favorites]))}catch{}}
+// Keep the existing key and strip IDs so earlier saved comics survive the artwork update.
+const FAVORITES_KEY = "oddly-v4-favorites";
+function readFavorites() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FAVORITES_KEY) || "[]");
+    return Array.isArray(saved) ? saved.filter(id => typeof id === "string") : [];
+  } catch { return []; }
+}
+const favorites = new Set(readFavorites());
 let filter="All";
 const categories=["All","Saved","Satirical Ads","Sketchbook","Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
@@ -363,22 +441,154 @@ if(id==="undersea"&&beat===1)p+=path("M226 185Q202 172 199 133L183 119","none","
 if(id==="neville"&&beat===2)p+=path("M79 151Q24 101 30 73","none","#af564c",8);
 if(id==="farm"&&beat===2)p+=path("M241 49L267 20","none","#805b49",5);
 return '<svg viewBox="0 0 330 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(strip.title)+' illustration, panel '+(beat+1)+'">'+p+'<rect x="2" y="2" width="326" height="251" fill="none" stroke="#4b443a" stroke-width="2"/><path d="M4 9L26 9M302 245L323 245" stroke="#f2d6a4" stroke-width="2"/></svg>'}
-function content(s){
-if(s.format==="image"||s.format==="photo"||s.format==="ad"){return '<figure class="art-figure"><img class="artwork" loading="lazy" src="'+esc(s.art)+'" alt="'+esc(s.title)+'" onerror="this.parentElement.classList.add(\'art-error\');this.alt=\'Artwork unavailable\';">'+(s.caption?'<figcaption>'+esc(s.caption)+'</figcaption>':'')+'</figure>'}
-return '<p class="sketch-label">FROM THE SKETCHBOOK · ILLUSTRATION NOT FINAL</p><div class="panel-grid">'+s.lines.map((line,i)=>'<div class="panel"><div class="caption">'+esc(line)+'</div>'+scene(s,i)+'</div>').join("")+'</div>'}
-function card(s,i){return '<article class="post" id="comic-'+esc(s.id)+'"><div class="post-head"><span class="stamp">'+esc(s.format==="ad"?"Advertisement · "+s.category:s.category)+'</span><span class="number">ODDLY / '+String(i+1).padStart(3,"0")+'</span></div><h2>'+esc(s.title)+'</h2><div class="comic-media" data-id="'+esc(s.id)+'">'+content(s)+'</div><div class="post-actions"><span class="source">'+esc(s.source)+'</span><div class="actions"><button data-save="'+esc(s.id)+'" class="'+(favorites.has(s.id)?"saved":"")+'" aria-label="Save strip">'+(favorites.has(s.id)?"♥":"♡")+'</button><button data-zoom="'+esc(s.id)+'" aria-label="Enlarge strip">⤢</button></div></div></article>'}
-function render(){cats.innerHTML=categories.map(c=>'<button data-filter="'+esc(c)+'" class="'+(c===filter?"active":"")+'">'+esc(c)+'</button>').join("");let visible=SKETCHES.map((s,i)=>({s,i})).filter(({s})=>filter==="All"&&s.format!=="sketch"||filter==="Saved"&&favorites.has(s.id)||filter==="Sketchbook"&&s.format==="sketch"||filter==="Satirical Ads"&&s.format==="ad"||s.category===filter);feed.innerHTML=visible.length?visible.map(({s,i})=>card(s,i)).join(""):'<p class="empty">No saved funnies yet.</p>';$("#savedTab").classList.toggle("dock-on",filter==="Saved");$("#feedTab").classList.toggle("dock-on",filter!=="Saved")}
-function setFilter(c){filter=c;render();scrollTo({top:0,behavior:"smooth"})}
-function random(){filter="All";render();let pool=SKETCHES.filter(x=>x.format!=="sketch");let s=pool[Math.floor(Math.random()*pool.length)];$("#comic-"+s.id)?.scrollIntoView({behavior:"smooth",block:"center"})}
-cats.addEventListener("click",e=>{let b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter)});
-feed.addEventListener("click",e=>{let b=e.target.closest("[data-save]");if(b){favorites.has(b.dataset.save)?favorites.delete(b.dataset.save):favorites.add(b.dataset.save);persist();render();return}let z=e.target.closest("[data-zoom],.comic-media");if(z){let id=z.dataset.zoom||z.dataset.id;let s=SKETCHES.find(x=>x.id===id);if(!s)return;$("#large").innerHTML=card(s,SKETCHES.indexOf(s));$("#lightbox").hidden=false;document.body.style.overflow="hidden"}});
-$("#large").addEventListener("click",e=>{let b=e.target.closest("[data-save]");if(b){favorites.has(b.dataset.save)?favorites.delete(b.dataset.save):favorites.add(b.dataset.save);persist();let s=SKETCHES.find(x=>x.id===b.dataset.save);$("#large").innerHTML=card(s,SKETCHES.indexOf(s));render()}});
-function close(){ $("#lightbox").hidden=true;document.body.style.overflow="" }$("#close").onclick=close;$("#lightbox").onclick=e=>{if(e.target.id==="lightbox")close()};document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
-$("#randomTop").onclick=random;$("#shuffleTab").onclick=random;$("#savedTab").onclick=()=>setFilter("Saved");$("#feedTab").onclick=()=>setFilter("All");
-async function loadFinished(){
-const pending=[{id:"wasteland",art:"./art/wasteland-the-appraisal.webp"},{id:"owen",art:"./art/peeved-advanced-analysis.webp"}];
-const available=await Promise.all(pending.map(async p=>{try{const r=await fetch(p.art,{method:"HEAD",cache:"no-cache"});return r.ok&&r.headers.get("content-type")?.startsWith("image/")?p:null}catch{return null}}));
-for(const p of available.filter(Boolean).reverse()){const i=SKETCHES.findIndex(s=>s.id===p.id);if(i<0)continue;const s=SKETCHES.splice(i,1)[0];SKETCHES.unshift({...s,art:p.art,format:"image",source:"Original illustrated three-panel comic"});}
-render();}
-render();loadFinished();if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js?v=6").catch(()=>{});
+function content(s, eager = false) {
+  if (s.format === "image" || s.format === "photo" || s.format === "ad") {
+    const dimensions = s.width && s.height ? ` width="${s.width}" height="${s.height}"` : "";
+    const description = s.description || `${s.title} — ${s.format === "photo" ? "botanical photograph" : s.format === "ad" ? "fictional advertisement" : "illustrated cartoon"}`;
+    const artwork = `<img class="artwork" src="${esc(s.art)}"${dimensions} loading="${eager ? "eager" : "lazy"}" decoding="async"${eager ? ' fetchpriority="high"' : ""} alt="${esc(description)}"><p class="art-fallback" hidden>The artwork could not load. Please try again when connected.</p>`;
+    return s.caption || s.format === "ad" ? `<figure class="art-figure">${artwork}${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ""}</figure>` : artwork;
+  }
+  return '<p class="sketch-label">FROM THE SKETCHBOOK · ILLUSTRATION NOT FINAL</p><div class="panel-grid">' + s.lines.map((line, i) => '<div class="panel"><div class="caption">' + esc(line) + '</div>' + scene(s, i) + '</div>').join("") + '</div>';
+}
 
+function card(s, i, inReader = false, eager = false) {
+  const saved = favorites.has(s.id);
+  const media = inReader
+    ? `<div class="image-viewport" tabindex="0" role="region" aria-label="Comic artwork; scroll to read when enlarged">${content(s, true)}</div>`
+    : `<div class="comic-media" data-id="${esc(s.id)}" role="button" tabindex="0" aria-label="Read ${esc(s.title)}">${content(s, eager)}</div>`;
+  const transcript = s.format === "image" && s.lines
+    ? `<details class="transcript"><summary>Read dialogue</summary><ol>${s.lines.map(line => '<li>' + esc(line) + '</li>').join("")}</ol></details>`
+    : "";
+  return `<article class="post"${inReader ? "" : ' id="comic-' + esc(s.id) + '"'}>
+    <div class="post-head"><span class="stamp">${esc(s.format === "ad" ? "Advertisement · " + s.category : s.category)}</span><span class="number">ODDLY / ${String(i + 1).padStart(3, "0")}</span></div>
+    <h2${inReader ? ' id="readerTitle"' : ""}>${esc(s.title)}</h2>${media}${transcript}
+    <div class="post-actions"><span class="source">${esc(s.source)}</span><div class="actions">
+      <button type="button" data-save="${esc(s.id)}" class="${saved ? "saved" : ""}" aria-pressed="${saved}" aria-label="${saved ? "Unsave" : "Save"} ${esc(s.title)}">${saved ? "♥" : "♡"}</button>
+      ${inReader ? "" : '<button type="button" data-zoom="' + esc(s.id) + '" aria-label="Enlarge ' + esc(s.title) + '">⤢</button>'}
+    </div></div></article>`;
+}
+
+function render() {
+  cats.innerHTML = categories.map(c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}</button>`).join("");
+  const visible = SKETCHES.map((s, i) => ({s, i})).filter(({s}) => (filter === "All" && s.format !== "sketch") || (filter === "Saved" && favorites.has(s.id)) || (filter === "Sketchbook" && s.format === "sketch") || (filter === "Satirical Ads" && s.format === "ad") || s.category === filter);
+  feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<p class="empty">No saved funnies yet.</p>';
+  $("#savedTab").classList.toggle("dock-on", filter === "Saved");
+  $("#feedTab").classList.toggle("dock-on", filter !== "Saved");
+}
+
+function setFilter(category) {
+  filter = category;
+  render();
+  scrollTo({top: 0, behavior: "smooth"});
+}
+
+function random() {
+  filter = "All";
+  render();
+  const pool = SKETCHES.filter(s => s.format !== "sketch");
+  const strip = pool[Math.floor(Math.random() * pool.length)];
+  $("#comic-" + strip.id)?.scrollIntoView({behavior: "smooth", block: "center"});
+}
+
+function toggleSaved(id) {
+  favorites.has(id) ? favorites.delete(id) : favorites.add(id);
+  try { localStorage.setItem(FAVORITES_KEY, JSON.stringify([...favorites])); } catch { /* Continue saving for this reading session. */ }
+  const strip = SKETCHES.find(s => s.id === id);
+  document.querySelectorAll(`[data-save="${id}"]`).forEach(button => {
+    const saved = favorites.has(id);
+    button.classList.toggle("saved", saved);
+    button.textContent = saved ? "♥" : "♡";
+    button.setAttribute("aria-pressed", String(saved));
+    button.setAttribute("aria-label", `${saved ? "Unsave" : "Save"} ${strip.title}`);
+  });
+  // Preserve the feed and its scroll position when saving a comic.
+  if (filter === "Saved" && !favorites.has(id)) {
+    $("#comic-" + id)?.remove();
+    if (!feed.querySelector(".post")) feed.innerHTML = '<p class="empty">No saved funnies yet.</p>';
+  }
+}
+
+const lightbox = $("#lightbox");
+const large = $("#large");
+const actualSize = $("#actualSize");
+let returnFocus = null;
+let priorOverflow = "";
+
+function openComic(id, trigger) {
+  const strip = SKETCHES.find(s => s.id === id);
+  if (!strip) return;
+  returnFocus = trigger;
+  priorOverflow = document.body.style.overflow;
+  large.innerHTML = card(strip, SKETCHES.indexOf(strip), true);
+  actualSize.hidden = strip.format === "sketch";
+  actualSize.textContent = "Full size";
+  actualSize.setAttribute("aria-pressed", "false");
+  lightbox.classList.remove("is-zoomed");
+  lightbox.hidden = false;
+  lightbox.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+  document.querySelectorAll(".topbar, main, .dock").forEach(element => { element.inert = true; });
+  $("#close").focus();
+}
+
+function closeComic() {
+  lightbox.hidden = true;
+  document.body.style.overflow = priorOverflow;
+  document.querySelectorAll(".topbar, main, .dock").forEach(element => { element.inert = false; });
+  (returnFocus?.isConnected ? returnFocus : $("#feedTab")).focus({preventScroll: true});
+  large.innerHTML = "";
+}
+
+actualSize.addEventListener("click", () => {
+  const zoomed = lightbox.classList.toggle("is-zoomed");
+  actualSize.textContent = zoomed ? "Fit strip" : "Full size";
+  actualSize.setAttribute("aria-pressed", String(zoomed));
+  const viewport = large.querySelector(".image-viewport");
+  viewport.scrollTo({left: 0, top: 0});
+});
+
+cats.addEventListener("click", event => {
+  const button = event.target.closest("[data-filter]");
+  if (button) setFilter(button.dataset.filter);
+});
+feed.addEventListener("click", event => {
+  const save = event.target.closest("[data-save]");
+  if (save) { toggleSaved(save.dataset.save); return; }
+  const trigger = event.target.closest("[data-zoom], .comic-media");
+  if (trigger) openComic(trigger.dataset.zoom || trigger.dataset.id, trigger);
+});
+feed.addEventListener("keydown", event => {
+  const trigger = event.target.closest(".comic-media");
+  if (trigger && (event.key === "Enter" || event.key === " ")) {
+    event.preventDefault();
+    openComic(trigger.dataset.id, trigger);
+  }
+});
+large.addEventListener("click", event => {
+  const save = event.target.closest("[data-save]");
+  if (save) toggleSaved(save.dataset.save);
+});
+lightbox.addEventListener("click", event => { if (event.target === lightbox) closeComic(); });
+$("#close").addEventListener("click", closeComic);
+document.addEventListener("keydown", event => {
+  if (lightbox.hidden) return;
+  if (event.key === "Escape") { closeComic(); return; }
+  if (event.key !== "Tab") return;
+  const focusable = [...lightbox.querySelectorAll('button:not([hidden]), summary, [tabindex="0"]')];
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+  else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+});
+document.addEventListener("error", event => {
+  if (event.target.matches?.("img.artwork")) {
+    const fallback = event.target.parentElement.querySelector(".art-fallback");
+    if (fallback) fallback.hidden = false;
+  }
+}, true);
+$("#randomTop").onclick = random;
+$("#shuffleTab").onclick = random;
+$("#savedTab").onclick = () => setFilter("Saved");
+$("#feedTab").onclick = () => setFilter("All");
+render();
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=7").catch(() => {});
