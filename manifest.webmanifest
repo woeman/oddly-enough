@@ -1,0 +1,18 @@
+{
+  "name": "Oddly Enough — The Funny Pages",
+  "short_name": "Oddly Enough",
+  "description": "A retro feed of satirical funny pages.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e5d7b1",
+  "theme_color": "#283b37",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
