@@ -1,10 +1,10 @@
-# Oddly Enough — Illustrated Edition 9
+# Oddly Enough — After-hours Edition 10
 
 A continuous, mobile-friendly funny-pages feed, published at https://woeman.github.io/oddly-enough/.
 
 ## Finished comic artwork
 
-Six new finished strips lead the feed: Essential Personnel, The Return, The Hard Years, A Greener Future, Like New and Retirement Income. All 39 previously published entries and their record IDs are retained, so existing saved favourites still work.
+The collection includes Essential Personnel, The Return, The Hard Years, A Greener Future, Like New and Retirement Income alongside the 39 earlier entries. All 45 records, their artwork and their stable IDs are retained, so existing saved favourites still work. Edition 10 mixes the reading order on every visit.
 
 | Strip | Record ID | Local artwork | Dimensions |
 | --- | --- | --- | --- |
@@ -35,11 +35,18 @@ The artwork was supplied in the commissioning conversations. The six Edition 9 s
 
 The collection contains 45 entries. The default feed shows **21 finished multi-panel comics, the illustrated Alas Springs plate The Planning Application, five captioned editorial cartoons using PRUDENCE illustrations, ten fictional wasteland advertisements, and eight botanical photo funnies from the Alas Springs Post-Human**. All 45 raster images are stored in this repository; existing captions and source credits are retained.
 
-There are no unfinished drafts in Edition 9, so **Sketchbook** is hidden. It appears automatically if a future entry uses the sketch format. Random draws from finished entries only. The **Satirical Ads** filter gathers the ten fictional advertisements, with their original Glowstead credits preserved.
+There are no unfinished drafts in Edition 10, so **Sketchbook** is hidden. It appears automatically if a future entry uses the sketch format. Random draws from finished entries only. The **Satirical Ads** filter gathers the ten fictional advertisements, with their original Glowstead credits preserved.
+
+## A fresh mix, after hours
+
+- A fresh Fisher–Yates shuffle runs when the page opens or reloads. When browser storage is available, the opening entry differs from the previous visit. Every entry remains present exactly once; the original ODDLY catalogue numbers stay fixed.
+- **Shuffle feed** makes another mix on demand and keeps the current category or Saved filter. The existing **Random** control still jumps to a single random finished entry.
+- Filtering, saving and opening the reader keep the current visit's order steady. The previous opening entry is stored separately from saved favourites. If storage is unavailable, shuffling and saving still work for the current session.
+- The darker interface uses smoked plum and charcoal, faded teal and dusty rose, ochre type, halftone grain and psychedelic printed rings. Texture sits behind the content, leaving artwork and dialogue legible. Controls have visible focus states and comfortable touch targets; decorative effects are static.
 
 ## Reading
 
-- Feed, category filters, saved favourites and random selection.
+- Shuffled feed, category filters, saved favourites, on-demand reshuffling and random selection.
 - Tap a comic or its enlarge button to open the reader. Choose **Full size** to inspect the original artwork; scroll or swipe within the image to read all panels. **Fit strip** restores the complete composition.
 - **Read dialogue** provides the text of all 21 finished strips in a readable, accessible form. **Read caption** transcribes The Planning Application without repeating its printed caption in the feed.
 - The first visible illustration loads eagerly; the rest load lazily. Known image dimensions reserve their space.
@@ -53,9 +60,9 @@ This is a viewer: there is no in-app upload, animation editor, transcoder or cus
 
 ## Offline and updates
 
-Edition 9 versions the HTML references, manifest and service worker together. The shell is cached on installation; local artwork is cached as it is opened. Previously viewed artwork from both `assets/comics/` and `art/` can be read offline.
+Edition 10 versions the HTML references, manifest and service worker together. The shell is cached on installation; local artwork is cached as it is opened. Previously viewed artwork from both `assets/comics/` and `art/` can be read offline.
 
-The service worker only handles this app's path and only removes obsolete caches whose names begin `oddly-enough-`. It does not delete other apps' caches on the same GitHub Pages origin. A navigation query such as `?edition=9` falls back to the cached index when offline.
+The service worker only handles this app's path and only removes obsolete caches whose names begin `oddly-enough-`. It does not delete other apps' caches on the same GitHub Pages origin. A navigation query such as `?edition=10` falls back to the cached index when offline.
 
 ## Development and publication
 

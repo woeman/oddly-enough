@@ -606,6 +606,69 @@ function readFavorites() {
 const favorites = new Set(readFavorites());
 let filter="All";
 const categories=["All","Saved","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+const FEED_FIRST_KEY = "oddly-feed-first";
+
+function matchesFilter(strip, category = filter) {
+  if (category === "All") return strip.format !== "sketch";
+  if (category === "Saved") return favorites.has(strip.id);
+  if (category === "Sketchbook") return strip.format === "sketch";
+  if (category === "Satirical Ads") return strip.format === "ad";
+  return strip.category === category;
+}
+
+function readPreviousFirst() {
+  try { return localStorage.getItem(FEED_FIRST_KEY); } catch { return null; }
+}
+
+function shuffledEntries(entries, previousFirstId, isVisible = () => true) {
+  const order = entries.slice();
+  // Fisher–Yates changes only this viewing order, never the catalogue itself.
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+
+  const first = order.findIndex(isVisible);
+  if (first !== -1 && order[first].s.id === previousFirstId) {
+    const alternatives = order.map((entry, index) => index)
+      .filter(index => index !== first && isVisible(order[index]) && order[index].s.id !== previousFirstId);
+    if (alternatives.length) {
+      const next = alternatives[Math.floor(Math.random() * alternatives.length)];
+      [order[first], order[next]] = [order[next], order[first]];
+    }
+  }
+  return order;
+}
+
+// Original indices keep each printed ODDLY number stable across every shuffle.
+let feedOrder = shuffledEntries(SKETCHES.map((s, i) => ({s, i})), readPreviousFirst(), ({s}) => matchesFilter(s, "All"));
+
+function rememberFeedFirst() {
+  const first = feedOrder.find(({s}) => matchesFilter(s, "All"));
+  if (!first) return;
+  try { localStorage.setItem(FEED_FIRST_KEY, first.s.id); } catch { /* Shuffling still works without storage. */ }
+}
+rememberFeedFirst();
+
+function announceFeed(message) {
+  const status = $("#feedStatus");
+  if (status) status.textContent = message;
+}
+
+function reshuffleFeed() {
+  const visible = feedOrder.filter(({s}) => matchesFilter(s));
+  if (visible.length > 1) {
+    feedOrder = shuffledEntries(feedOrder, visible[0].s.id, ({s}) => matchesFilter(s));
+    rememberFeedFirst();
+    render();
+    const first = feedOrder.find(({s}) => matchesFilter(s));
+    announceFeed(`Feed shuffled. Starting with “${first.s.title}”.`);
+  } else {
+    announceFeed(visible.length ? "Only one comic in this view; nothing to shuffle." : "No comics in this view to shuffle.");
+  }
+  scrollTo({top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+}
+
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 function rect(x,y,w,h,fill,stroke="",rx=0){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"'+(stroke?' stroke="'+stroke+'" stroke-width="3"':'')+'/>'}
 function path(d,fill,stroke="#34312c",width=3){return '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-linecap="round"/>'}
@@ -653,7 +716,7 @@ function card(s, i, inReader = false, eager = false) {
 
 function render() {
   cats.innerHTML = categories.map(c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}</button>`).join("");
-  const visible = SKETCHES.map((s, i) => ({s, i})).filter(({s}) => (filter === "All" && s.format !== "sketch") || (filter === "Saved" && favorites.has(s.id)) || (filter === "Sketchbook" && s.format === "sketch") || (filter === "Satirical Ads" && s.format === "ad") || s.category === filter);
+  const visible = feedOrder.filter(({s}) => matchesFilter(s));
   feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<p class="empty">No saved funnies yet.</p>';
   $("#savedTab").classList.toggle("dock-on", filter === "Saved");
   $("#feedTab").classList.toggle("dock-on", filter !== "Saved");
@@ -670,6 +733,7 @@ function random() {
   render();
   const pool = SKETCHES.filter(s => s.format !== "sketch");
   const strip = pool[Math.floor(Math.random() * pool.length)];
+  if (!strip) return;
   $("#comic-" + strip.id)?.scrollIntoView({behavior: "smooth", block: "center"});
 }
 
@@ -773,5 +837,6 @@ $("#randomTop").onclick = random;
 $("#shuffleTab").onclick = random;
 $("#savedTab").onclick = () => setFilter("Saved");
 $("#feedTab").onclick = () => setFilter("All");
+$("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=9").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=10").catch(() => {});
