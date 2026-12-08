@@ -1,13 +1,19 @@
-# Oddly Enough — Illustrated Edition 8
+# Oddly Enough — Illustrated Edition 9
 
 A continuous, mobile-friendly funny-pages feed, published at https://woeman.github.io/oddly-enough/.
 
 ## Finished comic artwork
 
-Ten newly supplied illustrations lead the feed. Six replace the remaining SVG drafts while retaining their record IDs, so existing saved favourites still work. Four add new entries. The original six finished strips remain in the collection.
+Six new finished strips lead the feed: Essential Personnel, The Return, The Hard Years, A Greener Future, Like New and Retirement Income. All 39 previously published entries and their record IDs are retained, so existing saved favourites still work.
 
 | Strip | Record ID | Local artwork | Dimensions |
 | --- | --- | --- | --- |
+| Essential Personnel | essential-personnel | assets/comics/essential-personnel.webp | 1536 × 1024 |
+| The Return | the-return | assets/comics/the-return.webp | 1536 × 1024 |
+| The Hard Years | the-hard-years | assets/comics/the-hard-years.webp | 1536 × 1024 |
+| A Greener Future | a-greener-future | assets/comics/a-greener-future.webp | 1536 × 1024 |
+| Like New | like-new | assets/comics/like-new.webp | 1536 × 1024 |
+| Retirement Income | retirement-income | assets/comics/retirement-income.webp | 1536 × 1024 |
 | Ocean View | leak | assets/comics/ocean-view.webp | 1536 × 1024 |
 | The Interview | guild | assets/comics/the-interview.webp | 1536 × 1024 |
 | Earnings Season | chip | assets/comics/earnings-season.webp | 1536 × 1024 |
@@ -25,25 +31,31 @@ Ten newly supplied illustrations lead the feed. Six replace the remaining SVG dr
 | The Same Scarf | neville | assets/comics/the-same-scarf.webp | 1491 × 1055 |
 | Advanced Analysis | owen | assets/comics/advanced-analysis.webp | 2172 × 724 |
 
-The artwork was supplied in the commissioning conversations. The ten Edition 8 files arrived with `.png` filenames but contain WebP data; they are copied byte-for-byte under descriptive `.webp` filenames. Their lettering, mastheads, panel borders and aged-paper texture are unchanged. The six Edition 7 assets are unchanged full-resolution WebP exports. None is cropped or redrawn. Advanced Analysis is the previously completed wide football strip.
+The artwork was supplied in the commissioning conversations. The six Edition 9 source PNGs have been exported as full-resolution lossless WebP files; decoded pixels are verified identical, retaining every letter, border and paper texture. Together they take 17,696,360 bytes instead of the PNG originals' 26,160,967 bytes. The Hard Years also corrects “slept” to “sleep” in its middle speech balloon. The ten Edition 8 files arrived with `.png` filenames but contain WebP data; those files remain byte-for-byte copies under descriptive `.webp` filenames. The six Edition 7 assets are unchanged full-resolution WebP exports. None is cropped or redrawn. Advanced Analysis is the previously completed wide football strip.
 
-The collection contains 39 entries. The default feed shows **15 finished multi-panel comics, the illustrated Alas Springs plate The Planning Application, five captioned editorial cartoons using PRUDENCE illustrations, ten fictional wasteland advertisements, and eight botanical photo funnies from the Alas Springs Post-Human**. All 39 raster images are stored in this repository; existing captions and source credits are retained.
+The collection contains 45 entries. The default feed shows **21 finished multi-panel comics, the illustrated Alas Springs plate The Planning Application, five captioned editorial cartoons using PRUDENCE illustrations, ten fictional wasteland advertisements, and eight botanical photo funnies from the Alas Springs Post-Human**. All 45 raster images are stored in this repository; existing captions and source credits are retained.
 
-There are no unfinished drafts in Edition 8, so **Sketchbook** is hidden. It appears automatically if a future entry uses the sketch format. Random draws from finished entries only. The **Satirical Ads** filter gathers the ten fictional advertisements, with their original Glowstead credits preserved.
+There are no unfinished drafts in Edition 9, so **Sketchbook** is hidden. It appears automatically if a future entry uses the sketch format. Random draws from finished entries only. The **Satirical Ads** filter gathers the ten fictional advertisements, with their original Glowstead credits preserved.
 
 ## Reading
 
 - Feed, category filters, saved favourites and random selection.
 - Tap a comic or its enlarge button to open the reader. Choose **Full size** to inspect the original artwork; scroll or swipe within the image to read all panels. **Fit strip** restores the complete composition.
-- **Read dialogue** provides the text of all 15 finished strips in a readable, accessible form. **Read caption** transcribes The Planning Application without repeating its printed caption in the feed.
+- **Read dialogue** provides the text of all 21 finished strips in a readable, accessible form. **Read caption** transcribes The Planning Application without repeating its printed caption in the feed.
 - The first visible illustration loads eagerly; the rest load lazily. Known image dimensions reserve their space.
 - Favourites keep the existing local storage key. Saving a strip does not rebuild the feed or move the reader's position.
 
+## Animated artwork
+
+The existing `format: "image"` renderer uses a native `<img>` and supports animated GIF and animated WebP files in both the feed and enlarged reader. Store an animation in `assets/comics/` or `art/`, reference its file in the entry's `art` field, and provide its actual width and height. Animation timing and looping follow the file's encoded settings. The directory-based artwork cache also applies to these files after they load successfully.
+
+This is a viewer: there is no in-app upload, animation editor, transcoder or custom play/pause control. Video files such as MP4/WebM would require a separate video renderer. The six Edition 9 additions are still images.
+
 ## Offline and updates
 
-Edition 8 versions the HTML references, manifest and service worker together. The shell is cached on installation; local artwork is cached as it is opened. Previously viewed artwork from both `assets/comics/` and `art/` can be read offline.
+Edition 9 versions the HTML references, manifest and service worker together. The shell is cached on installation; local artwork is cached as it is opened. Previously viewed artwork from both `assets/comics/` and `art/` can be read offline.
 
-The service worker only handles this app's path and only removes obsolete caches whose names begin `oddly-enough-`. It does not delete other apps' caches on the same GitHub Pages origin. A navigation query such as `?edition=8` falls back to the cached index when offline.
+The service worker only handles this app's path and only removes obsolete caches whose names begin `oddly-enough-`. It does not delete other apps' caches on the same GitHub Pages origin. A navigation query such as `?edition=9` falls back to the cached index when offline.
 
 ## Development and publication
 
