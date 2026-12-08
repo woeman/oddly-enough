@@ -1,0 +1,143 @@
+{
+ "updated": "Tuesday 8 December 2026, 5.45 pm AEDT",
+ "stories": [
+  {
+   "id": "p1",
+   "kicker": "Monetary policy · Tuesday decision",
+   "title": "Held at 4.85%, with a warning attached",
+   "standfirst": "A unanimous board leaves the cash rate where it is after five rises this year. The governor says 2027 will still be hard.",
+   "note": "Reporting closed Tuesday 8 December at 5.45 pm AEDT.",
+   "report": [
+    "The Reserve Bank’s Monetary Policy Board left the cash rate target at 4.85% on Tuesday, as all 35 economists polled by Reuters had expected. The decision was unanimous. It is the first hold since August, after five rises in 2026 that lifted the target from 3.60%. Governor Michele Bullock told reporters the board discussed only whether to hold: neither a rise nor a cut was on the table. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a><a class=\"ref\" href=\"https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R2, Reuters · RBA holds at 4.85%, markets eye earlier easing, 8 December\">R2</a><a class=\"ref\" href=\"https://www.smh.com.au/politics/federal/rba-interest-rates-decision-live-updates-reserve-bank-widely-tipped-to-keep-rates-on-hold-just-weeks-before-christmas-michele-bullock-set-to-speak-after-decision-20261208-p61ko5.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R4, Sydney Morning Herald · RBA decision as it happened, 8 December\">R4</a><a class=\"ref\" href=\"https://www.rba.gov.au/statistics/cash-rate/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R5, RBA · cash rate target history\">R5</a></sup>",
+    "The statement is firmer on inflation than on growth. It says inflation “remains elevated and recent data confirm that it is broadly based”, pointing to fuel and other commodity prices affected by the conflict in the Middle East, domestic capacity pressures, and fast price growth in some technology-related goods linked to AI demand. It expects inflation to return to the top of the 2–3% target band in late 2027 but to stay above 3% for most of 2027. On the other side of the ledger, the unemployment rate “has risen a bit more than expected and is projected to rise further”, and the housing market and related activity “have weakened significantly”. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+    "At her press conference Ms Bullock said there is “no painless way to get rid of high inflation” and that 2027 will be “a difficult year for many Australians”. She said the RBA is not forecasting a recession. Asked whether another rise might be needed, she said it was “unclear”. In November the board had voted six to three to raise the rate; on Tuesday there was no dissent. <sup class=\"refs\"><a class=\"ref\" href=\"https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R3, AAP · ‘No painless way’: rates on hold but more pain looms, 8 December\">R3</a><a class=\"ref\" href=\"https://www.smh.com.au/politics/federal/rba-interest-rates-decision-live-updates-reserve-bank-widely-tipped-to-keep-rates-on-hold-just-weeks-before-christmas-michele-bullock-set-to-speak-after-decision-20261208-p61ko5.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R4, Sydney Morning Herald · RBA decision as it happened, 8 December\">R4</a><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-30.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R6, RBA · policy decision, 3 November\">R6</a></sup>",
+    "Markets leaned towards cuts, though not in agreement. Reuters reported a first cut in May priced at a 65% chance, up from 50% before the decision, while AAP said markets expect August, as Westpac’s chief economist Luci Ellis does. Treasurer Jim Chalmers welcomed the hold, three days before the mid-year budget update. AAP calculated that a borrower with a $600,000 mortgage will pay $2,738 more in repayments in 2027 than in 2026 even if the rate does not move. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R2, Reuters · RBA holds at 4.85%, markets eye earlier easing, 8 December\">R2</a><a class=\"ref\" href=\"https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R3, AAP · ‘No painless way’: rates on hold but more pain looms, 8 December\">R3</a></sup>"
+   ],
+   "sources": [
+    {
+     "code": "R1",
+     "label": "RBA · statement by the Monetary Policy Board, 8 December",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+    },
+    {
+     "code": "R2",
+     "label": "Reuters · RBA holds at 4.85%, markets eye earlier easing, 8 December",
+     "url": "https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/"
+    },
+    {
+     "code": "R3",
+     "label": "AAP · ‘No painless way’: rates on hold but more pain looms, 8 December",
+     "url": "https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold"
+    },
+    {
+     "code": "R4",
+     "label": "Sydney Morning Herald · RBA decision as it happened, 8 December",
+     "url": "https://www.smh.com.au/politics/federal/rba-interest-rates-decision-live-updates-reserve-bank-widely-tipped-to-keep-rates-on-hold-just-weeks-before-christmas-michele-bullock-set-to-speak-after-decision-20261208-p61ko5.html"
+    },
+    {
+     "code": "R5",
+     "label": "RBA · cash rate target history",
+     "url": "https://www.rba.gov.au/statistics/cash-rate/"
+    },
+    {
+     "code": "R6",
+     "label": "RBA · policy decision, 3 November",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
+    }
+   ],
+   "section": "Reserve Bank decision"
+  },
+  {
+   "id": "p2",
+   "kicker": "Technology · Nvidia · Tuesday report",
+   "title": "A lawsuit, a late filing and a lawyer’s account",
+   "standfirst": "A shareholder says the board was wrong to bring Jensen Huang back, while Nvidia’s own filing points to weak controls and a transcript puts two accounts of one week side by side.",
+   "note": "Reporting closed Tuesday 8 December at 5.45 pm AEDT. Allegations in this report are unproven.",
+   "report": [
+    "A shareholder has sued the Nvidia board over its decision to bring Jensen Huang back as chief executive, Reuters reported on Tuesday. The suit, filed on Friday in the Delaware Court of Chancery by Rob Jennis as trustee of The Jennis Trust, which owns Nvidia stock, alleges that directors breached their fiduciary duties by reinstating him, and that Mr Huang breached his own by concealing a relationship with a former executive of Megaspeed, a Singapore company US authorities are investigating over the alleged diversion of Nvidia chips to China. “NVIDIA’s business depends on the government’s trust,” the complaint says. It seeks damages for the company, which it says could include a $290 billion share buyback authorised last year, when the suit argues the shares were artificially inflated. These are one plaintiff’s claims and have not been tested. Nvidia did not respond to Reuters, and a spokesperson for Mr Huang declined to comment. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a></sup>",
+    "Nvidia also faces a proposed securities class action, and investigations by the SEC, the Justice Department, state attorneys general, Congress and an independent board committee. Late on Friday it told the SEC it could not file its quarterly report on time, citing “material weaknesses” in internal controls over financial reporting that it tied to Mr Huang’s failure to report relationships as its code of conduct requires, and to other policy violations. Nvidia said senior management had “failed to set an appropriate tone at the top”, that it was re-evaluating certain shipments of controlled products in Taiwan, and that earlier financial statements were not expected to need restating. The shares fell almost 8% on Friday and 5.72% on Monday, to US$130.87. The Motley Fool reported the filing is due on 9 December. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N2, BBC News · Nvidia shares fall further as the delayed filing follows Huang’s testimony, 7 December\">N2</a><a class=\"ref\" href=\"https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N4, The Motley Fool · Stock Market Today, 7 December: Nvidia falls after delayed 10-Q\">N4</a></sup>",
+    "On Monday (US time) two House committees released the transcript of an interview with Nvidia’s general counsel, Tim Teter. He said he told Mr Huang “right away” after ordering a block on sales to Megaspeed in October 2025; Mr Huang told the same committees a day earlier that he “didn’t know until later, quite a bit later”. Mr Teter said the board asked whether he would resign if Mr Huang returned, and he said he would stay. Asked about Mr Huang taking his personal computer and phone to China, he said: “I don’t know what Jensen was thinking.” Mr Huang told lawmakers Megaspeed “did not divert chips to China, to the best of my knowledge”, and, according to Barron’s, “I don’t dispute that there is smuggling.” He is due before the House Intelligence Committee on Thursday. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N3, CNBC · Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block, 7 December\">N3</a><a class=\"ref\" href=\"https://www.barrons.com/articles/nvidia-jensen-huang-house-testimony-takeaways-1d2e7735\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N6, Barron’s · Five takeaways from Huang’s closed-door House interview, 7 December\">N6</a><a class=\"ref\" href=\"https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N7, Bloomberg · Nvidia asked its top lawyer if he would resign when the CEO came back, 7 December\">N7</a></sup>",
+    "Mr Huang resigned on 12 November and was reinstated on 23 November; Donald Trump told CNBC he had “convinced” the board. Nvidia gave US$25 million to the president’s ballroom project. On Monday Senator Richard Blumenthal wrote to Mr Huang that the sequence of events “bears every hallmark of a pay-to-play scheme”, noting that five weeks after a second payment the president announced Nvidia could sell H200 chips to China, with the federal government taking a 25% cut. That is the senator’s allegation, not a finding. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N3, CNBC · Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block, 7 December\">N3</a><a class=\"ref\" href=\"https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N5, The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November\">N5</a></sup>"
+   ],
+   "sources": [
+    {
+     "code": "N1",
+     "label": "Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/08/894885.htm"
+    },
+    {
+     "code": "N2",
+     "label": "BBC News · Nvidia shares fall further as the delayed filing follows Huang’s testimony, 7 December",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+    },
+    {
+     "code": "N3",
+     "label": "CNBC · Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block, 7 December",
+     "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+    },
+    {
+     "code": "N4",
+     "label": "The Motley Fool · Stock Market Today, 7 December: Nvidia falls after delayed 10-Q",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+    },
+    {
+     "code": "N5",
+     "label": "The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November",
+     "url": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive"
+    },
+    {
+     "code": "N6",
+     "label": "Barron’s · Five takeaways from Huang’s closed-door House interview, 7 December",
+     "url": "https://www.barrons.com/articles/nvidia-jensen-huang-house-testimony-takeaways-1d2e7735"
+    },
+    {
+     "code": "N7",
+     "label": "Bloomberg · Nvidia asked its top lawyer if he would resign when the CEO came back, 7 December",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back"
+    }
+   ],
+   "section": "Technology & governance"
+  },
+  {
+   "id": "p3",
+   "kicker": "United States · Funding deadline · Tuesday report",
+   "title": "Friday’s deadline, and a memo for the day after",
+   "standfirst": "The Pentagon has drafted an order to halt support for Ukraine and begin pulling troops from Europe if the US government shuts down. Funding runs out at 11.59 pm Friday in Washington.",
+   "note": "Reporting closed Tuesday 8 December at 5.45 pm AEDT.",
+   "report": [
+    "President Donald Trump said on Monday that if the government shuts down, “we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World”, and that “we will not be in a position to give any further Foreign Aid, including to Ukraine”. He blamed Democrats. Federal funding lapses at 11.59 pm on Friday 11 December, Washington time, which is 3.59 pm on Saturday in Sydney. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a></sup>",
+    "The Pentagon has drafted a memo to match. It is unsigned, and a Pentagon official told CNN it was prepared for Defense Secretary Pete Hegseth to distribute only if a shutdown happens. It would direct US European Command to “suspend all activities in support of Ukraine” and to begin redeploying forces under the “fifth option” from a review of US force posture in Europe; a Pentagon official told ABC that option would withdraw thousands of troops from NATO countries. Politico reported the memo would also end intelligence-sharing with Ukraine. The memo gives its reason as “insufficient funding for the Joint Force”. It was first reported by the Wall Street Journal and was provided to several news organisations by a Pentagon official. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a><a class=\"ref\" href=\"https://subscriber.politicopro.com/article/2026/12/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W5, POLITICO Pro · Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals, 7 December\">W5</a></sup>",
+    "What is not known matters as much. CNN could not learn whether Mr Trump had signed off or whether the Pentagon is taking practical steps to carry the memo out, although the official said: “This is not a scare tactic, this is reality.” The memo does not say how many of the roughly 80,000 US personnel in Europe would be affected or from which countries, and the BBC noted it is unclear whether a redeployment could breach agreements with other countries. Active-duty troops would keep working in a shutdown, with pay delayed. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a></sup>",
+    "Congress is trying to avoid it. Republicans control both chambers but need Democratic votes to pass a funding bill. Politico reported a bare-bones measure to keep the government open until 31 March is under consideration, and CNN reported House lawmakers may pass a short-term bill to March or April. Mr Trump has asked for US$1.5 trillion for defence in 2027, against the US$901 billion Congress approved for 2026; there is no agreement. A shutdown would be the fourth since he returned to the White House, Reuters said. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a><a class=\"ref\" href=\"https://subscriber.politicopro.com/article/2026/12/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W5, POLITICO Pro · Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals, 7 December\">W5</a></sup>"
+   ],
+   "sources": [
+    {
+     "code": "W1",
+     "label": "CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December",
+     "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
+    },
+    {
+     "code": "W2",
+     "label": "BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+    },
+    {
+     "code": "W3",
+     "label": "ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December",
+     "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
+    },
+    {
+     "code": "W4",
+     "label": "Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December",
+     "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+    },
+    {
+     "code": "W5",
+     "label": "POLITICO Pro · Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals, 7 December",
+     "url": "https://subscriber.politicopro.com/article/2026/12/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+    }
+   ],
+   "section": "United States · Government funding"
+  }
+ ]
+}

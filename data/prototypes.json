@@ -1,0 +1,328 @@
+{
+ "edition": {
+  "name": "The Sunday Papers",
+  "label": "Thicker Papers · prototype edition",
+  "no": "05",
+  "title": "Hold the line",
+  "date": "Tuesday 8 December 2026",
+  "note": "Fictional columnists, reported facts. Adapted from Sunday Papers Edition No. 05; allegations in the Nvidia lawsuit are unproven."
+ },
+ "papers": [
+  {
+   "id": "the-kitchen-table",
+   "name": "The Kitchen Table",
+   "position": "Centre-left · measured",
+   "pieces": [
+    {
+     "id": "piece-2",
+     "topic": "Held at 4.85%, with a warning attached",
+     "topicKicker": "Reserve Bank decision",
+     "kicker": "Opinion",
+     "title": "Held, but not let off",
+     "by": "Maya Bell",
+     "body": [
+      "On Monday I said I would hold, and the board obliged, which is a bit like predicting that the kettle will boil. What interests me more is what came with the hold. The statement says the unemployment rate has risen more than expected, will rise further, and that the housing market has weakened significantly. It also says the board is “focused on its mandate to deliver price stability and full employment”. That is two jobs, and the board has just told us that one of them will slip for a while. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+      "William Beveridge, who drew up the blueprint for the British welfare state, argued in 1944 that full employment should be a deliberate aim of government policy, not something that turns up when the weather is kind. He did not say inflation did not matter. He said a country that wants work for everyone has to say so, plan for it and explain itself when it falls short. To be fair to the governor, she did explain: no recession in the forecasts, but “some slowing, uncomfortable numbers”. A household can get through a hard year if it knows how hard and for how long. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.smh.com.au/politics/federal/rba-interest-rates-decision-live-updates-reserve-bank-widely-tipped-to-keep-rates-on-hold-just-weeks-before-christmas-michele-bullock-set-to-speak-after-decision-20261208-p61ko5.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R4, Sydney Morning Herald · RBA decision as it happened, 8 December\">R4</a></sup>",
+      "What I would like next is simple. Tell us what unemployment rate the board thinks is consistent with its target. Tell us how long it expects to run the economy below its speed limit. And tell us, on Friday, when the Treasurer hands down the mid-year update, what the government will do for the people the projection describes. The Reserve Bank can leave the rate where it is. Nothing stops the rest of us from looking after the neighbours."
+     ],
+     "draws": "William Beveridge, <i>Full Employment in a Free Society</i> (1944): the argument that governments should treat full employment as a standing aim of policy. Invoked because the RBA’s own mandate names full employment next to price stability, and it has just said unemployment will rise."
+    },
+    {
+     "id": "piece-6",
+     "topic": "A lawsuit, a late filing and a lawyer’s account",
+     "topicKicker": "Technology & governance",
+     "kicker": "Satire and quick takes",
+     "title": "A trillion-dollar sticky note",
+     "by": "Jo Tran",
+     "body": [
+      "Picture a school fete where the raffle prize is a hamper. On Monday 23 November, the hamper was announced to be coming back, and the price of raffle tickets jumped by nearly a trillion dollars in a day. By Monday this week, most of the jump had gone again. Nothing about the hamper had changed. What changed was what everybody thought everybody else thought about the hamper. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N2, BBC News · Nvidia shares fall further as the delayed filing follows Huang’s testimony, 7 December\">N2</a><a class=\"ref\" href=\"https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N4, The Motley Fool · Stock Market Today, 7 December: Nvidia falls after delayed 10-Q\">N4</a></sup>",
+      "John Maynard Keynes had a name for this kind of thing. In his <i>General Theory</i> he compared professional investing to a newspaper contest in which you win not by picking the prettiest face but the one you think the other judges will pick. He added that much investment rests on animal spirits, a restless urge to act, more than on careful sums. Markets, he was saying, are partly a mood. A chip company whose value turns on one person’s chair is a good place to see the mood at work.",
+      "What should an ordinary household take from this? Mostly, that a super fund holding Nvidia through an index fund has no say in any of it, and that it is worth knowing how concentrated one’s holdings are. The sober facts are these. The company says earlier results need no restating. Its latest quarterly revenue, per the Fool, was US$115.8 billion, double a year earlier. And its own filing says its controls were weak. All of those can be true at once. Pass the raffle tickets. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N4, The Motley Fool · Stock Market Today, 7 December: Nvidia falls after delayed 10-Q\">N4</a></sup>"
+     ],
+     "draws": "John Maynard Keynes, <i>The General Theory of Employment, Interest and Money</i> (1936), chapter 12: the newspaper beauty contest and “animal spirits”, his picture of markets driven by expectations of other people’s expectations. Invoked because Nvidia’s value moved by nearly a trillion dollars on news about one job."
+    },
+    {
+     "id": "piece-10",
+     "topic": "Friday’s deadline, and a memo for the day after",
+     "topicKicker": "United States · Government funding",
+     "kicker": "Opinion",
+     "title": "A promise is not a bargaining chip",
+     "by": "Maya Bell",
+     "body": [
+      "Imagine a neighbour who has promised to help with your fence, then announces that unless the council agrees a new road they will stop helping. You would be entitled to ask what the road has to do with the fence. That is roughly how a funding lapse in Washington has come to be linked to US support for Ukraine and to American troops in Europe. They are different questions, and a draft memo, an unsigned one, doesn’t make them the same. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a></sup>",
+      "John Rawls, near the end of his life, wrote <i>The Law of Peoples</i> (1999) to set out how self-governing countries should treat one another. Among his principles are that they keep their treaties and undertakings, and that they have a right to defend themselves. One need not agree with every part of his book to see why allies will have read Monday’s news closely. Agreements are meant to hold when the weather turns. That is what makes them useful. <sup class=\"refs\"><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a></sup>",
+      "Fairness cuts the other way too. Voters are entitled to a debate about how much any country should spend abroad and how much European countries should carry. That is a legitimate argument, and the administration has been making it. The way to have it is in the budget, in the open, with a vote. The way not to have it is by leaving federal workers and allies to find out on Saturday morning whether they are bargaining chips. Congress has until Friday. I hope it gets there."
+     ],
+     "draws": "John Rawls, <i>The Law of Peoples</i> (1999): his account of what self-governing peoples owe each other, including keeping their undertakings and a right to self-defence. Invoked because the threat links a funding fight to a commitment to Ukraine and to allies."
+    }
+   ],
+   "thinkers": [
+    {
+     "name": "William Beveridge",
+     "meta": "1879–1963 · The Kitchen Table",
+     "work": "<i>Full Employment in a Free Society</i> (1944)",
+     "argument": "Argued that full employment should be a deliberate aim of government policy.",
+     "why": "The RBA’s mandate names full employment, yet unemployment is forecast to rise."
+    },
+    {
+     "name": "John Maynard Keynes",
+     "meta": "1883–1946 · The Kitchen Table",
+     "work": "<i>The General Theory</i> (1936), chapter 12",
+     "argument": "Compared investing to a newspaper beauty contest and spoke of animal spirits.",
+     "why": "Nvidia’s value swung on news about one job."
+    },
+    {
+     "name": "John Rawls",
+     "meta": "1921–2002 · The Kitchen Table",
+     "work": "<i>The Law of Peoples</i> (1999)",
+     "argument": "Set out what self-governing peoples owe each other, including keeping undertakings.",
+     "why": "A threat to link Ukraine support to a funding deadline."
+    }
+   ]
+  },
+  {
+   "id": "the-sunday-ledger",
+   "name": "The Sunday Ledger",
+   "position": "Centre-right · measured",
+   "pieces": [
+    {
+     "id": "piece-3",
+     "topic": "Held at 4.85%, with a warning attached",
+     "topicKicker": "Reserve Bank decision",
+     "kicker": "Opinion",
+     "title": "Credibility has a holding cost",
+     "by": "Frances Ward",
+     "body": [
+      "On Monday I argued for a hold and an explanation. The board has delivered both, and the explanation is more candid than I expected. Its central worry is less this quarter’s price index than what firms and households come to expect: the statement says the long run of high inflation “presents upside risks to inflation expectations”. A proprietor should read that sentence twice. If your suppliers expect to raise prices next year, they quote accordingly, and so do you. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+      "Milton Friedman made the underlying point in his 1967 address to the American Economic Association, published the following year as “The Role of Monetary Policy”. A central bank, he argued, cannot buy lasting lower unemployment by tolerating more inflation, because people adjust what they expect. The best it can do is keep prices steady and give everyone else a stable footing. One need not be a Friedmanite to find that useful this week. It explains why the board will run the economy a little cold for a time, and why it keeps using the word restrictive.",
+      "Two cautions from the shop floor. A hold is not a rescue: the board forecasts inflation above 3% for most of 2027, so a firm on a variable loan should not plan on relief. And Friedman’s logic works only if the bank is believed, which is helped by saying what would change its mind. “We remain alert” is a start. What a workshop needs is the list: which prices, which wage figures, which jobs numbers. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a><a class=\"ref\" href=\"https://www.smh.com.au/politics/federal/rba-interest-rates-decision-live-updates-reserve-bank-widely-tipped-to-keep-rates-on-hold-just-weeks-before-christmas-michele-bullock-set-to-speak-after-decision-20261208-p61ko5.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R4, Sydney Morning Herald · RBA decision as it happened, 8 December\">R4</a></sup>"
+     ],
+     "draws": "Milton Friedman, “The Role of Monetary Policy” (1968): the case that central banks cannot permanently trade inflation for jobs, and that expectations matter. Invoked because the RBA’s statement is now openly about expectations."
+    },
+    {
+     "id": "piece-7",
+     "topic": "A lawsuit, a late filing and a lawyer’s account",
+     "topicKicker": "Technology & governance",
+     "kicker": "Quick take",
+     "title": "Whose company is it?",
+     "by": "Tom Serrat",
+     "body": [
+      "What does the buyer actually get? A share in Nvidia at around US$131 buys a claim on a business that reported US$115.8 billion in quarterly revenue, double the year before, and a board that is being sued by one of its own owners. Both facts belong in the price. The second belongs in the filing, which is late. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a><a class=\"ref\" href=\"https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N4, The Motley Fool · Stock Market Today, 7 December: Nvidia falls after delayed 10-Q\">N4</a></sup>",
+      "In 1932 Adolf Berle and Gardiner Means published <i>The Modern Corporation and Private Property</i>, which noticed that in the big public company ownership and control had come apart: thousands of shareholders owned it, and a few managers ran it. The owners’ protection was the board, and the board’s duty to them was fiduciary. The Delaware suit is that old arrangement being tested. It asks whether directors who rehired a chief executive after a president’s intervention, in a business that the complaint says depends on the government’s trust, were serving the owners. The court will decide. The suit’s claims are unproven. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a><a class=\"ref\" href=\"https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N5, The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November\">N5</a></sup>",
+      "Two things a dry reader can do. First, wait for the filing due on 9 December: it will say more about the controls than any commentator. Second, notice what the company has not said, and what its general counsel and chief executive have said differently. Corporate governance is dull until it is not."
+     ],
+     "draws": "Adolf Berle and Gardiner Means, <i>The Modern Corporation and Private Property</i> (1932): the study of how ownership and control separate in large companies, leaving shareholders to rely on directors’ duties. Invoked because the lawsuit is about exactly that reliance."
+    },
+    {
+     "id": "piece-11",
+     "topic": "Friday’s deadline, and a memo for the day after",
+     "topicKicker": "United States · Government funding",
+     "kicker": "Opinion",
+     "title": "The first duty, and how not to pay for it",
+     "by": "Frances Ward",
+     "body": [
+      "Adam Smith placed defence first among the duties of the sovereign: the protection of society from violence, ahead of justice and public works. In the fifth book of <i>The Wealth of Nations</i> he also observed that the cost of defence rises as warfare becomes more sophisticated. The interesting part for us is the order he chose. If defence comes first, it deserves to be paid for in the open, in a budget the public can see. It should not be the main line of a shutdown. <sup class=\"refs\"><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a></sup>",
+      "Look at it as a customer would. The Pentagon wants US$1.5 trillion for 2027, against US$901 billion approved for 2026. A buyer asked to pay about two-thirds more would ask for a specification: what is it for, what does it replace, what will it cost to run? That is a normal question, and a Congress that cannot answer it by Friday has not done its job. A supplier, in this case an army, who responds by threatening to stop supporting an ally has not answered it either. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a></sup>",
+      "Allies and markets price uncertainty, and neither likes a deadline that may become a policy. A fortnight of ordinary delay is one thing. A memo that makes a country’s commitments conditional on its budget calendar is another. My advice to Washington is the business advice I would give anyone: pass a boring bill, keep the lights on, and have the argument about priorities afterwards, with the data in front of you. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a></sup>"
+     ],
+     "draws": "Adam Smith, <i>The Wealth of Nations</i> (1776), Book V: his list of the sovereign’s duties, with defence first, then justice and public works. Invoked because the dispute is about how to fund the first duty of government."
+    }
+   ],
+   "thinkers": [
+    {
+     "name": "Adam Smith",
+     "meta": "1723–90 · The Sunday Ledger",
+     "work": "<i>The Wealth of Nations</i> (1776), Book V",
+     "argument": "Put defence first among the sovereign’s duties, ahead of justice and public works.",
+     "why": "How to fund the first duty of government."
+    },
+    {
+     "name": "Milton Friedman",
+     "meta": "1912–2006 · The Sunday Ledger · The Last Straw",
+     "work": "“The Role of Monetary Policy” (1968); “The Social Responsibility of Business Is to Increase Its Profits” (1970)",
+     "argument": "Argued that central banks cannot buy lasting jobs with inflation, and that executives are agents of owners.",
+     "why": "The RBA’s worry about expectations; a board, a donation and a president."
+    },
+    {
+     "name": "Adolf Berle and Gardiner Means",
+     "meta": "1895–1971 · 1896–1988 · The Sunday Ledger",
+     "work": "<i>The Modern Corporation and Private Property</i> (1932)",
+     "argument": "Showed that in large firms ownership and control separate, leaving shareholders reliant on directors.",
+     "why": "The Delaware lawsuit against Nvidia’s board."
+    }
+   ]
+  },
+  {
+   "id": "the-pay-packet",
+   "name": "The Pay Packet",
+   "position": "Hard left · derisive satire",
+   "pieces": [
+    {
+     "id": "piece-1",
+     "topic": "Held at 4.85%, with a warning attached",
+     "topicKicker": "Reserve Bank decision",
+     "kicker": "Opinion",
+     "title": "Unemployment is not a side effect. It is the method.",
+     "by": "Nell Dwyer",
+     "body": [
+      "On Monday this paper advertised the Reserve Bank’s vacancy in the inflation department. On Tuesday the board filled it unanimously, with the same applicants as before. The rate stays at 4.85%, and the statement helpfully adds that unemployment “has risen a bit more than expected and is projected to rise further”. Projected, mark you. In the language of Martin Place the jobless are not a casualty of the policy but a line in the forecast, like rainfall. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+      "Marx had a name for this, and it was not a euphemism. In <i>Capital</i> he described a reserve army of labour: a pool of people without work whose existence teaches those in work not to ask for much. Nobody at the bank would put it so rudely. They say the demand for labour “has continued to ease”. But when a board needs the jobs market to soften so that wages grow more slowly, it has told you who is paying for the hold. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+      "I do not accuse the board of malice. Malice would at least be an act. This is a spreadsheet. The governor says there is “no painless way to get rid of high inflation”, which is true in the way that there is no painless way to be evicted. The question is who feels the pain and who gets to call it necessary. AAP reckons a $600,000 mortgage costs $2,738 more next year than this. The person laid off does not appear in that example at all. <sup class=\"refs\"><a class=\"ref\" href=\"https://aapnews.aap.com.au/news/borrowers-not-out-of-the-woods-despite-likely-rate-hold\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R3, AAP · ‘No painless way’: rates on hold but more pain looms, 8 December\">R3</a></sup>",
+      "I would cut. Failing that, I would like the restrictive period shared with the people who declared it, in the form of a pay freeze, which I am assured is painless."
+     ],
+     "draws": "Karl Marx, <i>Capital</i>, vol. 1 (1867), the chapter on the reserve army of labour: his name for the unemployed as a pool that holds wages down when work is plentiful. Invoked because the board itself forecasts rising unemployment as part of its plan."
+    },
+    {
+     "id": "piece-5",
+     "topic": "A lawsuit, a late filing and a lawyer’s account",
+     "topicKicker": "Technology & governance",
+     "kicker": "Satire",
+     "title": "Tone at the top, now with a court date",
+     "by": "Kit Vale",
+     "body": [
+      "Congratulations to Nvidia on a milestone in corporate candour. The company has found a material weakness in its internal controls and located it, with admirable precision, in the reporting obligations of the person at the very top. The filing arrives late because, in the company’s own account, senior management failed to set an appropriate tone. It took a lawsuit, an SEC notice and a pile of congressional transcripts to establish that the tone is now set, and that it is a dial tone. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N2, BBC News · Nvidia shares fall further as the delayed filing follows Huang’s testimony, 7 December\">N2</a></sup>",
+      "Marx and Engels wrote in 1848 that the executive of the modern state is a committee for managing the common affairs of the propertied class. I have rarely seen it demonstrated so efficiently. A president says he has convinced a board; eleven days after the chief executive resigned, the board has changed its mind; the company’s value goes up by nearly a trillion dollars in a day. Nobody had to hold a revolution. They only had to make a phone call. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N5, The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November\">N5</a></sup>",
+      "Veblen drew a line between business, which is the making of money, and industry, which is the making of things. On 23 November the market cheered the first. The second was not consulted, and has been getting on with it ever since. Now capital has taken itself to court in Delaware, where capital keeps its lawyers, to sue capital’s board for having rehired capital’s favourite. The rest of us may watch from the gallery, if there is a gallery, and if we are not cleaning it."
+     ],
+     "draws": "Thorstein Veblen, <i>The Theory of Business Enterprise</i> (1904), which separates the business of making money from the industry of making goods; and on Karl Marx and Friedrich Engels, <i>The Communist Manifesto</i> (1848), which describes the modern state’s executive as managing the common affairs of the ruling propertied class. Invoked because the story is about a firm’s board and a government acting as one."
+    },
+    {
+     "id": "piece-9",
+     "topic": "Friday’s deadline, and a memo for the day after",
+     "topicKicker": "United States · Government funding",
+     "kicker": "Opinion",
+     "title": "The one department that cannot be shut",
+     "by": "Nell Dwyer",
+     "body": [
+      "Washington has found the one department it cannot imagine shutting. It is the one asking for about two-thirds more than last year: US$1.5 trillion against the US$901 billion approved for 2026. If the government stops on Friday, federal employees, including the screeners at the airport and the staff of the aviation regulator, will go without pay, while active-duty troops will be called essential and go on working, with pay delayed. Everything in the arrangement is orderly, and everything in it is a statement about whose time may be borrowed. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a></sup>",
+      "I take no view in this column on how the war in Ukraine should be fought. I take a view on how it is being used. A memo is drafted, in advance, and passed to several newsrooms by an official, saying that one particular line of aid will stop if a funding bill does. The same official says this is “not a scare tactic”. The people on the receiving end of a threat that is only partly a threat are, as ever, those with the least say in the room. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a></sup>",
+      "Rosa Luxemburg wrote in 1913 that militarism is a province of accumulation: the state, funded from the pockets of ordinary taxpayers, becomes the dependable customer of arms-making capital. She was writing about the arms races of her day. She did not live to see a request for two-thirds more with a countdown clock attached. The Pentagon wants its rise. Everybody else may take their chances on the calendar."
+     ],
+     "draws": "Rosa Luxemburg, <i>The Accumulation of Capital</i> (1913), the chapter on militarism as a province of accumulation: her argument that arms spending, paid for through taxation, gives capital a reliable customer in the state. Invoked because the Pentagon’s budget request towers over the rest of the funding fight."
+    }
+   ],
+   "thinkers": [
+    {
+     "name": "Karl Marx",
+     "meta": "1818–83 · The Pay Packet",
+     "work": "<i>Capital</i>, vol. 1 (1867)",
+     "argument": "Described a reserve army of labour: unemployed people who hold wages down while others work.",
+     "why": "The RBA says unemployment will rise as part of the plan."
+    },
+    {
+     "name": "Karl Marx and Friedrich Engels",
+     "meta": "1818–83 · 1820–95 · The Pay Packet",
+     "work": "<i>The Communist Manifesto</i> (1848)",
+     "argument": "Said the executive of the modern state manages the common affairs of the propertied class.",
+     "why": "A president and a board acting as one."
+    },
+    {
+     "name": "Thorstein Veblen",
+     "meta": "1857–1929 · The Pay Packet",
+     "work": "<i>The Theory of Business Enterprise</i> (1904)",
+     "argument": "Separated the business of making money from the industry of making things.",
+     "why": "A trillion dollars moved on one job, not on any chip."
+    },
+    {
+     "name": "Rosa Luxemburg",
+     "meta": "1871–1919 · The Pay Packet",
+     "work": "<i>The Accumulation of Capital</i> (1913)",
+     "argument": "Argued that arms spending gives capital a dependable customer in the state.",
+     "why": "A $1.5 trillion defence request in a funding fight."
+    }
+   ]
+  },
+  {
+   "id": "the-last-straw",
+   "name": "The Last Straw",
+   "position": "Hard right · derisive satire",
+   "pieces": [
+    {
+     "id": "piece-4",
+     "topic": "Held at 4.85%, with a warning attached",
+     "topicKicker": "Reserve Bank decision",
+     "kicker": "Opinion",
+     "title": "Nine persons, one number, and a chart from August",
+     "by": "Hector Pike",
+     "body": [
+      "On Monday I favoured another rise. The board has favoured nothing at all, unanimously, which is the least harmful thing a committee of nine can do, and so naturally takes a unanimous vote to achieve. Five times this year this board has shifted the price of money, each time with the composure of a ship’s doctor consulting a chart of last month’s weather. Today they have shifted it nowhere, with the identical composure. One admires the consistency of the manner. One cannot say the same of the measurement. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a><a class=\"ref\" href=\"https://www.rba.gov.au/statistics/cash-rate/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R5, RBA · cash rate target history\">R5</a></sup>",
+      "In 1974 Friedrich Hayek accepted the Nobel prize in economics and spent his lecture, “The Pretence of Knowledge”, being rude to his own profession, in the politest possible way. His charge: that because totals can be added up, economists come to believe the economy can be steered, when the facts that matter are scattered among millions of people and no room in Martin Place can hold them. The board’s statement forecasts inflation returning to the target band “late next year” to a precision that would embarrass an almanac. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a></sup>",
+      "The market, whom I addressed so warmly yesterday, has meanwhile changed its mind in an afternoon. Reuters says it now prices a first cut in May at 65%, up from 50%. Expect the market to tell the board by Thursday what it was thinking. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R2, Reuters · RBA holds at 4.85%, markets eye earlier easing, 8 December\">R2</a></sup>",
+      "My complaint is not that the bank held. Given its own talk of “upside risks to inflation expectations”, it could scarcely have done otherwise. My complaint is that we have built a machine whose chief output is a quarterly occasion for national suspense. Give the bank a rule, publish it, and spare the country the drama. If the nine will not hand over discretion, they might at least hand over the pretence."
+     ],
+     "draws": "Friedrich Hayek, “The Pretence of Knowledge” (Nobel lecture, 1974): the warning that economists overrate how much they can know and steer. Invoked because nine people, working from scattered data, have just set the price of money for the whole country."
+    },
+    {
+     "id": "piece-8",
+     "topic": "A lawsuit, a late filing and a lawyer’s account",
+     "topicKicker": "Technology & governance",
+     "kicker": "Satire and quick takes",
+     "title": "Please hold while we transfer you to the President",
+     "by": "Dot Kearney",
+     "body": [
+      "A chief executive resigns. A board declines to take him back. A president telephones. The board, which had been so firm, discovers within the fortnight that it was only joking, and the company reinstates him with a statement noting that it had received input from “senior levels” of the US government. Reader, I have seen many boardrooms. I had not seen one with a direct line to the Oval Office printed on the agenda. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N5, The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November\">N5</a></sup>",
+      "Milton Friedman wrote in 1970 that executives are the employees of the owners and ought to spend their money for the owners’ purposes, within the law. Consider, then, the Nvidia ballroom: US$25 million, handed to a presidential building project, then a senator’s letter asking whether the favourable chip policy that followed was a coincidence. The senator is alleging, not proving. But the question is the one any shareholder would put. Whose money was it, and what did it buy? <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N3, CNBC · Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block, 7 December\">N3</a></sup>",
+      "The state, I am told, is here to keep the markets honest. Today it is on the board, in the committee room and in the lawsuit’s argument: the business, says the complaint, depends on the government’s trust. That is not a free market. That is a tenancy. Meanwhile two House committees have published a redacted 253-page transcript of a single interview, which a cruel reader could summarise as: he did not know, and nobody asked. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.insurancejournal.com/news/national/2026/12/08/894885.htm\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N1, Reuters via Insurance Journal · Nvidia investor sues board over rehiring Huang, 8 December\">N1</a><a class=\"ref\" href=\"https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N3, CNBC · Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block, 7 December\">N3</a><a class=\"ref\" href=\"https://www.barrons.com/articles/nvidia-jensen-huang-house-testimony-takeaways-1d2e7735\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N6, Barron’s · Five takeaways from Huang’s closed-door House interview, 7 December\">N6</a></sup>",
+      "The remedy is as dull as it is old. Let the owners hold the board to account, let the courts apply the law, and let Washington stay out of the boardroom and out of the shipping manifests. If a firm’s fate depends on one telephone call, we have built a telephone exchange, not an economy."
+     ],
+     "draws": "Milton Friedman, “The Social Responsibility of Business Is to Increase Its Profits” (<i>New York Times Magazine</i>, 1970): the argument that executives are agents of the owners, and should not spend other people’s money on their own preferred causes. Invoked because the story mixes shareholders’ money, a president’s preferences and a board’s duty."
+    },
+    {
+     "id": "piece-12",
+     "topic": "Friday’s deadline, and a memo for the day after",
+     "topicKicker": "United States · Government funding",
+     "kicker": "Opinion",
+     "title": "The government threatens to stop doing things",
+     "by": "Hector Pike",
+     "body": [
+      "Here is a government that has found the ultimate sanction against its own citizens. If you do not give it what it wants, it will stop. Every taxpayer who has ever wished for such a thing will note the irony, although the shutdown is, of course, partial, since the part that matters, the soldiers, keeps going. That would be the fourth in under two years. At this rate a shutdown is no longer a crisis. It is a season. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.bbc.co.uk/news/articles/cmn503dlkgezo\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W2, BBC News · Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down, 8 December\">W2</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a></sup>",
+      "The Pentagon’s memo is a state paper of the modern age: unsigned, and provided to Reuters, CNN and ABC by a Pentagon official, in order to impress upon Congress how serious the secret is. “Not a scare tactic,” says the official, who is evidently not scared. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a><a class=\"ref\" href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W4, Reuters · Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal, 8 December\">W4</a></sup>",
+      "Frédéric Bastiat wrote in 1850 about what is seen and what is not seen. The seen, today, is a memo, a deadline and a President’s post. The unseen is the question nobody on Capitol Hill is asking: why is the whole machinery of the country hostage to a single date, and why does a state that has promised the world a shield also need US$1.5 trillion to remain a state? Bastiat’s other point, put in 1848, was that people turn to the state in the hope of living at everyone else’s expense. I believe the Pentagon has taken him literally.",
+      "I am not against defending allies, and still less against asking them to defend themselves. Europe is rich. The case for sharing the load is the best case the President has. It deserves a better vehicle than a countdown clock. Pass a budget that says what the government is for, and hold it to that. Then the government may stop threatening to stop."
+     ],
+     "draws": "Frédéric Bastiat, “That Which Is Seen, and That Which Is Not Seen” (1850) and “The State” (1848): his reminder to count the unseen costs of public spending, and his joke that everyone wants to live at everyone else’s expense through the state. Invoked because a spending dispute has become a standoff over alliances."
+    }
+   ],
+   "thinkers": [
+    {
+     "name": "Milton Friedman",
+     "meta": "1912–2006 · The Sunday Ledger · The Last Straw",
+     "work": "“The Role of Monetary Policy” (1968); “The Social Responsibility of Business Is to Increase Its Profits” (1970)",
+     "argument": "Argued that central banks cannot buy lasting jobs with inflation, and that executives are agents of owners.",
+     "why": "The RBA’s worry about expectations; a board, a donation and a president."
+    },
+    {
+     "name": "Friedrich Hayek",
+     "meta": "1899–1992 · The Last Straw",
+     "work": "“The Pretence of Knowledge” (1974)",
+     "argument": "Warned that economists overrate how much they can know and steer.",
+     "why": "Nine people setting the price of money."
+    },
+    {
+     "name": "Frédéric Bastiat",
+     "meta": "1801–50 · The Last Straw",
+     "work": "“That Which Is Seen, and That Which Is Not Seen” (1850)",
+     "argument": "Urged counting the unseen costs of what governments do.",
+     "why": "A budget standoff that has become a threat to allies."
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "figure": "4.85%",
+   "title": "The cash rate, held",
+   "text": "The Reserve Bank’s board kept the target unchanged on Tuesday, unanimously, after five rises this year. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R1, RBA · statement by the Monetary Policy Board, 8 December\">R1</a><a class=\"ref\" href=\"https://www.rba.gov.au/statistics/cash-rate/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source R5, RBA · cash rate target history\">R5</a></sup>"
+  },
+  {
+   "figure": "11 days",
+   "title": "From resignation to return",
+   "text": "Jensen Huang resigned as Nvidia’s chief executive on 12 November and was reinstated on 23 November. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source N5, The Guardian · Jensen Huang reinstated as Nvidia CEO after Trump intervenes, 23 November\">N5</a></sup>"
+  },
+  {
+   "figure": "Friday",
+   "title": "The funding deadline",
+   "text": "US government funding lapses at 11.59 pm Washington time on 11 December, 3.59 pm Saturday in Sydney. <sup class=\"refs\"><a class=\"ref\" href=\"https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W1, CNN · Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down, 7 December\">W1</a><a class=\"ref\" href=\"https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Source W3, ABC News (US) · Trump threatens removal of US troops from around the world if government shuts down, 7 December\">W3</a></sup>"
+  }
+ ]
+}
