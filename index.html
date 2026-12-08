@@ -2,12 +2,15 @@
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#241e2c"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
 <title>Oddly Enough · The Funny Pages</title>
-<link rel="manifest" href="./manifest.webmanifest?v=10">
-<link rel="icon" href="./icon.svg?v=10" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css?v=10"><script src="./app.js?v=10" defer></script></head>
+<link rel="manifest" href="./manifest.webmanifest?v=11">
+<link rel="icon" href="./icon.svg?v=11" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css?v=11"><script src="./app.js?v=11" defer></script><script src="./modes.js?v=11" defer></script><script src="./js/disclaimer.js?v=11" defer></script></head>
 <body><header class="topbar"><div class="mast"><span class="sigil">✳</span><span><strong>Oddly Enough</strong><small>THE PECULIAR FUNNY PAGES</small></span></div><button id="randomTop" class="icon-btn" title="Surprise me" aria-label="Surprise me">✧</button></header>
 <main id="main"><div class="feed-heading"><div><p class="edition-label">THE FUNNY PAGES, REMIXED</p><p class="feed-note">A fresh mix every visit.</p></div><button id="reshuffleFeed" type="button" aria-controls="feed"><span aria-hidden="true">⇄</span> Shuffle feed</button></div><span id="feedStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span><nav class="chips" id="categories" aria-label="Comic categories"></nav><section id="feed" class="feed" aria-label="Comics"><p class="loading">Opening the funny pages…</p></section><p class="fin">END OF SIDE · THE PECULIAR FUNNY PAGES</p></main>
-<nav class="dock" aria-label="Reading controls"><button class="dock-on" id="feedTab"><span>▤</span> Feed</button><button id="savedTab"><span>♡</span> Saved</button><button id="shuffleTab"><span>✧</span> Random</button></nav>
+<main id="protoView" class="mode-view" hidden aria-label="Prototypes"></main>
+<main id="newsView" class="mode-view" hidden aria-label="News"></main>
+<main id="uplinkView" class="mode-view uplink-host uplink-scope" hidden aria-label="Uplink"><div class="mode-status"></div><div id="view-work"><p class="loading">Dialling the Uplink…</p></div></main>
+<nav class="dock modes" aria-label="Modes"><a class="note-link" href="proprietors-note.html">AI disclaimer</a><a href="#comics" id="feedTab" data-mode="comics" class="dock-on" aria-current="page"><span aria-hidden="true">▤</span>COMICS</a><a href="#prototypes" data-mode="prototypes"><span aria-hidden="true">❦</span>PROTOTYPES</a><a href="#news" data-mode="news"><span aria-hidden="true">✎</span>NEWS</a><a href="#uplink" data-mode="uplink"><span aria-hidden="true">⇡</span>UPLINK</a></nav>
 <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
 <div class="reader-toolbar"><button id="actualSize" type="button" aria-pressed="false">Full size</button><button id="close" type="button" aria-label="Close comic">Close ×</button></div>
 <div id="large"></div></div>

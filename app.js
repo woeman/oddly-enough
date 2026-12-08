@@ -605,12 +605,13 @@ function readFavorites() {
 }
 const favorites = new Set(readFavorites());
 let filter="All";
-const categories=["All","Saved","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+const categories=["All","Comics","Saved","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const FEED_FIRST_KEY = "oddly-feed-first";
 
 function matchesFilter(strip, category = filter) {
   if (category === "All") return strip.format !== "sketch";
   if (category === "Saved") return favorites.has(strip.id);
+  if (category === "Comics") return String(strip.art || "").startsWith("./assets/comics/");
   if (category === "Sketchbook") return strip.format === "sketch";
   if (category === "Satirical Ads") return strip.format === "ad";
   return strip.category === category;
@@ -718,8 +719,7 @@ function render() {
   cats.innerHTML = categories.map(c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}</button>`).join("");
   const visible = feedOrder.filter(({s}) => matchesFilter(s));
   feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<p class="empty">No saved funnies yet.</p>';
-  $("#savedTab").classList.toggle("dock-on", filter === "Saved");
-  $("#feedTab").classList.toggle("dock-on", filter !== "Saved");
+  $("#savedTab")?.classList.toggle("dock-on", filter === "Saved");
 }
 
 function setFilter(category) {
@@ -729,6 +729,10 @@ function setFilter(category) {
 }
 
 function random() {
+  if (document.body.dataset.mode && document.body.dataset.mode !== "comics") {
+    history.pushState(null, "", location.pathname + location.search);
+    window.oddlySetMode?.("comics");
+  }
   filter = "All";
   render();
   const pool = SKETCHES.filter(s => s.format !== "sketch");
@@ -782,7 +786,7 @@ function closeComic() {
   lightbox.hidden = true;
   document.body.style.overflow = priorOverflow;
   document.querySelectorAll(".topbar, main, .dock").forEach(element => { element.inert = false; });
-  (returnFocus?.isConnected ? returnFocus : $("#feedTab")).focus({preventScroll: true});
+  (returnFocus?.isConnected ? returnFocus : $("#feedTab") || $("#main")).focus({preventScroll: true});
   large.innerHTML = "";
 }
 
@@ -834,9 +838,9 @@ document.addEventListener("error", event => {
   }
 }, true);
 $("#randomTop").onclick = random;
-$("#shuffleTab").onclick = random;
-$("#savedTab").onclick = () => setFilter("Saved");
-$("#feedTab").onclick = () => setFilter("All");
+// The bottom dock now switches modes (modes.js); Saved stays a chip and Random stays in the top bar.
+$("#shuffleTab")?.addEventListener("click", random);
+$("#savedTab")?.addEventListener("click", () => setFilter("Saved"));
 $("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=10").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=11").catch(() => {});
