@@ -45,7 +45,13 @@
      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
     }
    ],
-   "section": "Reserve Bank decision"
+   "section": "Reserve Bank decision",
+   "kohler": "The RBA paused, warned that 2027 will hurt, and left the cuts to guesswork.",
+   "plain": [
+    "The Reserve Bank left the cash rate at 4.85% on Tuesday, unanimously, just as all 35 economists polled by Reuters expected. It’s the first hold since August, after five rises this year.",
+    "The catch is in the small print. Inflation is still high and widespread, and the bank expects it to stay above 3% for most of 2027. Unemployment has risen a bit more than expected, and housing has weakened significantly. The governor, Michele Bullock, says there is “no painless way to get rid of high inflation” and that 2027 will be “a difficult year for many Australians”, though the bank isn’t forecasting a recession.",
+    "Markets are betting on cuts, but can’t agree when: Reuters has May, AAP says August. And even if the rate doesn’t move, AAP calculates a borrower with a $600,000 mortgage will pay $2,738 more in repayments in 2027 than in 2026. Standing still, it turns out, can still cost you."
+   ]
   },
   {
    "id": "p2",
@@ -96,7 +102,13 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back"
     }
    ],
-   "section": "Technology & governance"
+   "section": "Technology & governance",
+   "kohler": "A shareholder sues over Huang’s return, and Nvidia’s quarterly report is late.",
+   "plain": [
+    "A shareholder is suing the Nvidia board for bringing Jensen Huang back as chief executive. The suit alleges the directors breached their duties by reinstating him, and that Huang concealed a relationship with a former executive of Megaspeed, a Singapore company US authorities are investigating over the alleged diversion of Nvidia chips to China. These are one plaintiff’s claims and haven’t been tested.",
+    "That’s not all. Nvidia told the US regulator, the SEC, it couldn’t file its quarterly report on time, citing “material weaknesses” in its internal controls, which it tied to Huang’s failure to report relationships as its code of conduct requires. It also faces a proposed securities class action and a string of investigations.",
+    "Then there’s the transcript. Nvidia’s general counsel says he told Huang “right away” after ordering a block on sales to Megaspeed in October 2025; Huang told the same committees he “didn’t know until later, quite a bit later”. The shares fell almost 8% on Friday and 5.72% on Monday. When your lawyer and your chief executive remember the same week differently, the paperwork tends to follow."
+   ]
   },
   {
    "id": "p3",
@@ -137,7 +149,13 @@
      "url": "https://subscriber.politicopro.com/article/2026/12/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
     }
    ],
-   "section": "United States · Government funding"
+   "section": "United States · Government funding",
+   "kohler": "A draft Pentagon memo: if Washington shuts down on Friday, Ukraine aid stops.",
+   "plain": [
+    "The US government runs out of money at 11.59 pm on Friday 11 December, Washington time, unless Congress passes a funding bill. Republicans control both chambers but need Democratic votes.",
+    "The Pentagon has drafted a memo, unsigned, to be used only if a shutdown happens. It would direct US European Command to “suspend all activities in support of Ukraine” and begin redeploying forces from Europe. President Trump has said that if there’s a shutdown, “we will not be in a position to give any further Foreign Aid, including to Ukraine”.",
+    "Plenty isn’t known: whether Trump signed off, whether anyone is preparing to carry it out, and how many of the roughly 80,000 US personnel in Europe would be affected. Congress is looking at stopgap bills into the new year. It’s a budget negotiation in which one side has brought a troop withdrawal as a bargaining chip."
+   ]
   }
  ]
 }

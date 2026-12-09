@@ -29,6 +29,11 @@
      "label": "The Guardian · Woolworths customers refunded for online orders, 9 December",
      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
     }
+   ],
+   "kohler": "Woolworths’ online checkout is down again, just in time for Christmas.",
+   "plain": [
+    "Woolworths’ online shopping is still down after a cyberattack, and it’s the second time in a week. On Tuesday it had shut online shopping and Everyday Rewards after detecting “potential unauthorised activity”, days after disclosing that hackers had accessed data of about 14 million customers.",
+    "The stores in Australia and New Zealand are operating normally. Home delivery and Direct to Boot are suspended, online shopping at BWS and Dan Murphy’s was also suspended, and the Guardian reported customers are being refunded for online orders. So the groceries are there; it’s the clicking that’s broken. Christmas, naturally, picked this week."
    ]
   },
   {
@@ -57,6 +62,11 @@
      "label": "BleepingComputer · Australia Post discloses data breach affecting 5 million customers",
      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
     }
+   ],
+   "kohler": "Australia Post delivered five million customers’ details, express.",
+   "plain": [
+    "An intruder got into Australia Post on 4 December and reached data relating to about five million customers and 335,000 current and former team members.",
+    "For customers it was name, address and email. Team member data may include contact details, dates of birth and, in some cases, salary and superannuation fund information. No banking, credit card or identity documents were involved, and Australia Post says the incident has been contained, with no impact on its operations. Still, expect a very convincing text about a missed delivery."
    ]
   },
   {
@@ -84,6 +94,11 @@
      "label": "Reuters World News Summary via Devdiscourse · 9 December (Saxony-Anhalt cabinet)",
      "url": "https://www.devdiscourse.com/article/international/4018582-reuters-world-news-summary"
     }
+   ],
+   "kohler": "The AfD now runs a German state, with an all-male cabinet of eight.",
+   "plain": [
+    "The AfD’s Ulrich Siegmund was elected state premier of Saxony-Anhalt on Tuesday 8 December, making it Germany’s first far-right state government since the Second World War.",
+    "Germany’s mainstream parties spent years promising never to govern with the AfD. In Saxony-Anhalt, the AfD has simply formed the government itself. Shortly after being elected, Siegmund named an all-male, eight-member cabinet."
    ]
   },
   {
@@ -105,6 +120,11 @@
      "label": "AP News · Ocasio-Cortez announces 2028 campaign to replace Sen. Schumer, 8 December",
      "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
     }
+   ],
+   "kohler": "She’s running for Senate in 2028, not president. For now.",
+   "plain": [
+    "Alexandria Ocasio-Cortez said on Tuesday 8 December that she would run for the US Senate in 2028, seeking the New York seat of retiring Senate Democratic leader Chuck Schumer, and forgoing an anticipated 2028 presidential run.",
+    "So the progressive wing’s most prominent name is aiming for the Senate rather than the White House. Washington will spend the next two years explaining that this is definitely not a presidential campaign in a smaller font."
    ]
   },
   {
@@ -127,6 +147,11 @@
      "label": "CNN · Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack",
      "url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk"
     }
+   ],
+   "kohler": "The Houthis named a tower. A missile turned up near it.",
+   "plain": [
+    "A Reuters reporter saw a missile streaking towards central Riyadh on Wednesday 9 December, near a landmark tower the Houthis had said they would attack, and a huge blast was heard. CNN reported that Saudi Arabia’s landmark Kingdom Tower sustained material damage as the Coalition stopped two ballistic missiles in Riyadh.",
+    "In other words, the threat came with a location, and the location got a visit. Threats, it turns out, are sometimes just schedules."
    ]
   },
   {
@@ -148,6 +173,11 @@
      "label": "BBC News · Australia police arrest accountant accused of spying for China",
      "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno"
     }
+   ],
+   "kohler": "An accountant is charged over alleged spying, via a hired private detective.",
+   "plain": [
+    "Australian police arrested and charged a 40-year-old accountant, identified in court records as Yixin Shen, on suspicion of spying for China’s intelligence apparatus. The allegation is that he recruited a private detective to collect personal data about a self-exiled pro-democracy activist. He was denied bail before a court appearance on Wednesday morning.",
+    "These are allegations and haven’t been tested in court. Even espionage, it seems, now runs on contractors."
    ]
   },
   {
@@ -167,6 +197,11 @@
      "label": "ABC News · Federal politics live: Minister defends Labor's action on bracket creep after rate hold, 9 December",
      "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
     }
+   ],
+   "kohler": "Everyone agrees Australians are hurting. The fight is over who sent the bill.",
+   "plain": [
+    "The Reserve Bank held the cash rate at 4.85%, an 18-year high. The governor, Michele Bullock, said Australians needed to experience some pain now to avoid greater pain in the future, and that taxes and inflation were responsible for diminishing household disposable income.",
+    "Employment Minister Amanda Rishworth welcomed the hold and defended the government’s action on bracket creep, pointing to Labor’s tax cuts. Nationals senator Bridget McKenzie said the government had to reduce spending. Everyone agrees it hurts; the argument is about who sent the bill."
    ]
   }
  ]

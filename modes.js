@@ -284,14 +284,41 @@
       <p class="source">Text edition, typeset for Oddly Enough; the engravings and charts are left out.</p>`;
   }
 
-  function satireCard(item, i) {
-    return `<article class="post news-card satire-card" id="dispatch-${esc(item.id)}">
-      <div class="post-head"><span class="stamp">${esc(item.kicker)}</span><span class="number">DISPATCH / ${String(i + 1).padStart(3, "0")}</span></div>
-      <h2>${esc(item.headline)}</h2>
-      <div class="satire-block"><p class="block-label">Satire</p><div class="column-body">${paras(item.satire.map(esc))}</div></div>
-      <div class="facts-block"><p class="block-label">What was reported</p><ul>${item.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
-      ${linkList(item.sources)}
-    </article>`;
+  // Each reported story and dispatch is a collapsed dropdown. The summary line is the title plus a short
+  // Kohler-style one-liner (`kohler`); the opened content starts with the plain-English summary (`plain`).
+  const plainBlock = item => (item.plain && item.plain.length) ? `<div class="plain-block"><p class="block-label">In plain English</p><div class="column-body">${paras(item.plain.map(esc))}</div></div>` : "";
+  const dropdownSummary = (kicker, number, title, teaser) => `<summary class="news-summary">
+        <span class="news-summary-text">
+          <span class="news-summary-meta"><span class="stamp">${esc(kicker)}</span><span class="number">${esc(number)}</span></span>
+          <span class="news-summary-title">${esc(title)}</span>
+          ${teaser ? `<span class="news-summary-teaser">${esc(teaser)}</span>` : ""}
+        </span>
+        <span class="news-chevron" aria-hidden="true"></span>
+      </summary>`;
+
+  function storyDropdown(s, i) {
+    return `<details class="post news-card news-dropdown" id="news-${esc(s.id)}">
+      ${dropdownSummary(s.kicker, `NEWS / ${String(i + 1).padStart(3, "0")}`, s.title, s.kohler)}
+      <div class="news-dropdown-body">
+        ${plainBlock(s)}
+        <p class="standfirst">${esc(s.standfirst)}</p>
+        <div class="column-body">${paras(s.report)}</div>
+        <details class="transcript sources"><summary>Sources · ${s.sources.length}</summary><ol>${s.sources.map(x => `<li><b>${esc(x.code)}</b> ${esc(x.label)} · <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(new URL(x.url).hostname.replace(/^www\./, ""))}</a></li>`).join("")}</ol></details>
+        <div class="post-actions"><span class="source">${esc(s.note)}</span></div>
+      </div>
+    </details>`;
+  }
+
+  function satireDropdown(item, i) {
+    return `<details class="post news-card satire-card news-dropdown" id="dispatch-${esc(item.id)}">
+      ${dropdownSummary(item.kicker, `DISPATCH / ${String(i + 1).padStart(3, "0")}`, item.headline, item.kohler)}
+      <div class="news-dropdown-body">
+        ${plainBlock(item)}
+        <div class="satire-block"><p class="block-label">Satire</p><div class="column-body">${paras(item.satire.map(esc))}</div></div>
+        <div class="facts-block"><p class="block-label">What was reported</p><ul>${item.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
+        ${linkList(item.sources)}
+      </div>
+    </details>`;
   }
 
   async function showNews(rest) {
@@ -318,19 +345,10 @@
       <div id="cedentPanel" class="dash-panel">${volData ? cedentAllPages(volData) : ""}</div>
       <div class="feed-heading mode-heading sub" id="stories"><div><p class="edition-label">REPORTED STORIES · EDITION NO. 05, 8 DECEMBER</p>
         <p class="feed-note">Reporting closed ${esc(news.updated)}.</p></div></div>
-      <div class="feed">${news.stories.map((s, i) => `
-        <article class="post news-card" id="news-${esc(s.id)}">
-          <div class="post-head"><span class="stamp">${esc(s.kicker)}</span><span class="number">NEWS / ${String(i + 1).padStart(3, "0")}</span></div>
-          <h2>${esc(s.title)}</h2><p class="standfirst">${esc(s.standfirst)}</p>
-          <div class="column-body">${paras(s.report.slice(0, 1))}</div>
-          ${s.report.length > 1 ? `<details class="transcript"><summary>Read the full report</summary><div class="column-body">${paras(s.report.slice(1))}</div></details>` : ""}
-          <details class="transcript sources"><summary>Sources · ${s.sources.length}</summary><ol>${s.sources.map(x => `<li><b>${esc(x.code)}</b> ${esc(x.label)} · <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(new URL(x.url).hostname.replace(/^www\./, ""))}</a></li>`).join("")}</ol></details>
-          <div class="post-actions"><span class="source">${esc(s.note)}</span></div>
-        </article>`).join("")}
-      </div>
+      <div class="feed news-dropdowns">${news.stories.map(storyDropdown).join("")}</div>
       <div class="feed-heading mode-heading sub" id="dispatches"><div><p class="edition-label">${esc(satire.heading.toUpperCase())}</p>
         <p class="feed-note">${esc(satire.note)}</p></div></div>
-      <div class="feed">${satire.items.map(satireCard).join("")}</div>
+      <div class="feed news-dropdowns">${satire.items.map(satireDropdown).join("")}</div>
       <p class="fin">REAL STORIES, REAL LINKS · SATIRE IS LABELLED · CEDENT IS SATIRE: FIGURES MARKED ● ARE REAL, THE REST ARE SAMPLE</p>`;
 
     const cedSel = $("#cedentSelect");
@@ -380,9 +398,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=15";
+      css.href = "./uplink/uplink.css?v=18";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=15").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=18").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);
