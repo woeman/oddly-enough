@@ -1,0 +1,61 @@
+/* Yohaku · a quiet reading surface within Oddly Enough. */
+body[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"]) {background:#f7f3ec;color:#2c2a26}
+body[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"])::before,
+body[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"])::after {display:none}
+#protoView[data-prototype="yohaku"] {--yh-ink:#23343d;--yh-muted:#62635d;--yh-rule:#cfc9bb;--yh-copper:#8f502d;--novel-ink:var(--yh-ink);max-width:980px;width:100%;margin:0 auto;padding:12px clamp(16px,4.5vw,52px) calc(112px + env(safe-area-inset-bottom));color:var(--yh-ink);background:transparent;box-sizing:border-box}
+#protoView[data-prototype="yohaku"] .prototype-shelf {grid-template-columns:1fr;justify-items:end;padding:0 0 10px;margin:0;border:0;border-bottom:1px solid var(--yh-rule);background:none}
+#protoView[data-prototype="yohaku"] .prototype-shelf>span,#protoView[data-prototype="yohaku"] .prototype-shelf label>span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#protoView[data-prototype="yohaku"] .prototype-shelf label {width:min(100%,270px)}
+#protoView[data-prototype="yohaku"] .prototype-shelf select {color:#37434a;color-scheme:light;background:#f7f3ec;border:1px solid #aaa99b;border-radius:3px;min-height:44px;font:500 14px/1.3 system-ui,sans-serif;padding:7px 10px}
+.yh-book {font:17px/1.55 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-synthesis:none;text-shadow:none}
+.yh-book * {box-sizing:border-box}
+.yh-book a {text-decoration:none}
+.yh-tools {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.yh-langs {display:inline-flex;border:1px solid #93978d;border-radius:4px;overflow:hidden}
+.yh-langs button,.yh-size {font:600 14px/1 system-ui,sans-serif;min-height:44px;background:transparent;color:var(--yh-ink);cursor:pointer}
+.yh-langs button {min-width:70px;border:0;padding:0 14px;border-radius:0}
+.yh-langs button[aria-pressed="true"] {background:var(--yh-ink);color:#fffdf5}
+.yh-back,.yh-start {display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:650}
+.yh-imprint,.yh-folio,.yh-no {font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--yh-copper)}
+.yh-imprint {text-transform:uppercase}
+.yh-cover {display:grid;grid-template-columns:1.05fr 1fr;align-items:center;border-block:1px solid var(--yh-rule);padding-block:20px 28px;gap:clamp(20px,4vw,48px)}
+.yh-plate {display:block;width:100%;max-width:100%;height:auto;object-fit:contain;background:#e4e0d5}
+.yh-cover h1,.yh-title h1 {font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--yh-ink);font-weight:500;line-height:1.16;letter-spacing:-.045em;margin:0 0 10px;text-wrap:balance}
+.yh-cover h1 {font-size:clamp(42px,6vw,74px)}
+.yh-cover-type>span,.yh-title>span[lang] {display:block;color:var(--yh-muted);font-family:Georgia,"Hiragino Mincho ProN",serif;font-size:19px;line-height:1.45}
+.yh-intro {margin:22px 0 12px;font-size:17px;line-height:1.85}
+.yh-intro p {margin:0 0 .72em}
+#protoView .yh-start {color:var(--yh-copper);border-bottom:1px solid currentColor}
+.yh-index {margin:30px 0 0}
+.yh-index h2 {font:500 32px/1.3 Georgia,"Hiragino Mincho ProN",serif;color:var(--yh-ink);margin:0 0 14px}
+.yh-index ol {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:34px}
+.yh-index li {border-top:1px solid var(--yh-rule)}
+.yh-index li a {display:grid;grid-template-columns:28px 1fr 18px;align-items:center;gap:10px;padding:13px 0;min-height:68px;font-weight:550;line-height:1.4}
+.yh-index a:hover span:nth-child(2),.yh-turn a:hover strong {text-decoration:underline;text-underline-offset:.22em}
+.yh-index small {display:block;color:var(--yh-muted);font:400 13px/1.5 system-ui,sans-serif;margin-top:2px}
+.yh-index li a>span:last-child {color:var(--yh-copper);font-size:16px}
+.yh-title {max-width:45rem;margin:18px auto 22px}
+.yh-title h1 {font-size:clamp(35px,5.5vw,62px);margin-top:7px}
+.yh-story figure {margin:0 auto;max-width:46rem}
+.yh-text-tools,.yh-prose,.yh-turn {max-width:39rem;margin-inline:auto}
+.yh-text-tools {display:flex;justify-content:flex-end;align-items:center;padding-top:12px}
+.yh-size {color:var(--yh-muted);border:0;text-decoration:underline;text-underline-offset:4px;font-weight:450}
+.yh-size[aria-pressed="true"] {color:var(--yh-copper);font-weight:700}
+.yh-prose {color:#2c2a26;font:400 clamp(19px,2.3vw,22px)/1.8 Georgia,"Times New Roman",serif;overflow-wrap:break-word}
+.yh-book:lang(ja) .yh-prose {font:400 clamp(17.5px,2.3vw,20px)/1.95 "Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",system-ui,sans-serif;line-break:strict}
+.yh-prose p {margin:0 0 1.15em;white-space:pre-line}
+#protoView[data-type-size="large"] .yh-prose {font-size:clamp(22px,3vw,26px);line-height:1.95}
+.yh-turn {display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--yh-rule);padding:20px 0;margin-top:32px}
+.yh-turn a {display:block;min-height:48px;color:var(--yh-muted);font-size:14px}
+.yh-turn strong {display:block;color:var(--yh-ink);font:500 20px/1.35 Georgia,"Hiragino Mincho ProN",serif;margin-top:4px}
+.yh-turn a:last-child {text-align:right}
+.novel-lock-box {max-width:35rem;margin:30px auto;padding:clamp(22px,5vw,42px);border:1px solid #8d907d;color:#302f28;background:#eeeadb}
+.novel-lock-box h2 {font:500 clamp(32px,6vw,52px)/1.1 Georgia,serif;margin:0 0 12px}
+.novel-lock-box form {display:grid;gap:10px;margin-top:20px}
+.novel-lock-box input,.novel-lock-box button,.novel-relock {min-height:46px;padding:9px 14px;font:16px/1.4 system-ui,sans-serif}
+.novel-lock-box input {color:#2c2a26;background:#fffdf6;border:1px solid #7b7d6f;min-width:0}
+.novel-lock-box button,.novel-relock {border:1px solid #707461;color:#f8f4e5;background:#384034;cursor:pointer}
+.novel-relock {display:block;margin:0 0 14px auto}
+.novel-lock-box [role=status] {min-height:1.5em;margin:2px 0;color:#713d2b}
+@media(max-width:640px){.yh-cover {display:flex;flex-direction:column;align-items:stretch;gap:20px;padding-top:0}.yh-cover h1 {font-size:clamp(38px,9.6vw,50px)}.yh-cover-type>span {font-size:17px}.yh-index ol {grid-template-columns:1fr}.yh-title{margin:8px 0 16px}.yh-tools{padding:10px 0}.yh-story figure{margin-inline:calc(-1 * clamp(16px,4.5vw,52px))}.yh-intro{margin:16px 0 6px}.yh-story .yh-plate{max-height:55svh}.yh-text-tools {padding-top:4px}}
+@media print{.yh-tools,.yh-text-tools,.yh-turn,.prototype-shelf {display:none!important}.yh-plate{max-height:70mm;object-fit:contain}}

@@ -1,22 +1,26 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v19`;
+const CACHE_NAME = `${CACHE_PREFIX}v20`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
-const ART_PATHS = ["assets/comics/", "art/"].map(path => new URL(path, APP_URL).pathname);
+const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
 const SHELL_URLS = [
   "./",
   "./index.html",
   "./style.css?v=19",
-  "./app.js?v=19",
-  "./modes.js?v=19",
+  "./app.js?v=20",
+  "./modes.js?v=20",
   "./anthology.css?v=19",
   "./js/anthology.js?v=19",
   "./js/disclaimer.js?v=19",
   "./proprietors-note.html",
   "./icon.svg?v=19",
-  "./manifest.webmanifest?v=19",
+  "./manifest.webmanifest?v=20",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
-  "./data/thicker-papers/v6.md",
+  "./yohaku/reader.js?v=20",
+  "./yohaku/reader.css?v=20",
+  "./yohaku/ja.txt",
+  "./yohaku/en.txt",
+  "./js/novel-vault.js?v=20",
   "./data/anthology/stories.json",
   "./data/news/satire-2026-12-09.json",
   "./data/news.json",
@@ -101,6 +105,11 @@ self.addEventListener("fetch", event => {
   const url = new URL(request.url);
   if (url.origin !== APP_URL.origin || !url.pathname.startsWith(APP_URL.pathname)) return;
 
+  const relativePath = url.pathname.slice(APP_URL.pathname.length);
+  if (relativePath === "data/thicker-papers/v6.md" || relativePath.startsWith("art/thicker-papers/")) {
+    event.respondWith(new Response("This edition is locked.", {status:410, headers:{"Cache-Control":"no-store"}}));
+    return;
+  }
   // Artwork is immutable within an edition and is cached only when viewed.
   // Other apps on the same GitHub Pages origin remain outside this handler.
   event.respondWith(ART_PATHS.some(path => url.pathname.startsWith(path))
