@@ -72,12 +72,12 @@ Before publishing an artwork batch, check actual image loading, complete panel c
 
 The separate Sunday publication is not automatically synced into this feed.
 
-## Reading modes (edition 12)
+## Reading modes (edition 13)
 The bottom dock switches between four modes, routed by hash so Back and deep links work:
 - **COMICS** (`#comics`): the comics-only feed of every strip in `assets/comics/`. The bare address still opens the original mixed feed, and the category chips (All, Saved, …) and the ✧ button work as before.
-- **PROTOTYPES** (`#prototypes`): the latest Sunday Papers newspaper edition, “The Thicker Papers” No. 06 of 9 December 2026 (“The rate stays; the pressure does not”). Its files are copied byte-for-byte from woeman/sunday-papers into `data/editions/2026-12-09/` (`original.html`, `phone.html`, `edition.json`) and shown whole in a same-origin frame: `original.html` on wide screens, `phone.html` at 720px and under. A small header names the edition number and date. Under the edition is a “Three numbers” box built from the edition’s own shared reporting (4.85% cash rate, €115 million shelter commitments, 71% of surveyed travellers), because No. 06 prints no such box.
+- **PROTOTYPES** (`#prototypes`, `#prototypes/<chapter>`): “Thicker Papers”, Volume One, the Lemony Snicket-style satirical novel prototype, revision v6 from woeman/sunday-papers `site/prototypes/` (`thicker-papers-vol-1.json` and `index.json`, copied byte-for-byte into `data/prototypes/`). It shows the work header, a contents list of the four chapters, and the chapter pages, with ⁂ section breaks and the manuscript’s hard line breaks, rendered after sunday-papers `site/prototypes.js`.
 - **NEWS** (`#news`, `#news/section/<section>`, `#news/section/<section>/cedent/<no-1|no-2|no-3>`, `#news/cedent/<edition>[/<page>]`), top to bottom:
-  1. A dashboard dropdown with The Kitchen Table, The Sunday Ledger, The Pay Packet, The Last Straw and The Three Numbers. It shows one section at a time and defaults to The Kitchen Table. Each paper’s four readings, with the shared reporting, editorial check and sources, are read at runtime from the No. 06 `original.html` with DOMParser, so the text is exactly as published.
+  1. A dashboard dropdown with The Kitchen Table, The Sunday Ledger, The Pay Packet, The Last Straw and The Three Numbers. It shows one section at a time and defaults to The Kitchen Table. Each paper’s four readings, with the shared reporting, editorial check and sources, are read at runtime from the No. 06 newspaper edition’s `original.html` (in `data/editions/2026-12-09/`) with DOMParser, so the text is exactly as published.
   2. A Sedent/Cedent volume dropdown (No. 3, No. 2, No. 1). Picking a volume expands the full text edition, all six pages.
   3. The three reported stories from `data/news.json` (Edition No. 05, 8 December).
   4. “Today’s dispatches · 9 December 2026” (`data/news/satire-2026-12-09.json`): seven satirical items on the day’s news. Each card separates the “Satire” commentary from “What was reported”, with linked sources.
