@@ -1,0 +1,182 @@
+{
+  "id": "2026-12-09",
+  "no": "06",
+  "kind": "daily",
+  "name": "The Morning Papers",
+  "title": "The rate stays; the pressure does not",
+  "date": "2026-12-09",
+  "topics": [
+    {
+      "id": "rates",
+      "label": "Lead"
+    },
+    {
+      "id": "economy",
+      "label": "Economics"
+    },
+    {
+      "id": "conflict",
+      "label": "World conflicts"
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance desk"
+    }
+  ],
+  "pages": [
+    {
+      "n": 1,
+      "section": "Lead",
+      "label": "The rate stays; the pressure does not",
+      "paper": null,
+      "topic": "rates",
+      "words": 422,
+      "pieces": [
+        {
+          "id": "piece-1",
+          "paper": "the-pay-packet",
+          "topic": "rates",
+          "topicLabel": "Lead",
+          "title": "The price of being allowed to wait"
+        },
+        {
+          "id": "piece-2",
+          "paper": "the-kitchen-table",
+          "topic": "rates",
+          "topicLabel": "Lead",
+          "title": "Held, not lowered"
+        },
+        {
+          "id": "piece-3",
+          "paper": "the-sunday-ledger",
+          "topic": "rates",
+          "topicLabel": "Lead",
+          "title": "The value of patience"
+        },
+        {
+          "id": "piece-4",
+          "paper": "the-last-straw",
+          "topic": "rates",
+          "topicLabel": "Lead",
+          "title": "A triumph of not moving"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "section": "Economics",
+      "label": "An economy caught between two costs",
+      "paper": null,
+      "topic": "economy",
+      "words": 387,
+      "pieces": [
+        {
+          "id": "piece-5",
+          "paper": "the-pay-packet",
+          "topic": "economy",
+          "topicLabel": "Economics",
+          "title": "Who absorbs the shock?"
+        },
+        {
+          "id": "piece-6",
+          "paper": "the-kitchen-table",
+          "topic": "economy",
+          "topicLabel": "Economics",
+          "title": "Two different problems"
+        },
+        {
+          "id": "piece-7",
+          "paper": "the-sunday-ledger",
+          "topic": "economy",
+          "topicLabel": "Economics",
+          "title": "Supply is an economic asset"
+        },
+        {
+          "id": "piece-8",
+          "paper": "the-last-straw",
+          "topic": "economy",
+          "topicLabel": "Economics",
+          "title": "The dial cannot refine oil"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "section": "World conflicts",
+      "label": "The winter cost of uncertainty",
+      "paper": null,
+      "topic": "conflict",
+      "words": 395,
+      "pieces": [
+        {
+          "id": "piece-9",
+          "paper": "the-pay-packet",
+          "topic": "conflict",
+          "topicLabel": "World conflicts",
+          "title": "Shelter before spectacle"
+        },
+        {
+          "id": "piece-10",
+          "paper": "the-kitchen-table",
+          "topic": "conflict",
+          "topicLabel": "World conflicts",
+          "title": "What a shelter buys"
+        },
+        {
+          "id": "piece-11",
+          "paper": "the-sunday-ledger",
+          "topic": "conflict",
+          "topicLabel": "World conflicts",
+          "title": "Commitments are not completed assets"
+        },
+        {
+          "id": "piece-12",
+          "paper": "the-last-straw",
+          "topic": "conflict",
+          "topicLabel": "World conflicts",
+          "title": "The communiqué and the concrete"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "section": "Insurance desk",
+      "label": "Cover that lasts beyond the claim",
+      "paper": null,
+      "topic": "insurance",
+      "words": 464,
+      "pieces": [
+        {
+          "id": "piece-13",
+          "paper": "the-pay-packet",
+          "topic": "insurance",
+          "topicLabel": "Insurance desk",
+          "title": "The protection must be real"
+        },
+        {
+          "id": "piece-14",
+          "paper": "the-kitchen-table",
+          "topic": "insurance",
+          "topicLabel": "Insurance desk",
+          "title": "Read the cover, not just the brochure"
+        },
+        {
+          "id": "piece-15",
+          "paper": "the-sunday-ledger",
+          "topic": "insurance",
+          "topicLabel": "Insurance desk",
+          "title": "Sustainability is not optional"
+        },
+        {
+          "id": "piece-16",
+          "paper": "the-last-straw",
+          "topic": "insurance",
+          "topicLabel": "Insurance desk",
+          "title": "The fine print has survived"
+        }
+      ]
+    }
+  ],
+  "phone": true,
+  "words": 1742
+}
