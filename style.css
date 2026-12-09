@@ -605,39 +605,179 @@ body.note-page .proprietor-note { border: 1px solid #ac8d74; background: var(--s
   }
 .paper-masthead.compact h2 { color: #efdab2; font-size: clamp(28px, 6vw, 44px); font-style: italic; font-weight: 900; line-height: 1.05; letter-spacing: -.03em; text-shadow: 2px 2px 0 #00000055; }
 
-/* Edition 15: PROTOTYPES is the "Thicker Papers" novel (Volume One, chapters one to four, v6), rendered from markdown */
-.novel-front { margin: 6px 0 18px; padding: 22px 18px 18px; border: 1px solid #9a8079; border-top: 5px double #d0ad72; text-align: center; background: radial-gradient(ellipse at 50% 0, #ffffff10, transparent 70%), var(--surface-deep, #221d29); box-shadow: 3px 3px 0 #436158; }
-.novel-front .edition-label { letter-spacing: .12em; }
-.novel-eyebrow { margin: 10px 0 4px; color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
-.novel-name { margin: 4px 0 6px; color: #efdab2; font-size: clamp(40px, 10vw, 72px); font-style: italic; font-weight: 900; line-height: 1; letter-spacing: -.04em; text-shadow: 2px 2px 0 #00000055; }
-.novel-sub-title { margin: 0 0 10px; color: #e4cdb4; font-size: 19px; font-style: italic; }
-.novel-meta { margin: 0; color: #b9a393; font: 700 10px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
-.novel-contents { margin: 0 0 22px; padding: 14px 16px; border: 1px solid #8b7466; background: #29222d; }
-.novel-contents-label { margin: 0 0 8px; color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
+/* Thicker Papers: engraved plates on worn book stock. All treatments belong to this reading mode. */
+body[data-mode="prototypes"] {
+  background: radial-gradient(ellipse at 50% 0, #4c4d4033, transparent 65%), #222622;
+}
+body[data-mode="prototypes"]::before {
+  opacity: .5;
+  background: repeating-linear-gradient(93deg, transparent 0 93px, #8d8d7312 94px, transparent 96px 137px);
+}
+body[data-mode="prototypes"] .topbar { border-bottom-color: #777b68; background: #252923f5; box-shadow: 0 3px 0 #11171166, 0 8px 26px #0a100b44; }
+body[data-mode="prototypes"] .topbar::before { background: linear-gradient(90deg, #6b70501c, transparent 80%); }
+body[data-mode="prototypes"] .topbar::after { background: #716e5c; height: 1px; bottom: -2px; }
+body[data-mode="prototypes"] .mast strong { color: #d9d3bc; text-shadow: 1px 2px #111a14; }
+body[data-mode="prototypes"] .mast small { color: #acae99; }
+body[data-mode="prototypes"] .sigil { border-color: #7c826c; color: #d0c7a8; background: radial-gradient(circle, #464b3c 0 23%, #272d24 25% 61%, #6c735c 63% 67%, #262c23 69%); box-shadow: 1px 2px #101b12; }
+body[data-mode="prototypes"] .icon-btn { border-color: #888a72; color: #cec7ac; background: #32392e; box-shadow: 2px 2px #161e17; }
+body[data-mode="prototypes"] .dock { border-top-color: #85836d; background: #252923f7; box-shadow: 0 -4px #11171180; }
+body[data-mode="prototypes"] .dock a[data-mode] { color: #c5c5af; }
+body[data-mode="prototypes"] .dock a[data-mode].dock-on { color: #e5dbc2; background: #55574159; box-shadow: inset 0 -3px #b8b08c; }
+body[data-mode="prototypes"] .dock a[data-mode].dock-on::after { background: #b8b08c; }
+body[data-mode="prototypes"] .dock .note-link { border-color: #777b68; color: #c1c2ac; background: #252923f7; }
+body[data-mode="prototypes"] .dock a[data-mode]:hover { background: #444a37; }
+body.novel-art-open { overflow: hidden; }
+
+#protoView {
+  --novel-paper: #ddd8c8;
+  --novel-ink: #2d332c;
+  --novel-muted: #59604f;
+  --novel-rule: #8b8a73;
+  --novel-red: #794b3d;
+  max-width: 900px;
+  padding-top: 12px;
+  color: var(--novel-ink);
+  color-scheme: light;
+}
+#protoView ::selection { color: #e8e2d2; background: #5f694f; }
+#protoView :focus-visible { outline: 3px solid #744c3c; outline-offset: 4px; }
+#protoView a { color: var(--novel-ink); }
+.novel-front, .novel-contents, .novel-body {
+  background:
+    radial-gradient(ellipse at 0 0, #877e4e14, transparent 44%),
+    radial-gradient(ellipse at 100% 100%, #8480521c, transparent 56%),
+    repeating-linear-gradient(2deg, #756d4b04 0 1px, transparent 1px 4px),
+    var(--novel-paper);
+}
+.novel-front {
+  position: relative;
+  margin: 0 0 22px;
+  padding: 20px clamp(16px, 4vw, 35px) 18px;
+  border: 1px solid #a8a38d;
+  text-align: center;
+  box-shadow: 3px 3px 0 #9b9d87, 5px 5px 0 #343b2f, 0 16px 34px #0b100b77;
+}
+.novel-front::before { content: ''; position: absolute; inset: 8px; border: 1px solid #7c806d55; pointer-events: none; }
+.novel-front > * { position: relative; }
+.novel-imprint { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 10px; border-bottom: 3px double var(--novel-rule); color: #535d4b; font: 10px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
+.novel-eyebrow { margin: 19px 0 3px; color: var(--novel-red); font: 700 10px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .23em; text-transform: uppercase; }
+.novel-name { margin: 0; color: #333b2e; font-size: clamp(46px, 8.8vw, 84px); font-style: normal; font-weight: 900; line-height: 1.07; letter-spacing: -.065em; text-shadow: 0 1px #f4edda; }
+.novel-sub-title { max-width: 510px; margin: 10px auto 20px; color: #4b5445; font-size: clamp(16px, 2.7vw, 21px); font-style: italic; line-height: 1.4; }
+.novel-front-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0 3px; text-align: left; }
+.novel-meta { margin: 0; color: #535b49; font: 9px/1.8 ui-monospace, 'Courier New', monospace; letter-spacing: .09em; text-transform: uppercase; }
+.novel-begin { display: inline-flex; flex-shrink: 0; align-items: center; gap: 18px; min-height: 44px; padding: 9px 12px; border: 1px solid #737e65; color: #37422e !important; background: #d0d0b74d; font: italic 17px/1.25 Georgia, serif; text-decoration: none; }
+.novel-begin span { font-style: normal; }
+.novel-begin:hover { background: #b4b99d50; }
+.novel-contents { margin: 0 0 26px; padding: 17px clamp(18px, 4vw, 35px) 12px; border: 1px solid #9da18b; box-shadow: 2px 3px #5c6552; }
+.novel-contents-label { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 0 0 8px; padding-bottom: 9px; border-bottom: 1px solid var(--novel-rule); color: var(--novel-red); font: 700 11px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
+.novel-contents-label span { color: #666b57; font: italic 13px/1.4 Georgia, serif; letter-spacing: 0; text-transform: none; }
 .novel-contents ol { margin: 0; padding: 0; list-style: none; }
-.novel-contents li + li { border-top: 1px dotted #6d5a55; }
-.novel-contents a { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 10px 4px; text-decoration: none; }
-.novel-contents-n { color: #b9a393; font: 700 12px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .1em; }
-.novel-contents-t { color: #f1dfc4; font-size: 19px; font-style: italic; }
-.novel-contents a:hover .novel-contents-t, .novel-contents a:focus-visible .novel-contents-t { text-decoration: underline; text-underline-offset: 3px; }
-.novel-body { padding: 10px clamp(16px, 5vw, 56px) 28px; }
-.novel-body .novel-volume-title { margin: 14px 0 10px; text-align: center; color: #efdab2; font-size: clamp(30px, 7vw, 46px); font-style: italic; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
-.novel-body .novel-chapter-title { margin: 34px 0 22px; padding: 16px 0 14px; border-block: 1px solid #6d5a55; text-align: center; color: #efdab2; font-size: clamp(26px, 6vw, 38px); font-style: italic; font-weight: 900; line-height: 1.1; scroll-margin-top: 12px; }
-.novel-body .novel-sub { margin: 1.4em 0 .6em; text-align: center; color: #efdab2; }
-.novel-body p { max-width: 640px; margin: 0 auto; color: #e6d6c6; font-size: 18px; line-height: 1.66; text-indent: 1.5em; }
-.novel-body p + p { margin-top: .15em; }
-.novel-body p.novel-first { text-indent: 0; margin-top: 1em; }
-.novel-body p.novel-first::first-letter { float: left; margin: .06em .1em 0 0; font-size: 3.2em; line-height: .8; color: #e0b070; }
-.novel-body p.novel-first::first-line { font-variant: small-caps; letter-spacing: .04em; }
-.novel-body em { font-style: italic; color: #f0dcc2; }
-.novel-body p:has(> em:only-child) { margin-top: .9em; margin-bottom: .9em; text-indent: 0; text-align: center; color: #d9c3a8; }
+.novel-contents li + li { border-top: 1px dotted #898e7680; }
+.novel-contents a { display: grid; grid-template-columns: 32px minmax(0, 1fr) 18px; gap: 10px; align-items: baseline; min-height: 48px; padding: 11px 0; text-decoration: none; }
+.novel-contents-n { color: #777459; font: 11px/1.5 ui-monospace, 'Courier New', monospace; }
+.novel-contents-t { color: #343d2e; font-size: 19px; line-height: 1.2; }
+.novel-contents-arrow { color: #767c65; font-size: 17px; text-align: right; }
+.novel-contents a:hover .novel-contents-t, .novel-contents a:focus-visible .novel-contents-t { text-decoration: underline; text-underline-offset: 4px; }
+
+.novel-body {
+  padding: 25px clamp(20px, 6vw, 64px) 38px;
+  border: 1px solid #a8a38d;
+  color: var(--novel-ink);
+  box-shadow: 3px 3px #9b9d87, 5px 5px #343b2f, 0 13px 28px #0b100b66;
+}
+.novel-body::before { inset: 8px; border-color: #7c806d33; }
+.novel-body .novel-volume-title { margin: 8px 0 21px; color: #5f6654; font: 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .28em; text-align: center; text-transform: uppercase; }
+.novel-body .novel-chapter-title { max-width: 620px; margin: 44px auto 25px; padding: 22px 8px 19px; border-block: 3px double #8e927a; color: #394431; font-size: clamp(27px, 4.6vw, 39px); font-style: normal; font-weight: 700; line-height: 1.15; letter-spacing: -.025em; text-align: center; text-wrap: balance; scroll-margin-top: 112px; }
+.novel-body .novel-volume-title + .novel-chapter-title { margin-top: 0; }
+.novel-body .novel-sub { margin: 1.4em 0 .6em; color: #424d37; text-align: center; }
+.novel-body p { max-width: 640px; margin: 0 auto; color: var(--novel-ink); font-size: 19px; line-height: 1.73; text-indent: 1.4em; overflow-wrap: break-word; }
+.novel-body p + p { margin-top: .25em; }
+.novel-body p.novel-first { margin-top: .7em; text-indent: 0; }
+.novel-body .novel-plate + p.novel-first::first-letter { float: left; margin: .07em .1em 0 0; color: #46543a; font-size: 3.5em; line-height: .82; }
+.novel-body em { color: #48523f; font-style: italic; }
+.novel-body p:has(> em:only-child) { margin-top: .85em; margin-bottom: .85em; text-indent: 0; text-align: center; }
 .novel-body p:has(> em:only-child)::first-letter { float: none; margin: 0; font-size: inherit; line-height: inherit; color: inherit; }
-.novel-body p:has(> em:only-child)::first-line { font-variant: normal; letter-spacing: normal; }
-.novel-body p.novel-break { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 1.3em auto 1.2em; text-indent: 0; color: #d0ad72; font-size: 22px; }
-.novel-body p.novel-break::before, .novel-body p.novel-break::after { content: ""; width: clamp(28px, 12%, 90px); height: 1px; background: linear-gradient(90deg, transparent, #a98a62); }
+.novel-body strong { color: #323e2c; }
+.novel-body p.novel-break { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 1.3em auto 1.2em; color: #747b60; font-size: 23px; line-height: 1; text-indent: 0; }
+.novel-body p.novel-break::before, .novel-body p.novel-break::after { content: ''; width: clamp(28px, 12%, 80px); height: 1px; background: linear-gradient(90deg, transparent, #8c9378); }
 .novel-body p.novel-break::after { transform: scaleX(-1); }
-.novel-body hr.novel-rule { max-width: 640px; margin: 2.2em auto; border: 0; height: 9px; background: radial-gradient(circle, #d0ad72 1.5px, transparent 2px) center / 18px 9px repeat-x; opacity: .8; }
-.novel-body blockquote { max-width: 640px; margin: 1em auto; padding-left: 16px; border-left: 3px solid #d0ad72; color: #dccbbb; font-style: italic; }
-@media (max-width: 480px) {
-  .novel-body p { font-size: 17px; }
+.novel-body hr.novel-rule { width: 100%; max-width: 640px; height: 1px; margin: 3em auto 0; border: 0; background: #878e744d; }
+.novel-body blockquote { max-width: 640px; margin: 1em auto; padding-left: 17px; border-left: 2px solid #8c9278; color: #515c46; font-size: 18px; font-style: italic; }
+.novel-author-note { max-width: 640px; margin: -8px auto 18px; color: #666b59; font-size: 13px; line-height: 1.45; text-align: center; }
+.novel-author-note em { color: inherit; }
+
+.novel-plate { max-width: 740px; margin: 0 auto 26px; padding: 7px; border: 1px solid #878d76; background: #c8cbb447; box-shadow: inset 0 0 0 3px #e1ddca; }
+.novel-frontispiece { margin: 0; }
+.novel-plate-button { position: relative; display: block; width: 100%; margin: 0; padding: 0; border: 0; color: #e5e0cb; background: #c4c6b2; cursor: zoom-in; }
+.novel-plate-button img { display: block; width: 100%; max-width: 100%; height: auto; }
+.novel-plate-open { position: absolute; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #b5b59b88; color: #e7e3cd; background: #293526e8; font: 10px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .06em; text-transform: uppercase; }
+.novel-plate-open span { font-size: 15px; line-height: 1; }
+.novel-plate figcaption { display: flex; gap: 14px; align-items: baseline; padding: 9px 4px 3px; color: #535d48; font-size: 13px; line-height: 1.45; font-style: italic; text-align: left; }
+.novel-plate-number { flex-shrink: 0; color: #745447; font: 9px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .13em; text-transform: uppercase; }
+.novel-colophon { padding: 28px 16px 4px; color: #bec3a9; text-align: center; }
+.novel-colophon > span { font-size: 30px; color: #969f7e; }
+.novel-colophon p { margin: 5px 0; font: 10px/1.6 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
+.novel-colophon a { display: inline-block; min-height: 44px; margin-top: 12px; padding: 10px 12px; color: #d2d6bc !important; font-size: 16px; font-style: italic; text-underline-offset: 4px; }
+
+.novel-plate-dialog { width: min(1180px, calc(100vw - 28px)); max-width: none; max-height: calc(100dvh - 28px); margin: auto; padding: 0; overflow: hidden; border: 1px solid #91977e; color: #dce0c6; background: #242e22; box-shadow: 0 24px 70px #000a; color-scheme: dark; }
+.novel-plate-dialog::backdrop { background: #101a11ed; }
+.novel-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 17px; border-bottom: 1px solid #677158; }
+.novel-dialog-label { margin: 0 0 4px; color: #b0b79a; font: 9px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
+.novel-dialog-head h2 { margin: 0; color: #dce0c6; font-size: clamp(18px, 3vw, 25px); font-weight: 400; line-height: 1.2; }
+.novel-dialog-close, .novel-dialog-zoom { flex-shrink: 0; min-height: 44px; padding: 9px 12px; border: 1px solid #9ca484; border-radius: 0; color: #dce0c6; background: #3d4a32; font: 15px/1.2 Georgia, serif; cursor: pointer; }
+.novel-dialog-close:hover, .novel-dialog-zoom:hover { background: #536145; }
+#protoView .novel-plate-dialog :focus-visible { outline-color: #d0d8a6; }
+.novel-dialog-stage { max-height: calc(100vh - 200px); max-height: calc(100dvh - 200px); overflow: auto; overscroll-behavior: contain; scrollbar-color: #7d8a66 #1a261a; }
+.novel-dialog-stage img { display: block; width: 100%; max-height: calc(100vh - 200px); max-height: calc(100dvh - 200px); height: auto; margin: auto; object-fit: contain; }
+.novel-art-actual .novel-dialog-stage img { width: auto; min-width: 100%; max-width: none; max-height: none; margin: 0; }
+.novel-dialog-footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 17px; border-top: 1px solid #677158; }
+.novel-dialog-caption { margin: 0; color: #c2c9ad; font-size: 14px; line-height: 1.4; font-style: italic; }
+
+@media (max-width: 530px) {
+  #protoView { padding-right: 12px; padding-left: 12px; }
+  .novel-front { padding: 18px 14px 15px; }
+  .novel-imprint { font-size: 8px; letter-spacing: .12em; }
+  .novel-eyebrow { margin-top: 15px; font-size: 9px; }
+  .novel-name { font-size: clamp(42px, 10.4vw, 58px); }
+  .novel-sub-title { max-width: 290px; margin-top: 8px; margin-bottom: 15px; font-size: 16px; }
+  .novel-front-footer { gap: 9px; align-items: center; }
+  .novel-meta { font-size: 8px; letter-spacing: .02em; }
+  .novel-begin { gap: 8px; padding: 8px 10px; font-size: 14px; }
+  .novel-contents { padding: 15px 18px 10px; }
+  .novel-contents-label { font-size: 10px; letter-spacing: .11em; }
+  .novel-contents-label span { font-size: 11px; }
+  .novel-contents a { grid-template-columns: 25px minmax(0, 1fr) 15px; gap: 7px; }
+  .novel-contents-t { font-size: 17px; }
+  .novel-body { padding: 20px 21px 30px; }
+  .novel-body .novel-chapter-title { margin-bottom: 20px; padding: 17px 0; font-size: 27px; }
+  .novel-body p { font-size: 18px; line-height: 1.69; }
+  .novel-plate { margin-right: -9px; margin-left: -9px; padding: 5px; }
+  .novel-frontispiece { margin-right: 0; margin-left: 0; }
+  .novel-plate figcaption { gap: 9px; padding: 8px 3px 3px; font-size: 11px; }
+  .novel-plate-number { font-size: 8px; letter-spacing: .07em; }
+  .novel-plate-open { right: 6px; bottom: 6px; padding: 6px 8px; font-size: 8px; }
+  .novel-plate-dialog { width: calc(100vw - 14px); max-height: calc(100dvh - 20px); }
+  .novel-dialog-head, .novel-dialog-footer { gap: 8px; padding: 10px; }
+  .novel-dialog-label { font-size: 8px; letter-spacing: .05em; }
+  .novel-dialog-head h2 { font-size: 18px; }
+  .novel-dialog-close, .novel-dialog-zoom { padding: 9px 10px; font-size: 14px; }
+  .novel-dialog-caption { font-size: 12px; }
+}
+@media (max-width: 350px) {
+  .novel-name { font-size: 38px; }
+  .novel-front-footer { align-items: stretch; flex-direction: column; }
+  .novel-begin { justify-content: space-between; }
+  .novel-contents-label span { max-width: 100px; text-align: right; }
+}
+@media print {
+  body[data-mode="prototypes"] { background: white; }
+  body[data-mode="prototypes"]::before, body[data-mode="prototypes"]::after,
+  body[data-mode="prototypes"] .topbar, body[data-mode="prototypes"] .dock,
+  .novel-plate-open, .novel-begin, .novel-colophon a, .novel-plate-dialog { display: none !important; }
+  #protoView { max-width: none; padding: 0; }
+  .novel-front, .novel-contents, .novel-body { border-color: #888; background: white; box-shadow: none; }
+  .novel-front, .novel-contents, .novel-plate, .novel-chapter-title { break-inside: avoid; }
+  .novel-body { padding: 20px; }
+  .novel-body p { color: #222; font-size: 12pt; line-height: 1.5; }
+  .novel-colophon { color: #333; }
 }
