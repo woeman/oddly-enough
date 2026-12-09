@@ -72,16 +72,15 @@ Before publishing an artwork batch, check actual image loading, complete panel c
 
 The separate Sunday publication is not automatically synced into this feed.
 
-## Reading modes (edition 14)
+## Reading modes (edition 15)
 The bottom dock switches between four modes, routed by hash so Back and deep links work:
 - **COMICS** (`#comics`): the comics-only feed of every strip in `assets/comics/`. The bare address still opens the original mixed feed, and the category chips (All, Saved, …) and the ✧ button work as before.
-- **PROTOTYPES** (`#prototypes`): the latest Sunday Papers newspaper edition, “The Thicker Papers” No. 06 of 9 December 2026 (“The rate stays; the pressure does not”). Its files are copied byte-for-byte from woeman/sunday-papers into `data/editions/2026-12-09/` (`original.html`, `phone.html`, `edition.json`) and shown whole in a same-origin frame: `original.html` on wide screens, `phone.html` at 720px and under. A small header names the edition number and date. Under the edition is a “Three numbers” box built from the edition’s own shared reporting (4.85% cash rate, €115 million shelter commitments, 71% of surveyed travellers), because No. 06 prints no such box.
+- **PROTOTYPES** (`#prototypes`, `#prototypes/<chapter>`): “Thicker Papers”, Volume One, chapters one to four, revision v6: the Lemony Snicket-style satirical novel of the college diploma system. The markdown manuscript is committed byte-for-byte as `data/thicker-papers/v6.md` and rendered by a small safe markdown renderer in `modes.js` (HTML escaped first; headings, paragraphs, italics, bold, hard line breaks, `---` rules, `\* \* \*` section breaks shown as ⁂, blockquotes). A header and a contents list built from the chapter headings sit above the text.
 - **NEWS** (`#news`, `#news/cedent/<no-1|no-2|no-3>[/<page>]`), top to bottom:
   1. A Sedent/Cedent volume dropdown (No. 3, No. 2, No. 1). Picking a volume expands the full text edition, all six pages.
   2. The three reported stories from `data/news.json` (Edition No. 05, 8 December).
   3. “Today’s dispatches · 9 December 2026” (`data/news/satire-2026-12-09.json`): seven satirical items on the day’s news. Each card separates the “Satire” commentary from “What was reported”, with linked sources.
 
-  The four papers live in PROTOTYPES, so NEWS has no paper dashboard.
 - **UPLINK** (`#uplink`): Intergram's business feed, copied from woeman/intergram (`uplink/js/`, `data/uplink/`, scoped styles in `uplink/uplink.css`). It loads only when first opened; its pictures come from Intergram's published `media/` folder on the same site.
 
 The AI disclaimer (`js/disclaimer.js`, `proprietors-note.html`) shows once per visit and stays linked above the dock.
