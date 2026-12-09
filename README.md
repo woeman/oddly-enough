@@ -75,7 +75,7 @@ The separate Sunday publication is not automatically synced into this feed.
 ## Reading modes (edition 15)
 The bottom dock switches between four modes, routed by hash so Back and deep links work:
 - **COMICS** (`#comics`): the comics-only feed of every strip in `assets/comics/`. The bare address still opens the original mixed feed, and the category chips (All, Saved, …) and the ✧ button work as before.
-- **PROTOTYPES** (`#prototypes`, `#prototypes/<chapter>`): “Thicker Papers”, Volume One, chapters one to four, revision v6: the Lemony Snicket-style satirical novel of the college diploma system. The markdown manuscript is committed byte-for-byte as `data/thicker-papers/v6.md` and rendered by a small safe markdown renderer in `modes.js` (HTML escaped first; headings, paragraphs, italics, bold, hard line breaks, `---` rules, `\* \* \*` section breaks shown as ⁂, blockquotes). A header and a contents list built from the chapter headings sit above the text.
+- **PROTOTYPES** (`#prototypes`, `#prototypes/<category|all>`, `#prototypes/<category|all>/<story-id>`): **Yohaku 余白**, a bilingual (English / 日本語) literary edition of 25 stories. It opens on the Yohaku title page, never on a story. See “Yohaku (edition 20)” below.
 - **NEWS** (`#news`, `#news/cedent/<no-1|no-2|no-3>[/<page>]`), top to bottom:
   1. A Sedent/Cedent volume dropdown (No. 3, No. 2, No. 1). Picking a volume expands the full text edition, all six pages.
   2. The three reported stories from `data/news.json` (Edition No. 05, 8 December).
@@ -85,23 +85,11 @@ The bottom dock switches between four modes, routed by hash so Back and deep lin
 
 The AI disclaimer (`js/disclaimer.js`, `proprietors-note.html`) shows once per visit and stays linked above the dock.
 
-## Thicker Papers illustrated edition (edition 16)
+## Yohaku 余白 (edition 20)
 
-The Prototypes reader now opens as an aged printed volume with five original engraved plates: a paperwork frontispiece and one illustration for each of the four chapters. The contemporary warehouse-college setting, lanyards, minibus and ordinary institutional interiors remain faithful to the manuscript; the illustration medium is antique pen and ink with fine crosshatching on worn paper.
+Yohaku replaces the earlier Prototypes treatments (the dark parchment “Thicker Papers” novel and the “Satirical Anthology” reader). Prototypes now opens on the **Yohaku title page**: the name, 余白, a one-line description, an optional 余白について introduction, six subject tabs and an index of all 25 stories (number, English title, Japanese title). Each entry opens one story; **← Yohaku 余白 · all stories** leads back.
 
-The original `data/thicker-papers/v6.md` is unchanged. Its four bracketed illustration directions are replaced by figures only at render time. Every narrative paragraph and the author's placeholder-name note remain available. The numbered chapter routes remain `#prototypes/1` through `#prototypes/4`.
-
-Each plate includes descriptive alternative text, a caption and a **View plate** button. The native dialog supports **Full size** / **Fit plate**, scrolling across the original artwork, Escape to close and focus restoration. The cover image loads eagerly; chapter images load lazily and are cached after being viewed. All five images are 1536 × 1024 WebP files under `art/thicker-papers/`.
-
-The parchment, charcoal and muted green treatment is scoped to Prototypes. Comics, News and Uplink keep their existing appearances. The installed-app shell and service-worker cache advance to edition 16.
-
-Edition 17 centres the cover frontispiece within its wider desktop page; the art and manuscript are unchanged. Live checks confirmed all five images load, chapter links land below the fixed header, and the enlarged viewer supports full-size scrolling, Escape dismissal and focus return.
-
-## Satirical Anthology (edition 19)
-
-The **Prototype collection** dropdown separates **Thicker Papers · Volume One** from **Satirical Anthology · 25 stories**. The existing chapter links and manuscript remain intact. The anthology starts at `#prototypes/anthology` and displays one complete, independent story at a time, with category and story dropdowns and previous/next navigation.
-
-| Category | Stories |
+| Subject tab | Stories |
 | --- | --- |
 | Education & institutions | 1, 8, 12, 17, 22 |
 | Australian life & exchange | 2, 7, 13, 21 |
@@ -110,10 +98,7 @@ The **Prototype collection** dropdown separates **Thicker Papers · Volume One**
 | AI & agency | 5, 10, 15, 19, 24 |
 | Collecting & value | 6, 11, 16, 20, 25 |
 
-`data/anthology/source.txt` is the supplied manuscript copied byte-for-byte. `data/anthology/stories.json` preserves every original story title and narrative paragraph, with additional display titles, category metadata, image dimensions and descriptive alternatives. The working title of story 14 is retained. The original characters and settings are illustrated without branded film characters or trading cards.
-
-Each story has its own 1024 × 1536 WebP plate under `art/anthology/`: three detailed horizontal scenes, read from top to bottom, with the complete composition visible in the page. On wider screens the artwork and full prose sit side by side; narrower screens stack them. **Read the text** jumps past the plate. The enlarged native dialog supports full-size inspection, scrolling, Escape dismissal and return of focus to the opening button. Only the selected story's illustration loads.
-
-Deep links use `#prototypes/anthology/<category>/<story-id>`; `all` retains the manuscript's original order for previous/next navigation. Selecting a category keeps the current story if it belongs to that category, otherwise it opens the category's first story. Unknown category or story values fall back to a valid selection. Back and Forward restore the selections. Category and collection controls retain keyboard focus across changes, and a route change dismisses open artwork.
-
-The app shell, manifest and service-worker cache advance to edition 19. The small anthology module, styles and story data are cached with the shell; individual plates are cached after viewing. The anthology uses no external image host or additional runtime dependency. Edition 18's collapsed News stories, Comics and Uplink remain available.
+- `data/anthology/stories.json` is the single data source (loaded by `js/anthology.js` with `fetch`). English fields (`title`, `displayTitle`, `paragraphs`) are unchanged; Japanese fields are `titleJa` and `paragraphsJa`, plus `introduction.ja`. The English title is the stable identifier (`id`, `number`). The Japanese text is the supplied manuscript, verbatim. English and Japanese are separate retellings, so paragraphs are not aligned one-to-one.
+- Each story shows its plate (`art/anthology/NN-<id>.webp`, matched by number; the art files are untouched) and the English and Japanese text side by side on wide screens, stacked on narrow ones, with an English / 日本語 / both switch (remembered locally, nothing else is stored).
+- `anthology.css` is the whole Yohaku stylesheet: warm off-white paper, soft charcoal ink, one copper accent from the kettle. No dark mode, no parchment texture, no counters or badges; the only motion is a short background fade on index cards, switched off for reduced motion.
+- Service-worker cache and asset queries are at edition 20. `data/thicker-papers/` and `art/thicker-papers/` remain in the repository as an archive but nothing loads them. `data/anthology/source.txt` is the original English manuscript, kept byte-for-byte.
