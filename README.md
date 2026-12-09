@@ -84,3 +84,13 @@ The bottom dock switches between four modes, routed by hash so Back and deep lin
 - **UPLINK** (`#uplink`): Intergram's business feed, copied from woeman/intergram (`uplink/js/`, `data/uplink/`, scoped styles in `uplink/uplink.css`). It loads only when first opened; its pictures come from Intergram's published `media/` folder on the same site.
 
 The AI disclaimer (`js/disclaimer.js`, `proprietors-note.html`) shows once per visit and stays linked above the dock.
+
+## Thicker Papers illustrated edition (edition 16)
+
+The Prototypes reader now opens as an aged printed volume with five original engraved plates: a paperwork frontispiece and one illustration for each of the four chapters. The contemporary warehouse-college setting, lanyards, minibus and ordinary institutional interiors remain faithful to the manuscript; the illustration medium is antique pen and ink with fine crosshatching on worn paper.
+
+The original `data/thicker-papers/v6.md` is unchanged. Its four bracketed illustration directions are replaced by figures only at render time. Every narrative paragraph and the author's placeholder-name note remain available. The numbered chapter routes remain `#prototypes/1` through `#prototypes/4`.
+
+Each plate includes descriptive alternative text, a caption and a **View plate** button. The native dialog supports **Full size** / **Fit plate**, scrolling across the original artwork, Escape to close and focus restoration. The cover image loads eagerly; chapter images load lazily and are cached after being viewed. All five images are 1536 × 1024 WebP files under `art/thicker-papers/`.
+
+The parchment, charcoal and muted green treatment is scoped to Prototypes. Comics, News and Uplink keep their existing appearances. The installed-app shell and service-worker cache advance to edition 16.
