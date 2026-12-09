@@ -54,100 +54,113 @@
     }
   }
 
-  // ---------- PROTOTYPES: the latest Sunday Papers newspaper edition, shown whole ----------
-  // The edition files in data/editions/<date>/ are copied byte-for-byte from woeman/sunday-papers.
-  // Shown in a frame so the edition's own stylesheet lays out its four-paper grid.
-  const EDITION = {date: "2026-12-09"};
-  const phoneQuery = matchMedia("(max-width: 720px)");
-
-  function fitFrame(frame) {
-    try {
-      const doc = frame.contentDocument;
-      if (!doc) return;
-      const h = Math.max(doc.documentElement.scrollHeight, doc.body ? doc.body.scrollHeight : 0);
-      if (h) frame.style.height = h + 4 + "px";
-    } catch { /* Cross-origin would leave the default height. */ }
+  // ---------- PROTOTYPES: "Thicker Papers", the satirical novel (Volume One, chapters one to four, v6) ----------
+  // data/thicker-papers/v6.md is the markdown manuscript copied byte-for-byte. It is rendered here by a small,
+  // safe markdown renderer: the text is HTML-escaped first, then headings, paragraphs, italics, bold,
+  // hard line breaks (two trailing spaces), --- rules, \* \* \* section breaks and blockquotes are marked up.
+  const NOVEL_SRC = "./data/thicker-papers/v6.md";
+  let novelText = null;
+  function getText(path) {
+    if (!novelText) novelText = fetch(path).then(r => { if (!r.ok) throw new Error(path + " " + r.status); return r.text(); })
+      .catch(error => { novelText = null; throw error; });
+    return novelText;
   }
 
-  async function showPrototypes() {
-    const view = views.prototypes;
-    const meta = await getJSON(`./data/editions/${EDITION.date}/edition.json`);
-    const file = phoneQuery.matches && meta.phone ? "phone.html" : "original.html";
-    const src = `./data/editions/${EDITION.date}/${file}`;
-    const dateText = new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {weekday: "long", day: "numeric", month: "long", year: "numeric"});
-    document.title = `${meta.name} No. ${meta.no} · Prototypes · Oddly Enough`;
-    const existing = view.querySelector("iframe.edition-frame");
-    if (existing && view.dataset.edition === meta.id) {
-      if (!existing.src.endsWith(src.slice(1))) existing.src = src;
-      return;
+  const isRule = line => /^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(line);
+  const isStarBreak = line => /^\s*(\\\*\s*){2,}\\\*\s*$/.test(line) || /^\s*(\*\s+){2,}\*\s*$/.test(line);
+
+  function mdInline(text) {
+    let h = esc(text);
+    h = h.replace(/\\\*/g, "\u0000");                       // escaped asterisks stay literal
+    h = h.replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
+    h = h.replace(/(^|[^*\w])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>");
+    h = h.replace(/(^|[^_\w])_([^_\n]+?)_(?!_)/g, "$1<em>$2</em>");
+    return h.replace(/\u0000/g, "*");
+  }
+
+  function renderMarkdown(md) {
+    const lines = md.replace(/\r\n?/g, "\n").split("\n");
+    const out = [], chapters = [];
+    let para = [], quote = [], first = true;
+    const flushPara = () => {
+      if (!para.length) return;
+      let html = "";
+      para.forEach((line, i) => {
+        const hard = / {2,}$/.test(line) || /\\$/.test(line);
+        html += mdInline(line.replace(/ {2,}$/, "").replace(/\\$/, ""));
+        if (i < para.length - 1) html += hard ? "<br>" : "\n";
+      });
+      const cls = first ? ' class="novel-first"' : "";
+      first = false;
+      out.push(`<p${cls}>${html}</p>`);
+      para = [];
+    };
+    const flushQuote = () => {
+      if (!quote.length) return;
+      out.push(`<blockquote>${quote.map(mdInline).join("<br>")}</blockquote>`);
+      quote = [];
+    };
+    for (const raw of lines) {
+      const line = raw;
+      const t = line.trim();
+      if (!t) { flushPara(); flushQuote(); continue; }
+      const h = t.match(/^(#{1,4})\s+(.*?)\s*#*$/);
+      if (h) {
+        flushPara(); flushQuote();
+        const level = h[1].length;
+        if (level === 2) {
+          const id = `novel-ch-${chapters.length + 1}`;
+          chapters.push({id, text: h[2].replace(/\*/g, "")});
+          out.push(`<h3 class="novel-chapter-title" id="${id}">${mdInline(h[2])}</h3>`);
+        } else if (level === 1) out.push(`<h2 class="novel-volume-title">${mdInline(h[2])}</h2>`);
+        else out.push(`<h4 class="novel-sub">${mdInline(h[2])}</h4>`);
+        first = true;
+        continue;
+      }
+      if (isStarBreak(t)) { flushPara(); flushQuote(); out.push(`<p class="novel-break" role="separator" aria-label="Section break">⁂</p>`); first = true; continue; }
+      if (isRule(t)) { flushPara(); flushQuote(); out.push(`<hr class="novel-rule">`); first = true; continue; }
+      if (/^>\s?/.test(t)) { flushPara(); quote.push(t.replace(/^>\s?/, "")); continue; }
+      flushQuote();
+      para.push(line);
     }
-    view.dataset.edition = meta.id;
-    const doc = await getHTML(`./data/editions/${EDITION.date}/original.html`);
-    EDITION_NO = meta.no;
-    const numbers = numbersPanel(editionSections(doc));
-    view.innerHTML = `<div class="feed-heading mode-heading edition-head"><div><p class="edition-label">PROTOTYPES · THE THICKER PAPERS · ${esc(meta.kind.toUpperCase())} EDITION</p>
-        <p class="feed-note">${esc(meta.name)} No. ${esc(meta.no)} · “${esc(meta.title)}” · ${esc(dateText)}</p></div>
-        <a class="edition-open" href="${esc(src)}" target="_blank" rel="noopener">Open full page ↗</a></div>
-      <iframe class="edition-frame" sandbox="allow-same-origin" src="${esc(src)}" title="${esc(meta.name)} No. ${esc(meta.no)}, ${esc(meta.title)}: the four papers" loading="eager"></iframe>
-      <div class="edition-numbers">${numbers}</div>
-      <p class="fin">EDITION SHOWN AS PUBLISHED IN SUNDAY PAPERS · FOUR PAPERS, FOUR READINGS</p>`;
-    const frame = view.querySelector("iframe.edition-frame");
-    frame.addEventListener("load", () => {
-      fitFrame(frame);
-      try {
-        const doc = frame.contentDocument;
-        if (doc && "ResizeObserver" in window) new ResizeObserver(() => fitFrame(frame)).observe(doc.documentElement);
-        doc?.querySelectorAll("img").forEach(img => img.addEventListener("load", () => fitFrame(frame)));
-      } catch { /* ignore */ }
-    });
+    flushPara(); flushQuote();
+    return {html: out.join("\n"), chapters};
   }
-  phoneQuery.addEventListener("change", () => { if (current === "prototypes") showPrototypes(); });
+
+  let novelShown = false;
+  async function showPrototypes(arg) {
+    const view = views.prototypes;
+    document.title = "Thicker Papers · Volume One · Prototypes · Oddly Enough";
+    if (novelShown && view.querySelector(".novel-body")) { if (arg) jumpToNovel(arg); return; }
+    const md = await getText(NOVEL_SRC);
+    const {html, chapters} = renderMarkdown(md);
+    const words = md.replace(/[#*_\\>-]/g, " ").split(/\s+/).filter(Boolean).length;
+    view.innerHTML = `<header class="novel-front">
+        <p class="edition-label">PROTOTYPES · THE THICKER PAPERS · VOLUME ONE (CHAPTERS ONE TO FOUR, V6)</p>
+        <p class="novel-eyebrow"><span aria-hidden="true">✦</span> Prototype · not for circulation <span aria-hidden="true">✦</span></p>
+        <h2 class="novel-name">Thicker Papers</h2>
+        <p class="novel-sub-title">A satirical novel of the college diploma system</p>
+        <p class="novel-meta">${chapters.length} chapters · about ${words.toLocaleString("en-AU")} words · revision v6</p>
+      </header>
+      ${chapters.length ? `<nav class="novel-contents" aria-label="Chapters"><p class="novel-contents-label">Contents</p><ol>${chapters.map((c, i) => `<li><a href="#prototypes/${i + 1}" data-novel-jump="${c.id}"><span class="novel-contents-n">${String(i + 1).padStart(2, "0")}</span><span class="novel-contents-t">${esc(c.text)}</span></a></li>`).join("")}</ol></nav>` : ""}
+      <article class="post novel-body" lang="en-AU">${html}</article>
+      <p class="fin">THICKER PAPERS · VOLUME ONE · REVISION V6 · DRAFT PAGES, NOT FOR CIRCULATION</p>`;
+    novelShown = true;
+    view.querySelectorAll("[data-novel-jump]").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      history.pushState(null, "", a.getAttribute("href"));
+      jumpToNovel(a.dataset.novelJump.replace("novel-ch-", ""));
+    }));
+    if (arg) requestAnimationFrame(() => jumpToNovel(arg));
+  }
+  function jumpToNovel(n) {
+    const el = document.getElementById(String(n).startsWith("novel-ch-") ? n : `novel-ch-${n}`);
+    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 12), behavior: "auto"});
+  }
 
   // ---------- NEWS: Cedent volumes, reported stories, today's dispatches ----------
   const paras = list => list.map(p => `<p>${p}</p>`).join("");
-  const htmlCache = {};
-  function getHTML(path) {
-    if (!htmlCache[path]) htmlCache[path] = fetch(path).then(r => { if (!r.ok) throw new Error(path + " " + r.status); return r.text(); })
-      .then(text => new DOMParser().parseFromString(text, "text/html"))
-      .catch(error => { delete htmlCache[path]; throw error; });
-    return htmlCache[path];
-  }
-  const txt = el => el ? el.textContent.replace(/\s+/g, " ").trim() : "";
-  const inner = el => el ? el.innerHTML.trim() : "";
-
-  // Reads the four-paper grid and the shared reporting straight out of the edition file (an unchanged copy).
-  // Reads each page's shared reporting and sources straight out of the edition file (an unchanged copy).
-  function editionSections(doc) {
-    return [...doc.querySelectorAll("section.sheet")].map(sheet => ({
-      id: sheet.id,
-      report: [...sheet.querySelectorAll(".columns p")].map(inner),
-      sources: [...sheet.querySelectorAll(".sourceblock a")].map(a => ({label: txt(a), url: a.getAttribute("href")})),
-    }));
-  }
-
   const linkList = (list, label = "Sources") => list.length ? `<details class="transcript sources"><summary>${esc(label)} · ${list.length}</summary><ol>${list.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join("")}</ol></details>` : "";
-
-  let EDITION_NO = "06";
-
-  // No. 06 prints no "three numbers" box, so these three figures are taken from the edition's own shared reporting.
-  function numbersPanel(pages) {
-    const page = id => pages.find(p => p.id === id);
-    const grab = (id, re) => { const pg = page(id); const m = pg ? pg.report.map(r => r.replace(/<[^>]+>/g, "")).join(" ").match(re) : null; return {pg, value: m ? m[1] : ""}; };
-    const a = grab("p1", /cash rate target at ([\d.]+%)/);
-    const b = grab("p3", /(€[\d.]+\s*million) in new civilian-shelter commitments/);
-    const c = grab("p4", /survey of [\d,]+ travellers: (\d+%) thought overseas travel felt riskier/);
-    const items = [
-      {figure: a.value, title: "The cash rate, held", text: `On 8 December the RBA unanimously kept the cash rate target at ${a.value}.`, pg: a.pg},
-      {figure: b.value, title: "New civilian-shelter commitments", text: `A Finland summit produced ${b.value} in new civilian-shelter commitments, Reuters reported on 8 December.`, pg: b.pg},
-      {figure: c.value, title: "Travel feels riskier", text: `The Insurance Council of Australia’s 7 December media release reports a survey of 1,001 travellers: ${c.value} thought overseas travel felt riskier than usual.`, pg: c.pg},
-    ];
-    return `<section class="post numbers-box" aria-labelledby="dashNumbersTitle">
-      <div class="post-head"><span class="stamp">The edition in three numbers</span><span class="number">NO. ${esc(EDITION_NO)}</span></div>
-      <h2 id="dashNumbersTitle">Three numbers</h2>
-      <div class="numbers">${items.map(n => `<div><b>${esc(n.figure)}</b><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p>${linkList(n.pg ? n.pg.sources : [])}</div>`).join("")}</div>
-      <p class="ck-note">Edition No. ${esc(EDITION_NO)} has no printed “three numbers” box. These three figures are taken from its own shared reporting on its lead, world conflicts and insurance desk pages, each with that page’s sources.</p>
-    </section>`;
-  }
 
   function cedentAllPages(ed) {
     return `<header class="paper-masthead ced compact"><p class="stamp">${esc(ed.ribbon)}</p><h2>${esc(ed.masthead)} · ${esc(ed.no)}</h2><p class="ced-tag">${esc(ed.tagline)}</p><p>${esc(ed.datebar)}</p><p class="ced-stand">${esc(ed.standfirst)}</p></header>
@@ -257,9 +270,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=14";
+      css.href = "./uplink/uplink.css?v=15";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=14").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=15").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);
