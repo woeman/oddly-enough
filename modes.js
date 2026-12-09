@@ -330,8 +330,7 @@
 
   function jumpToNovel(n) {
     const el = document.getElementById(String(n).startsWith("novel-ch-") ? n : `novel-ch-${n}`);
-    const head = document.querySelector(".topbar")?.getBoundingClientRect().height || 0;
-    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - head - 16), behavior: "auto"});
+    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 16), behavior: "auto"});
   }
 
   // ---------- NEWS: Cedent volumes, reported stories, today's dispatches ----------

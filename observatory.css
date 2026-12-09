@@ -1,0 +1,297 @@
+/* Oddly Enough, Observatory edition. The artwork sits on the covers and the outer page. */
+@media screen {
+  .observatory {
+    --space: #0b202a;
+    --panel: #102b34;
+    --line: #406069;
+    --brass: #f0c795;
+    --parchment: #f2e9d7;
+    --mist: #b4c8c6;
+    --horizon: url("./art/observatory/ring-sea.webp");
+    --sky: url("./art/observatory/star-atlas.webp");
+    --surface: #172b33;
+    --surface-deep: #10232c;
+  }
+
+  html:has(.observatory), body.observatory,
+  body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"]) {
+    background: #0b202a;
+  }
+  body.observatory::before,
+  body.observatory[data-mode="prototypes"]:has(#protoView)::before {
+    display: block;
+    opacity: 1;
+    background: linear-gradient(0deg, #09202b2e, #04111818), var(--sky) center / cover;
+  }
+  body.observatory::after,
+  body.observatory[data-mode="prototypes"]:has(#protoView)::after { display: none; }
+
+  /* The horizontal jacket illustration scrolls off with the title. */
+  body.observatory .observatory-mast {
+    position: relative;
+    display: block;
+    top: auto;
+    margin: 0;
+    padding: 0;
+    isolation: isolate;
+    overflow: hidden;
+    color: var(--parchment);
+    background: #1d353b;
+    border: 0;
+    box-shadow: 0 5px 0 #06131ae0, 0 12px 32px #020e1690;
+  }
+  body.observatory .observatory-mast::before {
+    inset: 0;
+    opacity: 1;
+    background: linear-gradient(90deg, #05161c72, #08172209 55%, transparent), var(--horizon) center 65% / cover;
+  }
+  body.observatory .observatory-mast::after {
+    inset: auto 0 0;
+    height: 4px;
+    opacity: 1;
+    background: linear-gradient(to bottom, #14292d, #14292d 1px, #a5aa87 1px, #a5aa87 2px, #6d463b 2px, #6d463b 3px, #c99d6d 3px);
+  }
+  .mast-print {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    width: min(100%, 1450px);
+    min-height: clamp(188px, 20vw, 310px);
+    margin: auto;
+    padding: 38px clamp(26px, 5vw, 88px);
+  }
+  .mast-signature {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 100%;
+    color: var(--parchment);
+    text-decoration: none;
+  }
+  .wordmark { display: block; width: clamp(300px, 43vw, 650px); max-width: 100%; height: auto; }
+  .mast-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 0 4px;
+    padding: 4px 9px 4px 7px;
+    color: #f5e7c8;
+    background: #0b202bd9;
+    font: 650 10px/1.2 ui-monospace, "Courier New", monospace;
+    letter-spacing: .21em;
+    text-transform: uppercase;
+  }
+  .mast-subtitle::before { content: ""; width: 25px; height: 5px; background: linear-gradient(90deg, #cf7858 0 29%, transparent 29% 35%, #dfad77 35% 64%, transparent 64% 70%, #9eb6ac 70%); }
+  .mast-actions {
+    position: absolute;
+    top: max(14px, env(safe-area-inset-top));
+    right: max(18px, env(safe-area-inset-right));
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .mast-actions a, .mast-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    color: #f4e3c3;
+    background: #0c232de8;
+    border: 1px solid #b5946a;
+    box-shadow: 1px 2px 0 #11232bbe;
+    text-decoration: none;
+  }
+  .mast-actions a { padding: 0 11px; font: 550 11px/1.1 ui-monospace, monospace; }
+  .surprise { width: 44px; padding: 9px; cursor: pointer; }
+  .surprise svg, .dock.modes svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.55; }
+  .mast-actions :is(a,button):hover { color: #fff0d4; background: #24424a; }
+  .observatory .mast-signature:focus-visible { outline-color: #fff1c7; }
+
+  /* Navigation is a four-position instrument strip with a copper selector. */
+  body.observatory .dock.modes {
+    width: min(100%, 580px);
+    right: 0;
+    left: 0;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    margin: auto;
+    padding: 3px;
+    border: 1px solid #8d9d94;
+    border-bottom-color: #a47755;
+    background: linear-gradient(#28414a 0, #162c34 4px, #0b1c25 55px);
+    box-shadow: inset 0 0 0 1px #071922, 0 4px 0 #071218, 0 8px 26px #031018a8;
+  }
+  body.observatory .dock.modes a[data-mode] {
+    min-height: 50px;
+    padding: 6px 4px;
+    flex-direction: row;
+    gap: 8px;
+    border-inline-end: 1px solid #42606a;
+    color: #c9d7d0;
+    font-size: 10px;
+    letter-spacing: .075em;
+    box-shadow: none;
+  }
+  body.observatory .dock.modes a:last-child { border-inline-end: 0; }
+  body.observatory .dock.modes a[data-mode].dock-on {
+    color: #ffdfab;
+    background: linear-gradient(180deg, #253e43, #303b38);
+    box-shadow: inset 0 -2px #d39367;
+  }
+  body.observatory .dock.modes a.dock-on::after { display: none; }
+  body.observatory .dock.modes a[data-mode]:hover { color: #ffe6b8; background-color: #243c43; }
+  body.observatory .dock.modes a:focus-visible { z-index: 1; outline-offset: -3px; }
+
+  #main, #newsView { margin-block-start: clamp(14px, 3vw, 38px); }
+  #main .feed-heading, #newsView .mode-intro {
+    padding: 14px 18px;
+    margin-block-end: 0;
+    color: var(--parchment);
+    border: 1px solid var(--line);
+    border-inline-start: 3px solid #c98563;
+    background: #102730f7;
+  }
+  #main .edition-label { color: #f1c99b; }
+  #main .feed-note { color: #ccdbd4; }
+  #main .chips { padding-block: 12px 18px; }
+  #main .chips button, #main #reshuffleFeed, #main .actions button {
+    border-color: #607b80; color: #dfdfc9; background: #18333d; box-shadow: none;
+  }
+  #main .chips button.active, #main .actions button.saved { border-color: #edc493; background: #d5af82; color: #102a33; }
+  #main .post { border-color: #607c7d; background: #132a34; box-shadow: 0 3px 0 #7e6652, 0 11px 22px #0211177a; }
+  #main .post h2 { color: #f4e5ca; }
+  #main .post .number { color: #b9cac7; }
+  #main .transcript, #main .art-figure figcaption { background: #10232c; }
+  #main .post, .observatory .anthology-story-head h3, .observatory .anthology-prose, .observatory .anthology-filters { scroll-margin-top: 16px; }
+  #newsView .picker, #newsView .numbers-box { background-color: #152d37; border-color: #657d7e; }
+  #uplinkView { margin-block-start: 12px; }
+  .observatory #protoView { margin-block-start: clamp(14px, 3vw, 36px); }
+  .observatory #protoView .prototype-shelf { border-color: #586e70; color: #f5dfb6; background: #112a34; }
+  .observatory #protoView .prototype-shelf select { background: #122b34; color: #e9e4cc; border: 1px solid #728a86; color-scheme: dark; }
+
+  /* Within the book, the jacket is night blue and the reading paper is warm ivory. */
+  .observatory #protoView[data-prototype="yohaku"] {
+    --gutter: clamp(16px, 4vw, 48px);
+    max-width: 990px;
+    width: calc(100% - clamp(20px, 6vw, 88px));
+    padding: 0 0 calc(98px + env(safe-area-inset-bottom));
+  }
+  .observatory #protoView[data-prototype="yohaku"] .prototype-shelf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px var(--gutter);
+    border: 1px solid #637c7d;
+    border-bottom: 0;
+    color: var(--mist);
+    background: #10252ef7;
+  }
+  .observatory #protoView[data-prototype="yohaku"] .prototype-shelf > span {
+    display: block;
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    color: #bdcfc7;
+    font: 550 11px/1.35 ui-monospace, monospace;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .observatory #protoView[data-prototype="yohaku"] .prototype-shelf select { border-radius: 0; font-size: 14px; }
+  .yh-book {
+    border: 1px solid #788b83;
+    background: linear-gradient(135deg, #183740 0%, #102931 38%, #11232b 100%);
+    color: var(--parchment);
+    box-shadow: 0 5px 0 #382f29, 0 11px 36px #020c13a0;
+  }
+  .yh-tools { padding: 8px var(--gutter); }
+  .yh-langs { border: 1px solid #738d8b; border-radius: 0; }
+  .yh-langs button { color: #e4e8d7; }
+  .yh-langs button[aria-pressed="true"] { background: #dcc094; color: #152a32; }
+  .yh-imprint, #protoView .yh-tools .yh-back { color: #eed0a2; }
+  .yh-imprint { letter-spacing: .17em; }
+  .yh-cover {
+    grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);
+    margin: 0 var(--gutter);
+    padding: clamp(18px,3vw,32px) 0;
+    border-color: #5b7475;
+  }
+  .yh-cover-art {
+    position: relative;
+    padding: clamp(5px,1vw,10px);
+    border: 1px solid #ad9478;
+    background: #0b1d26;
+    box-shadow: 3px 3px 0 #376069, 4px 4px 0 #a17c59;
+  }
+  .yh-cover h1 { color: #f8e9ce; font-size: clamp(39px,4.8vw,67px); }
+  .yh-cover-type > span { color: #d0b991; }
+  .yh-intro { color: #e0e2d7; }
+  #protoView .yh-start {
+    padding: 0 14px;
+    margin-top: 6px;
+    border: 1px solid #c8ad81;
+    color: #172b32;
+    background: #e7cb9d;
+  }
+  #protoView .yh-start:hover { background: #f7deb4; }
+  .yh-index { margin: 0 var(--gutter); padding: 24px 0 30px; }
+  .yh-index h2 { color: #f4e4c7; }
+  .yh-index li { border-color: #466269; }
+  #protoView .yh-index li a { color: #efe8d7; }
+  .yh-index small { color: #b8c9c4; }
+  .yh-index .yh-no, .yh-index li a > span:last-child { color: #e4b68b; }
+  #protoView .yh-book :focus-visible { outline-color: #edb780; outline-offset: 2px; }
+  .yh-story {
+    padding: clamp(20px,4.5vw,52px) var(--gutter) 10px;
+    color: #29363b;
+    background: #f4eee1;
+    border-top: 4px double #a88459;
+  }
+  .yh-title { margin-top: 0; }
+  .yh-story figure { padding: 4px; border: 1px solid #aa9a83; background: #e4dac8; }
+  #protoView .yh-story :focus-visible { outline-color: #805335; }
+  body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print,
+  .observatory.note-page .mast-print { min-height: 92px; padding-block: 16px; }
+  body.observatory:has(#protoView:not([hidden]) .yh-story) .wordmark,
+  .observatory.note-page .wordmark { width: clamp(210px,28vw,360px); }
+  body.observatory:has(#protoView:not([hidden]) .yh-story) .observatory-mast::before { background-position: center 75%; }
+
+  @media (max-width: 700px) {
+    .observatory { --horizon: url("./art/observatory/ring-sea-small.webp"); --sky: url("./art/observatory/star-atlas-small.webp"); }
+    .mast-print { min-height: clamp(158px,40vw,220px); padding: 22px 18px; }
+    .wordmark { width: min(72vw,400px); }
+    .mast-actions { top: max(8px, env(safe-area-inset-top)); right: 10px; }
+    .mast-actions a { font-size: 10px; padding: 0 8px; }
+    .mast-subtitle { margin: 6px 0 0; font-size: 8px; letter-spacing: .15em; }
+    body.observatory .dock.modes { width: 100%; bottom: 0; border-inline: 0; padding: 2px 3px max(2px, env(safe-area-inset-bottom)); }
+    body.observatory .dock.modes a[data-mode] { flex-direction: column; gap: 3px; min-height: 51px; font-size: 9px; }
+    .dock.modes svg { width: 18px; height: 18px; }
+    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print, .observatory.note-page .mast-print { min-height: 76px; padding: 12px; }
+    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 10px;
+    }
+    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-actions { position: static; }
+    body.observatory:has(#protoView:not([hidden]) .yh-story) .wordmark { width: min(100%,265px); }
+    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-subtitle { font-size: 7px; letter-spacing: .08em; }
+  }
+  @media (max-width: 640px) {
+    .observatory #protoView[data-prototype="yohaku"] { width: calc(100% - 20px); }
+    .observatory #protoView[data-prototype="yohaku"] .prototype-shelf { padding: 6px 10px; }
+    .observatory #protoView[data-prototype="yohaku"] .prototype-shelf > span { font-size: 9px; max-width: 8em; }
+    .observatory #protoView[data-prototype="yohaku"] .prototype-shelf label { width: min(68%,270px); min-width: 0; }
+    .yh-cover { gap: 20px; padding: 12px 0 23px; }
+    .yh-cover h1 { font-size: clamp(34px,8.8vw,49px); }
+    .yh-tools { padding: 6px 10px; }
+    .yh-story figure { margin-inline: calc(0px - var(--gutter)); padding: 0; border-inline: 0; }
+    .yh-langs button { min-width: 64px; padding-inline: 10px; }
+    .yh-intro { font-size: 16.5px; }
+  }
+  @media (prefers-contrast: more) {
+    .yh-index small, .yh-imprint, .yh-cover-type > span { color: #f1e5cf; }
+    .yh-index li, .yh-cover, .yh-langs { border-color: #b8d1c9; }
+  }
+}
+@media print { .observatory-mast, .observatory .dock { display: none !important; } }
