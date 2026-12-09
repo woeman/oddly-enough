@@ -1,5 +1,9 @@
 {
-  "title": "Satirical Anthology",
+  "title": "Yohaku",
+  "titleJa": "余白",
+  "edition": "yohaku",
+  "descriptionEn": "Twenty-five stories about the space between what systems measure and what people carry.",
+  "descriptionJa": "この本に収めた二十五の物語は、失敗についてではない。",
   "sourceFile": "source.txt",
   "sourceSha256": "91d60c1cd82cd91e2c2bfe7fbf9f24e6f11eeade4be7bc86d2110ddbfd3da9f3",
   "categories": [
@@ -46,6 +50,7 @@
       "id": "course-outline",
       "title": "THE COURSE OUTLINE",
       "displayTitle": "The Course Outline",
+      "titleJa": "コース・アウトライン",
       "category": "education",
       "tone": "Dry-glum",
       "length": "Short",
@@ -54,6 +59,11 @@
         "The new course outline arrived on a Thursday. It listed learning outcomes in the language of logistics: students would “demonstrate,” “apply,” “evaluate,” and “reflect.” Nowhere did it say they would understand.",
         "Dr. Ellis read it twice. In the third week he was required to run a “collaborative inquiry workshop.” He pictured twenty-two people in a room, each with a laptop open to something else, performing the gestures of collaboration. One of them would later write, in the reflection, that the workshop had been “transformative.” The word would appear in the departmental newsletter. Someone would be promoted.",
         "He closed the document. Outside, the late light made the car park look almost empty. He stayed at his desk until the automatic lights dimmed, then walked to the bus stop carrying a bag that felt heavier than it had that morning."
+      ],
+      "paragraphsJa": [
+        "エリス博士は新しいアウトラインを印刷し、やかんが沸くあいだに読んだ。学習成果は「示す」「適用する」「評価する」「省察する」を求めていた。トラック変更で消された「理解する」のところに丸をつけ、それからその丸を消した。",
+        "三週目には協働的探究ワークショップを運営することになる。どの三人の学生が話し、どの十九人がノートパソコンを別のことに開くかは、すでにわかっていた。その三人のうちの一人が、後でユニット評価にその一時間を「変革的」と書く。その言葉は次のスタッフ会議で引用される。",
+        "アウトラインを一度折り、バッグに入れた。バスでは隣に座った女性がスマホで採点をしていた。彼女はアウトラインをちらりと見て、丸をつけた言葉に気づいたが、何も言わなかった。降車するときに彼はそれでも礼を言った。彼女は少し驚いた様子でうなずき、また画面に戻った。"
       ],
       "art": {
         "src": "./art/anthology/01-course-outline.webp",
@@ -67,6 +77,7 @@
       "id": "exchange-rate",
       "title": "EXCHANGE RATE",
       "displayTitle": "Exchange Rate",
+      "titleJa": "為替レート",
       "category": "australian-life",
       "tone": "Dry-glum",
       "length": "Short",
@@ -75,6 +86,10 @@
         "She had been told the Australian dollar would make everything cheaper. In the first week she discovered that “cheaper” was a relative term used by people who already lived there.",
         "The shared house had four bedrooms and one functioning kettle. Her housemates spoke of “the vibe” with the seriousness other people reserved for interest rates. On Fridays they bought discounted chicken and called it a ritual. She stood at the sink washing the same four plates and watched the sky turn the particular blue that appears only after a day that has not quite happened.",
         "When her mother asked, on the video call, whether she was having the time of her life, she said yes. The lag made the answer arrive after her mother had already moved on to the next question."
+      ],
+      "paragraphsJa": [
+        "シェアハウスには寝室が四つあり、スイッチを押さえていないと動かないやかんが一つあった。同居人たちは金曜に割引の鶏肉を買い、「儀式」と呼んだ。彼女は同じ四枚の皿を洗い、一日がきちんと終わらなかったあとにだけ現れる青さを空に見ていた。",
+        "ビデオ通話で母が「人生で一番楽しい時間を過ごしている？」と聞いた。彼女は「うん」と答えた。遅延のせいですでに母は次の質問に移っていた。後で電卓を開き、まだ払っていないボンドを換算した。円にするとドルのときより大きかった。アプリを閉じ、またやかんをかけた。水が沸騰する前に切れた。親指でスイッチを押さえ、待った。"
       ],
       "art": {
         "src": "./art/anthology/02-exchange-rate.webp",
@@ -88,6 +103,7 @@
       "id": "roppongi-1147",
       "title": "ROPPONGI, 11:47 P.M.",
       "displayTitle": "Roppongi, 11:47 P.M.",
+      "titleJa": "六本木、午後11時47分",
       "category": "dining",
       "tone": "Heavy",
       "length": "Short",
@@ -96,6 +112,10 @@
         "The menu was printed on thick paper that resisted folding. Each dish had a story longer than the cooking time. The waiter explained the provenance of the salt as if it had recently been released from custody.",
         "At the next table a man was photographing his plate from three angles while his companion looked at her phone. Neither of them had touched the food. When the bill arrived he paid without looking at the total, then asked the waiter to confirm that the restaurant still had the same chef as last year. The waiter said yes. Both men appeared relieved.",
         "Outside, the street was bright and slightly damp. A group of people in identical black coats waited for taxis that did not seem to be coming. One of them checked the time, then checked it again, as if the second look might produce a different result."
+      ],
+      "paragraphsJa": [
+        "メニューは折りにくい紙に印刷されていた。ウェイターは塩の出自を、まるで最近釈放されたかのように説明した。隣のテーブルでは男が皿を三つの角度から撮影し、連れの女性はスマホを見ていた。どちらも料理に手をつけていなかった。",
+        "勘定が来ると男は合計を見ずに払い、去年と同じシェフかどうか確認した。ウェイターは「はい」と言った。二人ともほっとした様子だった。外では黒いコートの人々がタクシーを待っていた。一人が時間を確認し、もう一度確認した。テーブルの女性は通りに出て、彼らの横を通り、駅のほうへ歩いていった。彼女は写真を撮っていなかった。"
       ],
       "art": {
         "src": "./art/anthology/03-roppongi-1147.webp",
@@ -109,6 +129,7 @@
       "id": "last-train",
       "title": "THE LAST TRAIN TO THE COUNTRYSIDE",
       "displayTitle": "The Last Train to the Countryside",
+      "titleJa": "田舎行きの最終電車",
       "category": "nostalgia",
       "tone": "Lyrical-glum",
       "length": "Medium",
@@ -117,6 +138,10 @@
         "The girl stood on the platform with a suitcase that had once belonged to her grandmother. The train was late. An announcement said it would arrive “shortly,” a word that had been losing meaning for years.",
         "She had come because a film she loved as a child was being re-released with new footage. The posters showed the same girl running through the same field, except the colors were brighter and the girl’s face had been slightly adjusted. In the station shop the Blu-ray sat beside a limited-edition bento and a keychain of the train itself.",
         "When the real train finally arrived it was ordinary and a little dirty. She found a seat by the window. The countryside that appeared was mostly warehouses and solar farms. She watched it anyway, the way people watch something they have already been told is beautiful. After a while she took out her phone and searched for the next screening time, just to have a number she could hold."
+      ],
+      "paragraphsJa": [
+        "少女は祖母のスーツケースを持ってホームに立っていた。電車は遅れていた。アナウンスは「まもなく」と言った。子供のころ好きだった映画が再公開されるから来たのだ。売店ではBlu-rayの隣に限定弁当と電車のキーホルダーが並んでいた。",
+        "本物の電車が来ると、普通で少し汚れていた。窓際の席に座った。現れた田舎はほとんど倉庫と太陽光発電所だった。彼女はそれを見た。しばらくしてスマホを取り出し、検索せずにまたしまった。通路を挟んだ男がみかんを差し出した。彼女は受け取った。皮は一枚につながって剥けた。果実をゆっくり食べ、倉庫を見ながら、時間を確認しなかった。"
       ],
       "art": {
         "src": "./art/anthology/04-last-train.webp",
@@ -130,6 +155,7 @@
       "id": "prompt",
       "title": "PROMPT",
       "displayTitle": "Prompt",
+      "titleJa": "プロンプト",
       "category": "ai",
       "tone": "Heavy",
       "length": "Short",
@@ -138,6 +164,10 @@
         "He no longer started sentences. He started prompts. The difference was small at first. Then he noticed he could not remember the last time he had finished a thought without checking whether the machine agreed with him.",
         "At lunch he typed: “What should I feel about this sandwich?” The answer was balanced, well-structured, and slightly longer than necessary. He ate the sandwich while reading it. Halfway through he realized he had not tasted anything. He typed a second prompt asking whether that was normal. The reply began, “Many people experience…”",
         "He closed the laptop. The sandwich was still there. He looked at it for a long time, waiting for an instruction that did not arrive."
+      ],
+      "paragraphsJa": [
+        "彼はもう文を始めなかった。プロンプトを始めた。昼食時に「このサンドイッチについて何を感じるべきか」と入力した。答えは均衡が取れていて、必要以上に少し長かった。読みながら食べた。途中で何も味わっていないことに気づいた。",
+        "二度目のプロンプトで「それは普通か」と聞いた。返信は「多くの人が経験する……」で始まった。チャットを消し、ノートパソコンを閉じ、もう一口食べた。パンの端は乾いていた。それでもサンドイッチを食べきり、またノートパソコンを開いて一語だけ入力した。「ありがとう」。送信しなかった。"
       ],
       "art": {
         "src": "./art/anthology/05-prompt.webp",
@@ -151,6 +181,7 @@
       "id": "pull-rates",
       "title": "PULL RATES",
       "displayTitle": "Pull Rates",
+      "titleJa": "封入率",
       "category": "collecting",
       "tone": "Dry-glum",
       "length": "Short",
@@ -160,6 +191,12 @@
         "“You know most of them are worthless,” the father said.",
         "“I know,” the boy answered. He opened the first pack with the careful movements of someone performing a ritual whose outcome he already understands. A common card. Another. On the seventh pack he stopped and looked at the pile. The foil on one card caught the light and threw a small, bright rectangle onto the table. Both of them watched it for a moment.",
         "“Still,” the boy said, and reached for the next pack."
+      ],
+      "paragraphsJa": [
+        "少年は期待値を三度計算した。それでも二箱買った。父はマグカップを持って台所の戸口から見ていた。",
+        "「ほとんど価値がないのは知ってるだろ」と父が言った。",
+        "「知ってる」。少年は最初のパックを開けた。コモン。またコモン。七枚目で一枚の箔が光を捉え、テーブルに小さな明るい四角を投げた。二人ともそれを見た。",
+        "「それでも」と少年は言い、次のパックに手を伸ばした。父はマグカップを置き、椅子を引いた。助言はしなかった。ただ座り、肘がほとんど触れそうな距離で、少年が残りを開けるのを見た。"
       ],
       "art": {
         "src": "./art/anthology/06-pull-rates.webp",
@@ -173,6 +210,7 @@
       "id": "mateship",
       "title": "MATESHIP",
       "displayTitle": "Mateship",
+      "titleJa": "メイトシップ",
       "category": "australian-life",
       "tone": "Dry-glum",
       "length": "Short",
@@ -181,6 +219,11 @@
         "They had known each other since school. Once a month they met at the same pub and spoke about house prices as if the prices were weather. Neither of them could afford the suburb they had grown up in. This fact was mentioned, then set aside, the way people set aside a glass that is still half full.",
         "“Could be worse,” one of them said.",
         "“Yeah,” the other answered. They finished their drinks. Outside, the light was the flat, generous light of late afternoon. They stood on the footpath for a minute longer than necessary, as if waiting for the conversation to produce a different ending. Then they said they’d do it again soon, and walked in opposite directions."
+      ],
+      "paragraphsJa": [
+        "彼らは学生時代から知り合いだった。月に一度同じパブで会い、住宅価格を天気のように話した。どちらも育った郊外は買えなくなっていた。その事実は言及され、それから脇に置かれた。",
+        "「もっと悪くもあり得た」と一人が言った。",
+        "「ああ」。飲み干した。外の光は平坦で豊かだった。歩道に必要以上に長く立っていた。一人が二駅先の郊外にオファーを出したと言った。もう一人が電車の路線はどうかと聞いた。しばらくそれについて話した。それから「また近いうちに」と言い、反対方向へ歩いた。どちらも会話を少し長く手の中に残したまま。"
       ],
       "art": {
         "src": "./art/anthology/07-mateship.webp",
@@ -194,6 +237,7 @@
       "id": "learning-outcomes",
       "title": "LEARNING OUTCOMES",
       "displayTitle": "Learning Outcomes",
+      "titleJa": "学習成果",
       "category": "education",
       "tone": "Heavy",
       "length": "Short",
@@ -201,6 +245,10 @@
       "paragraphs": [
         "The external reviewer asked how the university knew the students had learned anything. The associate dean opened a spreadsheet. Columns showed completion rates, satisfaction scores, and the percentage of assessments submitted on time. The reviewer nodded. Someone took notes.",
         "Later, in the corridor, a lecturer said, quietly, that none of the numbers measured whether a student could tell a good argument from a bad one. The associate dean replied that such things were difficult to quantify. They both looked at the floor. A student walked past wearing headphones, already listening to the next lecture at 1.5× speed so she could finish it before her shift."
+      ],
+      "paragraphsJa": [
+        "外部審査員が、大学が学生が何かを学んだことをどう知るのかと聞いた。副学部長がスプレッドシートを開いた。列には完了率、満足度スコア、期限内提出率が並んでいた。審査員はうなずいた。誰かがメモを取った。",
+        "後で廊下で、講師がどの数字も学生が良い議論と悪い議論を見分けられるかを測っていないと言った。副学部長はそういうものは定量化しにくいと答えた。二人とも床を見た。ヘッドホンをした学生が通り過ぎた。講師は彼女を見送り、「それでもコメントは書き続ける」と言った。副学部長は答えなかった。彼らは数歩同じ方向に歩き、階段で別れた。"
       ],
       "art": {
         "src": "./art/anthology/08-learning-outcomes.webp",
@@ -214,6 +262,7 @@
       "id": "viewing-room",
       "title": "THE VIEWING ROOM",
       "displayTitle": "The Viewing Room",
+      "titleJa": "鑑賞室",
       "category": "dining",
       "tone": "Heavy",
       "length": "Medium",
@@ -222,6 +271,10 @@
         "The restaurant had a room with no windows. Diners booked it weeks ahead. The food arrived in a sequence designed by someone who had studied both kitchens and theater. Between courses the lights dimmed and a short film played on the far wall: hands harvesting something, somewhere, under golden light.",
         "At table four a man leaned toward his guest and said the film was “part of the experience.” His guest agreed. Neither of them asked where the something had actually been harvested, or by whom, or what it had cost them. When the next plate arrived they photographed it. The man posted the photograph before he had taken a bite. The caption read: “Unreal.”",
         "In the kitchen a cook wiped his forehead with his sleeve and checked the clock. He had forty minutes left on his shift. The special was almost gone. He hoped the last table would not order it. He wanted to go home while the trains were still running."
+      ],
+      "paragraphsJa": [
+        "レストランには窓のない部屋があった。何週間も前から予約が入った。コースのあいだ照明が落ち、短い映像が流れた。金色の光の下で何かを収穫する手。四番テーブルの男が映像は体験の一部だと言った。客は同意した。次の皿が来ると彼らは撮影した。男は一口食べる前に投稿した。キャプションは「非現実的」。",
+        "厨房で調理人が額を拭い、時計を見た。残り四十分。スペシャルはほとんどなくなっていた。最後のテーブルが注文しないことを願った。注文されたとき、彼はいつも通り丁寧に盛り付け、手を洗い、まだ濡れたまましばらく立ち、換気扇の低い音を聞いていた。"
       ],
       "art": {
         "src": "./art/anthology/09-viewing-room.webp",
@@ -235,12 +288,17 @@
       "id": "model-update",
       "title": "MODEL UPDATE",
       "displayTitle": "Model Update",
+      "titleJa": "モデル更新",
       "category": "ai",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "AI dependency",
       "paragraphs": [
         "After the update the answers became smoother. She noticed she no longer argued with them. When she caught herself accepting a sentence she would once have questioned, she opened a new chat and asked whether she was becoming dependent. The reply was kind. It suggested she take breaks and engage in offline activities. She thanked it. Then she asked for a list of offline activities suitable for someone who worked from home and did not like leaving the house. The list was excellent. She saved it."
+      ],
+      "paragraphsJa": [
+        "更新後、答えはより滑らかになった。彼女はもう反論しなくなったことに気づいた。以前なら疑問に思った文を受け入れている自分に気づくと、新しいチャットを開いて依存しつつあるのかと聞いた。返信は親切だった。休憩を取るよう提案した。",
+        "礼を言い、在宅勤務で外出が苦手な人向けのオフライン活動のリストを頼んだ。リストは優れていた。保存した。その夜遅く、リストが勧めた紅茶を入れ、窓際に立って飲んだ。隣人が買い物袋を運んで道を上がるのを見ていた。カップが空になるまでノートパソコンは開かなかった。"
       ],
       "art": {
         "src": "./art/anthology/10-model-update.webp",
@@ -254,12 +312,17 @@
       "id": "limited-edition",
       "title": "LIMITED EDITION",
       "displayTitle": "Limited Edition",
+      "titleJa": "限定版",
       "category": "collecting",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "TCG / collecting",
       "paragraphs": [
         "The card was worth more unopened. Everyone in the group chat agreed. Still, someone always opened one. They called it “for the content.” The video would be posted, the comments would arrive, and the card—now touched—would be worth less. The person who opened it would say it had been worth it for the experience. No one argued. They simply waited to see who would do it next."
+      ],
+      "paragraphsJa": [
+        "そのカードは未開封のほうが価値があった。グループチャットのみんなが同意した。それでも誰かが必ず開けた。「コンテンツのため」と言った。動画が投稿され、コメントが来て、触られたカードは価値が下がる。開けた人は体験のためなら価値があったと言う。",
+        "誰も反論しなかった。ただ次に誰がやるかを待った。今回はあまり投稿しない女性だった。彼女は無言で開封を撮影し、カードをカメラに長く掲げてからスリーブに入れた。チャットには「これは取っておく」とだけ書いた。数人が同じ小さな親指を返した。誰も正当化を求めなかった。"
       ],
       "art": {
         "src": "./art/anthology/11-limited-edition.webp",
@@ -273,6 +336,7 @@
       "id": "scholarship",
       "title": "THE SCHOLARSHIP",
       "displayTitle": "The Scholarship",
+      "titleJa": "奨学金",
       "category": "education",
       "tone": "Heavy",
       "length": "Medium",
@@ -280,6 +344,10 @@
       "paragraphs": [
         "The email congratulated her. The scholarship covered tuition and a modest living allowance. It did not cover the bond on a room, the first month’s rent, or the cost of the laptop the course assumed she already owned. She accepted anyway. On the form she wrote that she was “excited to contribute to the vibrant campus community.”",
         "Three months later she worked nights at a supermarket two suburbs away. She attended lectures through recorded videos she watched at 1.25× while restocking shelves. When a classmate asked why she never came to the group meetings, she said she had family obligations. This was true in the sense that she was trying not to become a burden on the family that had already borrowed money to send her."
+      ],
+      "paragraphsJa": [
+        "メールは彼女を祝福した。奨学金は授業料と控えめな生活手当をカバーした。部屋のボンドも、最初の月の家賃も、コースが持っていると想定するノートパソコンもカバーしなかった。それでも受諾した。フォームには「活気あるキャンパスコミュニティに貢献できることを楽しみにしている」と書いた。",
+        "三ヶ月後、彼女は二駅離れたスーパーで夜勤をしていた。棚を補充しながら講義を1.25倍速で見た。クラスメートがなぜグループミーティングに来ないのかと聞いたとき、家族の用事があると言った。それは、すでに送金のために借金した家族の負担にならないようにしているという意味で正しかった。ある夜、そのクラスメートがかごを持ってスーパーの通路に現れた。二人はうなずき合った。ミーティングのことは触れなかった。クラスメートは自分の食料品を払い、去った。彼女は棚を終え、帰りに値引きのサンドイッチを買い、バスの中で音を消して次の講義スライドを読みながら食べた。"
       ],
       "art": {
         "src": "./art/anthology/12-scholarship.webp",
@@ -293,12 +361,17 @@
       "id": "sunday-roast",
       "title": "SUNDAY ROAST",
       "displayTitle": "Sunday Roast",
+      "titleJa": "日曜のロースト",
       "category": "australian-life",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "Australian culture",
       "paragraphs": [
         "They still did the roast, even though only three of them lived in the city now. The lamb was from a supermarket that printed the farm’s name on the label. No one recognized the name. They ate at the table that had been too big for years. Someone mentioned the price of the meat. Someone else said it was still cheaper than eating out. They nodded. Outside, a lawnmower started and stopped, started and stopped, as if practicing."
+      ],
+      "paragraphsJa": [
+        "三人しか市内に住んでいないのに、彼らはまだローストをした。ラムはスーパーのもので、ラベルに農場の名前が印刷されていた。誰もその名前を知らなかった。何年も大きすぎたテーブルで食べた。誰かが肉の値段に触れ、別の誰かが外食よりまだ安いと言った。うなずいた。",
+        "外で芝刈り機が始動しては止まり、始動しては止まった。一人が頼まれずに最後のグレービーをテーブルに持ってきた。食事を終えた。もっと頻繁にやろうとは誰も言わなかった。帰るとき、グレービーを持ってきた人が鍵をかけ、ステップにしばらく立ち、二軒先でようやく安定したリズムになった芝刈り機の音を聞いていた。"
       ],
       "art": {
         "src": "./art/anthology/13-sunday-roast.webp",
@@ -312,6 +385,7 @@
       "id": "spirited-away-working-title",
       "title": "SPIRITED AWAY (WORKING TITLE)",
       "displayTitle": "Spirited Away (Working Title)",
+      "titleJa": "千と千尋の神隠し（仮題）",
       "category": "nostalgia",
       "tone": "Lyrical-glum",
       "length": "Medium",
@@ -319,6 +393,10 @@
       "paragraphs": [
         "The museum had acquired the original background paintings. Visitors moved through the rooms speaking in low voices, the way people speak in places that have been declared important. A child asked her mother why the river in the painting looked different from the river in the film. The mother said the painting was the real one. The child accepted this and asked if they could buy the keychain on the way out.",
         "Near the exit a sign explained that a percentage of merchandise sales supported “future storytelling.” The girl who had asked about the river stood in front of the sign for a moment, then turned to look at the gift shop. The lights there were brighter. She could already see the rows of small, perfect objects waiting to be chosen."
+      ],
+      "paragraphsJa": [
+        "美術館は原画の背景画を入手していた。来館者は低い声で部屋を移動した。子供が母に、絵の川が映画の川となぜ違うのかと聞いた。母は絵のほうが本物だと言った。子供はそれを受け入れ、帰りにキーホルダーを買えるかと聞いた。",
+        "出口近くの看板は、グッズ売上の一部が「未来の物語作り」を支援すると説明していた。川について聞いた少女は看板の前にしばらく立ち、それからショップではなくまたギャラリーに入った。川の絵の前で止まり、母が戸口から名前を呼ぶまで見ていた。振り返り、一度手を振り、もう少しそこにいた。"
       ],
       "art": {
         "src": "./art/anthology/14-spirited-away-working-title.webp",
@@ -332,12 +410,17 @@
       "id": "autocomplete",
       "title": "AUTOCOMPLETE",
       "displayTitle": "Autocomplete",
+      "titleJa": "オートコンプリート",
       "category": "ai",
       "tone": "Heavy",
       "length": "Short",
       "sourceTheme": "AI dependency",
       "paragraphs": [
         "He began to notice the suggestions before he finished thinking them. At first he found it efficient. Then he found he could not tell which sentences had been his. He tried writing by hand for a week. The handwriting was slower. Some of the sentences were worse. He kept the notebook anyway, on the desk, closed. Sometimes he opened it just to see his own letters sitting there, unassisted, slightly uneven, and entirely his."
+      ],
+      "paragraphsJa": [
+        "彼は考え終える前に提案に気づくようになった。最初は効率的だと思った。それからどの文が自分のものか分からなくなった。一週間、手で書いてみた。筆跡は遅く、いくつかの文はより悪かった。",
+        "ノートは机の上に閉じたまま置いた。ある午後、それを開き、前日に機械が提案した文を全文書き写した。文字は不揃いだった。終えると両方を読んだ。手書きのほうを消し、しばらくして印刷されたほうも消した。そのページをそのままにしてノートを閉じた。"
       ],
       "art": {
         "src": "./art/anthology/15-autocomplete.webp",
@@ -351,12 +434,17 @@
       "id": "pull",
       "title": "THE PULL",
       "displayTitle": "The Pull",
+      "titleJa": "ザ・プル",
       "category": "collecting",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "TCG",
       "paragraphs": [
         "She kept the hits in a separate binder. The rest went into a box under the bed. Once a month she sorted the box, looking for anything she had undervalued. She rarely found anything. Still, she sorted. The act of sorting felt like maintenance. When she finished she closed the box, slid it back under the bed, and sat on the floor for a while with her back against the mattress, listening to the quiet apartment and the low hum of the fridge."
+      ],
+      "paragraphsJa": [
+        "彼女はヒットを別のバインダーに保管した。残りはベッドの下の箱に入れた。月に一度箱を整理し、過小評価したものがないか探した。ほとんど見つからなかった。それでも整理した。整理する行為はメンテナンスのように感じられた。",
+        "終えると箱を閉じ、ベッドの下に滑らせた。今回は一枚のコモンを床のそばに残した。しばらく見てから、箱ではなくポケットに入れた。後で流しでそれを取り出し、一度裏返し、夕日の光が届く窓辺に置いた。"
       ],
       "art": {
         "src": "./art/anthology/16-pull.webp",
@@ -370,12 +458,17 @@
       "id": "orientation",
       "title": "ORIENTATION",
       "displayTitle": "Orientation",
+      "titleJa": "オリエンテーション",
       "category": "education",
       "tone": "Heavy",
       "length": "Short",
       "sourceTheme": "Higher education / Australian exchange",
       "paragraphs": [
         "The orientation leader told them the most important thing was to “put themselves out there.” Several students wrote this down. Later, in the shared kitchen, one of them stood at the fridge reading the labels on other people’s food. No one had put their name on the milk. He poured a small amount into his tea and hoped it would not be noticed. It was noticed. No one said anything. They simply began labeling everything, including the salt."
+      ],
+      "paragraphsJa": [
+        "オリエンテーションのリーダーは、一番大事なのは「自分を外に出すこと」だと言った。何人かの学生がそれを書き留めた。後で共用キッチンで、一人が冷蔵庫の前に立ち、他人の食べ物のラベルを読んでいた。誰も牛乳に名前を書いていなかった。彼は少量を紅茶に注ぎ、気づかれないことを願った。気づかれた。",
+        "誰も何も言わなかった。ただすべてにラベルを貼り始めた。塩にまで。翌朝、同じ学生は冷蔵庫に自分の名前がすでに他人の筆跡で書かれた二本目の牛乳を見つけた。それを使った。誰が買ったのかは聞かなかった。"
       ],
       "art": {
         "src": "./art/anthology/17-orientation.webp",
@@ -389,6 +482,7 @@
       "id": "omakase",
       "title": "OMAKASE",
       "displayTitle": "Omakase",
+      "titleJa": "おまかせ",
       "category": "dining",
       "tone": "Heavy",
       "length": "Medium",
@@ -396,6 +490,10 @@
       "paragraphs": [
         "The chef spoke little. Each piece arrived with a short explanation delivered in a tone that suggested further questions would be unwelcome. The diners nodded at the correct moments. One of them had flown in that afternoon. He had told his colleagues he was here for meetings. This was partly true.",
         "Halfway through the meal he checked his phone under the counter. A message from his wife asked what time he would be back. He typed “late” and returned the phone to his pocket. When the chef placed the next piece in front of him he said “arigatou” with the pronunciation he had practiced on the plane. The chef did not look up. The man ate. The fish was excellent. He tried to remember the taste so he could describe it later, but by the time the next piece arrived the memory had already begun to thin."
+      ],
+      "paragraphsJa": [
+        "シェフはほとんど話さなかった。一品ごとに短い説明がついた。客の一人はその日の午後に飛んできた。同僚には会議のためだと言っていた。それは部分的に正しかった。",
+        "食事の途中でカウンターの下でスマホを確認した。妻からのメッセージが「何時に帰る？」と聞いていた。「遅くなる」と入力し、ポケットに戻した。シェフが次の一品を前に置くと、彼は飛行機で練習した発音で「ありがとう」と言った。シェフは顔を上げなかった。男は食べた。魚は素晴らしかった。後で説明できるよう味を覚えようとした。次の一品が来るころには記憶は薄れ始めていたが、それでも旅の価値があったと彼女に伝えることはわかっていた。"
       ],
       "art": {
         "src": "./art/anthology/18-omakase.webp",
@@ -409,12 +507,17 @@
       "id": "patch-notes",
       "title": "PATCH NOTES",
       "displayTitle": "Patch Notes",
+      "titleJa": "パッチノート",
       "category": "ai",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "AI dependency",
       "paragraphs": [
         "The company announced that the new model was “more helpful than ever.” Employees were encouraged to integrate it into their daily workflows. In the shared document where people listed their current projects, several entries now ended with the same polite, well-structured sentence. No one mentioned it. They simply continued adding their updates, each one a little smoother than the last."
+      ],
+      "paragraphsJa": [
+        "会社は新しいモデルが「これまで以上に役立つ」と発表した。従業員は日常のワークフローに組み込むよう奨励された。現在のプロジェクトを列挙する共有ドキュメントで、いくつかの項目が同じ丁寧で構造化された文で終わるようになった。誰もそれに触れなかった。",
+        "ただ更新を追加し続けた。リストの下のほうで、一人が他と合わない文を書いた。より短く、小さな不確実さを含んでいた。誰も編集しなかった。ドキュメントは保存された。翌朝、その文はまだそこにあり、変わっていなかった。"
       ],
       "art": {
         "src": "./art/anthology/19-patch-notes.webp",
@@ -428,12 +531,17 @@
       "id": "trade-night",
       "title": "TRADE NIGHT",
       "displayTitle": "Trade Night",
+      "titleJa": "トレードナイト",
       "category": "collecting",
       "tone": "Dry-glum",
       "length": "Medium",
       "sourceTheme": "TCG / community",
       "paragraphs": [
         "The shop stayed open late on Thursdays. People spread binders across the tables and spoke in the shorthand of set codes and condition grades. A man in his forties was trying to complete a page he had started when he was twelve. He had most of the cards. The last one was expensive. He kept asking if anyone had it, even though he already knew the answer. People were kind. They said they would keep an eye out. He nodded and turned the page, looking at the empty slot as if it might fill itself if he watched long enough."
+      ],
+      "paragraphsJa": [
+        "店は木曜に遅くまで開いていた。人々はテーブルにバインダーを広げ、セットコードと状態グレードの略語で話した。四十代の男が十二歳のときに始めたページを完成させようとしていた。ほとんどのカードは持っていた。最後の一枚は高かった。誰かが持っていないか何度も聞いた。すでに答えはわかっていたのに。",
+        "人々は親切だった。気にかけておくと言った。彼はうなずき、ページをめくった。テーブルの向こうの若いコレクターが何も言わずに一枚のカードを滑らせた。必要なものではなかったが、同じセットで、すでに持っているコピーより状態が良かった。彼はそれを見て、それから若いコレクターを見て、バインダーに入れた。どちらも値段については何も言わなかった。"
       ],
       "art": {
         "src": "./art/anthology/20-trade-night.webp",
@@ -447,6 +555,7 @@
       "id": "leaving",
       "title": "THE LEAVING",
       "displayTitle": "The Leaving",
+      "titleJa": "出発",
       "category": "australian-life",
       "tone": "Lyrical-glum",
       "length": "Medium",
@@ -454,6 +563,10 @@
       "paragraphs": [
         "She packed the things she had bought in the first month, when everything had seemed necessary. Most of them no longer fit in the suitcase. She left them on the bed with a note for the next tenant. The note was longer than she had intended. She crossed out two sentences, then added one back.",
         "At the airport she stood in the queue and watched the departures board change. Her flight was on time. This felt both correct and slightly unfair. When she reached the front she handed over her passport. The officer asked if she had had a good trip. She said yes. It was the easiest answer, and, in certain lights, still true."
+      ],
+      "paragraphsJa": [
+        "最初の月に、すべてが必要に思えたときに買ったものを荷造りした。ほとんどがスーツケースに入らなくなっていた。次の住人のためにベッドにメモを残した。メモは意図したより長かった。二文を消し、それから一文を戻した。",
+        "空港で列に立ち、出発案内板が変わるのを見た。便は時間通りだった。それは正しくもあり、少し不公平にも感じられた。先頭に着くとパスポートを渡した。係官が良い旅行だったかと聞いた。彼女は「はい」と言った。一番簡単な答えであり、ある光の下ではまだ正しかった。機内で残し損ねたメモを開き、戻した文を読んだ。丁寧に折り、ジャケットのポケットに入れた。"
       ],
       "art": {
         "src": "./art/anthology/21-leaving.webp",
@@ -467,12 +580,17 @@
       "id": "assessment",
       "title": "ASSESSMENT",
       "displayTitle": "Assessment",
+      "titleJa": "アセスメント",
       "category": "education",
       "tone": "Heavy",
       "length": "Short",
       "sourceTheme": "Higher education",
       "paragraphs": [
         "The rubric had five criteria. Each was worth twenty percent. Students were told that the rubric made marking fair. In practice it made marking faster. A lecturer could move down the columns, assign numbers, and reach the bottom without once deciding whether the work was any good. Some of them still tried. They wrote comments in the margins that the rubric had no place for. The comments were often the only part of the feedback the students read."
+      ],
+      "paragraphsJa": [
+        "ルーブリックには五つの基準があった。それぞれ二十パーセント。学生にはルーブリックが採点を公平にすると伝えられた。実際には採点を速くした。講師は列を下り、数字を割り当て、作品が良いかどうか一度も判断せずに底に到達できた。",
+        "それでも試みる者もいた。ルーブリックに場所のないコメントを余白に書いた。そのコメントが、学生が読むフィードバックの唯一の部分であることも多かった。一人の講師は、書きたいが収まらないコメントのための別ページを持っていた。一日の終わりにそのページを最後のエッセイにホチキスで留め、学生のピジョンホールに置いた。学生が受け取るかどうかは確認しなかった。"
       ],
       "art": {
         "src": "./art/anthology/22-assessment.webp",
@@ -486,12 +604,17 @@
       "id": "special",
       "title": "THE SPECIAL",
       "displayTitle": "The Special",
+      "titleJa": "ザ・スペシャル",
       "category": "dining",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "Roppongi / everyday contrast",
       "paragraphs": [
         "Two stops from the station with the expensive restaurants there was a place that still did a set lunch for twelve hundred yen. The cook worked alone. He had been there long enough that regulars no longer needed to order. They sat, and the food appeared. No one photographed it. When they finished they stacked their trays and left coins in the dish by the register. The cook nodded without looking up. Outside, the street was ordinary. People walked past on their way to somewhere else."
+      ],
+      "paragraphsJa": [
+        "高級レストランのある駅から二駅のところに、千二百円のセットランチをまだやっている店があった。調理人は一人で働いていた。常連が注文する必要がなくなるほど長くそこにいた。席に着くと、料理が出てきた。写真を撮る人はいなかった。",
+        "終えるとトレーを重ね、レジ横の皿にコインを残した。調理人は顔を上げずにうなずいた。外の通りは普通だった。人々はどこかへ向かって通り過ぎた。一人の常連が帰り際に戸口で手を上げた。調理人は次の注文から顔を上げずに、同じように手を上げて返した。"
       ],
       "art": {
         "src": "./art/anthology/23-special.webp",
@@ -505,12 +628,17 @@
       "id": "context-window",
       "title": "CONTEXT WINDOW",
       "displayTitle": "Context Window",
+      "titleJa": "コンテキストウィンドウ",
       "category": "ai",
       "tone": "Heavy",
       "length": "Short",
       "sourceTheme": "AI dependency",
       "paragraphs": [
         "She fed it the email, the earlier thread, the relevant policy, and a short description of how she usually replied. It produced a response that was better than the one she would have written. She sent it. Later she could not remember what she had actually thought about the original message. She opened a new chat and asked the system to summarize her own position. The summary was accurate. She read it twice, trying to locate the feeling that should have accompanied it. The feeling did not appear. She closed the laptop and sat with her hands in her lap, waiting."
+      ],
+      "paragraphsJa": [
+        "彼女はメールと以前のスレッド、関連する方針、普段どう返信するかの短い説明を入力した。それは自分が書くより良い返信を生成した。彼女はそれを送った。後で、元のメッセージについて実際に何を思っていたか思い出せなかった。",
+        "新しいチャットを開き、システムに自分の立場を要約するよう頼んだ。要約は正確だった。二度読んだ。それから元のメールを再び開き、機械の版より遅く、洗練されていない自分の短い返信を入力した。それも送った。両方のメッセージがスレッドに残った。彼女はそれらをそのままにした。"
       ],
       "art": {
         "src": "./art/anthology/24-context-window.webp",
@@ -524,12 +652,17 @@
       "id": "binder",
       "title": "BINDER",
       "displayTitle": "Binder",
+      "titleJa": "バインダー",
       "category": "collecting",
       "tone": "Dry-glum",
       "length": "Short",
       "sourceTheme": "TCG / time",
       "paragraphs": [
         "He still had the first binder. The cards inside were bent at the corners and smelled faintly of the carpet in his childhood bedroom. He did not play with them anymore. He kept the binder on a shelf in the cupboard, behind the winter coats. Once or twice a year he took it out, opened it to a random page, and looked at whatever was there. Then he closed it again and put it back. The cards had not changed. He had. The difference was not dramatic. It was simply the difference between a person who still expected the next pack to contain something he needed and a person who no longer did."
+      ],
+      "paragraphsJa": [
+        "彼はまだ最初のバインダーを持っていた。中のカードは角が曲がり、子供のころの寝室のカーペットの匂いが faintly した。もうそれで遊ばなかった。冬のコートの後ろの戸棚の棚に置いていた。",
+        "年に一度か二度取り出し、適当なページを開いてそこにあるものを見た。それから閉じ、戻した。今回は見たあと、一枚のカード――まだ学校にいたころ姉が誕生日にくれたもの――をバインダーの中ではなく、隣の棚に置いた。戸棚の扉を閉めた。カードは置いた場所に残った。"
       ],
       "art": {
         "src": "./art/anthology/25-binder.webp",
