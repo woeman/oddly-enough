@@ -54,54 +54,84 @@
     }
   }
 
-  // ---------- PROTOTYPES: the latest Sunday Papers newspaper edition, shown whole ----------
-  // The edition files in data/editions/<date>/ are copied byte-for-byte from woeman/sunday-papers.
-  // Shown in a frame so the edition's own stylesheet lays out its four-paper grid.
-  const EDITION = {date: "2026-12-09"};
-  const phoneQuery = matchMedia("(max-width: 720px)");
-
-  function fitFrame(frame) {
-    try {
-      const doc = frame.contentDocument;
-      if (!doc) return;
-      const h = Math.max(doc.documentElement.scrollHeight, doc.body ? doc.body.scrollHeight : 0);
-      if (h) frame.style.height = h + 4 + "px";
-    } catch { /* Cross-origin would leave the default height. */ }
+  // ---------- PROTOTYPES: "Thicker Papers", the satirical novel prototype ----------
+  // data/prototypes/ holds thicker-papers-vol-1.json and index.json copied byte-for-byte from
+  // woeman/sunday-papers site/prototypes/. The rendering follows sunday-papers site/prototypes.js:
+  // the work header, the chapter list, and the chapters with ⁂ section breaks and hard line breaks.
+  const NOVEL = {dir: "./data/prototypes/"};
+  const NUM_WORDS = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
+  const numWord = n => NUM_WORDS[n] || String(n);
+  const roman = n => { let o = ""; for (const [v, l] of [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]) while (n >= v) { o += l; n -= v; } return o || "I"; };
+  // *italic* and **bold** inside a paragraph; everything else is plain text
+  const novelInline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  const isNovelBreak = p => typeof p === "string" && /^(-{3,}|(\*?\*\s*){2,}\*?\*)$/.test(p.trim().replace(/\\/g, ""));
+  function novelParagraphs(list) {
+    let first = true;
+    return list.map(p => {
+      if (p && typeof p === "object") return p.h ? `<h4 class="novel-sub">${novelInline(p.h)}</h4>` : "";
+      if (isNovelBreak(p)) { first = true; return `<p class="novel-break" role="separator" aria-label="Section break">⁂</p>`; }
+      const cls = first ? ' class="novel-first"' : ""; first = false;
+      // A newline inside a paragraph is a hard line break in the manuscript
+      return `<p${cls}>${novelInline(p).replace(/\n/g, "<br>")}</p>`;
+    }).join("");
   }
 
-  async function showPrototypes() {
+  function novelChapter(work, ch) {
+    return `<article class="post novel-chapter" id="novel-ch-${ch.n}" data-n="${ch.n}" aria-labelledby="novel-t-${ch.n}">
+      <p class="novel-running"><span>${esc(work.title)}</span><span>Folio ${roman(ch.n)}</span></p>
+      <header class="novel-head">
+        ${ch.plate ? `<p class="novel-plate"><span>Plate, to be engraved:</span> ${esc(ch.plate)}</p>` : ""}
+        <p class="novel-num"><span aria-hidden="true">✦</span> Chapter ${numWord(ch.n)} <span aria-hidden="true">✦</span></p>
+        <h3 class="novel-title" id="novel-t-${ch.n}">${esc(ch.title)}</h3>
+        ${ch.scope ? `<p class="novel-scope">${esc(ch.scope)}</p>` : ""}
+      </header>
+      ${ch.authorNote ? `<p class="novel-slip"><span>Author’s note</span> ${esc(ch.authorNote)}</p>` : ""}
+      <div class="novel-text" lang="en-AU">${novelParagraphs(ch.paragraphs || [])}</div>
+      <p class="novel-end" aria-hidden="true">· · ·</p>
+      <nav class="crumbs novel-pager" aria-label="Chapter navigation">${ch.n > 1 ? `<a href="#prototypes/${ch.n - 1}">‹ Chapter ${numWord(ch.n - 1)}</a>` : `<a href="#prototypes">‹ Contents</a>`}${ch.n < work.chapters.length ? `<a href="#prototypes/${ch.n + 1}">Chapter ${numWord(ch.n + 1)} ›</a>` : "<span></span>"}</nav>
+    </article>`;
+  }
+
+  let novelShown = null;
+  async function showPrototypes(arg) {
     const view = views.prototypes;
-    const meta = await getJSON(`./data/editions/${EDITION.date}/edition.json`);
-    const file = phoneQuery.matches && meta.phone ? "phone.html" : "original.html";
-    const src = `./data/editions/${EDITION.date}/${file}`;
-    const dateText = new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {weekday: "long", day: "numeric", month: "long", year: "numeric"});
-    document.title = `${meta.name} No. ${meta.no} · Prototypes · Oddly Enough`;
-    const existing = view.querySelector("iframe.edition-frame");
-    if (existing && view.dataset.edition === meta.id) {
-      if (!existing.src.endsWith(src.slice(1))) existing.src = src;
+    const chapter = Number(arg) || 0;
+    if (novelShown && view.querySelector(".novel-work")) {
+      if (chapter) scrollToNovelChapter(chapter);
       return;
     }
-    view.dataset.edition = meta.id;
-    const doc = await getHTML(`./data/editions/${EDITION.date}/original.html`);
-    EDITION_NO = meta.no;
-    const numbers = numbersPanel(editionSections(doc));
-    view.innerHTML = `<div class="feed-heading mode-heading edition-head"><div><p class="edition-label">PROTOTYPES · THE THICKER PAPERS · ${esc(meta.kind.toUpperCase())} EDITION</p>
-        <p class="feed-note">${esc(meta.name)} No. ${esc(meta.no)} · “${esc(meta.title)}” · ${esc(dateText)}</p></div>
-        <a class="edition-open" href="${esc(src)}" target="_blank" rel="noopener">Open full page ↗</a></div>
-      <iframe class="edition-frame" sandbox="allow-same-origin" src="${esc(src)}" title="${esc(meta.name)} No. ${esc(meta.no)}, ${esc(meta.title)}: the four papers" loading="eager"></iframe>
-      <div class="edition-numbers">${numbers}</div>
-      <p class="fin">EDITION SHOWN AS PUBLISHED IN SUNDAY PAPERS · FOUR PAPERS, FOUR READINGS</p>`;
-    const frame = view.querySelector("iframe.edition-frame");
-    frame.addEventListener("load", () => {
-      fitFrame(frame);
-      try {
-        const doc = frame.contentDocument;
-        if (doc && "ResizeObserver" in window) new ResizeObserver(() => fitFrame(frame)).observe(doc.documentElement);
-        doc?.querySelectorAll("img").forEach(img => img.addEventListener("load", () => fitFrame(frame)));
-      } catch { /* ignore */ }
-    });
+    const shelf = await getJSON(`${NOVEL.dir}index.json`);
+    const entry = (shelf.works || [])[0];
+    const work = await getJSON(`${NOVEL.dir}${entry.src}`);
+    document.title = `${work.title} · Prototypes · Oddly Enough`;
+    const words = work.chapters.reduce((s, c) => s + (c.paragraphs || []).filter(p => typeof p === "string" && !isNovelBreak(p)).join(" ").split(/\s+/).filter(Boolean).length, 0);
+    view.innerHTML = `<header class="novel-front">
+        <p class="edition-label">PROTOTYPES · ${esc(entry.kicker || "").toUpperCase()}</p>
+        <p class="novel-eyebrow"><span aria-hidden="true">✦</span> Prototype · not for circulation <span aria-hidden="true">✦</span></p>
+        <h2 class="novel-name">${esc(work.title)}</h2>
+        <p class="novel-sub-title">${esc(work.subtitle || "")}</p>
+        <p class="novel-blurb">${esc(entry.blurb || "")}</p>
+        <p class="novel-meta">${work.chapters.length} chapters · about ${words.toLocaleString("en-AU")} words · revision ${esc(work.revision || "")}</p>
+      </header>
+      <nav class="novel-contents" aria-label="Chapters"><p class="novel-contents-label">Contents</p><ol>${work.chapters.map(c => `<li><a href="#prototypes/${c.n}" data-novel-n="${c.n}"><span class="novel-contents-n">Chapter ${numWord(c.n)}</span><span class="novel-contents-t">${esc(c.title)}</span></a></li>`).join("")}</ol></nav>
+      <div class="feed novel-work">${work.chapters.map(c => novelChapter(work, c)).join("")}</div>
+      <p class="fin">A PROTOTYPE FROM SUNDAY PAPERS · REVISION ${esc((work.revision || "").toUpperCase())} · DRAFT PAGES, NOT FOR CIRCULATION</p>`;
+    novelShown = work.id;
+    view.querySelectorAll("[data-novel-n]").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      const n = Number(a.dataset.novelN);
+      history.pushState(null, "", `#prototypes/${n}`);
+      scrollToNovelChapter(n);
+    }));
+    if (chapter) requestAnimationFrame(() => scrollToNovelChapter(chapter));
   }
-  phoneQuery.addEventListener("change", () => { if (current === "prototypes") showPrototypes(); });
+  function scrollToNovelChapter(n) {
+    const el = document.getElementById(`novel-ch-${n}`);
+    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 12), behavior: "auto"});
+  }
+
+  // The latest Sunday Papers newspaper edition, copied byte-for-byte into data/editions/<date>/; the NEWS dashboard reads it.
+  const EDITION = {date: "2026-12-09"};
 
   // ---------- NEWS: dashboard (latest edition by paper), Cedent volumes, stories, today's dispatches ----------
   const paras = list => list.map(p => `<p>${p}</p>`).join("");
@@ -310,9 +340,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=12";
+      css.href = "./uplink/uplink.css?v=13";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=12").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=13").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);
