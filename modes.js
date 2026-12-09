@@ -1,6 +1,6 @@
 // Oddly Enough · reading modes. COMICS is the original funny-pages feed (app.js);
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
-//   #comics · #prototypes · #news[/cedent/<edition>[/<page>]] · #uplink
+//   #comics · #prototypes[/<chapter>|/anthology/<category>/<story>] · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
   const MODES = ["comics", "prototypes", "news", "uplink"];
   const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
@@ -25,14 +25,14 @@
       on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
     }
     if (current === "uplink" && mode !== "uplink") window.OddlyUplink?.stop();
-    if (mode !== "prototypes") document.getElementById("novelPlateDialog")?.close("route");
+    if (mode !== "prototypes") closePrototypeArt();
     current = mode;
   }
 
   async function route() {
+    const requestedHash = location.hash;
     // Back/Forward can change the chapter while a plate is open; dismiss it before routing.
-    const plateDialog = document.getElementById("novelPlateDialog");
-    if (plateDialog?.open) plateDialog.close("route");
+    closePrototypeArt();
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
     const mode = MODES.includes(parts[0]) ? parts[0] : "comics";
     const was = current;
@@ -48,17 +48,53 @@
     lastHash = location.hash;
     top();
     try {
-      if (mode === "prototypes") await showPrototypes(parts[1]);
+      if (mode === "prototypes") await showPrototypes(parts.slice(1));
       if (mode === "news") await showNews(parts.slice(1));
       if (mode === "uplink") await showUplink(parts.slice(1));
     } catch (error) {
+      if (location.hash !== requestedHash) return;
       console.warn(error);
       if (mode === "uplink") views.uplink.querySelector(".mode-status").innerHTML = failNote("Uplink");
       else views[mode].innerHTML = failNote("This section");
     }
   }
 
-  // ---------- PROTOTYPES: "Thicker Papers", the satirical novel (Volume One, chapters one to four, v6) ----------
+  // ---------- PROTOTYPES: independently browsable illustrated collections ----------
+  function closePrototypeArt() {
+    for (const id of ["novelPlateDialog", "anthologyPlateDialog"]) {
+      const dialog = document.getElementById(id);
+      if (dialog?.open) dialog.close("route");
+    }
+  }
+
+  function prototypeNavigation(collection) {
+    return `<nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
+      <option value="thicker-papers"${collection === "thicker-papers" ? " selected" : ""}>Thicker Papers · Volume One</option>
+      <option value="anthology"${collection === "anthology" ? " selected" : ""}>Satirical Anthology · 25 stories</option>
+    </select></label></nav>`;
+  }
+
+  let focusCollection = false;
+  views.prototypes.addEventListener("change", event => {
+    if (event.target.id !== "prototypeCollection") return;
+    focusCollection = true;
+    location.hash = event.target.value === "anthology" ? "#prototypes/anthology" : "#prototypes";
+  });
+
+  async function showPrototypes(parts) {
+    const hash = location.hash;
+    const isCurrent = () => current === "prototypes" && location.hash === hash;
+    if (parts[0] === "anthology") {
+      const {showAnthology} = await import("./js/anthology.js?v=19");
+      if (isCurrent()) await showAnthology(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("anthology"), isCurrent});
+    } else await showNovel(parts[0], isCurrent);
+    if (isCurrent() && focusCollection) {
+      views.prototypes.querySelector("#prototypeCollection")?.focus({preventScroll: true});
+      focusCollection = false;
+    }
+  }
+
+  // "Thicker Papers", the satirical novel (Volume One, chapters one to four, v6).
   // data/thicker-papers/v6.md is the markdown manuscript copied byte-for-byte. It is rendered here by a small,
   // safe markdown renderer: the text is HTML-escaped first, then headings, paragraphs, italics, bold,
   // hard line breaks (two trailing spaces), --- rules, \* \* \* section breaks and blockquotes are marked up.
@@ -183,14 +219,16 @@
   }
 
   let novelShown = false;
-  async function showPrototypes(arg) {
+  async function showNovel(arg, isCurrent) {
     const view = views.prototypes;
     document.title = "Thicker Papers · Volume One · Prototypes · Oddly Enough";
     if (novelShown && view.querySelector(".novel-body")) { if (arg) jumpToNovel(arg); return; }
     const md = await getText(NOVEL_SRC);
+    if (!isCurrent()) return;
     const {html, chapters} = renderMarkdown(md);
     const words = md.replace(/[#*_\\>-]/g, " ").split(/\s+/).filter(Boolean).length;
-    view.innerHTML = `<header class="novel-front">
+    view.dataset.prototype = "thicker-papers";
+    view.innerHTML = `${prototypeNavigation("thicker-papers")}<header class="novel-front">
         <div class="novel-imprint"><span>Dismal Studio</span><span>Volume One · v6</span></div>
         <p class="novel-eyebrow">An illustrated record</p>
         <h2 class="novel-name">Thicker Papers</h2>
