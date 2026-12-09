@@ -1,16 +1,28 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#241e2c"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
+<meta name="theme-color" content="#0b212b"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
 <title>Oddly Enough · The Funny Pages</title>
-<link rel="manifest" href="./manifest.webmanifest?v=20">
+<link rel="manifest" href="./manifest.webmanifest?v=21">
 <link rel="icon" href="./icon.svg?v=19" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css?v=19"><link rel="stylesheet" href="./anthology.css?v=19"><link rel="stylesheet" href="./yohaku/reader.css?v=20"><script src="./app.js?v=20" defer></script><script src="./modes.js?v=20" defer></script><script src="./js/disclaimer.js?v=19" defer></script></head>
-<body><header class="topbar"><div class="mast"><span class="sigil">✳</span><span><strong>Oddly Enough</strong><small>THE PECULIAR FUNNY PAGES</small></span></div><button id="randomTop" class="icon-btn" title="Surprise me" aria-label="Surprise me">✧</button></header>
+<link rel="stylesheet" href="./style.css?v=19"><link rel="stylesheet" href="./anthology.css?v=19"><link rel="stylesheet" href="./yohaku/reader.css?v=20"><link rel="stylesheet" href="./observatory.css?v=21"><script src="./app.js?v=21" defer></script><script src="./modes.js?v=21" defer></script><script src="./js/disclaimer.js?v=19" defer></script></head>
+<body class="observatory">
+<header class="topbar observatory-mast">
+  <div class="mast-print">
+    <a class="mast-signature" href="#comics" aria-label="Oddly Enough comics">
+      <img class="wordmark" src="./art/observatory/oddly-enough.webp" alt="Oddly Enough" width="1260" height="183" fetchpriority="high">
+      <span class="mast-subtitle">The Peculiar Funny Pages</span>
+    </a>
+    <div class="mast-actions">
+      <a class="note-link" href="proprietors-note.html">AI disclaimer</a>
+      <button id="randomTop" type="button" class="surprise" title="Surprise me" aria-label="Surprise me"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z"/><path d="m18 5 1-2m-1.5 16 2 1"/></svg></button>
+    </div>
+  </div>
+</header>
 <main id="main"><div class="feed-heading"><div><p class="edition-label">THE FUNNY PAGES, REMIXED</p><p class="feed-note">A fresh mix every visit.</p></div><button id="reshuffleFeed" type="button" aria-controls="feed"><span aria-hidden="true">⇄</span> Shuffle feed</button></div><span id="feedStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span><nav class="chips" id="categories" aria-label="Comic categories"></nav><section id="feed" class="feed" aria-label="Comics"><p class="loading">Opening the funny pages…</p></section><p class="fin">END OF SIDE · THE PECULIAR FUNNY PAGES</p></main>
 <main id="protoView" class="mode-view" hidden aria-label="Prototypes"></main>
 <main id="newsView" class="mode-view" hidden aria-label="News"></main>
 <main id="uplinkView" class="mode-view uplink-host uplink-scope" hidden aria-label="Uplink"><div class="mode-status"></div><div id="view-work"><p class="loading">Dialling the Uplink…</p></div></main>
-<nav class="dock modes" aria-label="Modes"><a class="note-link" href="proprietors-note.html">AI disclaimer</a><a href="#comics" id="feedTab" data-mode="comics" class="dock-on" aria-current="page"><span aria-hidden="true">▤</span>COMICS</a><a href="#prototypes" data-mode="prototypes"><span aria-hidden="true">❦</span>PROTOTYPES</a><a href="#news" data-mode="news"><span aria-hidden="true">✎</span>NEWS</a><a href="#uplink" data-mode="uplink"><span aria-hidden="true">⇡</span>UPLINK</a></nav>
+<nav class="dock modes" aria-label="Modes"><a href="#comics" id="feedTab" data-mode="comics" class="dock-on" aria-current="page"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 12h18M14 4v8M9 12v8"/></svg>COMICS</a><a href="#prototypes" data-mode="prototypes"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 5.5c3.5-1.5 6-1 9 1.3 3-2.3 5.5-2.8 9-1.3v13c-3.5-1.2-6-1-9 1.3-3-2.3-5.5-2.5-9-1.3Zm9 1.3v13"/></svg>PROTOTYPES</a><a href="#news" data-mode="news"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 19V4h14v12h2.5V8H18M4 19c0 1 .6 1.5 1.5 1.5h14c1 0 1.5-.8 1.5-1.5v-3M7.5 8h7m-7 4h7m-7 4H12"/></svg>NEWS</a><a href="#uplink" data-mode="uplink"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 8a10 10 0 0 0 11 11L5 8Zm3.5 12-2 2m1-1H3m10-8 5-5m-1.5-4.5a5 5 0 0 1 4 4m-3.5-7a8 8 0 0 1 6 6"/></svg>UPLINK</a></nav>
 <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
 <div class="reader-toolbar"><button id="actualSize" type="button" aria-pressed="false">Full size</button><button id="close" type="button" aria-label="Close comic">Close ×</button></div>
 <div id="large"></div></div>

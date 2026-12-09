@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v20`;
+const CACHE_NAME = `${CACHE_PREFIX}v21`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -7,14 +7,18 @@ const SHELL_URLS = [
   "./",
   "./index.html",
   "./style.css?v=19",
-  "./app.js?v=20",
-  "./modes.js?v=20",
+  "./observatory.css?v=21",
+  "./art/observatory/oddly-enough.webp",
+  "./art/observatory/ring-sea-small.webp",
+  "./art/observatory/star-atlas-small.webp",
+  "./app.js?v=21",
+  "./modes.js?v=21",
   "./anthology.css?v=19",
   "./js/anthology.js?v=19",
   "./js/disclaimer.js?v=19",
   "./proprietors-note.html",
   "./icon.svg?v=19",
-  "./manifest.webmanifest?v=20",
+  "./manifest.webmanifest?v=21",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=20",
   "./yohaku/reader.css?v=20",
@@ -29,6 +33,10 @@ const SHELL_URLS = [
   "./data/cedent/no-2.json",
   "./data/cedent/no-3.json",
 ].map(path => new URL(path, APP_URL).href);
+const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
+  new URL("art/observatory/" + name + ".webp", APP_URL).href,
+  new URL("art/observatory/" + name + "-small.webp", APP_URL).href,
+]));
 const SHELL_PATHS = new Set(SHELL_URLS.map(url => new URL(url).pathname));
 
 self.addEventListener("install", event => {
@@ -70,6 +78,8 @@ async function comicFirst(request) {
     await remember(cache, request, response);
     return response;
   } catch {
+    const alternative = OFFLINE_ART.get(request.url);
+    if (alternative) return (await cache.match(alternative)) || Response.error();
     return Response.error();
   }
 }
