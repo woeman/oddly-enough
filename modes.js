@@ -1,6 +1,6 @@
 // Oddly Enough · reading modes. COMICS is the original funny-pages feed (app.js);
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
-//   #comics · #prototypes[/<chapter>|/anthology/<category>/<story>] · #news[/cedent/<edition>[/<page>]] · #uplink
+//   #comics · #prototypes[/<category>[/<story>]] · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
   const MODES = ["comics", "prototypes", "news", "uplink"];
   const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
@@ -59,251 +59,19 @@
     }
   }
 
-  // ---------- PROTOTYPES: independently browsable illustrated collections ----------
+  // ---------- PROTOTYPES: Yohaku (余白), a bilingual literary edition of 25 stories ----------
+  // #prototypes is the Yohaku title page. #prototypes/<category|all> filters its index by subject and
+  // #prototypes/<category|all>/<story-id> opens one story. The reader lives in js/anthology.js.
   function closePrototypeArt() {
-    for (const id of ["novelPlateDialog", "anthologyPlateDialog"]) {
-      const dialog = document.getElementById(id);
-      if (dialog?.open) dialog.close("route");
-    }
+    const dialog = document.getElementById("yohakuPlateDialog");
+    if (dialog?.open) dialog.close("route");
   }
-
-  function prototypeNavigation(collection) {
-    return `<nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
-      <option value="thicker-papers"${collection === "thicker-papers" ? " selected" : ""}>Thicker Papers · Volume One</option>
-      <option value="anthology"${collection === "anthology" ? " selected" : ""}>Satirical Anthology · 25 stories</option>
-    </select></label></nav>`;
-  }
-
-  let focusCollection = false;
-  views.prototypes.addEventListener("change", event => {
-    if (event.target.id !== "prototypeCollection") return;
-    focusCollection = true;
-    location.hash = event.target.value === "anthology" ? "#prototypes/anthology" : "#prototypes";
-  });
 
   async function showPrototypes(parts) {
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
-    if (parts[0] === "anthology") {
-      const {showAnthology} = await import("./js/anthology.js?v=19");
-      if (isCurrent()) await showAnthology(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("anthology"), isCurrent});
-    } else await showNovel(parts[0], isCurrent);
-    if (isCurrent() && focusCollection) {
-      views.prototypes.querySelector("#prototypeCollection")?.focus({preventScroll: true});
-      focusCollection = false;
-    }
-  }
-
-  // "Thicker Papers", the satirical novel (Volume One, chapters one to four, v6).
-  // data/thicker-papers/v6.md is the markdown manuscript copied byte-for-byte. It is rendered here by a small,
-  // safe markdown renderer: the text is HTML-escaped first, then headings, paragraphs, italics, bold,
-  // hard line breaks (two trailing spaces), --- rules, \* \* \* section breaks and blockquotes are marked up.
-  const NOVEL_SRC = "./data/thicker-papers/v6.md";
-  // The manuscript remains untouched. Plates replace only its four illustration directions in the reader.
-  const NOVEL_PLATES = [
-    {
-      src: "./art/thicker-papers/frontispiece.webp", title: "The record", label: "Frontispiece",
-      alt: "A precarious tower of paperwork rises from a laminate desk in a cramped archive. An empty chair, filing cabinets, an orange lanyard and a plate of biscuits wait around it.",
-      caption: "All of them leave paperwork.", width: 1536, height: 1024,
-    },
-    {
-      src: "./art/thicker-papers/chapter-1-corridor.webp", title: "The corridor", label: "Plate I",
-      alt: "A long school corridor at dusk. Empty lockers hang open; a small figure stands before the distant exit, with a single car-park light beyond the glass.",
-      caption: "At the end of childhood.", width: 1536, height: 1024,
-    },
-    {
-      src: "./art/thicker-papers/chapter-2-arrival.webp", title: "The letter and the map", label: "Plate II",
-      alt: "Yuki arrives with her suitcase and papers in a bleak car park. A white minibus waits beside the corrugated warehouse that is her new campus.",
-      caption: "The Tollervale campus, on arrival.", width: 1536, height: 1024,
-    },
-    {
-      src: "./art/thicker-papers/chapter-3-seating.webp", title: "The seating plan", label: "Plate III",
-      alt: "Erin stands at a lectern in a low-ceilinged classroom. Students with blue lanyards sit at the front and orange lanyards behind. Through an interior window, a nursing mannequin rests on a trolley.",
-      caption: "Room L1.06. The sorting has already been done.", width: 1536, height: 1024,
-    },
-    {
-      src: "./art/thicker-papers/chapter-4-return.webp", title: "Previous attempts", label: "Plate IV",
-      alt: "Rafael, wearing an orange lanyard, holds his enrolment form to his chest as he passes Erin in the institutional corridor. A cheerful resilience poster hangs behind them.",
-      caption: "Outside Room L1.06, the following semester.", width: 1536, height: 1024,
-    },
-  ];
-
-  function novelPlate(index) {
-    const p = NOVEL_PLATES[index];
-    return `<figure class="novel-plate${index === 0 ? " novel-frontispiece" : ""}">
-      <button class="novel-plate-button" type="button" data-novel-plate="${index}" aria-label="View ${esc(p.label.toLowerCase())}: ${esc(p.title)}">
-        <img src="${p.src}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""}>
-        <span class="novel-plate-open" aria-hidden="true">View plate <span>↗</span></span>
-      </button>
-      <figcaption><span class="novel-plate-number">${esc(p.label)}</span><span>${esc(p.caption)}</span></figcaption>
-    </figure>`;
-  }
-
-  let novelText = null;
-  function getText(path) {
-    if (!novelText) novelText = fetch(path).then(r => { if (!r.ok) throw new Error(path + " " + r.status); return r.text(); })
-      .catch(error => { novelText = null; throw error; });
-    return novelText;
-  }
-
-  const isRule = line => /^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(line);
-  const isStarBreak = line => /^\s*(\\\*\s*){2,}\\\*\s*$/.test(line) || /^\s*(\*\s+){2,}\*\s*$/.test(line);
-
-  function mdInline(text) {
-    let h = esc(text);
-    h = h.replace(/\\\*/g, "\u0000");                       // escaped asterisks stay literal
-    h = h.replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
-    h = h.replace(/(^|[^*\w])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>");
-    h = h.replace(/(^|[^_\w])_([^_\n]+?)_(?!_)/g, "$1<em>$2</em>");
-    return h.replace(/\u0000/g, "*");
-  }
-
-  function renderMarkdown(md) {
-    const lines = md.replace(/\r\n?/g, "\n").split("\n");
-    const out = [], chapters = [];
-    let para = [], quote = [], first = true;
-    const flushPara = () => {
-      if (!para.length) return;
-      let html = "";
-      para.forEach((line, i) => {
-        const hard = / {2,}$/.test(line) || /\\$/.test(line);
-        html += mdInline(line.replace(/ {2,}$/, "").replace(/\\$/, ""));
-        if (i < para.length - 1) html += hard ? "<br>" : "\n";
-      });
-      const cls = first ? ' class="novel-first"' : "";
-      first = false;
-      out.push(`<p${cls}>${html}</p>`);
-      para = [];
-    };
-    const flushQuote = () => {
-      if (!quote.length) return;
-      out.push(`<blockquote>${quote.map(mdInline).join("<br>")}</blockquote>`);
-      quote = [];
-    };
-    for (const raw of lines) {
-      const line = raw;
-      const t = line.trim();
-      if (!t) { flushPara(); flushQuote(); continue; }
-      if (/^\*\[Illustration:.*\]\*$/.test(t) && NOVEL_PLATES[chapters.length]) {
-        flushPara(); flushQuote();
-        out.push(novelPlate(chapters.length));
-        first = true;
-        continue;
-      }
-      if (/^\*\[Author's note:.*\]\*$/.test(t)) {
-        flushPara(); flushQuote();
-        out.push(`<aside class="novel-author-note" aria-label="Author's note">${mdInline(t)}</aside>`);
-        continue;
-      }
-      const h = t.match(/^(#{1,4})\s+(.*?)\s*#*$/);
-      if (h) {
-        flushPara(); flushQuote();
-        const level = h[1].length;
-        if (level === 2) {
-          const id = `novel-ch-${chapters.length + 1}`;
-          chapters.push({id, text: h[2].replace(/\*/g, "")});
-          out.push(`<h3 class="novel-chapter-title" id="${id}">${mdInline(h[2])}</h3>`);
-        } else if (level === 1) out.push(`<h2 class="novel-volume-title">${mdInline(h[2])}</h2>`);
-        else out.push(`<h4 class="novel-sub">${mdInline(h[2])}</h4>`);
-        first = true;
-        continue;
-      }
-      if (isStarBreak(t)) { flushPara(); flushQuote(); out.push(`<p class="novel-break" role="separator" aria-label="Section break">⁂</p>`); first = true; continue; }
-      if (isRule(t)) { flushPara(); flushQuote(); out.push(`<hr class="novel-rule">`); first = true; continue; }
-      if (/^>\s?/.test(t)) { flushPara(); quote.push(t.replace(/^>\s?/, "")); continue; }
-      flushQuote();
-      para.push(line);
-    }
-    flushPara(); flushQuote();
-    return {html: out.join("\n"), chapters};
-  }
-
-  let novelShown = false;
-  async function showNovel(arg, isCurrent) {
-    const view = views.prototypes;
-    document.title = "Thicker Papers · Volume One · Prototypes · Oddly Enough";
-    if (novelShown && view.querySelector(".novel-body")) { if (arg) jumpToNovel(arg); return; }
-    const md = await getText(NOVEL_SRC);
-    if (!isCurrent()) return;
-    const {html, chapters} = renderMarkdown(md);
-    const words = md.replace(/[#*_\\>-]/g, " ").split(/\s+/).filter(Boolean).length;
-    view.dataset.prototype = "thicker-papers";
-    view.innerHTML = `${prototypeNavigation("thicker-papers")}<header class="novel-front">
-        <div class="novel-imprint"><span>Dismal Studio</span><span>Volume One · v6</span></div>
-        <p class="novel-eyebrow">An illustrated record</p>
-        <h2 class="novel-name">Thicker Papers</h2>
-        <p class="novel-sub-title">A satirical novel of the college diploma system</p>
-        ${novelPlate(0)}
-        <div class="novel-front-footer"><p class="novel-meta">${chapters.length} chapters · about ${words.toLocaleString("en-AU")} words<br>Prototype · not for circulation</p><a class="novel-begin" href="#prototypes/1" data-novel-jump="novel-ch-1">Open the record <span aria-hidden="true">↓</span></a></div>
-      </header>
-      ${chapters.length ? `<nav class="novel-contents" aria-label="Chapters" id="novelContents"><p class="novel-contents-label">Contents <span>Four chapters. Five plates.</span></p><ol>${chapters.map((c, i) => `<li><a href="#prototypes/${i + 1}" data-novel-jump="${c.id}"><span class="novel-contents-n">${String(i + 1).padStart(2, "0")}</span><span class="novel-contents-t">${esc(c.text.replace(/^Chapter [^:]+:\s*/, ""))}</span><span class="novel-contents-arrow" aria-hidden="true">↗</span></a></li>`).join("")}</ol></nav>` : ""}
-      <article class="post novel-body" lang="en-AU">${html}</article>
-      <footer class="novel-colophon"><span aria-hidden="true">❦</span><p>Thicker Papers · Volume One</p><p>Revision v6 · Draft pages, not for circulation</p><a href="#prototypes" data-novel-top>Return to the cover ↑</a></footer>
-      <dialog class="novel-plate-dialog" id="novelPlateDialog" aria-labelledby="novelPlateTitle">
-        <div class="novel-dialog-head"><div><p class="novel-dialog-label">Thicker Papers · Illustrated record</p><h2 id="novelPlateTitle"></h2></div><button class="novel-dialog-close" type="button" aria-label="Close illustration" autofocus>Close ×</button></div>
-        <div class="novel-dialog-stage" tabindex="0" aria-label="Illustration; scroll to explore at full size"><img alt=""></div>
-        <div class="novel-dialog-footer"><p class="novel-dialog-caption"></p><button class="novel-dialog-zoom" type="button" aria-pressed="false">Full size</button></div>
-      </dialog>`;
-    novelShown = true;
-    view.querySelectorAll("[data-novel-jump]").forEach(a => a.addEventListener("click", e => {
-      e.preventDefault();
-      history.pushState(null, "", a.getAttribute("href"));
-      jumpToNovel(a.dataset.novelJump.replace("novel-ch-", ""));
-    }));
-    view.querySelector("[data-novel-top]").addEventListener("click", e => {
-      e.preventDefault();
-      history.pushState(null, "", "#prototypes");
-      top();
-      view.querySelector(".novel-begin").focus({preventScroll: true});
-    });
-    bindNovelPlates(view);
-    if (arg) requestAnimationFrame(() => jumpToNovel(arg));
-  }
-
-  function bindNovelPlates(view) {
-    const dialog = view.querySelector("#novelPlateDialog");
-    const img = dialog.querySelector("img");
-    const stage = dialog.querySelector(".novel-dialog-stage");
-    const zoom = dialog.querySelector(".novel-dialog-zoom");
-    let opener = null;
-    view.querySelectorAll("[data-novel-plate]").forEach(button => button.addEventListener("click", () => {
-      const p = NOVEL_PLATES[Number(button.dataset.novelPlate)];
-      opener = button;
-      dialog.querySelector("#novelPlateTitle").textContent = `${p.label} · ${p.title}`;
-      dialog.querySelector(".novel-dialog-caption").textContent = p.caption;
-      img.src = p.src;
-      img.alt = p.alt;
-      img.width = p.width;
-      img.height = p.height;
-      dialog.classList.remove("novel-art-actual");
-      zoom.setAttribute("aria-pressed", "false");
-      zoom.textContent = "Full size";
-      dialog.returnValue = "";
-      dialog.showModal();
-      document.body.classList.add("novel-art-open");
-      stage.scrollTo(0, 0);
-    }));
-    zoom.addEventListener("click", () => {
-      const actual = dialog.classList.toggle("novel-art-actual");
-      zoom.setAttribute("aria-pressed", String(actual));
-      zoom.textContent = actual ? "Fit plate" : "Full size";
-      stage.scrollTo(0, 0);
-    });
-    dialog.querySelector(".novel-dialog-close").addEventListener("click", () => dialog.close());
-    dialog.addEventListener("click", e => {
-      const r = dialog.getBoundingClientRect();
-      if (e.target === dialog && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) dialog.close();
-    });
-    dialog.addEventListener("close", () => {
-      document.body.classList.remove("novel-art-open");
-      if (current === "prototypes" && dialog.returnValue !== "route") opener?.focus({preventScroll: true});
-    });
-  }
-
-  function jumpToNovel(n) {
-    const el = document.getElementById(String(n).startsWith("novel-ch-") ? n : `novel-ch-${n}`);
-    const head = document.querySelector(".topbar")?.getBoundingClientRect().height || 0;
-    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - head - 16), behavior: "auto"});
+    const {showYohaku} = await import("./js/anthology.js?v=20");
+    if (isCurrent()) await showYohaku(views.prototypes, parts, {isCurrent});
   }
 
   // ---------- NEWS: Cedent volumes, reported stories, today's dispatches ----------

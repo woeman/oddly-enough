@@ -1,164 +1,187 @@
-// An independent story reader. The source text lives unchanged beside the structured data.
+// Yohaku (余白): the bilingual reader for Prototypes. Stories, Japanese text and plate paths all come from
+// data/anthology/stories.json. Routes: #prototypes (title page) · #prototypes/<category|all> (index filtered
+// by subject) · #prototypes/<category|all>/<story-id> (one story).
 const DATA_URL = "./data/anthology/stories.json";
+const LANG_KEY = "yohaku-language";
 const escapeHTML = text => String(text).replace(/[&<>"']/g, char => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[char]);
 const numberLabel = n => String(n).padStart(2, "0");
-export const storyRoute = (category, story) => `#prototypes/anthology/${encodeURIComponent(category)}/${encodeURIComponent(story)}`;
+export const yohakuRoute = (tab, story) => `#prototypes${tab && tab !== "all" || story ? `/${encodeURIComponent(tab || "all")}` : ""}${story ? `/${encodeURIComponent(story)}` : ""}`;
 let dataPromise = null;
-let pendingFocus = null;
 
 function getData() {
   if (!dataPromise) dataPromise = fetch(DATA_URL).then(response => {
-    if (!response.ok) throw new Error(`Anthology ${response.status}`);
+    if (!response.ok) throw new Error(`Yohaku ${response.status}`);
     return response.json();
   }).catch(error => { dataPromise = null; throw error; });
   return dataPromise;
 }
 
-export function selectStory(data, parts = []) {
-  const category = data.categories.find(item => item.id === parts[0]) || null;
+function readLanguage() {
+  try { const value = localStorage.getItem(LANG_KEY); if (["both", "en", "ja"].includes(value)) return value; } catch {}
+  return "both";
+}
+function saveLanguage(value) { try { localStorage.setItem(LANG_KEY, value); } catch {} }
+
+// A small copper kettle: the book's recurring object. Static; it never animates.
+const KETTLE = `<svg class="yohaku-kettle" viewBox="0 0 120 96" width="84" height="67" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 44c0-14 13-24 30-24s30 10 30 24v22c0 8-6 14-14 14H44c-8 0-14-6-14-14z"/><path d="M52 20c0-5 3-8 8-8s8 3 8 8"/><path d="M90 40l16-12c3-2 6 1 4 4l-14 14"/><path d="M30 50H18c-6 0-10 5-8 11"/><path d="M42 88h36"/><path d="M48 36c-3 4-4 9-4 15" opacity=".5"/></g></svg>`;
+
+export function parseRoute(data, parts = []) {
+  if (parts[0] === "anthology") parts = parts.slice(1); // earlier edition links
+  let tab = data.categories.some(item => item.id === parts[0]) || parts[0] === "all" ? parts[0] : "all";
+  const story = parts[1] ? data.stories.find(item => item.id === parts[1]) : null;
+  if (story && tab !== "all" && story.category !== tab) tab = story.category;
+  return {tab, story};
+}
+
+function tabsHTML(data, tab, label) {
+  const link = (id, text, count) => `<li><a href="${yohakuRoute(id)}" class="yohaku-tab"${id === tab ? ' aria-current="true"' : ""}><span>${escapeHTML(text)}</span><small>${count}</small></a></li>`;
+  return `<nav class="yohaku-tabs" aria-label="${escapeHTML(label)}"><ul>
+    ${link("all", "All stories", data.stories.length)}
+    ${data.categories.map(item => link(item.id, item.title, data.stories.filter(story => story.category === item.id).length)).join("")}
+  </ul></nav>`;
+}
+
+function landingHTML(data, tab) {
+  const category = data.categories.find(item => item.id === tab);
   const stories = category ? data.stories.filter(story => story.category === category.id) : data.stories;
-  const story = stories.find(item => item.id === parts[1]) || stories[0];
-  return {category, stories, story, index: stories.indexOf(story)};
-}
-
-function storyOptions(data, category, selected) {
-  const option = story => `<option value="${escapeHTML(story.id)}"${story.id === selected.id ? " selected" : ""}>${numberLabel(story.number)} · ${escapeHTML(story.displayTitle)}</option>`;
-  if (category) return data.stories.filter(story => story.category === category.id).map(option).join("");
-  return data.categories.map(group => `<optgroup label="${escapeHTML(group.title)}">${data.stories.filter(story => story.category === group.id).map(option).join("")}</optgroup>`).join("");
-}
-
-function adjacentLink(story, category, direction) {
-  if (!story) return `<span class="anthology-nav-end">${direction === "previous" ? "The beginning of this selection" : "The end of this selection"}</span>`;
-  return `<a class="anthology-next" href="${storyRoute(category, story.id)}" data-story-link><span>${direction === "previous" ? "← Previous story" : "Next story →"}</span><strong>${escapeHTML(story.displayTitle)}</strong></a>`;
-}
-
-export async function showAnthology(view, parts, {navigation, isCurrent}) {
-  const data = await getData();
-  if (!isCurrent()) return;
-  const {category, stories, story, index} = selectStory(data, parts);
-  const group = data.categories.find(item => item.id === story.category);
-  const categoryID = category?.id || "all";
-  const title = escapeHTML(story.displayTitle);
-  const art = story.art;
-  document.title = `${story.displayTitle} · Satirical Anthology · Oddly Enough`;
-  view.dataset.prototype = "anthology";
-  view.innerHTML = `${navigation}
-    <header class="anthology-front">
-      <div class="anthology-imprint"><span>Dismal Studio</span><span>Twenty-five illustrated stories</span></div>
-      <h2>Satirical <em>Anthology</em></h2>
-      <p>Small rituals. Quiet absurdities. Ordinary disappointments.</p>
-      <div class="anthology-edition"><span>Six subjects</span><span aria-hidden="true">❦</span><span>Seventy-five scenes</span></div>
+  const intro = data.introduction?.ja;
+  return `<div class="yohaku" data-view="landing">
+    <header class="yohaku-title">
+      ${KETTLE}
+      <p class="yohaku-eyebrow">Oddly Enough · Prototypes</p>
+      <h2 class="yohaku-name" id="yohakuName">${escapeHTML(data.title)}</h2>
+      <p class="yohaku-name-ja" lang="ja">${escapeHTML(data.titleJa)}</p>
+      <p class="yohaku-line">${escapeHTML(data.descriptionEn)}</p>
+      <p class="yohaku-line-ja" lang="ja">${escapeHTML(data.descriptionJa)}</p>
+      <p class="yohaku-meta">${data.stories.length} stories · ${data.categories.length} subjects · English and <span lang="ja">日本語</span></p>
     </header>
-    <nav class="anthology-filters" aria-label="Choose an anthology story">
-      <div class="anthology-select-row">
-        <label for="anthologyCategory"><span>Category</span><select id="anthologyCategory" aria-controls="anthologyStory anthologyReader">
-          <option value="all"${category ? "" : " selected"}>All categories · ${data.stories.length} stories</option>
-          ${data.categories.map(item => `<option value="${escapeHTML(item.id)}"${item.id === categoryID ? " selected" : ""}>${escapeHTML(item.title)} · ${item.count}</option>`).join("")}
-        </select></label>
-        <label for="anthologyStory"><span>Story</span><select id="anthologyStory" aria-controls="anthologyReader">${storyOptions(data, category, story)}</select></label>
-      </div>
-      <p class="anthology-category-note">${escapeHTML(category ? category.description : "Choose a subject or open any story. Each has its own illustrated page.")}</p>
-    </nav>
-    <article class="anthology-reader" id="anthologyReader" data-category="${escapeHTML(story.category)}" aria-labelledby="anthologyStoryTitle" lang="en-AU">
-      <header class="anthology-story-head">
-        <div class="anthology-story-meta"><span>${escapeHTML(group.title)}</span><span>Story ${numberLabel(story.number)} / ${data.stories.length}</span></div>
-        <h3 id="anthologyStoryTitle" tabindex="-1">${title}</h3>
-        <div class="anthology-story-intro"><p>${escapeHTML(story.tone)} · An illustrated short story</p><button type="button" class="anthology-read-text">Read the text <span aria-hidden="true">↓</span></button></div>
+    ${intro ? `<details class="yohaku-intro"><summary><span lang="ja">${escapeHTML(intro.title)}</span><small>Introduction</small></summary>
+      <div lang="ja">${intro.paragraphs.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join("")}</div></details>` : ""}
+    ${tabsHTML(data, tab, "Choose a subject")}
+    <p class="yohaku-note">${escapeHTML(category ? category.description : "Choose a subject, or open any story below.")}</p>
+    <ol class="yohaku-index" aria-label="${escapeHTML(category ? category.title : "All stories")}">
+      ${stories.map(story => `<li><a class="yohaku-card" href="${yohakuRoute(tab, story.id)}" data-category="${escapeHTML(story.category)}">
+        <span class="yohaku-card-no">${numberLabel(story.number)}</span>
+        <span class="yohaku-card-titles"><span class="yohaku-card-en">${escapeHTML(story.displayTitle)}</span><span class="yohaku-card-ja" lang="ja">${escapeHTML(story.titleJa)}</span></span>
+        ${category ? "" : `<span class="yohaku-card-cat">${escapeHTML(data.categories.find(item => item.id === story.category).title)}</span>`}
+      </a></li>`).join("")}
+    </ol>
+    <footer class="yohaku-colophon"><span aria-hidden="true">❦</span><p>Yohaku <span lang="ja">余白</span> · ${data.stories.length} stories</p></footer>
+  </div>`;
+}
+
+function adjacentLink(story, tab, direction) {
+  if (!story) return `<span class="yohaku-nav-end">${direction === "previous" ? "The first story" : "The last story"}</span>`;
+  return `<a class="yohaku-adjacent" href="${yohakuRoute(tab, story.id)}" rel="${direction === "previous" ? "prev" : "next"}"><span>${direction === "previous" ? "← Previous" : "Next →"}</span><strong>${numberLabel(story.number)} · ${escapeHTML(story.displayTitle)}</strong><em lang="ja">${escapeHTML(story.titleJa)}</em></a>`;
+}
+
+function storyHTML(data, tab, story, lang) {
+  const category = data.categories.find(item => item.id === story.category);
+  const stories = tab === "all" ? data.stories : data.stories.filter(item => item.category === tab);
+  const index = stories.indexOf(story);
+  const art = story.art;
+  const title = escapeHTML(story.displayTitle);
+  const pressed = value => `aria-pressed="${lang === value}"`;
+  return `<div class="yohaku" data-view="story">
+    <nav class="yohaku-back" aria-label="Back to the title page"><a href="${yohakuRoute(tab)}">← <span>Yohaku</span> <span lang="ja">余白</span> · all stories</a></nav>
+    ${tabsHTML(data, story.category, "Subjects")}
+    <article class="yohaku-story" data-category="${escapeHTML(story.category)}" data-lang="${lang}" aria-labelledby="yohakuStoryTitle">
+      <header class="yohaku-story-head">
+        <p class="yohaku-story-meta"><span>${escapeHTML(category.title)}</span><span>Story ${numberLabel(story.number)} / ${data.stories.length}</span></p>
+        <h3 id="yohakuStoryTitle" tabindex="-1">${title}</h3>
+        <p class="yohaku-story-title-ja" lang="ja">${escapeHTML(story.titleJa)}</p>
+        <div class="yohaku-lang" role="group" aria-label="Language"><button type="button" data-lang="both" ${pressed("both")}>EN · <span lang="ja">日本語</span></button><button type="button" data-lang="en" ${pressed("en")}>English</button><button type="button" data-lang="ja" ${pressed("ja")}><span lang="ja">日本語</span></button></div>
       </header>
-      <div class="anthology-spread">
-        <figure class="anthology-plate">
-          <button type="button" class="novel-plate-button" data-anthology-plate aria-label="View the complete illustration for ${title}">
-            <img src="${escapeHTML(art.src)}" alt="${escapeHTML(art.alt)}" width="${art.width}" height="${art.height}" loading="eager" fetchpriority="high" decoding="async">
-            <span class="novel-plate-open" aria-hidden="true">Explore the illustration <span>↗</span></span>
+      <div class="yohaku-spread">
+        <figure class="yohaku-plate">
+          <button type="button" class="yohaku-plate-button" data-yohaku-plate aria-label="View the complete illustration for ${title}">
+            <img src="${escapeHTML(art.src)}" alt="${escapeHTML(art.alt)}" width="${art.width}" height="${art.height}" loading="eager" decoding="async">
           </button>
-          <figcaption><span>Plate ${numberLabel(story.number)}</span><span>Three scenes · Tap to explore at full size</span></figcaption>
-          <p class="anthology-art-error" hidden>The illustration could not load. <button type="button" data-retry-art>Try again</button></p>
+          <figcaption><span>Plate ${numberLabel(story.number)}</span><span>Select to view at full size</span></figcaption>
+          <p class="yohaku-art-error" hidden>The illustration could not load. <button type="button" data-retry-art>Try again</button></p>
         </figure>
-        <div class="anthology-prose" id="anthologyText" tabindex="-1" aria-label="${title}, full story">
-          ${story.paragraphs.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join("\n")}
-          <p class="anthology-story-fin" aria-label="End of story ${story.number}"><span aria-hidden="true">❧</span></p>
+        <div class="yohaku-text">
+          <section class="yohaku-prose yohaku-en" lang="en-AU" aria-label="English text">
+            ${story.paragraphs.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join("\n")}
+          </section>
+          <section class="yohaku-prose yohaku-jp" lang="ja" aria-label="日本語">
+            ${story.paragraphsJa.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join("\n")}
+          </section>
         </div>
       </div>
-      <footer class="anthology-story-footer"><span>End of story ${numberLabel(story.number)}</span><span>${index + 1} of ${stories.length} in ${escapeHTML(category?.title || "all stories")}</span></footer>
+      <p class="yohaku-fin" aria-hidden="true">❧</p>
+      <footer class="yohaku-story-footer"><span>End of story ${numberLabel(story.number)}</span><span>${index + 1} of ${stories.length}${tab === "all" ? "" : ` in ${escapeHTML(category.title)}`}</span></footer>
     </article>
-    <nav class="anthology-pagination" aria-label="Read another story">
-      ${adjacentLink(stories[index - 1], categoryID, "previous")}
-      ${adjacentLink(stories[index + 1], categoryID, "next")}
+    <nav class="yohaku-pagination" aria-label="Read another story">
+      ${adjacentLink(stories[index - 1], tab, "previous")}
+      ${adjacentLink(stories[index + 1], tab, "next")}
     </nav>
-    <footer class="anthology-colophon"><span aria-hidden="true">❦</span><p>Satirical Anthology · ${data.stories.length} stories · ${data.categories.length} categories</p><button type="button" data-anthology-top>Return to the story selector ↑</button></footer>
-    <dialog class="novel-plate-dialog anthology-plate-dialog" id="anthologyPlateDialog" aria-labelledby="anthologyPlateTitle">
-      <div class="novel-dialog-head"><div><p class="novel-dialog-label">Satirical Anthology · Plate ${numberLabel(story.number)}</p><h2 id="anthologyPlateTitle">${title}</h2></div><button class="novel-dialog-close" type="button" aria-label="Close illustration" autofocus>Close ×</button></div>
-      <div class="novel-dialog-stage" tabindex="0" aria-label="Illustration; scroll to explore at full size"><img src="${escapeHTML(art.src)}" alt="${escapeHTML(art.alt)}" width="${art.width}" height="${art.height}" loading="lazy"></div>
-      <div class="novel-dialog-footer"><p class="novel-dialog-caption">Three scenes, read from top to bottom.</p><button class="novel-dialog-zoom" type="button" aria-pressed="false">Full size</button></div>
-    </dialog>`;
+    <footer class="yohaku-colophon"><span aria-hidden="true">❦</span><p><a href="${yohakuRoute(tab)}">Return to the title page</a></p></footer>
+    <dialog class="yohaku-dialog" id="yohakuPlateDialog" aria-labelledby="yohakuPlateTitle">
+      <div class="yohaku-dialog-head"><div><p class="yohaku-dialog-label">Yohaku · Plate ${numberLabel(story.number)}</p><h2 id="yohakuPlateTitle">${title}</h2></div><button class="yohaku-dialog-close" type="button" aria-label="Close illustration" autofocus>Close ×</button></div>
+      <div class="yohaku-dialog-stage" tabindex="0" aria-label="Illustration; scroll to explore at full size"><img src="${escapeHTML(art.src)}" alt="${escapeHTML(art.alt)}" width="${art.width}" height="${art.height}" loading="lazy"></div>
+      <div class="yohaku-dialog-footer"><p class="yohaku-dialog-caption">Three scenes, read from top to bottom.</p><button class="yohaku-dialog-zoom" type="button" aria-pressed="false">Full size</button></div>
+    </dialog>
+  </div>`;
+}
 
-  const categorySelect = view.querySelector("#anthologyCategory");
-  const storySelect = view.querySelector("#anthologyStory");
-  const navigate = (category, id, focus) => {
-    const hash = storyRoute(category, id);
-    pendingFocus = {hash, selector: focus};
-    location.hash = hash;
-  };
-  categorySelect.addEventListener("change", () => {
-    const selection = categorySelect.value;
-    const candidates = selection === "all" ? data.stories : data.stories.filter(item => item.category === selection);
-    const next = candidates.find(item => item.id === story.id) || candidates[0];
-    navigate(selection, next.id, "#anthologyCategory");
-  });
-  storySelect.addEventListener("change", () => navigate(categoryID, storySelect.value, "#anthologyStory"));
-  view.querySelectorAll("[data-story-link]").forEach(link => link.addEventListener("click", event => {
-    if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    pendingFocus = {hash: link.getAttribute("href"), selector: "#anthologyStoryTitle"};
+export async function showYohaku(view, parts, {isCurrent}) {
+  const data = await getData();
+  if (!isCurrent()) return;
+  const {tab, story} = parseRoute(data, parts);
+  view.dataset.prototype = "yohaku";
+  if (!story) {
+    document.title = "Yohaku 余白 · Prototypes · Oddly Enough";
+    view.innerHTML = landingHTML(data, tab);
+    return;
+  }
+  document.title = `${numberLabel(story.number)} ${story.displayTitle} · Yohaku 余白 · Oddly Enough`;
+  view.innerHTML = storyHTML(data, tab, story, readLanguage());
+  const article = view.querySelector(".yohaku-story");
+  view.querySelectorAll(".yohaku-lang button").forEach(button => button.addEventListener("click", () => {
+    article.dataset.lang = button.dataset.lang;
+    saveLanguage(button.dataset.lang);
+    view.querySelectorAll(".yohaku-lang button").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
   }));
-  view.querySelector(".anthology-read-text").addEventListener("click", () => {
-    const prose = view.querySelector("#anthologyText");
-    prose.focus({preventScroll: true});
-    prose.scrollIntoView({block: "start", behavior: "instant"});
-  });
-  view.querySelector("[data-anthology-top]").addEventListener("click", () => {
-    categorySelect.focus({preventScroll: true});
-    view.querySelector(".anthology-filters").scrollIntoView({block: "start", behavior: "instant"});
-  });
-  const plateImage = view.querySelector(".anthology-plate img");
-  const error = view.querySelector(".anthology-art-error");
+  const plateImage = view.querySelector(".yohaku-plate img");
+  const error = view.querySelector(".yohaku-art-error");
   plateImage.addEventListener("error", () => { error.hidden = false; });
   plateImage.addEventListener("load", () => { error.hidden = true; });
   view.querySelector("[data-retry-art]").addEventListener("click", () => {
-    plateImage.src = `${art.src}?retry=${Date.now()}`;
-    view.querySelector(".novel-dialog-stage img").src = plateImage.src;
+    plateImage.src = `${story.art.src}?retry=${Date.now()}`;
+    view.querySelector(".yohaku-dialog-stage img").src = plateImage.src;
   });
   bindPlate(view, isCurrent);
-  if (pendingFocus?.hash === location.hash) view.querySelector(pendingFocus.selector)?.focus({preventScroll: true});
-  pendingFocus = null;
+  view.querySelector("#yohakuStoryTitle").focus({preventScroll: true});
 }
 
 function bindPlate(view, isCurrent) {
-  const opener = view.querySelector("[data-anthology-plate]");
-  const dialog = view.querySelector("#anthologyPlateDialog");
-  const stage = dialog.querySelector(".novel-dialog-stage");
-  const zoom = dialog.querySelector(".novel-dialog-zoom");
+  const opener = view.querySelector("[data-yohaku-plate]");
+  const dialog = view.querySelector("#yohakuPlateDialog");
+  const stage = dialog.querySelector(".yohaku-dialog-stage");
+  const zoom = dialog.querySelector(".yohaku-dialog-zoom");
   opener.addEventListener("click", () => {
-    dialog.classList.remove("novel-art-actual");
+    dialog.classList.remove("yohaku-actual");
     zoom.setAttribute("aria-pressed", "false");
     zoom.textContent = "Full size";
     dialog.returnValue = "";
     dialog.showModal();
-    document.body.classList.add("novel-art-open");
+    document.body.classList.add("yohaku-art-open");
     stage.scrollTo(0, 0);
   });
   zoom.addEventListener("click", () => {
-    const actual = dialog.classList.toggle("novel-art-actual");
+    const actual = dialog.classList.toggle("yohaku-actual");
     zoom.setAttribute("aria-pressed", String(actual));
     zoom.textContent = actual ? "Fit plate" : "Full size";
     stage.scrollTo(0, 0);
   });
-  dialog.querySelector(".novel-dialog-close").addEventListener("click", () => dialog.close());
+  dialog.querySelector(".yohaku-dialog-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => {
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
   dialog.addEventListener("close", () => {
-    document.body.classList.remove("novel-art-open");
+    document.body.classList.remove("yohaku-art-open");
     if (isCurrent() && dialog.returnValue !== "route") opener.focus({preventScroll: true});
   });
 }
