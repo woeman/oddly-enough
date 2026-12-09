@@ -94,3 +94,5 @@ The original `data/thicker-papers/v6.md` is unchanged. Its four bracketed illust
 Each plate includes descriptive alternative text, a caption and a **View plate** button. The native dialog supports **Full size** / **Fit plate**, scrolling across the original artwork, Escape to close and focus restoration. The cover image loads eagerly; chapter images load lazily and are cached after being viewed. All five images are 1536 × 1024 WebP files under `art/thicker-papers/`.
 
 The parchment, charcoal and muted green treatment is scoped to Prototypes. Comics, News and Uplink keep their existing appearances. The installed-app shell and service-worker cache advance to edition 16.
+
+Edition 17 centres the cover frontispiece within its wider desktop page; the art and manuscript are unchanged. Live checks confirmed all five images load, chapter links land below the fixed header, and the enlarged viewer supports full-size scrolling, Escape dismissal and focus return.
