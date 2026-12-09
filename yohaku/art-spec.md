@@ -1,5 +1,7 @@
 # 余白 — Art & Interaction Spec
 
+The bilingual reader opens from the Oddly Enough Prototypes shelf. Its current edition uses 26 original landscape illustrations in a continuous indigo, celadon and copper woodcut palette. One cover leads to a numbered index of all 25 individual stories. The earlier concept below records the initial three-panel treatment.
+
 ## 1. Overall Visual Language
 - Palette: warm off-white background (#F7F3EC), soft charcoal text (#2C2A26), copper accent (#B87333) tied to the kettle motif.
 - Typography: a humanist serif for story titles, a clean sans for body. Japanese text uses a readable gothic with slightly generous line-height.

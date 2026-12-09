@@ -2,6 +2,12 @@
 
 A continuous, mobile-friendly funny-pages feed, published at https://woeman.github.io/oddly-enough/.
 
+## Yohaku and the private prototype
+
+Prototypes opens the illustrated bilingual *Yohaku*. The cover lists all 25 stories. Link directly to `#prototypes/yohaku/ja/15` or `#prototypes/yohaku/en/15` for a particular story and language. The approved Japanese manuscript and its English literary translation are in `yohaku/ja.txt` and `yohaku/en.txt`. Each story has an original full plate and a lighter mobile rendition. Language, type size and the most recently opened story are remembered on the device.
+
+Thicker Papers opens at `#prototypes/thicker-papers`. Its existing numbered chapter links pass through the same password form. The current edition ships an encrypted manuscript and five encrypted plates. Closing the page, switching collections or selecting **Lock Thicker Papers** releases the decoded edition. This change applies to the live edition. Earlier public revisions still contain the formerly published files.
+
 ## Finished comic artwork
 
 The collection includes Essential Personnel, The Return, The Hard Years, A Greener Future, Like New and Retirement Income alongside the 39 earlier entries. All 45 records, their artwork and their stable IDs are retained, so existing saved favourites still work. Edition 10 mixes the reading order on every visit.

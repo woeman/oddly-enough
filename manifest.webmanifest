@@ -2,7 +2,7 @@
   "name": "Oddly Enough — The Funny Pages",
   "short_name": "Oddly Enough",
   "description": "A fresh mix of dusty, after-hours illustrated satire",
-  "start_url": "./?edition=19",
+  "start_url": "./?edition=20",
   "scope": "./",
   "display": "standalone",
   "background_color": "#1b1822",
