@@ -1,20 +1,23 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v11`;
+const CACHE_NAME = `${CACHE_PREFIX}v12`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/"].map(path => new URL(path, APP_URL).pathname);
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=11",
-  "./app.js?v=11",
-  "./modes.js?v=11",
-  "./js/disclaimer.js?v=11",
+  "./style.css?v=12",
+  "./app.js?v=12",
+  "./modes.js?v=12",
+  "./js/disclaimer.js?v=12",
   "./proprietors-note.html",
-  "./icon.svg?v=11",
-  "./manifest.webmanifest?v=11",
+  "./icon.svg?v=12",
+  "./manifest.webmanifest?v=12",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
-  "./data/prototypes.json",
+  "./data/editions/2026-12-09/edition.json",
+  "./data/editions/2026-12-09/original.html",
+  "./data/editions/2026-12-09/phone.html",
+  "./data/news/satire-2026-12-09.json",
   "./data/news.json",
   "./data/cedent/index.json",
   "./data/cedent/no-1.json",

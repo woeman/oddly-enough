@@ -1,6 +1,6 @@
 // Oddly Enough · reading modes. COMICS is the original funny-pages feed (app.js);
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
-//   #comics · #prototypes[/<paper>] · #news[/cedent/<edition>[/<page>]] · #uplink
+//   #comics · #prototypes · #news[/section/<section>][/cedent/<edition>[/<page>]] · #news/cedent/<edition>[/<page>] · #uplink
 (() => {
   const MODES = ["comics", "prototypes", "news", "uplink"];
   const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
@@ -54,62 +54,194 @@
     }
   }
 
-  // ---------- PROTOTYPES: the thicker-papers edition ----------
-  const PAPER_STYLE = {"the-kitchen-table": "kt", "the-sunday-ledger": "sl", "the-pay-packet": "pp", "the-last-straw": "ls"};
-  const paras = list => list.map(p => `<p>${p}</p>`).join("");
+  // ---------- PROTOTYPES: the latest Sunday Papers newspaper edition, shown whole ----------
+  // The edition files in data/editions/<date>/ are copied byte-for-byte from woeman/sunday-papers.
+  // Shown in a frame so the edition's own stylesheet lays out its four-paper grid.
+  const EDITION = {date: "2026-12-09"};
+  const phoneQuery = matchMedia("(max-width: 720px)");
 
-  async function showPrototypes(paperId) {
-    const view = views.prototypes;
-    if (!view.innerHTML.trim()) view.innerHTML = '<p class="loading">Setting the type…</p>';
-    const data = await getJSON("./data/prototypes.json");
-    const ed = data.edition;
-    const paper = data.papers.find(p => p.id === paperId);
-    document.title = (paper ? paper.name + " · " : "") + "Prototypes · Oddly Enough";
-    const head = `<div class="feed-heading mode-heading"><div><p class="edition-label">PROTOTYPES · ${esc(ed.label.toUpperCase())}</p>
-      <p class="feed-note">${esc(ed.name)} No. ${esc(ed.no)}, “${esc(ed.title)}” · ${esc(ed.date)}</p></div></div>`;
-    if (!paper) {
-      view.innerHTML = head + `<p class="mode-intro">One week of real news, read from four political positions. Pick a paper. The columnists are invented; the facts are reported and sourced.</p>
-        <section class="paper-grid" aria-label="The four papers">${data.papers.map((p, i) => `
-          <a class="post paper-card ${PAPER_STYLE[p.id]}" href="#prototypes/${esc(p.id)}">
-            <div class="post-head"><span class="stamp">${esc(p.position)}</span><span class="number">PAPER / ${String(i + 1).padStart(2, "0")}</span></div>
-            <h2 class="paper-mast">${esc(p.name)}</h2>
-            <ul class="paper-heads">${p.pieces.map(x => `<li>${esc(x.title)}</li>`).join("")}</ul>
-            <span class="paper-open">Read ${esc(p.name)} →</span></a>`).join("")}
-        </section>
-        <section class="post numbers-box" aria-labelledby="numbersTitle"><div class="post-head"><span class="stamp">The edition in three numbers</span></div>
-          <h2 id="numbersTitle">Three numbers</h2><div class="numbers">${data.numbers.map(n => `<div><b>${esc(n.figure)}</b><h3>${esc(n.title)}</h3><p>${n.text}</p></div>`).join("")}</div></section>
-        <p class="fin">${esc(ed.note.toUpperCase())}</p>`;
-      return;
-    }
-    const i = data.papers.indexOf(paper);
-    const prev = data.papers[(i + 3) % 4], next = data.papers[(i + 1) % 4];
-    view.innerHTML = head + `<nav class="crumbs" aria-label="Prototype navigation"><a href="#prototypes">← All four papers</a><span><a href="#prototypes/${esc(prev.id)}">‹ ${esc(prev.name)}</a> · <a href="#prototypes/${esc(next.id)}">${esc(next.name)} ›</a></span></nav>
-      <header class="paper-masthead ${PAPER_STYLE[paper.id]}"><p class="stamp">${esc(paper.position)}</p><h1>${esc(paper.name)}</h1><p>${esc(ed.date)} · No. ${esc(ed.no)} · “${esc(ed.title)}”</p></header>
-      <div class="feed">${paper.pieces.map(x => `
-        <article class="post column ${PAPER_STYLE[paper.id]}" id="${esc(x.id)}">
-          <div class="post-head"><span class="stamp">${esc(x.topicKicker)} · ${esc(x.kicker)}</span><span class="number">${esc(x.topic)}</span></div>
-          <h2>${esc(x.title)}</h2><p class="byline">By ${esc(x.by)}</p>
-          <div class="column-body">${paras(x.body)}</div>
-          ${x.draws ? `<p class="draws"><b>Draws on</b> ${x.draws}</p>` : ""}
-        </article>`).join("")}
-        <aside class="post thinkers ${PAPER_STYLE[paper.id]}" aria-labelledby="thinkersTitle">
-          <div class="post-head"><span class="stamp">Thinkers cited</span><span class="number">${paper.thinkers.length} NAMES</span></div>
-          <h2 id="thinkersTitle">Why these authors?</h2>
-          <dl>${paper.thinkers.map(t => `<div><dt>${esc(t.name)} <small>${esc(t.meta.split(" · ")[0])}</small></dt>
-            <dd><p class="work">${t.work}</p><p>${esc(t.argument)}</p><p class="why"><b>Why here:</b> ${esc(t.why)}</p></dd></div>`).join("")}</dl>
-        </aside></div>
-      <p class="fin">${esc(ed.note.toUpperCase())}</p>`;
+  function fitFrame(frame) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc) return;
+      const h = Math.max(doc.documentElement.scrollHeight, doc.body ? doc.body.scrollHeight : 0);
+      if (h) frame.style.height = h + 4 + "px";
+    } catch { /* Cross-origin would leave the default height. */ }
   }
 
-  // ---------- NEWS: reported stories and the Sedent (Cedent) editions ----------
+  async function showPrototypes() {
+    const view = views.prototypes;
+    const meta = await getJSON(`./data/editions/${EDITION.date}/edition.json`);
+    const file = phoneQuery.matches && meta.phone ? "phone.html" : "original.html";
+    const src = `./data/editions/${EDITION.date}/${file}`;
+    const dateText = new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {weekday: "long", day: "numeric", month: "long", year: "numeric"});
+    document.title = `${meta.name} No. ${meta.no} · Prototypes · Oddly Enough`;
+    const existing = view.querySelector("iframe.edition-frame");
+    if (existing && view.dataset.edition === meta.id) {
+      if (!existing.src.endsWith(src.slice(1))) existing.src = src;
+      return;
+    }
+    view.dataset.edition = meta.id;
+    const doc = await getHTML(`./data/editions/${EDITION.date}/original.html`);
+    EDITION_NO = meta.no;
+    const numbers = numbersPanel(editionSections(doc));
+    view.innerHTML = `<div class="feed-heading mode-heading edition-head"><div><p class="edition-label">PROTOTYPES · THE THICKER PAPERS · ${esc(meta.kind.toUpperCase())} EDITION</p>
+        <p class="feed-note">${esc(meta.name)} No. ${esc(meta.no)} · “${esc(meta.title)}” · ${esc(dateText)}</p></div>
+        <a class="edition-open" href="${esc(src)}" target="_blank" rel="noopener">Open full page ↗</a></div>
+      <iframe class="edition-frame" sandbox="allow-same-origin" src="${esc(src)}" title="${esc(meta.name)} No. ${esc(meta.no)}, ${esc(meta.title)}: the four papers" loading="eager"></iframe>
+      <div class="edition-numbers">${numbers}</div>
+      <p class="fin">EDITION SHOWN AS PUBLISHED IN SUNDAY PAPERS · FOUR PAPERS, FOUR READINGS</p>`;
+    const frame = view.querySelector("iframe.edition-frame");
+    frame.addEventListener("load", () => {
+      fitFrame(frame);
+      try {
+        const doc = frame.contentDocument;
+        if (doc && "ResizeObserver" in window) new ResizeObserver(() => fitFrame(frame)).observe(doc.documentElement);
+        doc?.querySelectorAll("img").forEach(img => img.addEventListener("load", () => fitFrame(frame)));
+      } catch { /* ignore */ }
+    });
+  }
+  phoneQuery.addEventListener("change", () => { if (current === "prototypes") showPrototypes(); });
+
+  // ---------- NEWS: dashboard (latest edition by paper), Cedent volumes, stories, today's dispatches ----------
+  const paras = list => list.map(p => `<p>${p}</p>`).join("");
+  const PAPERS = [
+    {id: "kitchen-table", name: "The Kitchen Table", style: "kt", position: "Centre-left · measured"},
+    {id: "sunday-ledger", name: "The Sunday Ledger", style: "sl", position: "Centre-right · measured"},
+    {id: "pay-packet", name: "The Pay Packet", style: "pp", position: "Hard left · derisive satire"},
+    {id: "last-straw", name: "The Last Straw", style: "ls", position: "Hard right · derisive satire"},
+  ];
+  const SECTIONS = [...PAPERS, {id: "three-numbers", name: "The Three Numbers", style: "ced", position: "The edition in three figures"}];
+  const htmlCache = {};
+  function getHTML(path) {
+    if (!htmlCache[path]) htmlCache[path] = fetch(path).then(r => { if (!r.ok) throw new Error(path + " " + r.status); return r.text(); })
+      .then(text => new DOMParser().parseFromString(text, "text/html"))
+      .catch(error => { delete htmlCache[path]; throw error; });
+    return htmlCache[path];
+  }
+  const txt = el => el ? el.textContent.replace(/\s+/g, " ").trim() : "";
+  const inner = el => el ? el.innerHTML.trim() : "";
+
+  // Reads the four-paper grid and the shared reporting straight out of the edition file (an unchanged copy).
+  function editionSections(doc) {
+    return [...doc.querySelectorAll("section.sheet")].map(sheet => ({
+      id: sheet.id,
+      kicker: txt(sheet.querySelector(".kicker")),
+      title: txt(sheet.querySelector("h1")),
+      report: [...sheet.querySelectorAll(".columns p")].map(inner),
+      sources: [...sheet.querySelectorAll(".sourceblock a")].map(a => ({label: txt(a), url: a.getAttribute("href")})),
+      judgement: inner(sheet.querySelector(".judgement")).replace(/^<b>Editorial check:<\/b>\s*/, ""),
+      pieces: [...sheet.querySelectorAll(".four .piece")].map(piece => {
+        const bys = [...piece.querySelectorAll(".by")].map(txt);
+        return {
+          id: piece.id,
+          paper: bys[0] || "",
+          title: txt(piece.querySelector("h3")),
+          deck: txt(piece.querySelector(".deck")),
+          by: bys[1] || "",
+          body: [...piece.querySelectorAll(":scope > p")].filter(p => !p.matches(".deck,.by,.brief")).map(inner),
+          draws: inner(piece.querySelector(".brief")).replace(/^<b>Draws on:<\/b>\s*/, ""),
+        };
+      }),
+    }));
+  }
+
+  const linkList = (list, label = "Sources") => list.length ? `<details class="transcript sources"><summary>${esc(label)} · ${list.length}</summary><ol>${list.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join("")}</ol></details>` : "";
+
+  function paperPanel(paper, pages) {
+    const mine = pages.map(pg => ({pg, piece: pg.pieces.find(x => x.paper.startsWith(paper.name))})).filter(x => x.piece);
+    return `<header class="paper-masthead ${paper.style} compact"><p class="stamp">${esc(paper.position)}</p><h2>${esc(paper.name)}</h2><p>Four readings from edition No. ${esc(EDITION_NO)}</p></header>
+      <div class="feed">${mine.map(({pg, piece}) => `
+        <article class="post column ${paper.style}" id="dash-${esc(piece.id)}">
+          <div class="post-head"><span class="stamp">${esc(pg.kicker)}</span><span class="number">${esc(pg.title)}</span></div>
+          <h2>${esc(piece.title)}</h2>${piece.deck ? `<p class="standfirst">${esc(piece.deck)}</p>` : ""}
+          ${piece.by ? `<p class="byline">By ${esc(piece.by)}</p>` : ""}
+          <div class="column-body">${paras(piece.body)}</div>
+          ${piece.draws ? `<p class="draws"><b>Draws on</b> ${piece.draws}</p>` : ""}
+          <details class="transcript"><summary>The shared reporting on this story</summary>
+            <div class="column-body">${paras(pg.report)}</div>${pg.judgement ? `<p class="ck-note"><b>Editorial check:</b> ${pg.judgement}</p>` : ""}${linkList(pg.sources)}</details>
+        </article>`).join("")}</div>`;
+  }
+  let EDITION_NO = "06";
+
+  // No. 06 prints no "three numbers" box, so these three figures are taken from the edition's own shared reporting.
+  function numbersPanel(pages) {
+    const page = id => pages.find(p => p.id === id);
+    const grab = (id, re) => { const pg = page(id); const m = pg ? pg.report.map(r => r.replace(/<[^>]+>/g, "")).join(" ").match(re) : null; return {pg, value: m ? m[1] : ""}; };
+    const a = grab("p1", /cash rate target at ([\d.]+%)/);
+    const b = grab("p3", /(€[\d.]+\s*million) in new civilian-shelter commitments/);
+    const c = grab("p4", /survey of [\d,]+ travellers: (\d+%) thought overseas travel felt riskier/);
+    const items = [
+      {figure: a.value, title: "The cash rate, held", text: `On 8 December the RBA unanimously kept the cash rate target at ${a.value}.`, pg: a.pg},
+      {figure: b.value, title: "New civilian-shelter commitments", text: `A Finland summit produced ${b.value} in new civilian-shelter commitments, Reuters reported on 8 December.`, pg: b.pg},
+      {figure: c.value, title: "Travel feels riskier", text: `The Insurance Council of Australia’s 7 December media release reports a survey of 1,001 travellers: ${c.value} thought overseas travel felt riskier than usual.`, pg: c.pg},
+    ];
+    return `<section class="post numbers-box" aria-labelledby="dashNumbersTitle">
+      <div class="post-head"><span class="stamp">The edition in three numbers</span><span class="number">NO. ${esc(EDITION_NO)}</span></div>
+      <h2 id="dashNumbersTitle">Three numbers</h2>
+      <div class="numbers">${items.map(n => `<div><b>${esc(n.figure)}</b><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p>${linkList(n.pg ? n.pg.sources : [])}</div>`).join("")}</div>
+      <p class="ck-note">Edition No. ${esc(EDITION_NO)} has no printed “three numbers” box. These three figures are taken from its own shared reporting on its lead, world conflicts and insurance desk pages, each with that page’s sources.</p>
+    </section>`;
+  }
+
+  function cedentAllPages(ed) {
+    return `<header class="paper-masthead ced compact"><p class="stamp">${esc(ed.ribbon)}</p><h2>${esc(ed.masthead)} · ${esc(ed.no)}</h2><p class="ced-tag">${esc(ed.tagline)}</p><p>${esc(ed.datebar)}</p><p class="ced-stand">${esc(ed.standfirst)}</p></header>
+      <nav class="chips page-chips" aria-label="Pages of Cedent ${esc(ed.no)}">${ed.pages.map(p => `<a href="#cedent-page-${p.n}" data-scroll="cedent-page-${p.n}">${p.n} · ${esc(p.title)}</a>`).join("")}</nav>
+      <div class="feed">${ed.pages.map(pg => `
+        <article class="post cedent-page" id="cedent-page-${pg.n}" aria-labelledby="cedPageTitle${pg.n}">
+          <div class="post-head"><span class="stamp">Cedent · ${esc(ed.no)} · page ${pg.n} of ${ed.pages.length}</span><span class="number">${esc(ed.date.toUpperCase())}</span></div>
+          <h3 class="ced-page-title" id="cedPageTitle${pg.n}">${esc(pg.title)}</h3>${pg.blurb ? `<p class="standfirst">${esc(pg.blurb)}</p>` : ""}
+          <div class="ced-body">${blocksHTML(pg.blocks)}</div>
+        </article>`).join("")}</div>
+      <p class="source">Text edition, typeset for Oddly Enough; the engravings and charts are left out.</p>`;
+  }
+
+  function satireCard(item, i) {
+    return `<article class="post news-card satire-card" id="dispatch-${esc(item.id)}">
+      <div class="post-head"><span class="stamp">${esc(item.kicker)}</span><span class="number">DISPATCH / ${String(i + 1).padStart(3, "0")}</span></div>
+      <h2>${esc(item.headline)}</h2>
+      <div class="satire-block"><p class="block-label">Satire</p><div class="column-body">${paras(item.satire.map(esc))}</div></div>
+      <div class="facts-block"><p class="block-label">What was reported</p><ul>${item.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
+      ${linkList(item.sources)}
+    </article>`;
+  }
+
   async function showNews(rest) {
     const view = views.news;
-    if (!view.innerHTML.trim()) view.innerHTML = '<p class="loading">Fetching the wires…</p>';
-    if (rest[0] === "cedent" && rest[1]) return showCedent(rest[1], Number(rest[2]) || 1);
     document.title = "News · Oddly Enough";
-    const [news, ced] = await Promise.all([getJSON("./data/news.json"), getJSON("./data/cedent/index.json")]);
-    view.innerHTML = `<div class="feed-heading mode-heading"><div><p class="edition-label">NEWS · REPORTED, SOURCED, UNSPUN</p>
-      <p class="feed-note">Reporting closed ${esc(news.updated)}.</p></div></div>
+    let section = SECTIONS[0].id, vol = "", legacyPage = 0;
+    if (rest[0] === "cedent") { vol = rest[1] || ""; legacyPage = Number(rest[2]) || 0; }
+    else if (rest[0] === "section") { section = rest[1] || section; if (rest[2] === "cedent") vol = rest[3] || ""; }
+    else if (rest[0]) section = rest[0];
+    if (!SECTIONS.some(x => x.id === section)) section = SECTIONS[0].id;
+    const [doc, meta, news, ced, satire] = await Promise.all([
+      getHTML(`./data/editions/${EDITION.date}/original.html`),
+      getJSON(`./data/editions/${EDITION.date}/edition.json`),
+      getJSON("./data/news.json"),
+      getJSON("./data/cedent/index.json"),
+      getJSON("./data/news/satire-2026-12-09.json"),
+    ]);
+    EDITION_NO = meta.no;
+    const pages = editionSections(doc);
+    const sec = SECTIONS.find(x => x.id === section);
+    const paper = PAPERS.find(x => x.id === sec.id);
+    const volMeta = ced.editions.find(e => e.id === vol);
+    const volData = volMeta ? await getJSON(`./data/cedent/${encodeURIComponent(volMeta.id)}.json`) : null;
+    view.innerHTML = `<div class="feed-heading mode-heading"><div><p class="edition-label">NEWS · DASHBOARD, EDITIONS AND DISPATCHES</p>
+        <p class="feed-note">Dashboard from ${esc(meta.name)} No. ${esc(meta.no)}, ${esc(new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {day: "numeric", month: "long", year: "numeric"}))} · dispatches for ${esc(satire.date)}.</p></div></div>
+      <form class="picker" aria-labelledby="dashLabel">
+        <label id="dashLabel" for="dashSelect">Dashboard · choose a paper</label>
+        <select id="dashSelect" name="section">${SECTIONS.map(x => `<option value="${esc(x.id)}"${x.id === sec.id ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</select>
+      </form>
+      <div id="dashPanel" class="dash-panel">${paper ? paperPanel(paper, pages) : numbersPanel(pages)}</div>
+      <form class="picker" aria-labelledby="cedLabel">
+        <label id="cedLabel" for="cedentSelect">Sedent · Cedent volumes</label>
+        <select id="cedentSelect" name="volume"><option value=""${volMeta ? "" : " selected"}>Choose a volume…</option>${ced.editions.map(e => `<option value="${esc(e.id)}"${volMeta && e.id === volMeta.id ? " selected" : ""}>Cedent ${esc(e.no)} · ${esc(e.date)}</option>`).join("")}</select>
+        <p class="picker-note">${esc(ced.about)}</p>
+      </form>
+      <div id="cedentPanel" class="dash-panel">${volData ? cedentAllPages(volData) : ""}</div>
+      <div class="feed-heading mode-heading sub" id="stories"><div><p class="edition-label">REPORTED STORIES · EDITION NO. 05, 8 DECEMBER</p>
+        <p class="feed-note">Reporting closed ${esc(news.updated)}.</p></div></div>
       <div class="feed">${news.stories.map((s, i) => `
         <article class="post news-card" id="news-${esc(s.id)}">
           <div class="post-head"><span class="stamp">${esc(s.kicker)}</span><span class="number">NEWS / ${String(i + 1).padStart(3, "0")}</span></div>
@@ -120,16 +252,33 @@
           <div class="post-actions"><span class="source">${esc(s.note)}</span></div>
         </article>`).join("")}
       </div>
-      <div class="feed-heading mode-heading sub" id="sedent"><div><p class="edition-label">SEDENT · THE SATIRICAL FINANCIAL PAPER</p>
-        <p class="feed-note">${esc(ced.about)}</p></div></div>
-      <div class="feed edition-list">${ced.editions.map(e => `
-        <a class="post edition-card" href="#news/cedent/${esc(e.id)}">
-          <div class="post-head"><span class="stamp">Cedent · ${esc(e.no)}</span><span class="number">${esc(e.date.toUpperCase())}</span></div>
-          <h2>${esc(e.lead || "Edition " + e.no)}</h2>
-          <p class="source">${e.pages.length} pages · about ${Number(e.words).toLocaleString("en-AU")} words · ${e.pages.map(esc).join(" · ")}</p>
-          <span class="paper-open">Read ${esc(e.no)} →</span></a>`).join("")}
-      </div><p class="fin">REAL STORIES, REAL LINKS · CEDENT IS SATIRE: FIGURES MARKED ● ARE REAL, THE REST ARE SAMPLE</p>`;
+      <div class="feed-heading mode-heading sub" id="dispatches"><div><p class="edition-label">${esc(satire.heading.toUpperCase())}</p>
+        <p class="feed-note">${esc(satire.note)}</p></div></div>
+      <div class="feed">${satire.items.map(satireCard).join("")}</div>
+      <p class="fin">REAL STORIES, REAL LINKS · SATIRE IS LABELLED · CEDENT IS SATIRE: FIGURES MARKED ● ARE REAL, THE REST ARE SAMPLE</p>`;
+
+    const dash = $("#dashSelect"), cedSel = $("#cedentSelect");
+    let focusId = null;
+    const go = event => {
+      focusId = event.target.id;
+      const s = dash.value, v = cedSel.value;
+      const hash = (v || s !== SECTIONS[0].id) ? `#news/section/${s}${v ? `/cedent/${v}` : ""}` : "#news";
+      if (location.hash !== hash) history.replaceState(null, "", hash);
+      const y = window.scrollY;
+      showNews(hash.replace(/^#news\/?/, "").split("/").filter(Boolean)).then(() => {
+        window.scrollTo(0, y);
+        if (focusId) $("#" + focusId)?.focus({preventScroll: true});
+      });
+    };
+    dash.addEventListener("change", go);
+    cedSel.addEventListener("change", go);
+    view.querySelectorAll("[data-scroll]").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      document.getElementById(a.dataset.scroll)?.scrollIntoView({behavior: "smooth", block: "start"});
+    }));
+    if (legacyPage) document.getElementById(`cedent-page-${legacyPage}`)?.scrollIntoView({block: "start"});
   }
+
 
   function blocksHTML(blocks) {
     let html = "", list = null, dl = null;
@@ -154,25 +303,6 @@
     return html;
   }
 
-  async function showCedent(id, page) {
-    const view = views.news;
-    const [ced, ed] = await Promise.all([getJSON("./data/cedent/index.json"), getJSON(`./data/cedent/${encodeURIComponent(id)}.json`)]);
-    const pg = ed.pages[Math.min(Math.max(page, 1), ed.pages.length) - 1];
-    document.title = `Cedent ${ed.no} · ${pg.title} · Oddly Enough`;
-    view.innerHTML = `<nav class="crumbs" aria-label="Edition navigation"><a href="#news">← News</a>
-        <span>${ced.editions.map(e => e.id === ed.id ? `<b aria-current="page">${esc(e.no)}</b>` : `<a href="#news/cedent/${esc(e.id)}">${esc(e.no)}</a>`).join(" · ")}</span></nav>
-      <header class="paper-masthead ced"><p class="stamp">${esc(ed.ribbon)}</p><h1>${esc(ed.masthead)}</h1><p class="ced-tag">${esc(ed.tagline)}</p>
-        <p>${esc(ed.datebar)}</p><p class="ced-stand">${esc(ed.standfirst)}</p></header>
-      <nav class="chips page-chips" aria-label="Pages of Cedent ${esc(ed.no)}">${ed.pages.map(p => `<a href="#news/cedent/${esc(ed.id)}/${p.n}" class="${p.n === pg.n ? "active" : ""}"${p.n === pg.n ? ' aria-current="page"' : ""}>${p.n} · ${esc(p.title)}</a>`).join("")}</nav>
-      <article class="post cedent-page" aria-labelledby="cedPageTitle">
-        <div class="post-head"><span class="stamp">Cedent · ${esc(ed.no)} · page ${pg.n} of ${ed.pages.length}</span><span class="number">${esc(ed.date.toUpperCase())}</span></div>
-        <h2 id="cedPageTitle">${esc(pg.title)}</h2>${pg.blurb ? `<p class="standfirst">${esc(pg.blurb)}</p>` : ""}
-        <div class="ced-body">${blocksHTML(pg.blocks)}</div>
-        <div class="post-actions"><span class="source">Text edition, typeset for Oddly Enough; the engravings and charts are left out.</span></div>
-      </article>
-      <nav class="crumbs pager" aria-label="Page turner">${pg.n > 1 ? `<a href="#news/cedent/${esc(ed.id)}/${pg.n - 1}">‹ Page ${pg.n - 1}</a>` : "<span></span>"}${pg.n < ed.pages.length ? `<a href="#news/cedent/${esc(ed.id)}/${pg.n + 1}">Page ${pg.n + 1} ›</a>` : ""}</nav>`;
-  }
-
   // ---------- UPLINK: Intergram's business feed, loaded only on first visit ----------
   let uplinkLoading = null;
   async function showUplink(rest) {
@@ -180,9 +310,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=11";
+      css.href = "./uplink/uplink.css?v=12";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=11").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=12").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);
