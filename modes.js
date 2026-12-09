@@ -1,6 +1,6 @@
 // Oddly Enough · reading modes. COMICS is the original funny-pages feed (app.js);
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
-//   #comics · #prototypes · #news[/section/<section>][/cedent/<edition>[/<page>]] · #news/cedent/<edition>[/<page>] · #uplink
+//   #comics · #prototypes · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
   const MODES = ["comics", "prototypes", "news", "uplink"];
   const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
@@ -54,94 +54,57 @@
     }
   }
 
-  // ---------- PROTOTYPES: "Thicker Papers", the satirical novel prototype ----------
-  // data/prototypes/ holds thicker-papers-vol-1.json and index.json copied byte-for-byte from
-  // woeman/sunday-papers site/prototypes/. The rendering follows sunday-papers site/prototypes.js:
-  // the work header, the chapter list, and the chapters with ⁂ section breaks and hard line breaks.
-  const NOVEL = {dir: "./data/prototypes/"};
-  const NUM_WORDS = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"];
-  const numWord = n => NUM_WORDS[n] || String(n);
-  const roman = n => { let o = ""; for (const [v, l] of [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]) while (n >= v) { o += l; n -= v; } return o || "I"; };
-  // *italic* and **bold** inside a paragraph; everything else is plain text
-  const novelInline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
-  const isNovelBreak = p => typeof p === "string" && /^(-{3,}|(\*?\*\s*){2,}\*?\*)$/.test(p.trim().replace(/\\/g, ""));
-  function novelParagraphs(list) {
-    let first = true;
-    return list.map(p => {
-      if (p && typeof p === "object") return p.h ? `<h4 class="novel-sub">${novelInline(p.h)}</h4>` : "";
-      if (isNovelBreak(p)) { first = true; return `<p class="novel-break" role="separator" aria-label="Section break">⁂</p>`; }
-      const cls = first ? ' class="novel-first"' : ""; first = false;
-      // A newline inside a paragraph is a hard line break in the manuscript
-      return `<p${cls}>${novelInline(p).replace(/\n/g, "<br>")}</p>`;
-    }).join("");
+  // ---------- PROTOTYPES: the latest Sunday Papers newspaper edition, shown whole ----------
+  // The edition files in data/editions/<date>/ are copied byte-for-byte from woeman/sunday-papers.
+  // Shown in a frame so the edition's own stylesheet lays out its four-paper grid.
+  const EDITION = {date: "2026-12-09"};
+  const phoneQuery = matchMedia("(max-width: 720px)");
+
+  function fitFrame(frame) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc) return;
+      const h = Math.max(doc.documentElement.scrollHeight, doc.body ? doc.body.scrollHeight : 0);
+      if (h) frame.style.height = h + 4 + "px";
+    } catch { /* Cross-origin would leave the default height. */ }
   }
 
-  function novelChapter(work, ch) {
-    return `<article class="post novel-chapter" id="novel-ch-${ch.n}" data-n="${ch.n}" aria-labelledby="novel-t-${ch.n}">
-      <p class="novel-running"><span>${esc(work.title)}</span><span>Folio ${roman(ch.n)}</span></p>
-      <header class="novel-head">
-        ${ch.plate ? `<p class="novel-plate"><span>Plate, to be engraved:</span> ${esc(ch.plate)}</p>` : ""}
-        <p class="novel-num"><span aria-hidden="true">✦</span> Chapter ${numWord(ch.n)} <span aria-hidden="true">✦</span></p>
-        <h3 class="novel-title" id="novel-t-${ch.n}">${esc(ch.title)}</h3>
-        ${ch.scope ? `<p class="novel-scope">${esc(ch.scope)}</p>` : ""}
-      </header>
-      ${ch.authorNote ? `<p class="novel-slip"><span>Author’s note</span> ${esc(ch.authorNote)}</p>` : ""}
-      <div class="novel-text" lang="en-AU">${novelParagraphs(ch.paragraphs || [])}</div>
-      <p class="novel-end" aria-hidden="true">· · ·</p>
-      <nav class="crumbs novel-pager" aria-label="Chapter navigation">${ch.n > 1 ? `<a href="#prototypes/${ch.n - 1}">‹ Chapter ${numWord(ch.n - 1)}</a>` : `<a href="#prototypes">‹ Contents</a>`}${ch.n < work.chapters.length ? `<a href="#prototypes/${ch.n + 1}">Chapter ${numWord(ch.n + 1)} ›</a>` : "<span></span>"}</nav>
-    </article>`;
-  }
-
-  let novelShown = null;
-  async function showPrototypes(arg) {
+  async function showPrototypes() {
     const view = views.prototypes;
-    const chapter = Number(arg) || 0;
-    if (novelShown && view.querySelector(".novel-work")) {
-      if (chapter) scrollToNovelChapter(chapter);
+    const meta = await getJSON(`./data/editions/${EDITION.date}/edition.json`);
+    const file = phoneQuery.matches && meta.phone ? "phone.html" : "original.html";
+    const src = `./data/editions/${EDITION.date}/${file}`;
+    const dateText = new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {weekday: "long", day: "numeric", month: "long", year: "numeric"});
+    document.title = `${meta.name} No. ${meta.no} · Prototypes · Oddly Enough`;
+    const existing = view.querySelector("iframe.edition-frame");
+    if (existing && view.dataset.edition === meta.id) {
+      if (!existing.src.endsWith(src.slice(1))) existing.src = src;
       return;
     }
-    const shelf = await getJSON(`${NOVEL.dir}index.json`);
-    const entry = (shelf.works || [])[0];
-    const work = await getJSON(`${NOVEL.dir}${entry.src}`);
-    document.title = `${work.title} · Prototypes · Oddly Enough`;
-    const words = work.chapters.reduce((s, c) => s + (c.paragraphs || []).filter(p => typeof p === "string" && !isNovelBreak(p)).join(" ").split(/\s+/).filter(Boolean).length, 0);
-    view.innerHTML = `<header class="novel-front">
-        <p class="edition-label">PROTOTYPES · ${esc(entry.kicker || "").toUpperCase()}</p>
-        <p class="novel-eyebrow"><span aria-hidden="true">✦</span> Prototype · not for circulation <span aria-hidden="true">✦</span></p>
-        <h2 class="novel-name">${esc(work.title)}</h2>
-        <p class="novel-sub-title">${esc(work.subtitle || "")}</p>
-        <p class="novel-blurb">${esc(entry.blurb || "")}</p>
-        <p class="novel-meta">${work.chapters.length} chapters · about ${words.toLocaleString("en-AU")} words · revision ${esc(work.revision || "")}</p>
-      </header>
-      <nav class="novel-contents" aria-label="Chapters"><p class="novel-contents-label">Contents</p><ol>${work.chapters.map(c => `<li><a href="#prototypes/${c.n}" data-novel-n="${c.n}"><span class="novel-contents-n">Chapter ${numWord(c.n)}</span><span class="novel-contents-t">${esc(c.title)}</span></a></li>`).join("")}</ol></nav>
-      <div class="feed novel-work">${work.chapters.map(c => novelChapter(work, c)).join("")}</div>
-      <p class="fin">A PROTOTYPE FROM SUNDAY PAPERS · REVISION ${esc((work.revision || "").toUpperCase())} · DRAFT PAGES, NOT FOR CIRCULATION</p>`;
-    novelShown = work.id;
-    view.querySelectorAll("[data-novel-n]").forEach(a => a.addEventListener("click", e => {
-      e.preventDefault();
-      const n = Number(a.dataset.novelN);
-      history.pushState(null, "", `#prototypes/${n}`);
-      scrollToNovelChapter(n);
-    }));
-    if (chapter) requestAnimationFrame(() => scrollToNovelChapter(chapter));
+    view.dataset.edition = meta.id;
+    const doc = await getHTML(`./data/editions/${EDITION.date}/original.html`);
+    EDITION_NO = meta.no;
+    const numbers = numbersPanel(editionSections(doc));
+    view.innerHTML = `<div class="feed-heading mode-heading edition-head"><div><p class="edition-label">PROTOTYPES · THE THICKER PAPERS · ${esc(meta.kind.toUpperCase())} EDITION</p>
+        <p class="feed-note">${esc(meta.name)} No. ${esc(meta.no)} · “${esc(meta.title)}” · ${esc(dateText)}</p></div>
+        <a class="edition-open" href="${esc(src)}" target="_blank" rel="noopener">Open full page ↗</a></div>
+      <iframe class="edition-frame" sandbox="allow-same-origin" src="${esc(src)}" title="${esc(meta.name)} No. ${esc(meta.no)}, ${esc(meta.title)}: the four papers" loading="eager"></iframe>
+      <div class="edition-numbers">${numbers}</div>
+      <p class="fin">EDITION SHOWN AS PUBLISHED IN SUNDAY PAPERS · FOUR PAPERS, FOUR READINGS</p>`;
+    const frame = view.querySelector("iframe.edition-frame");
+    frame.addEventListener("load", () => {
+      fitFrame(frame);
+      try {
+        const doc = frame.contentDocument;
+        if (doc && "ResizeObserver" in window) new ResizeObserver(() => fitFrame(frame)).observe(doc.documentElement);
+        doc?.querySelectorAll("img").forEach(img => img.addEventListener("load", () => fitFrame(frame)));
+      } catch { /* ignore */ }
+    });
   }
-  function scrollToNovelChapter(n) {
-    const el = document.getElementById(`novel-ch-${n}`);
-    if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 12), behavior: "auto"});
-  }
+  phoneQuery.addEventListener("change", () => { if (current === "prototypes") showPrototypes(); });
 
-  // The latest Sunday Papers newspaper edition, copied byte-for-byte into data/editions/<date>/; the NEWS dashboard reads it.
-  const EDITION = {date: "2026-12-09"};
-
-  // ---------- NEWS: dashboard (latest edition by paper), Cedent volumes, stories, today's dispatches ----------
+  // ---------- NEWS: Cedent volumes, reported stories, today's dispatches ----------
   const paras = list => list.map(p => `<p>${p}</p>`).join("");
-  const PAPERS = [
-    {id: "kitchen-table", name: "The Kitchen Table", style: "kt", position: "Centre-left · measured"},
-    {id: "sunday-ledger", name: "The Sunday Ledger", style: "sl", position: "Centre-right · measured"},
-    {id: "pay-packet", name: "The Pay Packet", style: "pp", position: "Hard left · derisive satire"},
-    {id: "last-straw", name: "The Last Straw", style: "ls", position: "Hard right · derisive satire"},
-  ];
-  const SECTIONS = [...PAPERS, {id: "three-numbers", name: "The Three Numbers", style: "ced", position: "The edition in three figures"}];
   const htmlCache = {};
   function getHTML(path) {
     if (!htmlCache[path]) htmlCache[path] = fetch(path).then(r => { if (!r.ok) throw new Error(path + " " + r.status); return r.text(); })
@@ -153,45 +116,17 @@
   const inner = el => el ? el.innerHTML.trim() : "";
 
   // Reads the four-paper grid and the shared reporting straight out of the edition file (an unchanged copy).
+  // Reads each page's shared reporting and sources straight out of the edition file (an unchanged copy).
   function editionSections(doc) {
     return [...doc.querySelectorAll("section.sheet")].map(sheet => ({
       id: sheet.id,
-      kicker: txt(sheet.querySelector(".kicker")),
-      title: txt(sheet.querySelector("h1")),
       report: [...sheet.querySelectorAll(".columns p")].map(inner),
       sources: [...sheet.querySelectorAll(".sourceblock a")].map(a => ({label: txt(a), url: a.getAttribute("href")})),
-      judgement: inner(sheet.querySelector(".judgement")).replace(/^<b>Editorial check:<\/b>\s*/, ""),
-      pieces: [...sheet.querySelectorAll(".four .piece")].map(piece => {
-        const bys = [...piece.querySelectorAll(".by")].map(txt);
-        return {
-          id: piece.id,
-          paper: bys[0] || "",
-          title: txt(piece.querySelector("h3")),
-          deck: txt(piece.querySelector(".deck")),
-          by: bys[1] || "",
-          body: [...piece.querySelectorAll(":scope > p")].filter(p => !p.matches(".deck,.by,.brief")).map(inner),
-          draws: inner(piece.querySelector(".brief")).replace(/^<b>Draws on:<\/b>\s*/, ""),
-        };
-      }),
     }));
   }
 
   const linkList = (list, label = "Sources") => list.length ? `<details class="transcript sources"><summary>${esc(label)} · ${list.length}</summary><ol>${list.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join("")}</ol></details>` : "";
 
-  function paperPanel(paper, pages) {
-    const mine = pages.map(pg => ({pg, piece: pg.pieces.find(x => x.paper.startsWith(paper.name))})).filter(x => x.piece);
-    return `<header class="paper-masthead ${paper.style} compact"><p class="stamp">${esc(paper.position)}</p><h2>${esc(paper.name)}</h2><p>Four readings from edition No. ${esc(EDITION_NO)}</p></header>
-      <div class="feed">${mine.map(({pg, piece}) => `
-        <article class="post column ${paper.style}" id="dash-${esc(piece.id)}">
-          <div class="post-head"><span class="stamp">${esc(pg.kicker)}</span><span class="number">${esc(pg.title)}</span></div>
-          <h2>${esc(piece.title)}</h2>${piece.deck ? `<p class="standfirst">${esc(piece.deck)}</p>` : ""}
-          ${piece.by ? `<p class="byline">By ${esc(piece.by)}</p>` : ""}
-          <div class="column-body">${paras(piece.body)}</div>
-          ${piece.draws ? `<p class="draws"><b>Draws on</b> ${piece.draws}</p>` : ""}
-          <details class="transcript"><summary>The shared reporting on this story</summary>
-            <div class="column-body">${paras(pg.report)}</div>${pg.judgement ? `<p class="ck-note"><b>Editorial check:</b> ${pg.judgement}</p>` : ""}${linkList(pg.sources)}</details>
-        </article>`).join("")}</div>`;
-  }
   let EDITION_NO = "06";
 
   // No. 06 prints no "three numbers" box, so these three figures are taken from the edition's own shared reporting.
@@ -239,31 +174,19 @@
   async function showNews(rest) {
     const view = views.news;
     document.title = "News · Oddly Enough";
-    let section = SECTIONS[0].id, vol = "", legacyPage = 0;
+    // #news/cedent/<id>[/<page>] and the newer #news/section/<paper>/cedent/<id> both open a volume.
+    let vol = "", legacyPage = 0;
     if (rest[0] === "cedent") { vol = rest[1] || ""; legacyPage = Number(rest[2]) || 0; }
-    else if (rest[0] === "section") { section = rest[1] || section; if (rest[2] === "cedent") vol = rest[3] || ""; }
-    else if (rest[0]) section = rest[0];
-    if (!SECTIONS.some(x => x.id === section)) section = SECTIONS[0].id;
-    const [doc, meta, news, ced, satire] = await Promise.all([
-      getHTML(`./data/editions/${EDITION.date}/original.html`),
-      getJSON(`./data/editions/${EDITION.date}/edition.json`),
+    else if (rest[0] === "section" && rest[2] === "cedent") vol = rest[3] || "";
+    const [news, ced, satire] = await Promise.all([
       getJSON("./data/news.json"),
       getJSON("./data/cedent/index.json"),
       getJSON("./data/news/satire-2026-12-09.json"),
     ]);
-    EDITION_NO = meta.no;
-    const pages = editionSections(doc);
-    const sec = SECTIONS.find(x => x.id === section);
-    const paper = PAPERS.find(x => x.id === sec.id);
     const volMeta = ced.editions.find(e => e.id === vol);
     const volData = volMeta ? await getJSON(`./data/cedent/${encodeURIComponent(volMeta.id)}.json`) : null;
-    view.innerHTML = `<div class="feed-heading mode-heading"><div><p class="edition-label">NEWS · DASHBOARD, EDITIONS AND DISPATCHES</p>
-        <p class="feed-note">Dashboard from ${esc(meta.name)} No. ${esc(meta.no)}, ${esc(new Date(meta.date + "T12:00:00").toLocaleDateString("en-AU", {day: "numeric", month: "long", year: "numeric"}))} · dispatches for ${esc(satire.date)}.</p></div></div>
-      <form class="picker" aria-labelledby="dashLabel">
-        <label id="dashLabel" for="dashSelect">Dashboard · choose a paper</label>
-        <select id="dashSelect" name="section">${SECTIONS.map(x => `<option value="${esc(x.id)}"${x.id === sec.id ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</select>
-      </form>
-      <div id="dashPanel" class="dash-panel">${paper ? paperPanel(paper, pages) : numbersPanel(pages)}</div>
+    view.innerHTML = `<div class="feed-heading mode-heading"><div><p class="edition-label">NEWS · EDITIONS, REPORTED STORIES AND DISPATCHES</p>
+        <p class="feed-note">Reporting closed ${esc(news.updated)} · dispatches for ${esc(satire.date)}.</p></div></div>
       <form class="picker" aria-labelledby="cedLabel">
         <label id="cedLabel" for="cedentSelect">Sedent · Cedent volumes</label>
         <select id="cedentSelect" name="volume"><option value=""${volMeta ? "" : " selected"}>Choose a volume…</option>${ced.editions.map(e => `<option value="${esc(e.id)}"${volMeta && e.id === volMeta.id ? " selected" : ""}>Cedent ${esc(e.no)} · ${esc(e.date)}</option>`).join("")}</select>
@@ -287,28 +210,22 @@
       <div class="feed">${satire.items.map(satireCard).join("")}</div>
       <p class="fin">REAL STORIES, REAL LINKS · SATIRE IS LABELLED · CEDENT IS SATIRE: FIGURES MARKED ● ARE REAL, THE REST ARE SAMPLE</p>`;
 
-    const dash = $("#dashSelect"), cedSel = $("#cedentSelect");
-    let focusId = null;
-    const go = event => {
-      focusId = event.target.id;
-      const s = dash.value, v = cedSel.value;
-      const hash = (v || s !== SECTIONS[0].id) ? `#news/section/${s}${v ? `/cedent/${v}` : ""}` : "#news";
+    const cedSel = $("#cedentSelect");
+    cedSel.addEventListener("change", () => {
+      const v = cedSel.value;
+      const hash = v ? `#news/cedent/${v}` : "#news";
       if (location.hash !== hash) history.replaceState(null, "", hash);
-      const y = window.scrollY;
       showNews(hash.replace(/^#news\/?/, "").split("/").filter(Boolean)).then(() => {
-        window.scrollTo(0, y);
-        if (focusId) $("#" + focusId)?.focus({preventScroll: true});
+        $("#cedentSelect")?.focus({preventScroll: true});
+        document.getElementById("cedentPanel")?.scrollIntoView({block: "start"});
       });
-    };
-    dash.addEventListener("change", go);
-    cedSel.addEventListener("change", go);
+    });
     view.querySelectorAll("[data-scroll]").forEach(a => a.addEventListener("click", e => {
       e.preventDefault();
       document.getElementById(a.dataset.scroll)?.scrollIntoView({behavior: "smooth", block: "start"});
     }));
     if (legacyPage) document.getElementById(`cedent-page-${legacyPage}`)?.scrollIntoView({block: "start"});
   }
-
 
   function blocksHTML(blocks) {
     let html = "", list = null, dl = null;
@@ -340,9 +257,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=13";
+      css.href = "./uplink/uplink.css?v=14";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=13").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=14").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);

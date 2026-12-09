@@ -581,7 +581,12 @@ main { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
 body.note-page main { max-width: 680px; padding-top: 24px; }
 body.note-page .proprietor-note { border: 1px solid #ac8d74; background: var(--surface); box-shadow: 4px 4px 0 #436158; }
 
-/* Edition 12: NEWS dashboard pickers and dispatches */
+/* Edition 12: PROTOTYPES shows the latest newspaper edition in a frame; NEWS dashboard pickers and dispatches */
+body[data-mode="prototypes"] #protoView { max-width: 1180px; }
+.edition-head { align-items: flex-end; }
+.edition-open { flex: none; padding: 8px 12px; border: 1px solid #b3976f; border-radius: 2px; font: 700 11px/1.3 ui-monospace, 'Courier New', monospace; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; }
+.edition-frame { display: block; width: 100%; min-height: 80vh; border: 1px solid #8b7466; border-radius: 3px; background: #171e27; box-shadow: 4px 4px 0 #436158; }
+.edition-numbers { margin-top: 22px; }
 .picker { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 8px 14px; margin: 14px 0 16px; padding: 12px 14px; border: 1px solid #8b7466; border-radius: 3px; background: #29222d; }
 .picker label { color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
 .picker select { width: 100%; min-height: 44px; padding: 8px 36px 8px 12px; border: 1px solid #b3976f; border-radius: 2px; color: #f1dfc4; background: #1b1822; font: 17px/1.3 Georgia, serif; cursor: pointer; }
@@ -602,46 +607,6 @@ body.note-page .proprietor-note { border: 1px solid #ac8d74; background: var(--s
 .facts-block li + li { margin-top: 6px; }
 @media (max-width: 560px) {
   .picker { grid-template-columns: 1fr; }
-  }
-.paper-masthead.compact h2 { color: #efdab2; font-size: clamp(28px, 6vw, 44px); font-style: italic; font-weight: 900; line-height: 1.05; letter-spacing: -.03em; text-shadow: 2px 2px 0 #00000055; }
-
-/* Edition 13: PROTOTYPES is the "Thicker Papers" novel prototype */
-.novel-front { margin: 6px 0 18px; padding: 22px 18px 18px; border: 1px solid #9a8079; border-top: 5px double #d0ad72; text-align: center; background: radial-gradient(ellipse at 50% 0, #ffffff10, transparent 70%), var(--surface-deep, #221d29); box-shadow: 3px 3px 0 #436158; }
-.novel-eyebrow { margin: 10px 0 4px; color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
-.novel-name { margin: 4px 0 6px; color: #efdab2; font-size: clamp(40px, 10vw, 72px); font-style: italic; font-weight: 900; line-height: 1; letter-spacing: -.04em; text-shadow: 2px 2px 0 #00000055; }
-.novel-sub-title { margin: 0 0 10px; color: #e4cdb4; font-size: 19px; font-style: italic; }
-.novel-blurb { max-width: 560px; margin: 0 auto 8px; color: #d6c3b6; font-size: 15px; }
-.novel-meta { margin: 0; color: #b9a393; font: 700 10px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
-.novel-contents { margin: 0 0 22px; padding: 14px 16px; border: 1px solid #8b7466; background: #29222d; }
-.novel-contents-label { margin: 0 0 8px; color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
-.novel-contents ol { margin: 0; padding: 0; list-style: none; }
-.novel-contents li + li { border-top: 1px dotted #6d5a55; }
-.novel-contents a { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 10px 4px; text-decoration: none; }
-.novel-contents-n { color: #b9a393; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .1em; text-transform: uppercase; }
-.novel-contents-t { color: #f1dfc4; font-size: 19px; font-style: italic; }
-.novel-contents a:hover .novel-contents-t, .novel-contents a:focus-visible .novel-contents-t { text-decoration: underline; text-underline-offset: 3px; }
-.novel-chapter { padding: 18px clamp(16px, 5vw, 48px) 22px; }
-.novel-running { display: flex; justify-content: space-between; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid #6d5a55; color: #b9a393; font: 700 10px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .14em; text-transform: uppercase; }
-.novel-head { margin: 0 0 18px; text-align: center; }
-.novel-plate { margin: 0 auto 14px; max-width: 520px; padding: 10px 12px; border: 1px solid #6d5a55; color: #c7b3a6; font-size: 13.5px; font-style: italic; line-height: 1.45; }
-.novel-plate span { display: block; color: #d0ad72; font: 700 9px/1.4 ui-monospace, 'Courier New', monospace; font-style: normal; letter-spacing: .14em; text-transform: uppercase; }
-.novel-num { margin: 0 0 6px; color: #d0ad72; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .18em; text-transform: uppercase; }
-.novel-title { margin: 0 0 6px; color: #efdab2; font-size: clamp(28px, 6vw, 42px); font-style: italic; font-weight: 900; line-height: 1.08; letter-spacing: -.02em; }
-.novel-scope { margin: 0; color: #c7b3a6; font-size: 15px; font-style: italic; }
-.novel-slip { margin: 0 0 16px; padding: 8px 12px; border-left: 3px solid #d0ad72; background: #2c2330; color: #dccbbb; font-size: 14px; }
-.novel-slip span { margin-right: 6px; color: #efd09a; font: 700 10px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .12em; text-transform: uppercase; }
-.novel-text { max-width: 640px; margin: 0 auto; color: #e6d6c6; font-size: 18px; line-height: 1.62; }
-.novel-text p { margin: 0; text-indent: 1.5em; }
-.novel-text p.novel-first { text-indent: 0; }
-.novel-text p.novel-first::first-letter { float: left; margin: .06em .1em 0 0; font-size: 3.3em; line-height: .8; color: #e0b070; }
-.novel-text p.novel-first::first-line { font-variant: small-caps; letter-spacing: .04em; }
-.novel-text p.novel-break { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 1.2em 0 1.1em; text-indent: 0; color: #d0ad72; font-size: 22px; }
-.novel-text p.novel-break::before, .novel-text p.novel-break::after { content: ""; width: clamp(28px, 12%, 90px); height: 1px; background: linear-gradient(90deg, transparent, #a98a62); }
-.novel-text p.novel-break::after { transform: scaleX(-1); }
-.novel-sub { margin: 1.2em 0 .6em; text-align: center; color: #efdab2; }
-.novel-end { margin: 22px 0 14px; text-align: center; color: #d0ad72; letter-spacing: .4em; }
-.novel-pager { display: flex; justify-content: space-between; gap: 10px; }
-@media (max-width: 480px) {
-  .novel-contents a { grid-template-columns: 1fr; gap: 2px; }
-  .novel-text { font-size: 17px; }
+  .edition-head { align-items: flex-start; }
 }
+.paper-masthead.compact h2 { color: #efdab2; font-size: clamp(28px, 6vw, 44px); font-style: italic; font-weight: 900; line-height: 1.05; letter-spacing: -.03em; text-shadow: 2px 2px 0 #00000055; }
