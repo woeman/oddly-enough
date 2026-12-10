@@ -1,0 +1,75 @@
+// The issue markup and charts are bundled in the edition JSON. Shadow DOM
+// keeps the newspaper's type and rules independent of the observatory app shell.
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shortSections = ["Front page","Shop Floor","Penthouse & Pier","Markets","Nightcap","Colophon"];
+const spotNames = ["the-chip-dossier","escape-of-water","wind-trigger","checking-the-wires","whisky-on-ice","the-brass-pressman"];
+
+class CedentFolio extends HTMLElement {
+  disconnectedCallback() {
+    clearInterval(this.metricTimer);
+    if (this.openPrint) window.removeEventListener("beforeprint", this.openPrint);
+  }
+  render(archive, issue, pageNumber, anchor) {
+    const page = issue.pages.find(p => String(p.n) === String(pageNumber)) || issue.pages[0];
+    const route = n => "#news/cedent/" + issue.id + "/" + n;
+    const root = this.attachShadow({mode:"open"});
+    const pageIndex = issue.pages.indexOf(page);
+    const prev = issue.pages[pageIndex-1], next = issue.pages[pageIndex+1];
+    const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(shortSections[p.n-1] || p.title)+'</a>').join("");
+    const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + e.date)+'</option>').join("");
+    root.innerHTML = '<link rel="stylesheet" href="./data/cedent/press/'+issue.id+'.css?v=25"><link rel="stylesheet" href="./cedent-folio.css?v=25">'+
+      '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
+      '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
+      '<div class="dateline"><strong>'+esc(issue.no)+'</strong><span>'+esc(issue.date)+'</span><em>Satirical reinsurance paper</em></div>'+
+      '<nav class="section-tabs" aria-label="Sections">'+links+'</nav><details class="mobile-sections"><summary>'+esc(shortSections[page.n-1])+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
+      '<div class="newsprint">'+(page.n===1?'':'<header class="desk-heading"><div><p>Cedent · '+esc(issue.no)+' / '+page.n+'</p><h1 tabindex="-1">'+esc(page.title)+'</h1>'+(page.blurb?'<div>'+esc(page.blurb)+'</div>':'')+'</div><img src="art/cedent/spot-'+spotNames[page.n-1]+'.webp" alt="" width="120" height="100"></header>')+
+      page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?shortSections[prev.n-1]:'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?shortSections[next.n-1]:'News desk')+' →</a></nav></div>';
+    document.title = page.title + " · Cedent " + issue.no + " · Oddly Enough";
+    root.querySelector("select").onchange = e => { location.hash = "#news/cedent/" + encodeURIComponent(e.target.value); };
+    const folds = [...root.querySelectorAll("details.jfold")];
+    if (matchMedia("(min-width:1024px)").matches) {
+      folds.filter(el=>!el.classList.contains("pr-jump")).forEach(el=>{el.open=true;});
+    }
+    this.openPrint = () => folds.forEach(el=>{el.open=true;});
+    window.addEventListener("beforeprint",this.openPrint);
+    if (page.n===1 && issue.metrics?.length) this.wireMetrics(root, issue.metrics);
+    const primary = root.querySelector("h1");
+    if (primary) primary.tabIndex = -1;
+    const anchorOK = /^block-\d+$/.test(anchor);
+    const target = anchorOK ? root.querySelector('[data-block="'+anchor+'"]') : null;
+    if (target) {
+      for (let p=target.parentElement;p;p=p.parentElement) if(p.tagName==="DETAILS")p.open=true;
+      target.tabIndex=-1;
+      const jump=()=>{if(this.isConnected && location.hash.endsWith("/"+anchor)){target.focus({preventScroll:true});target.scrollIntoView({block:"start",behavior:"instant"});}};
+      Promise.all([...root.querySelectorAll('link[rel=stylesheet]')].map(link=>new Promise(done=>{
+        if(link.sheet)done();else{link.addEventListener("load",done,{once:true});link.addEventListener("error",done,{once:true});}
+      }))).then(()=>requestAnimationFrame(jump));
+    } else if(pageNumber) primary?.focus({preventScroll:true});
+  }
+  wireMetrics(root, metrics) {
+    const get=id=>root.getElementById(id);
+    if(!get("hNext") || !get("hPrev"))return;
+    const dots=get("hDots");let i=0;
+    dots.replaceChildren(...metrics.map(()=>document.createElement("i")));
+    const show=step=>{
+      i=(i+step+metrics.length)%metrics.length;const m=metrics[i];
+      get("hLabel").textContent=m.l;get("hVal").innerHTML=esc(m.v)+"<small>"+esc(m.u)+"</small>";
+      get("hDelta").innerHTML=m.d;get("hGag").textContent=m.g;
+      [...dots.children].forEach((d,n)=>d.className=n===i?"on":"");
+    };
+    const turn=step=>{clearInterval(this.metricTimer);show(step);};
+    get("hPrev").onclick=()=>turn(-1);get("hNext").onclick=()=>turn(1);
+    show(0);
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches)this.metricTimer=setInterval(()=>{
+      if(!document.hidden&&this.offsetParent)show(1);
+    },6000);
+  }
+}
+if(!customElements.get("cedent-folio"))customElements.define("cedent-folio",CedentFolio);
+
+export function renderFolio(view, archive, issue, page, anchor) {
+  const folio=document.createElement("cedent-folio");
+  view.dataset.newsView="folio";
+  view.replaceChildren(folio);
+  folio.render(archive,issue,page,anchor);
+}

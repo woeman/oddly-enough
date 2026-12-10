@@ -15,8 +15,8 @@
     "The Nightcap & The Funny Pages",
     "The Colophon"
    ],
-   "words": 17456,
-   "lead": "The homework arrives at 4:41pm, the sums are right, and the school admits it has no hall monitor",
+   "words": 19358,
+   "lead": "Nvidia files its late 10-Q with 49 minutes to spare: every number stands, but its disclosure controls are “not effective”",
    "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-4.html",
    "topics": [
     "economy",
@@ -47,7 +47,8 @@
      "page": 1,
      "anchor": "block-30"
     }
-   ]
+   ],
+   "format": "illustrated"
   },
   {
    "id": "no-3",
@@ -61,8 +62,8 @@
     "The Nightcap & The Funny Pages",
     "The Colophon"
    ],
-   "words": 8230,
-   "lead": "An indictment arrives next door, the homework falls due, and the Baron goes before the spies",
+   "words": 13598,
+   "lead": "Six tankers are hit in four days and Brent barely tops $90, because the market prices the barrel and only the underwriter prices the voyage",
    "dateISO": "2026-12-09",
    "topics": [
     "economy",
@@ -70,7 +71,9 @@
     "world",
     "politics",
     "insurance"
-   ]
+   ],
+   "format": "illustrated",
+   "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-3.html"
   },
   {
    "id": "no-2",

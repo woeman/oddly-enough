@@ -2,6 +2,7 @@
   "name": "Oddly Enough — The Funny Pages",
   "short_name": "Oddly Enough",
   "description": "A fresh mix of dusty, after-hours illustrated satire",
+  "id": "./?edition=24",
   "start_url": "./?edition=24",
   "scope": "./",
   "display": "standalone",
@@ -9,15 +10,21 @@
   "theme_color": "#0b212b",
   "icons": [
     {
-      "src": "icon.svg?v=19",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "art/pressman/pressman-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon.svg?v=19",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "art/pressman/pressman-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "art/pressman/pressman-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "maskable"
     }
   ]
