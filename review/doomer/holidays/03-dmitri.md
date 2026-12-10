@@ -112,12 +112,12 @@ The Lido Cornucopia was open twenty hours a day, and closed the other four to be
 **EN**
 The buffet was a continent of chafing dishes. There were nine kinds of potato. A man in a tall hat carved a joint into slices so thin they were less a meal than a rumour. A laminated sign said: Take as much as you like, but like as much as you take, which I regard as the wisest sentence ever laminated.
 
-Dmitri took one bread roll. The carver offered beef on a fork, and Dmitri said "спасибо, достаточно" (spa-SEE-ba, da-STA-tach-na): thank you, that is enough. The second word begins with Д, the small house, and is the only word in any language for which a buffet keeps no tongs. The carver, who had not been trained to hear it, cut a second slice.
+Dmitri took one bread roll. The carver offered beef on a fork, and Dmitri said "спасибо, достаточно" (spa-SEE-ba, da-STA-tach-na): thank you, that is enough. The second word begins with Д, the small house, and is the one word a buffet has no tongs for. The carver, who had not been trained to hear it, cut a second slice.
 
 **RU**
 Шведский стол оказался материком из мармитов. Здесь было девять сортов картофеля. Человек в высоком колпаке нарезал мясо ломтями до того тонкими, что это было скорее слухом, чем ужином. На ламинированной табличке значилось: «Берите сколько хотите, но хотите столько, сколько берёте», — по-моему, мудрейшая фраза из всех, что когда-либо ламинировали.
 
-Дмитрий взял одну булочку. Повар протянул на вилке говядину, и Дмитрий сказал: «Спасибо, достаточно». Второе слово начинается с Д, маленького дома, и это единственное слово на любом языке, для которого на шведском столе не держат щипцов. Повар, которого не учили его слышать, отрезал вторую порцию.
+Дмитрий взял одну булочку. Повар протянул на вилке говядину, и Дмитрий сказал: «Спасибо, достаточно». Второе слово начинается с Д, маленького дома, и это то самое слово, для которого на шведском столе не держат щипцов. Повар, которого не учили его слышать, отрезал вторую порцию.
 
 *Спасибо, достаточно.*
 

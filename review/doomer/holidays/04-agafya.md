@@ -288,14 +288,14 @@ Once, in the ninth century, said Agafya, there lived in the city of Thessalonica
 **EN**
 "The first two letters," said Agafya, "are named *аз* and *буки*. *Аз* means *I*. *Буки* means *letters*. Put them together and you get *азбука*, which is our word for alphabet, and which therefore means, if one is feeling grand, *I, Letters*." The hen party considered this. It seemed to them very profound and also, quite honestly, a bit sad.
 
-"It is neither," said Agafya. "It is only a grammar of beginning. Before you can say anything to anybody, you have to put yourself first, and then you have to take up the letters. Most people do these in the wrong order."
+"It is neither," said Agafya. "It is only a grammar of beginning. Before you can say anything to anybody, you have to put yourself first, and then you have to take up the letters."
 
 *The alphabet, I note, once began with I, аз, and now ends with it, я: the wrong way for a queue, and the right way for a soul.*
 
 **RU**
 — Первые две буквы, — сказала Агафья, — называются «аз» и «буки». «Аз» значит «я». «Буки» — «буквы». Сложите их, и получится «азбука» — наше слово для алфавита, которое, если взять торжественно, значит «Я, буквы». Девичник это обдумал. Показалось им очень глубоким и, если честно, немного грустным.
 
-— Ни то и ни другое, — сказала Агафья. — Это всего лишь грамматика начала. Прежде чем что-либо сказать кому-либо, нужно поставить себя на первое место, а потом взяться за буквы. Большинство делает это в обратном порядке.
+— Ни то и ни другое, — сказала Агафья. — Это всего лишь грамматика начала. Прежде чем что-либо сказать кому-либо, нужно поставить себя на первое место, а потом взяться за буквы.
 
 <i>Азбука, замечу, когда-то начиналась с «я» — с «аз», — а теперь им заканчивается: для очереди направление неправильное, для души — правильное.</i>
 

@@ -467,7 +467,7 @@ I once lost a dollar to a trolley at the top of a hill, in a town I shall not na
 
 ## 6. WITHOUT A HAT
 
-[Illustration: purple-grey, the last evening. The rain has stopped and the pool is lit from beneath, empty and green. A small old woman sits on its edge her wedding ring on the tiles beside her; the inside of her finger is seen at an angle, blurred. No text or lettering.]
+[Illustration: purple-grey, the last evening. The rain has stopped and the pool is lit from beneath, empty and green. A small old woman sits on its edge, her wedding ring on the tiles beside her; the inside of her finger is seen at an angle, blurred. No text or lettering.]
 
 ### Card 1
 
@@ -534,7 +534,7 @@ Everybody turned to Wayan, who put down his beer with the reverence of a surgeon
 
 Marnie said nothing. Troy found something to examine in his glass.
 
-"He has been without his hat for forty-two years on my arm, and it is the only true portrait that was ever made of him."
+"He has been without his hat for forty-two years under my ring, and it is the only true portrait that was ever made of him."
 
 *Some errors are the only accurate thing in the sentence.*
 
@@ -543,7 +543,7 @@ Marnie said nothing. Troy found something to examine in his glass.
 
 Марни промолчала. Трой нашёл в стакане что-то достойное изучения.
 
-— Сорок два года он ходит без шапки у меня на руке, и это единственный верный его портрет, какой когда-либо был сделан.
+— Сорок два года он ходит без шапки у меня под кольцом, и это единственный верный его портрет, какой когда-либо был сделан.
 
 <i>Иные ошибки — единственное верное, что есть в предложении.</i>
 
@@ -552,14 +552,14 @@ Marnie said nothing. Troy found something to examine in his glass.
 ### Card 5
 
 **EN**
-They stayed until the bar lights went out and the rain, which had been waiting politely for a pause, resumed. Vera twisted the ring back over the name with small, steady fingers. Of the three sisters she had corrected Love, found that Hope needed no correcting, and walked all fortnight through a hotel in which nobody had once asked for Faith. It does not fit on a forearm. It never has.
+They stayed until the bar lights went out and the rain, which had been waiting politely for a pause, resumed. Vera twisted the ring back over the name with small, steady fingers. Of the three sisters she had corrected Love, found that Hope needed no correcting, and walked all fortnight through a hotel in which nobody had once asked for Faith. It does not fit under a ring. It never has.
 
 "*Помню*," she said to the pool. *Pomnyu*. I remember.
 
 *She did not correct it. She had been named for what it required.*
 
 **RU**
-Они сидели, пока не погасли огни бара и не возобновился дождь, который вежливо ждал паузы. Вера вернула кольцо на место, поверх имени, маленькими твёрдыми пальцами. Из трёх сестёр она исправила Любовь, убедилась, что Надежда в исправлении не нуждается, и две недели проходила по отелю, где ни один человек ни разу не попросил Веру. Она не помещается на предплечье. Никогда не помещалась.
+Они сидели, пока не погасли огни бара и не возобновился дождь, который вежливо ждал паузы. Вера вернула кольцо на место, поверх имени, маленькими твёрдыми пальцами. Из трёх сестёр она исправила Любовь, убедилась, что Надежда в исправлении не нуждается, и две недели проходила по отелю, где ни один человек ни разу не попросил Веру. Ей не уместиться под кольцом. Никогда не уместиться.
 
 — Помню, — сказала она бассейну.
 
