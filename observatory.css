@@ -250,11 +250,8 @@
   .yh-title { margin-top: 0; }
   .yh-story figure { padding: 4px; border: 1px solid #aa9a83; background: #e4dac8; }
   #protoView .yh-story :focus-visible { outline-color: #805335; }
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print,
   .observatory.note-page .mast-print { min-height: 92px; padding-block: 16px; }
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .wordmark,
   .observatory.note-page .wordmark { width: clamp(210px,28vw,360px); }
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .observatory-mast::before { background-position: center 75%; }
 
   @media (max-width: 700px) {
     .observatory { --horizon: url("./art/observatory/ring-sea-small.webp"); --sky: url("./art/observatory/star-atlas-small.webp"); }
@@ -266,16 +263,7 @@
     body.observatory .dock.modes { width: 100%; bottom: 0; border-inline: 0; padding: 2px 3px max(2px, env(safe-area-inset-bottom)); }
     body.observatory .dock.modes a[data-mode] { flex-direction: column; gap: 3px; min-height: 51px; font-size: 9px; }
     .dock.modes svg { width: 18px; height: 18px; }
-    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print, .observatory.note-page .mast-print { min-height: 76px; padding: 12px; }
-    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: center;
-      gap: 10px;
-    }
-    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-actions { position: static; }
-    body.observatory:has(#protoView:not([hidden]) .yh-story) .wordmark { width: min(100%,265px); }
-    body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-subtitle { font-size: 7px; letter-spacing: .08em; }
+    .observatory.note-page .mast-print { min-height: 76px; padding: 12px; }
   }
   @media (max-width: 640px) {
     .observatory #protoView[data-prototype="yohaku"] { width: calc(100% - 20px); }

@@ -431,22 +431,8 @@
 
 /* Inside Cedent, a short jacket lets the section controls appear sooner. */
 @media screen {
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .mast-print { min-height: 92px; padding-block: 16px; }
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .wordmark { width: clamp(210px, 28vw, 360px); }
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .observatory-mast::before { background-position: center 75%; }
 }
 @media screen and (max-width: 700px) {
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .mast-print {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 10px;
-    min-height: 76px;
-    padding: 12px;
-  }
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .mast-actions { position: static; }
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .wordmark { width: min(100%, 265px); }
-  body.observatory[data-mode="news"]:has(#newsView[data-news-view="reader"]) .mast-subtitle { font-size: 7px; letter-spacing: .08em; }
 }
 
 @media (max-width: 680px) {
