@@ -1,0 +1,46 @@
+{
+  "title": "The Spectrum",
+  "about": "Politics-forward. Same facts. Four deliberate takes. Emphasis and argument change; the underlying facts do not. Allegations remain marked.",
+  "papers": [
+    {
+      "id": "pay-packet",
+      "name": "The Pay Packet",
+      "position": "Left",
+      "spectrum": 1,
+      "tagline": "Work, wages and who owns what",
+      "voice": "Heavy, ridiculing satire aimed at capital, boards and banks.",
+      "thinkers": ["Karl Marx", "Thorstein Veblen"],
+      "columnists": ["Nell Dwyer", "Kit Vale"]
+    },
+    {
+      "id": "kitchen-table",
+      "name": "The Kitchen Table",
+      "position": "Centre-left",
+      "spectrum": 2,
+      "tagline": "Households, services and everyday sums",
+      "voice": "Warm, practical explainers with light jokes.",
+      "thinkers": ["William Beveridge", "John Maynard Keynes"],
+      "columnists": ["Maya Bell", "Jo Tran"]
+    },
+    {
+      "id": "sunday-ledger",
+      "name": "The Sunday Ledger",
+      "position": "Centre-right",
+      "spectrum": 3,
+      "tagline": "Enterprise, the regions and public works",
+      "voice": "Measured, businesslike. Productive firms and sound public works.",
+      "thinkers": ["Adam Smith", "John Stuart Mill"],
+      "columnists": ["Frances Ward", "Tom Serrat"]
+    },
+    {
+      "id": "last-straw",
+      "name": "The Last Straw",
+      "position": "Right",
+      "spectrum": 4,
+      "tagline": "Local power, national pride and public pomposity",
+      "voice": "Heavy, scathing satire of regulators, planners and officialdom.",
+      "thinkers": ["Friedrich Hayek", "Edmund Burke"],
+      "columnists": ["Hector Pike", "Dot Kearney"]
+    }
+  ]
+}
