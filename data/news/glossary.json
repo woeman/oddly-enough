@@ -1,0 +1,33 @@
+{
+  "about": "The day's glossary and quote for the NEWS dashboard. Each term is a phrase that appears in the stories of data/news/desk.json for the same edition; the definitions are the paper's own satirical opinion, not reporting. Shown only when \"edition\" matches desk.json.",
+  "edition": "no-4",
+  "glossary": [
+    {
+      "term": "disclosure controls",
+      "story": "nvidia",
+      "define": "The procedures by which a company learns what it is about to tell you. Declared “not effective” by the company itself, which at least proves the controls are capable of one accurate finding."
+    },
+    {
+      "term": "tone at the top",
+      "story": "nvidia",
+      "define": "A heartfelt, unwritten promise from senior management that the rules apply to everyone, issued at volume, audited by nobody, and discovered missing only in Item 4."
+    },
+    {
+      "term": "Data-dependent",
+      "story": "fed",
+      "define": "A central bank’s promise to behave sensibly once sense becomes available. Chanted before every decision so that, whatever happens, the blame falls on the data, which never gives interviews."
+    },
+    {
+      "term": "risk premium",
+      "story": "hormuz",
+      "define": "The fee a distant party pays a nearby party for the privilege of the fire being somewhere else. The underwriters collect it; the sailors receive a hazard bonus, if that."
+    }
+  ],
+  "quote": {
+    "text": "Every formal rule was observed to the letter, which is how the informal ones got away.",
+    "story": "nvidia",
+    "lens": "prism",
+    "concept": "formal-informal-institutions",
+    "note": "Prism · North on formal and informal institutions"
+  }
+}

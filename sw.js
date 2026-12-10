@@ -50,6 +50,7 @@ const SHELL_URLS = [
   "./data/news/concepts.json?v=e3cc27e38c",
   "./data/news/desk.json?v=e3cc27e38c",
   "./data/news/interim.json?v=e3cc27e38c",
+  "./data/news/glossary.json?v=e3cc27e38c",
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=03d0d9629d",
   "./js/doomer.js?v=4752ed7299",
