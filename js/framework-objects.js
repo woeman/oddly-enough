@@ -21,7 +21,7 @@ function spectrum(def) {
     return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
   }).join("");
   return `<svg class="fo-svg" viewBox="0 0 400 236" aria-hidden="true">
-    <defs><linearGradient id="foSpectrum" x1="0" x2="1"><stop offset="0" stop-color="#b8252f"/><stop offset=".22" stop-color="#d9566a"/><stop offset=".5" stop-color="#8c5ab0"/><stop offset=".78" stop-color="#4a73c9"/><stop offset="1" stop-color="#1f3f99"/></linearGradient>
+    <defs><linearGradient id="foSpectrum" x1="0" x2="1"><stop offset="0" stop-color="var(--chart-primary)"/><stop offset=".22" stop-color="${rayInk(1)}"/><stop offset=".5" stop-color="${rayInk(3)}"/><stop offset=".78" stop-color="${rayInk(5)}"/><stop offset="1" stop-color="var(--chart-secondary)"/></linearGradient>
     <radialGradient id="foHub"><stop offset="0" stop-color="#fff6e4"/><stop offset="1" stop-color="#c9a46e"/></radialGradient></defs>
     <g class="fo-minor">${minor}</g>
     <path d="M${ax} ${ay}A${r} ${r} 0 0 1 ${bx} ${by}" class="fo-arc-glow"/>
@@ -32,7 +32,7 @@ function spectrum(def) {
   </svg><p class="fo-caption" data-readout></p>`;
 }
 
-const RAYS = ["#e2483f", "#ef8a32", "#e9c440", "#5fb35a", "#3ea5c9", "#5b6fd6", "#a160c8"];
+export const rayInk = index => `color-mix(in srgb, var(--chart-primary) ${100 - (index % 7) * 100 / 6}%, var(--chart-secondary))`;
 function prism(def, data) {
   const n = def.positions.length;
   const apex = [140, 40], base = [[80, 206], [200, 206]];
@@ -41,7 +41,7 @@ function prism(def, data) {
     const y = 22 + i * (204 / (n - 1)), x = 252;
     const focus = data?.focus === p.key;
     const d = `M${exit[0]} ${exit[1]}L${x} ${y}`;
-    return `<g class="fo-part${focus ? " is-focus" : ""}" data-point="${i}" role="presentation" style="--ray:${RAYS[i % RAYS.length]};--i:${i}"><path d="${d}" class="fo-hit"/><path d="${d}" class="fo-ray" pathLength="100"/>${focus ? `<path d="${d}" class="fo-ray-flame" pathLength="100"/><path d="${d}" class="fo-ray-core" pathLength="100"/>` : ""}<circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
+    return `<g class="fo-part${focus ? " is-focus" : ""}" data-point="${i}" role="presentation" style="--ray:${rayInk(i)};--i:${i}"><path d="${d}" class="fo-hit"/><path d="${d}" class="fo-ray" pathLength="100"/>${focus ? `<path d="${d}" class="fo-ray-flame" pathLength="100"/><path d="${d}" class="fo-ray-core" pathLength="100"/>` : ""}<circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
       <g transform="translate(${x + 9} ${y - 9}) scale(.75)" class="fo-emblem">${EMBLEMS[p.emblem] || ""}</g>
       <text x="${x + 30}" y="${y + 5}" class="fo-ray-label">${esc(p.key)}</text>${focus ? `<g class="fo-flame" transform="translate(${x + 34 + p.key.length * 8.4} ${y - 9}) scale(.6)"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/></g>` : ""}</g>`;
   }).join("");
@@ -164,7 +164,7 @@ function game(def, data) {
     const key = keys[a][b], [pa, pb] = payoffs[key] || ["?", "?"];
     return `<button type="button" class="fo-part fo-cell${eq.includes(`${a}${b}`) ? " fo-nash" : ""}" data-point="${index(key)}" tabindex="-1" aria-hidden="true"><span class="fo-pay"><b class="fo-pa">${esc(pa)}</b><b class="fo-pb">${esc(pb)}</b></span><small>${esc(key)}</small>${eq.includes(`${a}${b}`) ? '<em>Equilibrium</em>' : ""}</button>`;
   };
-  return `<div class="fo-matrix" style="--pa:#d0832c;--pb:#3a9fd0">
+  return `<div class="fo-matrix" style="--pa:var(--chart-primary);--pb:var(--chart-secondary)">
     <span></span><span class="fo-col"><b class="fo-pb-name">${esc(B.name)}</b> ${esc(B.cooperate)}</span><span class="fo-col"><b class="fo-pb-name">${esc(B.name)}</b> ${esc(B.defect)}</span>
     <span class="fo-row"><b class="fo-pa-name">${esc(A.name)}</b> ${esc(A.cooperate)}</span>${cell(0, 0)}${cell(0, 1)}
     <span class="fo-row"><b class="fo-pa-name">${esc(A.name)}</b> ${esc(A.defect)}</span>${cell(1, 0)}${cell(1, 1)}

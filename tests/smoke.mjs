@@ -66,6 +66,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
   await page.locator("[data-open-themes]").click();
   const picker = page.locator("#theme-picker");
+  await picker.getByText("Backdrop", {exact:true}).click();
   await picker.locator('input[name="backdrop"][value="olive"]').check();
   await picker.getByText("Masthead", {exact:true}).click();
   await picker.locator('[name="mastLight"]').fill("70");
@@ -85,6 +86,28 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (plate[0] !== "brightness(0.7)" || plate[1] !== "0.65") problems.push(size + ": masthead light or fade lost");
   await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await page.reload();
+  // The chart, legend and edition plots use the same live preferences on both screen sizes.
+  await page.goto(base + "?theme=matchbox#news");
+  const line = page.locator(".fig-line").first();
+  await line.waitFor();
+  if (await root.getAttribute("data-cover") !== "fire") problems.push(size + ": Matchbox jacket mismatch");
+  await page.getByRole("button", {name:"Chart colours", exact:true}).click();
+  await picker.locator('[data-chart="primary"]').fill("#a7c6ce");
+  await picker.getByRole("button", {name:"Done"}).click();
+  await page.reload(); await line.waitFor();
+  if (await line.evaluate(el => getComputedStyle(el).stroke) !== "rgb(167, 198, 206)")
+    problems.push(size + ": chart ink failed to restore");
+  await page.locator("[data-open-themes]").click();
+  await picker.locator('[data-preset="magma"]').click();
+  if (await root.getAttribute("data-theme") !== "magma" || await root.getAttribute("data-cover") !== "magma")
+    problems.push(size + ": Magma backdrop and jacket mismatch");
+  await picker.locator('[data-preset="cedent-inverse"]').click();
+  await picker.getByRole("button", {name:"Done"}).click();
+  if (await line.evaluate(el => getComputedStyle(el).stroke) === "rgb(167, 198, 206)")
+    problems.push(size + ": chart override leaked into another theme");
+  await page.evaluate(key => localStorage.removeItem(key), prefKey);
+  await page.reload();
+  if (await root.getAttribute("data-theme") !== "cedent") problems.push(size + ": fresh visitor default should be Cedent");
   // CSS sprite URLs resolve relative to the consuming stylesheet, including in the folio shadow root.
   for (let n = 1; n <= 6; n++) {
     route = `#news/cedent/no-4/${n}`;

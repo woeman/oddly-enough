@@ -2,6 +2,9 @@
 (() => {
   'use strict';
   const themes = {
+    cedent: ['Cedent Paper', 'Navy ink on warm stock', '#f7f0df'],
+    'cedent-inverse': ['Cedent Navy', 'Warm paper ink on navy', '#172640'],
+    matchbox: ['Matchbox Soot', 'Soot brown and faded red', '#302825'],
     slate: ['Warm Charcoal', 'Ivory on graphite', '#292726'],
     midnight: ['Midnight Blue', 'Parchment and copper', '#1c2b38'],
     olive: ['Dark Olive', 'Wheat and old brass', '#2c3026'],
@@ -18,6 +21,17 @@
     magma:'Magma Bed', aurora:'Ghost Aurora', foil:'Peacock Foil', tram:'Last Tram to the Hadal Zone',
     organ:'The Weather Organ', moth:'The Moth That Ate the Broadcast', lunar:'Side B of the Moon'
   };
+  // The keys are also the backdrops. Presets pair existing artwork with a reading palette.
+  const presets = {
+    cedent: {name:'Cedent', cover:'paper', ink:'#172640', brightness:100, mastLight:95, fade:10},
+    'cedent-inverse': {name:'Cedent Inverse', cover:'slate', ink:'#f7f0df', brightness:100, mastLight:90, fade:20},
+    slate: {name:'Charcoal Press', cover:'slate', ink:'#efe5d3', brightness:100, mastLight:100, fade:0},
+    midnight: {name:'Blue Hour', cover:'observatory', ink:'#ede6d8', brightness:100, mastLight:85, fade:20},
+    olive: {name:'Olive Cloth', cover:'moth', ink:'#eee5cd', brightness:100, mastLight:80, fade:30},
+    matchbox: {name:'Matchbox', cover:'fire', ink:'#f2debc', brightness:100, mastLight:85, fade:15},
+    magma: {name:'Magma', cover:'magma', ink:'#f3dfce', brightness:70, mastLight:90, fade:15}
+  };
+  const chartRoles = {primary:'First series', secondary:'Second series', paper:'Chart paper', labels:'Labels', grid:'Gridlines'};
   const overprinted = new Set(['observatory','ripple','tram','organ','moth','lunar']);
   const moving = new Set(['magma','aurora','ripple','dusk']);
   const scopes = {
@@ -36,7 +50,7 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const hex = value => typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value);
   const known = (list,value) => typeof value === 'string' && Object.hasOwn(list,value);
-  const matchCover = theme => known(covers,theme) ? theme : 'slate';
+  const matchCover = theme => presets[theme]?.cover || (known(covers,theme) ? theme : 'slate');
   const ranges = {
     brightness:['Backdrop brightness',25,140,100],
     mastLight:['Masthead brightness',25,140,100],
@@ -63,13 +77,22 @@
   function read() {
     let saved;
     try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* Storage may be disabled. */ }
-    const theme = known(themes,saved?.theme) ? saved.theme : 'slate';
+    const theme = known(themes,saved?.theme) ? saved.theme : saved?.theme ? 'slate' : 'cedent';
     const retired = known(covers,saved?.theme) && !known(themes,saved.theme);
-    const cover = retired && saved.linked !== false ? saved.theme :
+    // Before house themes, linked midnight and olive backdrops displayed the Carbon jacket.
+    const legacyCarbon = saved && !saved.charts && saved.linked !== false && ['midnight','olive'].includes(theme);
+    const cover = legacyCarbon ? 'slate' : retired && saved.linked !== false ? saved.theme :
       known(covers,saved?.cover) ? saved.cover : matchCover(theme);
-    return {theme, cover, linked:saved?.linked !== false && !retired, motion:saved?.motion !== false,
-      brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight),
-      fade:level('fade',saved?.fade), expanded:saved?.expanded === true,
+    const charts = {};
+    for (const id of Object.keys(themes)) {
+      for (const role of Object.keys(chartRoles)) {
+        const value = saved?.charts?.[id]?.[role];
+        if (hex(value)) (charts[id] ||= {})[role] = value;
+      }
+    }
+    return {theme, cover, charts, linked:saved?.linked !== false && !retired && !legacyCarbon, motion:saved?.motion !== false,
+      brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight ?? (theme === 'cedent' ? presets.cedent.mastLight : 100)),
+      fade:level('fade',saved?.fade ?? (theme === 'cedent' ? presets.cedent.fade : 0)), expanded:saved?.expanded === true,
       inks:readInks(saved?.inks)};
   }
   let prefs = read();
@@ -121,17 +144,29 @@
     dialog.querySelector('.ink-value').textContent = form.ink.value;
     dialog.querySelector('[data-clear-ink]').disabled = !hex(own);
   }
+  function applyChartColours() {
+    const overrides = prefs.charts[prefs.theme] || {};
+    for (const role of Object.keys(chartRoles)) {
+      const name = '--chart-'+role;
+      if (overrides[role]) root.style.setProperty(name, overrides[role]);
+      else root.style.removeProperty(name);
+      if (dialog) dialog.querySelector('[data-chart="'+role+'"]').value = getComputedStyle(root).getPropertyValue(name).trim();
+    }
+    if (dialog) dialog.querySelector('[data-reset-charts]').disabled = !Object.keys(overrides).length;
+  }
   function apply() {
     const {theme, linked, motion, expanded} = prefs;
     const cover = currentCover();
     root.dataset.theme = theme;
     root.dataset.cover = cover;
+    root.dataset.stock = moving.has(theme) || theme === 'observatory' ? 'illustrated' : 'plain';
     root.dataset.mastSize = expanded ? 'full' : 'slim';
     root.classList.toggle('has-jacket', cover !== 'observatory');
     root.classList.toggle('has-lettering', !overprinted.has(cover));
     document.querySelector('meta[name="theme-color"]').content = themes[theme][2];
     setLight();
     applyInks();
+    applyChartColours();
     if (toggle) {
       toggle.setAttribute('aria-expanded', String(expanded));
       toggle.title = expanded ? 'Reduce masthead' : 'Enlarge masthead';
@@ -150,6 +185,12 @@
     }
     if (dialog) {
       const form = controls();
+      for (const button of dialog.querySelectorAll('[data-preset]')) {
+        const id = button.dataset.preset, preset = presets[id];
+        const selected = theme === id && cover === preset.cover && prefs.brightness === preset.brightness &&
+          prefs.mastLight === preset.mastLight && prefs.fade === preset.fade;
+        button.setAttribute('aria-pressed', String(selected));
+      }
       form.backdrop.value = theme;
       form.linked.checked = linked;
       form.cover.value = cover;
@@ -159,15 +200,21 @@
     }
   }
   function save() { store(); apply(); }
+  function selectPreset(theme) {
+    const {cover,brightness,mastLight,fade} = presets[theme];
+    Object.assign(prefs, {theme, cover, linked:true, brightness, mastLight, fade});
+  }
   const page = new URL(location.href);
   const requested = page.searchParams.get('backdrop'), jacket = page.searchParams.get('masthead');
   // Older gallery bookmarks now open their artwork as a masthead.
   if (known(themes,requested)) prefs.theme = requested;
   const selectedCover = known(covers,jacket) ? jacket : known(covers,requested) && !known(themes,requested) ? requested : null;
   if (selectedCover) { prefs.cover = selectedCover; prefs.linked = false; }
-  if (known(themes,requested) || selectedCover) {
+  const edition = page.searchParams.get('theme');
+  if (known(presets,edition)) selectPreset(edition);
+  if (known(themes,requested) || selectedCover || known(presets,edition)) {
     store();
-    page.searchParams.delete('backdrop'); page.searchParams.delete('masthead');
+    page.searchParams.delete('backdrop'); page.searchParams.delete('masthead'); page.searchParams.delete('theme');
     history.replaceState(history.state, '', page);
   }
   apply();
@@ -198,10 +245,18 @@
         (thumb ? '<img src="'+thumb+'" alt="" width="144" height="42">' : '<span class="ink-paper" style="background-color:'+colour+'"></span>')+
         '<span class="option-caption"><strong>'+name+'</strong><small>'+description+'</small></span></label>';
     }).join('');
+    const editions = Object.entries(presets).map(([id,preset]) =>
+      '<button type="button" data-preset="'+id+'" aria-pressed="false" style="--sample-paper:'+themes[id][2]+';--sample-ink:'+preset.ink+'">'+
+      '<span class="preset-sample" aria-hidden="true">Aa</span><span>'+preset.name+'</span></button>'
+    ).join('');
+    const chartInputs = Object.entries(chartRoles).map(([role,label]) =>
+      '<label class="ink-field">'+label+'<input type="color" data-chart="'+role+'"></label>'
+    ).join('');
     dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
-      '<form><fieldset><legend>Backdrop</legend><div class="theme-options">'+swatches+'</div></fieldset>'+
+      '<form><fieldset class="preset-list"><legend>House themes</legend><div>'+editions+'</div></fieldset>'+
+      '<details class="appearance-group"><summary>Backdrop</summary><fieldset aria-label="Backdrop"><div class="theme-options">'+swatches+'</div></fieldset>'+
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
-      rangeControl('brightness')+
+      rangeControl('brightness')+'</details>'+
       '<details class="appearance-group"><summary>Masthead</summary><div class="masthead-settings">'+
       '<div class="mast-sample" aria-hidden="true"><span></span></div>'+
       '<label class="cover-choice">Artwork<select name="cover">'+options(covers)+'</select></label>'+
@@ -211,9 +266,21 @@
       '<label class="ink-field">Apply to<select name="scope">'+options(scopes)+'</select></label>'+
       '<label class="ink-field">Text<select name="role">'+options(roles)+'</select></label>'+
       '<label class="ink-field">Colour<span><output class="ink-value"></output> <input type="color" name="ink"></span></label>'+
-      '<button type="button" data-clear-ink>Use inherited colour</button></details></form>';
+      '<button type="button" data-clear-ink>Use inherited colour</button></details>'+
+      '<details class="appearance-group" id="chart-settings"><summary>Chart colours</summary>'+
+      '<div class="chart-sample" aria-hidden="true"><svg viewBox="0 0 160 36"><path class="sample-grid" d="M0 10h160M0 25h160"/><path class="sample-first" d="M0 25h48v-12h68V7h44"/><path class="sample-second" d="M0 9h76v11h84"/></svg><span>Figures</span></div>'+
+      chartInputs+'<button type="button" data-reset-charts>Restore theme chart colours</button></details></form>';
     document.body.append(dialog);
     const form = dialog.querySelector('form');
+    for (const button of form.querySelectorAll('[data-preset]')) {
+      button.onclick = () => {
+        selectPreset(button.dataset.preset);
+        save();
+      };
+    }
+    form.querySelector('[data-reset-charts]').onclick = () => {
+      delete prefs.charts[prefs.theme]; applyChartColours(); store();
+    };
     function changeInk(value) {
       const palette = prefs.inks[prefs.theme] ||= {};
       const colours = palette[form.elements.scope.value] ||= {};
@@ -224,6 +291,10 @@
     form.oninput = ({target}) => {
       if (known(ranges,target.name)) { prefs[target.name] = level(target.name,target.valueAsNumber); setLight(); }
       if (target.name === 'ink') changeInk(target.value);
+      if (known(chartRoles,target.dataset.chart) && hex(target.value)) {
+        (prefs.charts[prefs.theme] ||= {})[target.dataset.chart] = target.value;
+        applyChartColours();
+      }
     };
     form.onchange = ({target}) => {
       switch (target.name) {
@@ -257,6 +328,15 @@
       toggle.hidden = false;
       toggle.onclick = () => { prefs.expanded = !prefs.expanded; save(); };
     }
+    document.addEventListener('click', event => {
+      const button = event.target.closest('[data-open-chart-settings]');
+      if (!button) return;
+      opener = button;
+      if (!dialog) buildPicker();
+      const settings = dialog.querySelector('#chart-settings');
+      settings.open = true;
+      apply(); dialog.showModal(); settings.querySelector('summary').focus();
+    });
     for (const button of document.querySelectorAll('[data-open-themes]')) {
       button.hidden = false;
       button.addEventListener('click', () => {
