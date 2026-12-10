@@ -37,3 +37,9 @@
 | Reinsurance | AM Best affirmed the ratings of Group Ark Insurance Limited at 07:43 EST on 10 December. The Bermuda vehicle reinsures the group’s corporate member at Lloyd’s and writes third-party business. [AM Best](https://news.ambest.com/pr/PressContent.aspx?altsrc=2&refnum=38184) | New renewal terms or evidence on losses or capacity. |
 
 **Art reference.** No. 4’s Chip Baron and Fed/RBA plates are 820 × 615. Its tanker vignette is 600 × 224. The folio sets navy ink on warm cream paper (#172640 and #f7f0df). Both new sketches use the larger plate format with crosshatched indigo ink.
+
+## 04:10 AEDT · 11 December
+
+**Politics watch.** At 16:55 UTC on 10 December, the Knesset was still debating Gadi Eisenkot’s proposed government. The confidence vote was expected around 18:30 UTC (05:30 AEDT). Hold the outcome for a recorded vote. [Guardian live report](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates) · [AP coverage](https://apnews.com/article/3660bfb5a382129737304048e7d66a1b)
+
+The available European equity report still quoted 10:04 GMT. No closing figure or new plate was added. The Australian government, prudential regulator and maritime alert pages were also checked. [Reuters](https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/) · [PM releases](https://www.pm.gov.au/media) · [APRA](https://www.apra.gov.au/news-and-publications) · [UKMTO](https://www.ukmto.org/maritime-security-alerts)
