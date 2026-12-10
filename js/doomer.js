@@ -59,7 +59,7 @@ function remember(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch {}
 
 let dataPromise = null;
 async function fetchJSON(path) {
-  const response = await fetch(DATA_ROOT + path + "?v=8a0503d4c5", {cache: "no-cache"}); // stamp:doomer-data
+  const response = await fetch(DATA_ROOT + path + "?v=1a92d04ef2", {cache: "no-cache"}); // stamp:doomer-data
   if (!response.ok) throw new Error(`DOOMER ${path} ${response.status}`);
   return response.json();
 }
@@ -112,6 +112,39 @@ function factsHTML(strip, lang) {
   return `<div class="dm-facts">${strip.facts.intro ? `<p class="dm-facts-intro">${rich(pick(strip.facts.intro, lang))}</p>` : ""}${items}${sources ? `<h2>${esc(t.sources)}</h2><ul class="dm-sources" lang="en">${sources}</ul>` : ""}</div>`;
 }
 
+// Strips with "layout": "yohaku" are read like the Yohaku prototype: one quiet column of prose on paper,
+// using Yohaku's own classes from yohaku/reader.css. Cards run on as paragraphs, the narrator's asides
+// are set off as quotations, and the facts follow in the same column.
+function yohakuPage(page, lang, before, after, size) {
+  const t = UI[lang], other = lang === "en" ? "ru" : "en", strip = page.strip;
+  const sketches = strip.sections.filter(s => s.number > 0).length;
+  const folio = page.facts ? dateLabel(strip.date, lang) : `${t.sketch} ${two(page.section.number)} / ${two(sketches)}`;
+  let body;
+  if (page.facts) {
+    const items = strip.facts.items.map(item => {
+      const section = strip.sections.find(s => s.id === item.section);
+      return `<p><strong>${esc(section ? pick(section.title, lang) : "")}.</strong> ${rich(item[lang] || item.en)}${item.source ? ` <a href="${esc(item.source)}" target="_blank" rel="noopener">${esc(t.source)} →</a>` : ""}</p>`;
+    }).join("");
+    body = `${strip.facts.intro ? `<p><em>${rich(pick(strip.facts.intro, lang))}</em></p>` : ""}${items}`;
+  } else {
+    body = page.section.cards.map(card => {
+      const paragraphs = (card[lang] || card.en || []).map(p => `<p>${rich(p)}</p>`).join("");
+      return card.kind === "aside" ? `<blockquote aria-label="${esc(t.aside)}">${paragraphs}</blockquote>` : paragraphs;
+    }).join("");
+  }
+  const prev = before ? `<a href="${route(lang, before.strip.id, before.id)}">← ${esc(t.prev)}<strong>${esc(pageTitle(before, lang))}</strong></a>` : `<a href="${route(lang)}">← ${esc(t.contents)}</a>`;
+  const next = after ? `<a href="${route(lang, after.strip.id, after.id)}">${esc(t.next)} →<strong>${esc(pageTitle(after, lang))}</strong></a>` : `<a href="${route(lang)}">${esc(t.end)} ↗</a>`;
+  // Yohaku's story page sets a picture beside the text on wide screens. These strips have no pictures yet,
+  // so keep one centred column, and give the narrator's asides a quiet rule. Scoped to .dm-yohaku only.
+  const style = `<style>.yh-book:has(.dm-yohaku){--yh-ink:#23343d;--yh-muted:#62635d;--yh-rule:#cfc9bb;--yh-copper:#8f502d;--novel-ink:var(--yh-ink);margin-top:0}.dm-yohaku.yh-story{display:block}.dm-yohaku :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn){grid-column:auto;max-width:39rem;margin-inline:auto}.dm-yohaku .yh-prose blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--yh-rule,#cfc9bb);color:var(--yh-muted,#62635d);font-style:italic}.dm-yohaku .yh-prose blockquote em{font-style:normal}.dm-yohaku .yh-prose a{color:var(--yh-copper,#8f502d);text-decoration:underline;text-underline-offset:3px}</style>`;
+  return `${style}<article class="yh-story dm-yohaku">
+    <header class="yh-title"><span class="yh-folio">${esc(folio)}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span></header>
+    <div class="yh-text-tools"><button type="button" class="yh-size" aria-pressed="${size === "large"}">${esc(t.larger)}</button></div>
+    <div class="yh-prose">${body}</div>
+    <nav class="yh-turn" aria-label="${esc(t.contents)}">${prev}${next}</nav>
+  </article>`;
+}
+
 function lastRead(pages) {
   let saved = "";
   try { saved = localStorage.getItem(LAST_KEY) || ""; } catch {}
@@ -146,7 +179,7 @@ function openPicture(view, button, lang) {
 
 // One set of page-level listeners for the whole session; they act only while DOOMER is showing.
 let reader = null;
-const showing = () => reader && reader.view.isConnected && !reader.view.hidden && reader.view.dataset.prototype === "doomer";
+const showing = () => reader && reader.view.isConnected && !reader.view.hidden && (reader.view.dataset.prototype === "doomer" || !!reader.view.querySelector(".dm-yohaku"));
 function updateProgress() {
   if (!showing()) return;
   const bar = reader.view.querySelector(".dm-progress span");
@@ -235,7 +268,17 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       </article>`;
     }
     const progress = page ? `<div class="dm-progress" aria-hidden="true"><span></span></div>` : "";
-    view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${progress}${tools}${html}</div>`;
+    const yohaku = page?.strip.layout === "yohaku";
+    // Stay a DOOMER page so the shell keeps the chosen backdrop around the frame (Yohaku's own
+    // stylesheet hides it for the Yohaku prototype); the Yohaku look comes from its classes alone.
+    view.dataset.prototype = "doomer";
+    if (yohaku) {
+      const back = `<a class="yh-back" href="${route(lang)}">← ${esc(t.back)}</a>`;
+      const switcher = `<div class="yh-langs" role="group" aria-label="${esc(t.language)}">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="${l === lang}">${l === "en" ? "English" : "Русский"}</button>`).join("")}</div>`;
+      view.innerHTML = `${navigation}<div class="yh-book" lang="${lang === "ru" ? "ru" : "en-AU"}"><div class="yh-tools">${back}${switcher}</div>${yohakuPage(page, lang, pages[at - 1], pages[at + 1], view.dataset.typeSize)}</div>`;
+    } else {
+      view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${progress}${tools}${html}</div>`;
+    }
     reader = {view, prev: page ? (pages[at - 1] ? route(lang, pages[at - 1].strip.id, pages[at - 1].id) : route(lang)) : null, next: page && pages[at + 1] ? route(lang, pages[at + 1].strip.id, pages[at + 1].id) : null, lang};
     if (page) { try { localStorage.setItem(LAST_KEY, page.strip.id + "/" + page.id); } catch {} }
     if (page && pages[at + 1]) prefetch(pages[at + 1]);
@@ -249,7 +292,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       render();
       view.querySelector(`[data-lang="${lang}"]`).focus({preventScroll: true});
     });
-    view.querySelector(".dm-size")?.addEventListener("click", event => {
+    view.querySelector(".dm-size, .yh-size")?.addEventListener("click", event => {
       const large = view.dataset.typeSize !== "large";
       view.dataset.typeSize = large ? "large" : "normal";
       event.currentTarget.setAttribute("aria-pressed", String(large));

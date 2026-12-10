@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}d9839b25c7`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}300202912e`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -41,7 +41,7 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=8f01c8a024",
-  "./modes.js?v=2ce7131491",
+  "./modes.js?v=4d823bba85",
   "./news.css?v=37beb21623",
   "./js/news.js?v=4ec1c44162",
   "./js/news-instruments.js?v=15b6f22726",
@@ -52,7 +52,7 @@ const SHELL_URLS = [
   "./data/news/interim.json?v=e3cc27e38c",
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=405d3c2a03",
-  "./js/doomer.js?v=d167413273",
+  "./js/doomer.js?v=350289186e",
   "./shell.css?v=7d85841d5b",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=085ee1cbe7",
@@ -73,7 +73,7 @@ const SHELL_URLS = [
   "./yohaku/ja.txt",
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=6b32eb9282",
-  "./data/doomer/anthology.json?v=8a0503d4c5",
+  "./data/doomer/anthology.json?v=1a92d04ef2",
   "./data/news/satire-2026-12-09.json?v=e3cc27e38c",
   "./data/news.json?v=e3cc27e38c",
   "./data/cedent/index.json?v=e3cc27e38c",
