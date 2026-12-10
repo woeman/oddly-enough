@@ -1,6 +1,7 @@
 // The issue markup and charts are bundled in the edition JSON. Shadow DOM
 // keeps the newspaper's type and rules independent of the observatory app shell.
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pickerDate = new Intl.DateTimeFormat("en-AU", {day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
 const shortSections = ["Front page","Shop Floor","Penthouse & Pier","Markets","Nightcap","Colophon"];
 const spotNames = ["the-chip-dossier","escape-of-water","wind-trigger","checking-the-wires","whisky-on-ice","the-brass-pressman"];
 
@@ -16,7 +17,7 @@ class CedentFolio extends HTMLElement {
     const pageIndex = issue.pages.indexOf(page);
     const prev = issue.pages[pageIndex-1], next = issue.pages[pageIndex+1];
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(shortSections[p.n-1] || p.title)+'</a>').join("");
-    const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + e.date)+'</option>').join("");
+    const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
     root.innerHTML = '<link rel="stylesheet" href="./data/cedent/press/'+issue.id+'.css?v=25"><link rel="stylesheet" href="./cedent-folio.css?v=25">'+
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+

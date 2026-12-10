@@ -26,11 +26,11 @@
       <button type="button" data-width="390" aria-pressed="true">390 px</button>
       <button type="button" data-width="900" aria-pressed="false">900 px</button>
       <button type="button" id="checkLayout">Check layout</button>
-      <a href="../?edition=24#news">Open the app</a>
+      <a href="../?edition=25#news">Open the app</a>
     </nav>
     <output id="result" role="status" aria-live="polite">390 px preview. Use the app controls below to check each view.</output>
   </header>
-  <iframe title="Oddly Enough news preview" src="../?edition=24#news"></iframe>
+  <iframe title="Oddly Enough news preview" src="../?edition=25#news"></iframe>
   <script>
     const frame = document.querySelector('iframe');
     const output = document.querySelector('output');
@@ -44,7 +44,8 @@
       const width = doc.documentElement.clientWidth;
       const scroll = doc.documentElement.scrollWidth;
       const view = doc.querySelector('#newsView');
-      const visibleSections = view.querySelectorAll('.cedent-section').length;
+      const paper = view.querySelector('cedent-folio')?.shadowRoot;
+      const visibleSections = paper ? paper.querySelectorAll('.epage').length : view.querySelectorAll('.cedent-section').length;
       const dates = [...view.querySelectorAll('.news-date-summary time')].map(item => item.dateTime);
       const ordered = dates.every((date, index) => index === 0 || dates[index - 1] >= date);
       output.textContent = `${width} px viewport; ${scroll} px document. ${scroll <= width ? 'No horizontal page overflow.' : 'Horizontal overflow detected.'} ${visibleSections ? visibleSections + ' Cedent section rendered.' : 'Archive dates ' + (ordered ? 'newest first.' : 'out of order.')}`;
