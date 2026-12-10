@@ -78,6 +78,7 @@ for (const story of stories) {
       const paras = entry.positions?.[key];
       if (!Array.isArray(paras) || !paras.length || !paras.every(p => typeof p === "string" && p.trim())) errors.push(`${where} › ${key}: no reading`);
       else if (words(paras) > 140) warnings.push(`${where} › ${key}: ${words(paras)} words; aim for 30–100`);
+      else if (words(paras) < 30) warnings.push(`${where} › ${key}: ${words(paras)} words; aim for 30–100`);
     }
     for (const key of Object.keys(entry.positions || {})) if (!def.positions.some(p => p.key === key)) errors.push(`${where}: unknown position "${key}" (check spelling against data/news/frameworks.json)`);
     if (!["blazing", "smouldering", "frosted"].includes(entry.fit?.level) || !entry.fit?.reason) errors.push(`${where}: "fit" needs a level (blazing, smouldering or frosted) and a reason`);

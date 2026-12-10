@@ -2,11 +2,11 @@
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
 //   #comics · #prototypes[/yohaku/<language>/<story>|/thicker-papers|/<chapter>|/doomer/<language>/<strip>/<sketch>] · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
-  const MODES = ["comics", "prototypes", "news", "uplink"];
-  const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
+  const MODES = ["today", "comics", "prototypes", "news", "uplink"];
+  const views = {today: $("#todayView"), comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
   let current = null, lastHash = null;
 
-  const failNote = (what) => `<p class="empty">${esc(what)} could not load. Please try again when connected.</p>`;
+  const failNote = (what) => `<div class="empty-art" data-art-slot="offline" data-art-size="600x400" data-art-brief="The printing press with its plug pulled out, a cat asleep on the paper tray" aria-hidden="true"></div><p class="empty">${esc(what)} could not load. Please try again when connected.</p>`;
   const top = () => scrollTo({top: 0, behavior: "auto"});
 
   function setMode(mode) {
@@ -28,7 +28,8 @@
     // Back/Forward can change the chapter while a plate is open; dismiss it before routing.
     closePrototypeArt();
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
-    const mode = MODES.includes(parts[0]) ? parts[0] : "comics";
+    // The bare address opens TODAY; unknown routes fall back to Comics.
+    const mode = MODES.includes(parts[0]) ? parts[0] : parts.length ? "comics" : "today";
     const isNovelRoute = mode === "prototypes" && (parts[1] === "thicker-papers" || /^\d+$/.test(parts[1] || ""));
     if (!isNovelRoute) lockNovel();
     const was = current;
@@ -44,6 +45,7 @@
     lastHash = location.hash;
     top();
     try {
+      if (mode === "today") await showToday();
       if (mode === "prototypes") await showPrototypes(parts.slice(1));
       if (mode === "news") await showNews(parts.slice(1));
       if (mode === "uplink") await showUplink(parts.slice(1));
@@ -64,7 +66,7 @@
   }
 
   function prototypeNavigation(collection) {
-    return `<nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
+    return `<div class="shelf-art" data-art-slot="shelf-${collection}" data-art-size="1600x300" data-art-brief="Banner for the ${collection} shelf, matching that collection’s own palette" aria-hidden="true"></div><nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
       <option value="yohaku"${collection === "yohaku" ? " selected" : ""}>Yohaku · 余白について</option>
       <option value="thicker-papers"${collection === "thicker-papers" ? " selected" : ""}>Thicker Papers · ${novelEdition ? "Unlocked" : "Locked"}</option>
       <option value="doomer"${collection === "doomer" ? " selected" : ""}>D O O M E R · Д У М Е Р</option>
@@ -82,12 +84,12 @@
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
     if (parts[0] === "doomer") {
-      const {showDoomer} = await import("./js/doomer.js?v=doomer5");
+      const {showDoomer} = await import("./js/doomer.js?v=350289186e");
       if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
     } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
-      const {showYohaku} = await import("./yohaku/reader.js?v=21");
+      const {showYohaku} = await import("./yohaku/reader.js?v=99ee0ad986");
       if (isCurrent()) await showYohaku(views.prototypes, parts[0] === "yohaku" ? parts.slice(1) : [], {navigation:prototypeNavigation("yohaku"), isCurrent});
     }
     if (isCurrent() && focusCollection) {
@@ -130,7 +132,7 @@
       submit.disabled = true;
       status.textContent = "Opening the private edition…";
       try {
-        vaultModule = await import("./js/novel-vault.js?v=20");
+        vaultModule = await import("./js/novel-vault.js?v=6b32eb9282");
         const edition = await vaultModule.unlockEdition(field.value);
         field.value = "";
         if (epoch !== unlockEpoch || !isCurrent() || !form.isConnected) {
@@ -327,11 +329,17 @@
     if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 16), behavior: "auto"});
   }
 
+  // ---------- TODAY: one card from each section ----------
+  async function showToday() {
+    const {showToday: renderToday} = await import("./js/today.js?v=26358b1dfa");
+    if (current === "today") await renderToday(views.today, {sketches: SKETCHES, openComic});
+  }
+
   // ---------- NEWS: compact dashboard and a section-by-section Cedent reader ----------
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=fw5");
+    const {showNews: renderNews} = await import("./js/news.js?v=4ec1c44162");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
@@ -342,9 +350,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=18";
+      css.href = "./uplink/uplink.css?v=e3aa89c7d5";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=18").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=6674c75e18").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);

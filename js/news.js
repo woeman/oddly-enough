@@ -1,8 +1,8 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=29";
+import {renderFolio} from "./cedent-folio.js?v=8e81b54b9a";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=fw5";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=15b6f22726";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -49,7 +49,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=29`, {cache: "no-cache"}).then(response => {
+    cache.set(path, fetch(`${path}?v=e3cc27e38c`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -167,18 +167,18 @@ function showDashboard(view, news, ced, satire, desk) {
   // Drop a stale filter if a later publication update removed its date entirely.
   if (state.date !== "all" && !dates.includes(state.date)) state.date = "all";
   view.innerHTML = `<div class="news-desk">
-    <header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
+    <div class="desk-banner" data-art-slot="news-dashboard-banner" data-art-size="1600x300" data-art-brief="Engraved newsroom banner in the Cedent etching style: compositors, a ticker tape, a rate chart pinned to the wall" aria-hidden="true"></div><header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
       ${latest ? `<article class="news-latest">${current && desk.leadArt ? `<a class="edition-engraving" href="#news/cedent/${encodeURIComponent(latest.id)}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"}</p><h2>${esc(latest.lead)}</h2><p class="news-latest-meta">${esc(latest.date)} · ${latest.pages.length} sections · Satire</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read Cedent ↗</a></article>` : ""}
       ${briefings(records, latest, stories)}
       ${current && desk.metrics?.length ? '<aside class="desk-figures" aria-label="Key figures"><edition-figures></edition-figures></aside>' : ""}
     </section>
-    <section aria-labelledby="newsArchiveTitle"><h2 id="newsArchiveTitle">Browse the archive</h2><form class="news-filters" aria-label="Filter the news archive">
+    <section aria-labelledby="newsArchiveTitle"><h2 id="newsArchiveTitle">Browse the archive</h2><details class="news-filter-toggle"${state.publication !== "all" || state.topic !== "all" || state.date !== "all" ? " open" : ""}><summary>Filter the archive</summary><form class="news-filters" aria-label="Filter the news archive">
       <label class="news-filter" for="newsPublication"><span>Publication</span><select id="newsPublication" name="publication">${optionList(publications, state.publication)}</select></label>
       <label class="news-filter" for="newsTopic"><span>Topic</span><select id="newsTopic" name="topic">${optionList(topics, state.topic)}</select></label>
       <label class="news-filter" for="newsDate"><span>Publication date</span><select id="newsDate" name="date">${optionList([["all", "All dates · Newest first"], ...dates.map(date => [date, dateLabel(date)])], state.date)}</select></label>
       <button class="news-reset" type="button" data-reset>Reset filters</button>
-    </form><p class="news-results-count" role="status" aria-live="polite" aria-atomic="true"></p><div class="news-archive"></div></section>
+    </form></details><p class="news-results-count" role="status" aria-live="polite" aria-atomic="true"></p><div class="news-archive"></div></section>
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);

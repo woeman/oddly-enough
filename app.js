@@ -825,7 +825,10 @@ function readFavorites() {
 }
 const favorites = new Set(readFavorites());
 let filter="All";
-const categories=["All","Comics","Saved","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+// Filters come in two kinds: what sort of entry (format) and where it is set (setting).
+const FORMATS=["All","Comics","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Saved"];
+const SETTINGS=["Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
+const categories=[...FORMATS,...SETTINGS];
 const FEED_FIRST_KEY = "oddly-feed-first";
 
 function matchesFilter(strip, category = filter) {
@@ -936,9 +939,10 @@ function card(s, i, inReader = false, eager = false) {
 }
 
 function render() {
-  cats.innerHTML = categories.map(c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}</button>`).join("");
+  const chip = c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}${c === "Saved" && favorites.size ? ` <span class="chip-count">${favorites.size}</span>` : ""}</button>`;
+  cats.innerHTML = `<span class="chip-group" role="group" aria-label="Format"><span class="chip-label" aria-hidden="true">Show</span>${FORMATS.map(chip).join("")}</span><span class="chip-group" role="group" aria-label="Setting"><span class="chip-label" aria-hidden="true">Setting</span>${SETTINGS.map(chip).join("")}</span>`;
   const visible = feedOrder.filter(({s}) => matchesFilter(s));
-  feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<p class="empty">No saved funnies yet.</p>';
+  feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<div class="empty-art" data-art-slot="comics-saved-empty" data-art-size="600x400" data-art-brief="An empty scrapbook with one paper heart pinned to it, gentle and funny" aria-hidden="true"></div><p class="empty">No saved funnies yet.</p>';
   $("#savedTab")?.classList.toggle("dock-on", filter === "Saved");
 }
 
@@ -950,7 +954,7 @@ function setFilter(category) {
 
 function random() {
   if (document.body.dataset.mode && document.body.dataset.mode !== "comics") {
-    history.pushState(null, "", location.pathname + location.search);
+    history.pushState(null, "", location.pathname + location.search + "#comics");
     window.oddlySetMode?.("comics");
   }
   filter = "All";
@@ -972,10 +976,12 @@ function toggleSaved(id) {
     button.setAttribute("aria-pressed", String(saved));
     button.setAttribute("aria-label", `${saved ? "Unsave" : "Save"} ${strip.title}`);
   });
+  const savedChip = cats.querySelector('[data-filter="Saved"]');
+  if (savedChip) savedChip.innerHTML = "Saved" + (favorites.size ? ` <span class="chip-count">${favorites.size}</span>` : "");
   // Preserve the feed and its scroll position when saving a comic.
   if (filter === "Saved" && !favorites.has(id)) {
     $("#comic-" + id)?.remove();
-    if (!feed.querySelector(".post")) feed.innerHTML = '<p class="empty">No saved funnies yet.</p>';
+    if (!feed.querySelector(".post")) feed.innerHTML = '<div class="empty-art" data-art-slot="comics-saved-empty" data-art-size="600x400" data-art-brief="An empty scrapbook with one paper heart pinned to it, gentle and funny" aria-hidden="true"></div><p class="empty">No saved funnies yet.</p>';
   }
 }
 
@@ -1063,4 +1069,4 @@ $("#shuffleTab")?.addEventListener("click", random);
 $("#savedTab")?.addEventListener("click", () => setFilter("Saved"));
 $("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=32").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=2bdd67b06d").catch(() => {});

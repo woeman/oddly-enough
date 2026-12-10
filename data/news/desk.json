@@ -45,7 +45,8 @@
      ]
     ],
     "until": "2026-12-10"
-   }
+   },
+   "lens": "macro"
   },
   {
    "id": "rba",
@@ -102,7 +103,8 @@
      ]
     ],
     "until": "2026-12-10"
-   }
+   },
+   "lens": "macro"
   },
   {
    "id": "brent",
@@ -127,7 +129,8 @@
       "note": "Earlier in the conflict (Insurance Journal, via Bloomberg)"
      }
     ]
-   }
+   },
+   "lens": "signal"
   }
  ],
  "charts": [
@@ -140,7 +143,8 @@
     "rba"
    ],
    "caption": "The RBA has raised five times in 2026 and the Fed twice since September. The gap between them is now 0.60 percentage points.",
-   "story": "fed"
+   "story": "fed",
+   "lens": "macro"
   }
  ],
  "stories": [
@@ -423,10 +427,10 @@
        "Nvidia’s investments of $99bn, plus $25bn committed (as reported earlier this month), help fund the labs that buy its chips. A governance scare that slowed this cycle would show up as weaker business investment, a demand effect. No such slowdown has been reported yet."
       ],
       "Supply": [
-       "The supply side is only affected if export-control findings restrict shipments. Until the investigations report, productive capacity is unchanged."
+       "The supply side is only affected if export-control findings restrict shipments. Until the investigations report, productive capacity is unchanged. The Senate’s megabill is the wild card: tighter controls would narrow Nvidia’s markets without reducing how many chips it can make."
       ],
       "Policy response": [
-       "The policy response is regulatory, not monetary: SEC, Justice and Commerce inquiries, and possibly new export-control enforcement. No central bank would react to one firm’s filing."
+       "The policy response is regulatory, not monetary: SEC, Justice and Commerce inquiries, and possibly new export-control enforcement. No central bank would react to one firm’s filing. These tools shape the industry over years, not the business cycle over quarters."
       ]
      },
      "fit": {
@@ -459,7 +463,7 @@
      },
      "positions": {
       "Actors": [
-       "Nvidia’s board and management, the SEC, the Justice and Commerce departments and several states. In the background is Washington’s wider interest in where advanced chips go."
+       "Nvidia’s board and management, the SEC, the Justice and Commerce departments and several states. In the background is Washington’s wider interest in where advanced chips go, and Congress, where the founder faces a closed House Intelligence hearing."
       ],
       "Interests": [
        "Nvidia wants to keep selling across Asia. Washington wants to keep its most advanced chips out of rival hands. The review of “certain Taiwan deliveries of controlled products involving one customer” sits where those interests meet."
@@ -522,13 +526,13 @@
      },
      "positions": {
       "Both cooperate": [
-       "Nvidia self-reports and regulators credit the cooperation. Fines are lower and the case closes sooner. The company’s promise to self-report any violation suggests it is aiming for this cell."
+       "Nvidia self-reports and regulators credit the cooperation. Fines are lower and the case closes sooner, saving both sides time and money. The company’s promise to self-report any violation suggests it is aiming for this cell."
       ],
       "A acts alone": [
        "Nvidia minimises what it discloses while regulators stay lenient. This is the best outcome for the firm, and the one a hotline that “was not escalated” could have bought, until it was found."
       ],
       "B acts alone": [
-       "Nvidia discloses everything and regulators impose the maximum penalty anyway. That is the worst outcome for the firm, and it is why companies hesitate to self-report."
+       "Nvidia discloses everything and regulators impose the maximum penalty anyway. That is the worst outcome for the firm, and it is why companies hesitate to self-report. A firm punished for honesty teaches every other firm to stay quiet."
       ],
       "Both defect": [
        "Nvidia minimises and regulators pursue the maximum penalty: long litigation and a lasting discount on the shares. Under these stylised payoffs it is the stable outcome, which is why enforcement policy rewards cooperation."
@@ -568,13 +572,13 @@
      },
      "positions": {
       "Anchoring": [
-       "The unchanged revenue figure of $115.84bn anchors the story. With the numbers fine, the confession about controls feels small, even though controls govern what future numbers will show."
+       "The unchanged revenue figure of $115.84bn anchors the story. With the numbers fine, the confession about controls feels small, even though controls govern what future numbers will show. The anchor makes a forward-looking warning easy to discount."
       ],
       "Loss aversion": [
-       "Investors had seen more than $855bn of paper value disappear in November. The relief of not losing again may explain part of the 2.28% rise."
+       "Investors had seen more than $855bn of paper value disappear in November. The relief of not losing again may explain part of the 2.28% rise. The board feels it too: admitting a weakness feels like a loss, so disclosure waits for a deadline."
       ],
       "Herding": [
-       "Nvidia is a core holding in index funds and AI portfolios. Selling it means leaving the herd, so buying on the filing is the easy choice."
+       "Nvidia is a core holding in index funds and AI portfolios. Selling it means leaving the herd, so buying on the filing is the easy choice. A halo helps as well: a company growing this fast gets the benefit of the doubt on governance."
       ],
       "Availability": [
        "There is no vivid recent example of a control failure leading to a restatement at a firm this size, so the risk feels remote. That makes it easy to underweight."
@@ -692,7 +696,7 @@
      "focus": "Friedman",
      "positions": {
       "Smith": [
-       "Smith offers little on central banking, but much on credit. Dear money disciplines speculative lending, and at 4.25% marginal projects stop getting funded."
+       "Smith offers little on central banking, but much on credit. He warned that lenders chasing the highest rates end up funding prodigals and projectors. Dear money disciplines speculative lending, and at 4.25% marginal projects stop getting funded."
       ],
       "Marx": [
        "Interest is a claim on surplus. Raising it moves income from borrowers who produce toward lenders who hold. A Marxist reading sees a rate rise as a quiet transfer to finance."
@@ -707,7 +711,7 @@
        "“Inflation is always and everywhere a monetary phenomenon.” A unanimous hike with more to come in 2027 is Friedman’s textbook: tighten until expectations come back to target, and say so plainly."
       ],
       "North": [
-       "What protects the decision is the institution, a convention of independence that no statute fully guarantees. An aide’s email to governors tests that informal rule."
+       "What protects the decision is the institution, a convention of independence that no statute fully guarantees. An independent central bank is a promise not to inflate debts away for political ends. An aide’s email to governors tests that informal rule."
       ],
       "Buchanan": [
        "Public choice predicts that politicians want cheap money before elections. A President attacking the Fed is the incentive Buchanan described, and independence is the constitutional rule meant to contain it."
@@ -802,7 +806,7 @@
      },
      "positions": {
       "Duties": [
-       "The Fed’s statutory duty is maximum employment and stable prices, not presidential approval. Ignoring political pressure is what it is obliged to do."
+       "The Fed’s statutory duty is maximum employment and stable prices, not presidential approval. A bank that cut rates whenever a President asked would follow a rule that could never be universal. Ignoring political pressure is what it is obliged to do."
       ],
       "Consequences": [
        "The benefit is lower inflation for everyone later. The cost is higher repayments and weaker hiring for some, now. In Australia the cost is a softer dollar, imported inflation, and an RBA already at 4.85%."
@@ -894,10 +898,10 @@
      },
      "positions": {
       "Demand": [
-       "Dearer credit cuts interest-sensitive spending, such as housing, durable goods and business investment. The demand curve moves left, which lowers prices over time at the cost of output."
+       "Dearer credit cuts interest-sensitive spending, such as housing, durable goods and business investment. The Fed says activity is “expanding at a strong pace”, the classic case for tightening. The demand curve moves left, which lowers prices over time at the cost of output."
       ],
       "Supply": [
-       "The hike does nothing to supply directly. If inflation partly comes from costlier oil and shipping, higher rates treat the symptom and leave the cause alone."
+       "The hike does nothing to supply directly. Monetary policy cannot add a barrel of oil or a shipping lane. If inflation partly comes from costlier oil and shipping, higher rates treat the symptom and leave the cause alone."
       ],
       "Policy response": [
        "This is the policy response. Monetary policy works with a lag of about a year or more. The projected 4.6% at the end of 2027 is the Fed signalling it will keep going until the lag pays off."
@@ -935,13 +939,13 @@
      },
      "positions": {
       "Actors": [
-       "The FOMC decides, and the White House objects. The RBA and Canberra live with the result. Currency traders carry it across."
+       "The FOMC decides, and the White House objects, publicly and through an aide’s email. The RBA and Canberra live with the result. Currency traders and bond investors carry it across borders within hours: by 9:30am in Sydney the Aussie had fallen and recovered."
       ],
       "Interests": [
-       "Washington’s Fed wants US inflation down. Australia wants its own inflation down without a crash. A strong US dollar helps the first and complicates the second."
+       "Washington’s Fed wants US inflation down. The White House wants growth before the next election. Australia wants its own inflation down without a crash. A strong US dollar helps the first and complicates the last."
       ],
       "Constraints": [
-       "The RBA cannot ignore the US path, because a falling Aussie imports inflation. The Fed is constrained at home by the political cost of defying the President."
+       "The RBA cannot ignore the US path, because a falling Aussie imports inflation, and US rates pull Australian conditions along. The Fed is constrained at home by the political cost of defying the President: every public attack raises the price of the next unpopular decision."
       ]
      },
      "fit": {
@@ -998,13 +1002,13 @@
      },
      "positions": {
       "Both cooperate": [
-       "The Fed pauses and the White House stays quiet. Calm, but it leaves inflation “too high”. The Fed judged that this cell no longer matched its mandate."
+       "The Fed pauses and the White House stays quiet. Calm, but it leaves inflation “too high” by the chair’s own account, which is credibility lost on the instalment plan. The Fed judged that this cell no longer matched its mandate."
       ],
       "A acts alone": [
-       "The Fed hikes and the White House accepts it. This is the Fed’s preferred outcome: credibility with no institutional crisis."
+       "The Fed hikes and the White House accepts it. This is the Fed’s preferred outcome: credibility with no institutional crisis. For the White House it is worse than getting its way but better than an all-out fight, so neither side has reason to move."
       ],
       "B acts alone": [
-       "The Fed pauses under pressure. This is the White House’s preferred outcome in the short run, and the one that costs the Fed its credibility."
+       "The Fed pauses under pressure. This is the White House’s preferred outcome in the short run, and the one that costs the Fed its credibility. Once markets believe the Fed can be pushed, every future fight costs more."
       ],
       "Both defect": [
        "The Fed hikes and the White House escalates. That is roughly where things stand after the President’s post. In a game of chicken this is the worst cell for both, which is why each hopes the other blinks."
@@ -1044,16 +1048,16 @@
      },
      "positions": {
       "Anchoring": [
-       "The consensus expected one hike in 2027. The projections showed at least two. Markets anchored on the survey and had to adjust within the session."
+       "The consensus expected one hike in 2027. The projections showed at least two. Markets anchored on the survey and had to adjust within the session. Households anchor too, on the rate they first borrowed at, so every rise feels like a betrayal."
       ],
       "Loss aversion": [
-       "Mortgage holders feel each rise far more than the matching fall. Bullock’s warning that 2027 “is still going to be a difficult year” lands on households already counting losses."
+       "Mortgage holders feel each rise far more than the matching fall, which is why rate rises dominate the news. Bullock’s warning that 2027 “is still going to be a difficult year” lands on households already counting losses."
       ],
       "Herding": [
-       "The S&P 500 fell 1.4% and then recovered to close up 0.01%. Traders followed each other down and back up on a decision that had been fully expected."
+       "The S&P 500 fell 1.4% and then recovered to close up 0.01%. Nothing in the news changed between the low and the close. Traders followed each other down and back up on a decision that had been fully expected."
       ],
       "Availability": [
-       "The inflation shock of 2022 to 2023 is fresh in the memory, so officials and voters may overweight the risk of letting prices run."
+       "The inflation shock of 2022 to 2023 is fresh in the memory, so officials and voters may overweight the risk of letting prices run. That memory can stiffen a central bank’s resolve, or lead it to fight the last war by over-tightening."
       ]
      },
      "fit": {
@@ -1107,13 +1111,13 @@
        "Sailors are being shot at near-daily so that a trader in London can enjoy a volatile Tuesday. The crew gets danger money, if they are lucky; the underwriter gets a premium every sunrise; the oil company gets its barrel. Funny how the war always seems to find the people on deck and never the people on the trading floor."
       ],
       "Centre-left": [
-       "Fuel prices hit lower-income households hardest. This position would support targeted relief if prices rise again, and diplomacy over escalation to keep the strait open."
+       "Fuel prices hit lower-income households hardest, making an oil shock one of the most regressive price rises there is. This position would support targeted relief if prices rise again, rather than broad fuel-tax cuts, and diplomacy over escalation to keep the strait open."
       ],
       "Centre": [
        "The physical market is oversupplied, US stocks rose 2.4m barrels, and Gulf exports held at 88% of the 2025 average. The centre reads the price as evidence that supply is adapting, and wants that to continue without escalation."
       ],
       "Centre-right": [
-       "Free navigation underpins trade. This position supports naval protection for shipping, and the US-convened London talks on bolstering exports, as a defence of open markets."
+       "Free navigation underpins trade, and protecting merchant shipping is a public good markets cannot supply alone. This position supports naval protection for shipping, and the US-convened London talks on bolstering exports, as a defence of open markets."
       ],
       "Far right": [
        "Two burning tankers a week, and the West's response is a conference in London. A regime that boasts it will control the strait “permanently” is not deterred by talks about export logistics. Drill at home, arm the escorts, and stop asking Gulf producers for permission to have a petrol price."
@@ -1173,22 +1177,22 @@
        "Trade finds a way. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman. When a route closes, competition among traders opens another, and nobody has to plan it."
       ],
       "Marx": [
-       "Insurance turns the risk to crews into a commodity priced per voyage. The capital in hull and cargo is covered; the labour on deck is covered last."
+       "Insurance turns the risk to crews into a commodity priced per voyage. The capital in hull and cargo is covered; the labour on deck is covered last. Underwriters, traders and producers share the risk premium, while sailors earn a hazard bonus, if that."
       ],
       "Keynes": [
-       "Uncertainty pushes up the price of insurance but has not reduced spending on oil. Keynes would watch whether the risk premium spreads into business confidence."
+       "Underwriters can price the risk of an attack, but nobody can price the chance the strait closes. That uncertainty pushes up the price of insurance but has not reduced spending on oil. Keynes would watch whether the risk premium spreads into business confidence."
       ],
       "Hayek": [
        "A price brings together information no single person holds. Readers see burning tankers, but the price reflects millions of barrels still moving and inventories rising. A two-week low on Brent is that knowledge at work."
       ],
       "Friedman": [
-       "Friedman would separate the relative price of oil from general inflation. A falling oil price takes pressure off central banks, unless it rises again."
+       "Friedman would separate the relative price of oil from general inflation. Dearer oil becomes inflation only if central banks accommodate it with easier money. A falling oil price takes pressure off central banks, unless it rises again."
       ],
       "North": [
-       "Marine insurance is centuries-old institutional machinery that keeps trade moving in a war zone. It prices the risk rather than refusing it."
+       "Marine insurance is centuries-old institutional machinery that keeps trade moving in a war zone. It prices the risk rather than refusing it. War-risk cover is re-rated voyage by voyage, an institution adapting so that each journey carries its own risk."
       ],
       "Buchanan": [
-       "Every government here claims victory over the same strait. Officials gain from rhetoric, and the bill falls on shippers and motorists."
+       "Every government here claims victory over the same strait: the IRGC says it controls Hormuz “permanently”, Washington says Iran can no longer export oil. Officials gain from rhetoric that is cheap to make, and the bill falls on shippers and motorists."
       ]
      },
      "fit": {
@@ -1283,7 +1287,7 @@
        "Owners and states have a duty of care to crews, whatever the freight rate. Sending ships into a zone the JMIC rates as a substantial threat requires consent and protection."
       ],
       "Consequences": [
-       "Keeping oil flowing protects household budgets worldwide. That benefit is weighed against risk to a few thousand seafarers. A consequentialist asks whether rerouting changes that balance."
+       "Keeping oil flowing protects household budgets worldwide. That benefit is weighed against risk to a few thousand seafarers. A consequentialist asks whether rerouting, such as transfers off India, changes that balance by cutting the danger to crews without much loss of supply."
       ],
       "Virtues": [
        "Two governments claim total victory over the same strait, and the oil price contradicts them both. Virtue ethics asks for prudence and honesty, and both are in short supply. The quiet courage belongs to the crews who still sail."
@@ -1324,10 +1328,10 @@
        "The JMIC says six vessels were attacked in the Gulf of Oman over two weeks, and raised the threat level to substantial. The anchorage near Fujairah fell by more than 40 ships."
       ],
       "Transmission": [
-       "Hull, cargo and crew war cover are re-rated voyage by voyage. Higher premiums and rerouting raise the cost of each barrel delivered, even while the futures price falls."
+       "Hull, cargo and crew war cover are re-rated voyage by voyage, so each attack feeds into the price of the next journey. Higher premiums and rerouting raise the cost of each barrel delivered, even while the futures price falls."
       ],
       "Exposure": [
-       "Shipowners and war-risk insurers feel it first. Refiners and, in the end, motorists pay it at the pump, slowly and in small amounts, unless the strait closes."
+       "Shipowners and war-risk insurers feel it first: owners pay the premiums or turn away, and insurers carry the losses. Refiners and, in the end, motorists pay it at the pump, slowly and in small amounts, unless the strait closes."
       ]
      },
      "fit": {
@@ -1370,13 +1374,13 @@
      },
      "positions": {
       "Demand": [
-       "Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin."
+       "Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin. A fall in petrol prices acts like a small tax cut, but its effect is smaller and slower than a price spike, so the demand dial stays near the centre."
       ],
       "Supply": [
        "The threat to supply is real, but supply has grown: US crude stocks are up 2.4m barrels and Gulf exports are running at 88% of last year. Supply moves slightly right despite the headlines."
       ],
       "Policy response": [
-       "Washington is convening traders, producers and shippers in London to bolster exports. That is a supply-side policy response through diplomacy, not rates."
+       "Washington is convening traders, producers and shippers in London to bolster exports. That is a supply-side policy response through diplomacy, not rates. Central banks watch from a distance: falling oil helps the Fed, while a spike would bring higher inflation and weaker growth together."
       ]
      },
      "fit": {
@@ -1409,13 +1413,13 @@
      },
      "positions": {
       "Actors": [
-       "Iran’s IRGC, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred."
+       "Iran’s IRGC, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred. The JMIC, a multinational naval information centre, sets the threat levels everyone else uses. Each has a different stake in the strait."
       ],
       "Interests": [
-       "Iran claims it will control Hormuz “permanently”. Washington says Iran can no longer export oil. Each side needs the other’s claim to look false."
+       "Iran claims it will control Hormuz “permanently”. Washington says Iran can no longer export oil. Each side needs the other’s claim to look false. It is a contest over a sea lane, and whoever controls the sea lanes controls trade."
       ],
       "Constraints": [
-       "Iran’s leverage depends on scarcity, and inventories are rising. US options are limited by the risk of a wider war. Rerouting through India reduces both sides’ leverage."
+       "Iran’s leverage depends on scarcity, and inventories are rising. US options are limited by the risk of a wider war that could send prices back towards $125. Rerouting through India reduces both sides’ leverage."
       ]
      },
      "fit": {
@@ -1472,16 +1476,16 @@
      },
      "positions": {
       "Both cooperate": [
-       "Restraint on both sides: shipping normalises and premiums fall. Each side must believe the other will hold."
+       "Restraint on both sides: attacks stop, shipping normalises and premiums fall. Each side must believe the other will hold, which needs a credible signal of good faith. Both will be dealing with this strait for decades, and that helps."
       ],
       "A acts alone": [
-       "Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight."
+       "Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight. Each attack raises the risk of a wider war neither side fully controls, and that shared risk is what makes the threat work."
       ],
       "B acts alone": [
-       "The US strikes and Iran holds back. Washington restores deterrence and Tehran loses face."
+       "The US strikes and Iran holds back. Washington restores deterrence and Tehran loses face. This is deterrence by punishment, threatening costs after an attack. Naval escorts, which make attacks fail, are the other kind: deterrence by denial."
       ],
       "Both defect": [
-       "Both escalate and the strait closes. Brent passed $125 earlier in the conflict. Both sides lose, which is what keeps them away from this cell."
+       "Both escalate and the strait closes. Brent passed $125 earlier in the conflict, and a closure could send it higher. Both sides lose heavily, and the very awfulness of this cell is what keeps them away from it, as long as neither miscalculates."
       ]
      },
      "fit": {
@@ -1518,16 +1522,16 @@
      },
      "positions": {
       "Anchoring": [
-       "The $125 peak anchors expectations. At $89.70 oil feels cheap, even though it is well above where it traded before the conflict."
+       "The $125 peak anchors expectations. At $89.70 oil feels cheap, even though it is well above where it traded before the conflict. Anchors cut both ways: traders who remember $125 may underreact to a real escalation."
       ],
       "Loss aversion": [
-       "Shipowners turn away from the region despite high freight rates. Losing a hull outweighs gaining a cargo."
+       "Shipowners turn away from the region despite high freight rates. Losing a hull, and possibly a crew, outweighs gaining a cargo. Insurers show the same asymmetry: premiums rise sharply after an attack and fall slowly after a quiet week."
       ],
       "Herding": [
-       "Ships leaving Fujairah together, more than 40 in three days, look like herding as much as independent risk assessment."
+       "Ships leaving Fujairah together, more than 40 in three days, look like herding as much as independent risk assessment. When others leave, staying feels reckless. If the threat eased, ships might be slow to return, because nobody wants to be first."
       ],
       "Availability": [
-       "Burning tankers are memorable and inventory tables are not. Readers expect a price spike that the barrel data does not support."
+       "Burning tankers are memorable and inventory tables are not. Vivid events feel more likely than dull data, and frightening risks make people fixate on the worst case. Readers expect a price spike that the barrel data does not support."
       ]
      },
      "fit": {
