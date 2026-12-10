@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}c2ee550fe9`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}5950dd23c6`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -10,8 +10,8 @@ const SHELL_URLS = [
   "./index.html",
   "./style.css?v=aa0838cf3a",
   "./observatory.css?v=ae9e14a9fc",
-  "./themes.css?v=327c2f1805",
-  "./js/themes.js?v=040c6a25b2",
+  "./themes.css?v=7cf7bed35c",
+  "./js/themes.js?v=d2ba1536eb",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",
@@ -41,9 +41,9 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=8f01c8a024",
-  "./modes.js?v=d8b8f46dc7",
+  "./modes.js?v=2e20cc7f2f",
   "./news.css?v=524781b0ad",
-  "./js/news.js?v=691bb166e0",
+  "./js/news.js?v=33ae09494f",
   "./js/news-instruments.js?v=45529916e1",
   "./js/framework-objects.js?v=2d01fa0863",
   "./data/news/frameworks.json?v=a824382060",
@@ -54,20 +54,20 @@ const SHELL_URLS = [
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=d58b8826df",
   "./js/doomer.js?v=b7b3ba26e2",
-  "./shell.css?v=8258d1e968",
+  "./shell.css?v=13ddbf73d7",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=085ee1cbe7",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
-  "./js/cedent-folio.js?v=9172176ee5",
+  "./js/cedent-folio.js?v=e46879fb14",
   "./cedent-folio.css?v=e60aed89ca",
   "./data/cedent/press/no-3.css?v=a824382060",
   "./data/cedent/press/no-4.css?v=a824382060",
   "./data/cedent/press/no-3.json?v=a824382060",
   "./data/cedent/press/no-4.json?v=a824382060",
-  "./manifest.webmanifest?v=0877a895b6",
+  "./manifest.webmanifest?v=5724a3386f",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=99ee0ad986",
   "./yohaku/reader.css?v=3182b0ae06",
