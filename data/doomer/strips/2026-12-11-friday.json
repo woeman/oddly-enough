@@ -39,12 +39,12 @@
           "calligraphy": {
             "ru": "Медиана скромна."
           },
-          "picture": "art/doomer/2026-12-11/kettle-watch.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/kettle-watch.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev watches a green kettle send a tall plume of steam into the dusk.",
-            "ru": "Лев смотрит, как из зелёного чайника поднимается в сумерках высокий столб пара."
+            "en": "Lev stands in his coat and striped scarf, watching a green kettle steam beside a single yellow cup.",
+            "ru": "Лев в пальто и полосатом шарфе смотрит, как поднимается пар над зелёным чайником рядом с одинокой жёлтой чашкой."
           }
         },
         {
@@ -61,12 +61,12 @@
           "calligraphy": {
             "ru": "Чайник кипел для посуды."
           },
-          "picture": "art/doomer/2026-12-11/one-cup.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/one-cup.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "A hand tips water from a small jug into the open kettle beside a yellow cup.",
-            "ru": "Рядом с жёлтой чашкой рука льёт воду из кувшина в открытый чайник."
+            "en": "Bent over the green kettle, Lev carefully measures out water for one yellow cup.",
+            "ru": "Склонившись над зелёным чайником, Лев осторожно отмеряет воду на одну жёлтую чашку."
           }
         },
         {
@@ -85,12 +85,12 @@
           "calligraphy": {
             "ru": "Девять из десяти."
           },
-          "picture": "art/doomer/2026-12-11/dish-rack.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/dish-rack.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev’s flatmate washes a plate beside a rack of clean dishes in the slanting light.",
-            "ru": "Сосед Льва моет тарелку. Косой свет падает на сушилку с чистой посудой."
+            "en": "Lev’s flatmate washes a plate at the sink while clean dishes catch the last window light.",
+            "ru": "Сосед Льва моет тарелку, и последние отсветы в окне ложатся на чистую посуду."
           }
         },
         {
@@ -111,12 +111,12 @@
           "calligraphy": {
             "ru": "Чай остыл. Статистика — нет."
           },
-          "picture": "art/doomer/2026-12-11/cold-tea.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/cold-tea.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "The yellow cup sits beside the sugar jar. Steam rises from the sink behind them.",
-            "ru": "Жёлтая чашка стоит рядом с сахарницей. За ними над раковиной поднимается пар."
+            "en": "A yellow cup stands beside the sugar jar as evening settles over the wet sink.",
+            "ru": "Жёлтая чашка стоит у банки с сахаром, а над мокрой раковиной темнеет окно."
           }
         }
       ]
@@ -149,12 +149,12 @@
           "calligraphy": {
             "ru": "Пылесос получил адрес."
           },
-          "picture": "art/doomer/2026-12-11/new-hire.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/new-hire.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "A robot vacuum poses in the doorway with a staff badge hanging from a teal lanyard.",
-            "ru": "Робот-пылесос позирует в дверях с пропуском на бирюзовом шнурке."
+            "en": "A robot vacuum waits in the doorway, a blank staff badge trailing from its teal lanyard.",
+            "ru": "Робот-пылесос ждёт на пороге, волоча за собой пустой пропуск на бирюзовой ленте."
           }
         },
         {
@@ -171,12 +171,12 @@
           "calligraphy": {
             "ru": "Новый сотрудник осваивается."
           },
-          "picture": "art/doomer/2026-12-11/under-the-couch.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/under-the-couch.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Beneath exposed sofa springs, the vacuum explores a landscape of dust and one lost button.",
-            "ru": "Под пружинами дивана пылесос исследует целый мир пыли и одну потерянную пуговицу."
+            "en": "Under the sagging sofa springs, the robot vacuum noses towards a lost button.",
+            "ru": "Под провисшими пружинами дивана робот-пылесос подбирается к потерянной пуговице."
           }
         },
         {
@@ -195,12 +195,12 @@
           "calligraphy": {
             "ru": "Приглашения Лев не получил."
           },
-          "picture": "art/doomer/2026-12-11/flat-meeting.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/flat-meeting.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Seen from above, the vacuum occupies the head of the coffee table between two empty chairs.",
-            "ru": "Вид сверху: пылесос занял место во главе журнального столика между двумя пустыми креслами."
+            "en": "Two chairs face a coffee table where a robot vacuum sits in the place of honour.",
+            "ru": "Два кресла стоят у журнального столика, за которым почётное место досталось роботу-пылесосу."
           }
         },
         {
@@ -228,12 +228,12 @@
           "calligraphy": {
             "ru": "Автоответ: занят уборкой."
           },
-          "picture": "art/doomer/2026-12-11/return-to-base.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/return-to-base.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev types by the blue light of his laptop. Across the room the vacuum rests in its glowing dock.",
-            "ru": "Лев печатает в синем свете ноутбука. Напротив, у дальней стены, пылесос стоит на подсвеченной зарядной станции."
+            "en": "Lev’s laptop lights his hands while a small amber lamp glows at the vacuum’s dock across the room.",
+            "ru": "Экран ноутбука освещает руки Льва, а в другом конце комнаты горит янтарный огонёк зарядной станции пылесоса."
           }
         }
       ]
@@ -264,12 +264,12 @@
           "calligraphy": {
             "ru": "Ставка выросла. Печенья два."
           },
-          "picture": "art/doomer/2026-12-11/two-biscuits.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/two-biscuits.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Two chocolate biscuits lie in a battered tin behind a jar of orange lentils.",
-            "ru": "За банкой рыжей чечевицы в помятой жестянке лежат два шоколадных печенья."
+            "en": "Two chocolate biscuits sit in an open, battered tin beside a jar of red lentils.",
+            "ru": "В открытой помятой жестянке рядом с банкой красной чечевицы лежат два шоколадных печенья."
           }
         },
         {
@@ -290,12 +290,12 @@
           "calligraphy": {
             "ru": "По печенью на повышение."
           },
-          "picture": "art/doomer/2026-12-11/rate-forecast.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/rate-forecast.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev draws a dotted line beside a solid one. A paper bank rises behind the biscuit tin.",
-            "ru": "Лев проводит пунктир рядом со сплошной линией. За жестянкой с печеньем возвышается бумажное здание банка."
+            "en": "Lev bends over a pencilled graph beside a biscuit tin and a little paper bank.",
+            "ru": "Лев склонился над карандашным графиком рядом с жестянкой для печенья и маленьким бумажным банком."
           }
         },
         {
@@ -316,12 +316,12 @@
           "calligraphy": {
             "ru": "Никто не спорил."
           },
-          "picture": "art/doomer/2026-12-11/one-vote.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/one-vote.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "The flatmate lifts a biscuit. Crumbs fall and one chocolate biscuit remains in the tin.",
-            "ru": "Сосед поднимает печенье. Сыплются крошки, а в жестянке остаётся ещё одно."
+            "en": "A hand lifts one chocolate biscuit from the tin, leaving the other among the crumbs.",
+            "ru": "Рука вынимает из жестянки одно шоколадное печенье, оставляя второе среди крошек."
           }
         },
         {
@@ -349,12 +349,12 @@
           "calligraphy": {
             "ru": "В будущем году."
           },
-          "picture": "art/doomer/2026-12-11/behind-the-lentils.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/behind-the-lentils.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "The closed tin sits beside the lentils. A ceiling fan hangs in front of a rain-speckled view of the coast.",
-            "ru": "Закрытая жестянка стоит рядом с чечевицей. За потолочным вентилятором, сквозь капли на стекле, виден берег."
+            "en": "The closed biscuit tin sits beside the lentils by a rain-speckled window overlooking the coast.",
+            "ru": "Закрытая жестянка для печенья стоит рядом с чечевицей у забрызганного дождём окна с видом на побережье."
           }
         }
       ]
@@ -387,12 +387,12 @@
           "calligraphy": {
             "ru": "Линия открыта."
           },
-          "picture": "art/doomer/2026-12-11/warm-window.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/warm-window.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "An amber upstairs window frames Lev on the phone above a wet Wollongong street.",
-            "ru": "В тёплом свете окна наверху виден Лев с телефонной трубкой. Внизу блестит мокрая улица Вуллонгонга."
+            "en": "An amber upstairs window frames Lev on the telephone above a rain-darkened Wollongong street.",
+            "ru": "В янтарно освещённом окне верхнего этажа над мокрой улицей Вуллонгонга виден Лев с телефонной трубкой."
           }
         },
         {
@@ -411,12 +411,12 @@
           "calligraphy": {
             "ru": "Всё идёт по плану."
           },
-          "picture": "art/doomer/2026-12-11/official-statement.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/official-statement.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev speaks into the handset, his serious face reflected in the dark kitchen window.",
-            "ru": "Лев говорит в трубку. Его серьёзное лицо отражается в тёмном кухонном окне."
+            "en": "Lev holds the telephone to his ear, his face reflected faintly in the dark kitchen window.",
+            "ru": "Лев держит трубку у уха, и в тёмном кухонном окне едва проступает его отражение."
           }
         },
         {
@@ -439,12 +439,12 @@
           "calligraphy": {
             "ru": "Вопрос остался открытым."
           },
-          "picture": "art/doomer/2026-12-11/mums-teacup.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/mums-teacup.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "In her own kitchen, Mum holds the phone and rests her fingers on a flowered teacup.",
-            "ru": "У себя на кухне мама держит трубку, а пальцами другой руки касается чашки с цветами."
+            "en": "In the glow of her own kitchen, Mum cups the telephone receiver while her free hand rests on a flowered teacup.",
+            "ru": "В мягком свете своей кухни мама держит телефонную трубку, положив свободную руку на чашку в цветочек."
           }
         },
         {
@@ -474,12 +474,12 @@
           "calligraphy": {
             "ru": "— Ешь, — сказала мама."
           },
-          "picture": "art/doomer/2026-12-11/last-biscuit.webp",
-          "width": 764,
-          "height": 508,
+          "picture": "art/doomer/2026-12-11/painted/last-biscuit.webp",
+          "width": 1536,
+          "height": 1024,
           "alt": {
-            "en": "Lev holds the phone against his shoulder and rests his fingertips on the last biscuit.",
-            "ru": "Лев прижимает трубку к плечу и кончиками пальцев касается последнего печенья."
+            "en": "Lev holds the receiver to his shoulder while his fingertips find the last biscuit.",
+            "ru": "Прижав трубку к плечу, Лев нащупывает кончиками пальцев последнее печенье."
           }
         }
       ]
@@ -550,12 +550,12 @@
     }
   ],
   "frontispiece": {
-    "picture": "art/doomer/2026-12-11/friday-frieze.webp",
-    "width": 1440,
-    "height": 480,
+    "picture": "art/doomer/2026-12-11/painted/friday-frieze.webp",
+    "width": 1536,
+    "height": 512,
     "alt": {
-      "en": "A linocut of the Wollongong flat. A phone cord winds past a kettle, a robot vacuum wearing a staff badge, a biscuit tin and a telephone off its hook.",
-      "ru": "Линогравюра: квартира в Вуллонгонге. Телефонный шнур вьётся мимо чайника, робота-пылесоса с пропуском, жестянки с печеньем и телефона со снятой трубкой."
+      "en": "A kettle, a robot vacuum with a lanyard, a biscuit tin and a corded telephone share the long sill of Lev’s flat at dusk.",
+      "ru": "На длинном подоконнике в сумеречной квартире Льва стоят чайник, робот-пылесос со шнурком от пропуска, жестянка с печеньем и проводной телефон."
     }
   }
 }

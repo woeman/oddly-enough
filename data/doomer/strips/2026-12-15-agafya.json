@@ -53,6 +53,15 @@
           ],
           "calligraphy": {
             "ru": "П — как ворота."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/two-posts.webp",
+            "width": 362,
+            "height": 320,
+            "alt": {
+              "en": "Two worn timber gateposts hold a single plain lintel.",
+              "ru": "Два старых деревянных столба поддерживают простую перекладину ворот."
+            }
           }
         },
         {
@@ -85,6 +94,15 @@
           ],
           "calligraphy": {
             "ru": "Я — Агафья."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/park-band.webp",
+            "width": 334,
+            "height": 364,
+            "alt": {
+              "en": "A bright plastic wristband closes around a wrist emerging from a black sleeve.",
+              "ru": "Яркий пластиковый браслет застёгивается на запястье у края чёрного рукава."
+            }
           }
         }
       ]
@@ -131,6 +149,15 @@
           ],
           "calligraphy": {
             "ru": "Терпение."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/express-rope.webp",
+            "width": 328,
+            "height": 278,
+            "alt": {
+              "en": "A velvet queue rope hangs loosely between two gleaming brass clips.",
+              "ru": "Бархатный канат провисает между двумя блестящими латунными крючками."
+            }
           }
         },
         {
@@ -147,6 +174,15 @@
           ],
           "calligraphy": {
             "ru": "Слава Богу."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/queue-shoes.webp",
+            "width": 367,
+            "height": 365,
+            "alt": {
+              "en": "A pair of beach thongs waits beside the hem of Agafya’s habit and her plain shoes.",
+              "ru": "Рядом с подолом рясы и простыми туфлями Агафьи замерла пара пляжных шлёпанцев."
+            }
           }
         },
         {
@@ -214,6 +250,15 @@
           ],
           "calligraphy": {
             "ru": "Хо."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/pineapple.webp",
+            "width": 343,
+            "height": 345,
+            "alt": {
+              "en": "A small pineapple tattoo peeps above the strap of a sandal.",
+              "ru": "Над ремешком сандалии выглядывает маленькая татуировка в виде ананаса."
+            }
           }
         },
         {
@@ -256,6 +301,15 @@
           ],
           "calligraphy": {
             "ru": "Бог простит."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/photo-bundle.webp",
+            "width": 348,
+            "height": 310,
+            "alt": {
+              "en": "A fan of souvenir photographs lies face down, held together by a pink ribbon.",
+              "ru": "Веером лежат перевёрнутые сувенирные фотографии, стянутые розовой лентой."
+            }
           }
         }
       ]
@@ -304,6 +358,15 @@
           ],
           "calligraphy": {
             "ru": "Кирилл и Мефодий."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/quills.webp",
+            "width": 293,
+            "height": 385,
+            "alt": {
+              "en": "Two different quill pens lean together in one small inkwell.",
+              "ru": "Два разных гусиных пера стоят рядом в маленькой чернильнице."
+            }
           }
         },
         {
@@ -340,6 +403,15 @@
           ],
           "calligraphy": {
             "ru": "Жизнь."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/beetle.webp",
+            "width": 357,
+            "height": 300,
+            "alt": {
+              "en": "A small overturned beetle waves its six legs beside the corner of a napkin.",
+              "ru": "У уголка салфетки перевёрнутый жук шевелит шестью лапками."
+            }
           }
         }
       ]
@@ -393,6 +465,15 @@
           ],
           "calligraphy": {
             "ru": "Максим."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/carousel-horse.webp",
+            "width": 344,
+            "height": 421,
+            "alt": {
+              "en": "A painted carousel horse hangs on its spiral brass pole.",
+              "ru": "Расписная карусельная лошадка застыла на витом латунном шесте."
+            }
           }
         },
         {
@@ -409,6 +490,15 @@
           ],
           "calligraphy": {
             "ru": "Вечная память."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/lighthouse.webp",
+            "width": 370,
+            "height": 364,
+            "alt": {
+              "en": "A tiny lighthouse sends one pale beam over a dark sea.",
+              "ru": "Маленький маяк посылает бледный луч над тёмным морем."
+            }
           }
         },
         {
@@ -478,6 +568,15 @@
           ],
           "calligraphy": {
             "ru": "Это хорошо."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/mussel-shell.webp",
+            "width": 335,
+            "height": 270,
+            "alt": {
+              "en": "An open mussel shell catches the violet and silver colours of the sea.",
+              "ru": "Открытая раковина мидии переливается серебристыми и лиловыми оттенками моря."
+            }
           }
         },
         {
@@ -513,6 +612,15 @@
           ],
           "calligraphy": {
             "ru": "ХВ."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/released-buckle.webp",
+            "width": 379,
+            "height": 380,
+            "alt": {
+              "en": "A ride attendant’s hand opens a worn brass safety buckle.",
+              "ru": "Рука служащего аттракциона расстёгивает потёртую латунную пряжку."
+            }
           }
         }
       ]
@@ -590,6 +698,15 @@
           ],
           "calligraphy": {
             "ru": "Аминь."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/offered-biro.webp",
+            "width": 384,
+            "height": 293,
+            "alt": {
+              "en": "A blue biro passes from one set of fingertips to another.",
+              "ru": "Синяя шариковая ручка переходит из одних пальцев в другие."
+            }
           }
         },
         {
@@ -606,6 +723,15 @@
           ],
           "calligraphy": {
             "ru": "До свидания."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/parting-wave.webp",
+            "width": 347,
+            "height": 446,
+            "alt": {
+              "en": "A teenage hand with a tiny sun tattoo lifts in a wave beneath two bulbs.",
+              "ru": "Под двумя лампочками в прощальном жесте поднята рука подростка с маленьким солнцем на коже."
+            }
           }
         },
         {
@@ -656,7 +782,16 @@
             "З (*z*) — «Вознесение»: it looks like a 3.",
             "Э (*e*) — «это»: a backwards E.",
             "Аз, буки — the old names of the first two letters: *I*, *letters*. The alphabet once began with I; it now ends with it (я)."
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/keys.webp",
+            "width": 162,
+            "height": 411,
+            "alt": {
+              "en": "A well-used brass key hangs from a single worn circular ring.",
+              "ru": "На потёртом круглом кольце висит старый латунный ключ."
+            }
+          }
         },
         {
           "kind": "panel",
@@ -709,7 +844,16 @@
             "Христос воскресе / Воистину воскресе (*khri-STOS vas-KRE-sye / va-IS-ti-nu vas-KRE-sye*) — “Christ is risen” / “Truly He is risen”; written ХВ.",
             "Аминь (*a-MEEN’*) — “Amen.”",
             "До свидания (*da svi-DA-ni-ya*) — “Until we meet again.”"
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-15/margins/three-days.webp",
+            "width": 325,
+            "height": 349,
+            "alt": {
+              "en": "Three small votive candles burn at different heights.",
+              "ru": "Три маленькие свечи разной высоты горят рядом."
+            }
+          }
         },
         {
           "kind": "aside",

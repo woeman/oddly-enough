@@ -126,13 +126,18 @@ function facingPage(page, lang, navigation) {
   if (page.facts) {
     body = title + factsHTML(strip, lang);
   } else {
+    let marginCount = 0;
     body = section.cards.map((card, i) => {
       const heading = i === 0 ? title : "";
       const paragraphs = (card[lang] || card.en || []).map(p => `<p>${rich(p)}</p>`).join("");
       if (card.kind === "aside") return `${heading}<aside class="dm-aside" aria-label="${esc(t.aside)}">${paragraphs}</aside>`;
       const note = card.calligraphy?.ru;
       const ornament = note ? `<p class="dm-ornament" lang="ru">${esc(note)}</p>` : "";
-      // Until a sketch has its picture, its text still carries the calligraphy line.
+      if (card.marginArt) {
+        const side = marginCount++ % 2 === 0 ? "left" : "right";
+        const sketch = figure(card.marginArt, pick(card.marginArt.alt, lang), false, lang);
+        return `${heading}<div class="dm-margin-beat dm-margin-${side}">${sketch}<div class="dm-prose">${paragraphs}${ornament}</div></div>`;
+      }
       if (!card.picture) return `${heading}<div class="dm-prose">${paragraphs}${ornament}</div>`;
       const plate = figure(card, pick(card.alt, lang), i === 0, lang);
       return `<section class="dm-illustrated-beat">${heading}${plate}<div class="dm-prose">${paragraphs}${ornament}</div></section>`;

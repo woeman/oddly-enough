@@ -61,6 +61,15 @@
           ],
           "calligraphy": {
             "ru": "Нет. Короткое слово, долгая оборона."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/retreat-menu.webp",
+            "width": 353,
+            "height": 354,
+            "alt": {
+              "en": "A blank folded menu stands on a slab of ironbark beside a polished pebble.",
+              "ru": "На плите из эвкалиптовой древесины рядом с гладким камешком стоит сложенное меню."
+            }
           }
         },
         {
@@ -103,6 +112,15 @@
           ],
           "calligraphy": {
             "ru": "Нормально — это когда ненормально, но тихо."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/consent-clip.webp",
+            "width": 368,
+            "height": 258,
+            "alt": {
+              "en": "A thick sheaf of consent forms bows under one small metal clip.",
+              "ru": "Толстая пачка бланков прогнулась под маленьким металлическим зажимом."
+            }
           }
         }
       ]
@@ -155,6 +173,15 @@
           ],
           "calligraphy": {
             "ru": "Лазер не спрашивает, какая буква любимая."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/rubber-band.webp",
+            "width": 330,
+            "height": 232,
+            "alt": {
+              "en": "A single stretched rubber band casts the shadow of a loose loop.",
+              "ru": "Натянутая резинка отбрасывает тень в виде петли."
+            }
           }
         },
         {
@@ -175,6 +202,15 @@
           ],
           "calligraphy": {
             "ru": "Вол не воет. Он тянет."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/the-ox.webp",
+            "width": 345,
+            "height": 366,
+            "alt": {
+              "en": "A patient, broad-horned ox lowers its head beneath a worn wooden yoke.",
+              "ru": "Вол с широкими рогами склоняет голову под старым деревянным ярмом."
+            }
           }
         },
         {
@@ -249,6 +285,15 @@
           ],
           "calligraphy": {
             "ru": "Победы не проверяют. Их просто носят."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/second-place.webp",
+            "width": 314,
+            "height": 405,
+            "alt": {
+              "en": "A tarnished silver medal hangs from a fraying gym ribbon.",
+              "ru": "Потускневшая серебряная медаль висит на истрёпанной ленте."
+            }
           }
         },
         {
@@ -287,6 +332,15 @@
           ],
           "calligraphy": {
             "ru": "Не беда. Беда — не это."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/steel-reflection.webp",
+            "width": 349,
+            "height": 409,
+            "alt": {
+              "en": "Kostya’s crossed forearms are reflected in a dented steel cabinet door.",
+              "ru": "В помятой стальной дверце отражаются скрещённые предплечья Кости."
+            }
           }
         }
       ]
@@ -341,6 +395,15 @@
           ],
           "calligraphy": {
             "ru": "Не приказ. Ладонь на затылке."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/ninas-cloth.webp",
+            "width": 349,
+            "height": 378,
+            "alt": {
+              "en": "A woman’s hand folds a clean cloth into a small square.",
+              "ru": "Женская рука складывает чистую ткань в маленький квадрат."
+            }
           }
         },
         {
@@ -387,6 +450,15 @@
           ],
           "calligraphy": {
             "ru": "Мой хороший. Больше сказать нечего."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/corridor-lamp.webp",
+            "width": 356,
+            "height": 422,
+            "alt": {
+              "en": "An ordinary amber wall lamp casts a pool of light beneath it.",
+              "ru": "Под обычным настенным светильником разливается янтарный свет."
+            }
           }
         }
       ]
@@ -443,6 +515,15 @@
           ],
           "calligraphy": {
             "ru": "Спасибо — от души. Счёт — отдельно."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/copper-basin.webp",
+            "width": 337,
+            "height": 293,
+            "alt": {
+              "en": "The dark rim of a copper singing bowl catches a thin stroke of light.",
+              "ru": "На тёмном крае медной поющей чаши лежит тонкий блик."
+            }
           }
         },
         {
@@ -465,6 +546,15 @@
           ],
           "calligraphy": {
             "ru": "Лазер ничего не понимает в душе. Зато понимает в гигиене."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/renewal-shower.webp",
+            "width": 307,
+            "height": 460,
+            "alt": {
+              "en": "Three drops hang from a rain shower head above a curled fern frond.",
+              "ru": "Три капли висят на душевой лейке над завитком папоротника."
+            }
           }
         },
         {
@@ -489,6 +579,15 @@
           ],
           "calligraphy": {
             "ru": "Он стал."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/steel-cuff.webp",
+            "width": 338,
+            "height": 379,
+            "alt": {
+              "en": "A rolled linen cuff exposes a pale, steel-grey trace of old ink.",
+              "ru": "Из-под закатанного льняного манжета виднеется бледный стальной след татуировки."
+            }
           }
         }
       ]
@@ -543,6 +642,15 @@
           ],
           "calligraphy": {
             "ru": "Билет кончился. Слово — нет."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/tram-ticket.webp",
+            "width": 357,
+            "height": 405,
+            "alt": {
+              "en": "A frayed tram ticket, blank side up, rests across a work-worn palm.",
+              "ru": "Потрёпанный трамвайный билет лежит чистой стороной вверх на натруженной ладони."
+            }
           }
         },
         {
@@ -581,6 +689,15 @@
           ],
           "calligraphy": {
             "ru": "Береги себя — и без чека."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/shoulder-bag.webp",
+            "width": 350,
+            "height": 460,
+            "alt": {
+              "en": "A scuffed canvas holdall sags heavily from one broad hand.",
+              "ru": "Из широкой ладони свисает потёртая холщовая дорожная сумка."
+            }
           }
         },
         {
@@ -601,6 +718,15 @@
           ],
           "calligraphy": {
             "ru": "— Береги себя."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/gearstick.webp",
+            "width": 370,
+            "height": 445,
+            "alt": {
+              "en": "A broad hand covers a smaller hand on an old car’s gearstick.",
+              "ru": "На рычаге передач старой машины большая рука накрывает маленькую."
+            }
           }
         },
         {
@@ -675,7 +801,16 @@
             "Ш — *sh*. «душа», «хороший».",
             "сч — a long soft *sh*. «счастье».",
             "Ы — the *ih* that English throats refuse. «ты», «вы»."
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/lost-wolf.webp",
+            "width": 356,
+            "height": 422,
+            "alt": {
+              "en": "A grey wolf’s profile dissolves into a few fading strokes of blue.",
+              "ru": "Профиль серого волка растворяется в нескольких бледно-синих штрихах."
+            }
+          }
         },
         {
           "kind": "panel",
@@ -716,7 +851,16 @@
             "счастье — *SHAH-stye*, happiness. часть — *chast’*, part.",
             "береги себя — *bee-ree-GHEE see-BYA*, look after yourself (to someone you call «ты»). берегите себя — to someone you call «вы».",
             "ты / вы — informal / formal *you*."
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-13/margins/small-cup.webp",
+            "width": 363,
+            "height": 324,
+            "alt": {
+              "en": "A thimble-sized earthenware cup sits in the hollow of a large palm.",
+              "ru": "Крохотная глиняная чашка умещается в углублении большой ладони."
+            }
+          }
         },
         {
           "kind": "aside",

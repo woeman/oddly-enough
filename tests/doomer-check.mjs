@@ -56,6 +56,11 @@ function checkStrip(strip, file) {
       const n = words(card.en);
       if (n > 110) warnings.push(`${c}: ${n} English words; cards read best at 40 to 95`);
       russianStyle(card.ru, `${c} ru`);
+      if (card.marginArt) {
+        const art = card.marginArt;
+        if (!art.picture || !existsSync(join(ROOT, art.picture))) errors.push(`${c}: margin sketch file is missing`);
+        bilingual(art.alt, `${c} margin sketch alt`);
+      }
       if (card.picture) {
         if (!existsSync(join(ROOT, card.picture))) errors.push(`${c}: picture ${card.picture} does not exist`);
         bilingual(card.alt, `${c} alt`);
