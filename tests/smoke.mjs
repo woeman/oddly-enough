@@ -57,11 +57,25 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   const picker = page.locator("#theme-picker");
   const toggle = page.locator(".mast-toggle");
   const mast = page.locator("#mast-plate");
-  async function expectAppearance(cover, backdrop) {
+  async function expectAppearance(cover, backdrop, palette = "brass") {
     const state = await root.evaluate(el => [el.dataset.theme, el.dataset.cover, el.dataset.backdrop]);
-    if (state.join("/") !== ["cedent",cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
+    if (state.join("/") !== [palette,cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
   }
   await expectAppearance("cedent","paper");
+  await page.goto(base + "#prototypes/yohaku/ja/1");
+  await page.locator(".yh-story").waitFor();
+  await expectAppearance("cedent","paper","teal");
+  await page.locator("[data-open-themes]").click();
+  await picker.locator('[name="palette"]').selectOption("plum");
+  await picker.getByRole("button", {name:"Done"}).click();
+  await page.locator('.dock a[data-mode="comics"]').click();
+  await page.reload();
+  await expectAppearance("cedent","paper","plum");
+  await page.locator("[data-open-themes]").click();
+  await picker.locator('[name="palette"]').selectOption("auto");
+  await picker.getByRole("button", {name:"Done"}).click();
+  await expectAppearance("cedent","paper","terracotta");
+  await page.goto(base + "#today");
   for (const [old,cover,backdrop] of [
     [{theme:"cedent-inverse",colourComics:true}, "cedent","paper"],
     [{theme:"matchbox",linked:true}, "fire","paper"],
@@ -107,7 +121,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (await page.locator(".today-comic-art img").evaluate(el => getComputedStyle(el).filter) !== "none")
     problems.push(size + ": full-colour comic filtered");
   await page.goto(base + "?theme=cedent-inverse#news");
-  await expectAppearance("cedent","paper");
+  await expectAppearance("cedent","paper","cedent");
   const line = page.locator(".fig-line").first();
   await line.waitFor();
   await page.getByRole("button", {name:"Chart colours", exact:true}).click();

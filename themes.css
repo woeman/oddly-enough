@@ -1,10 +1,38 @@
-/* Cedent's paper and inks are shared by both mastheads and both backdrops. */
-html[data-theme="cedent"] {
-  --ground:#e3d9c7; --ui-panel:#e6ddcd; --ui-raised:#d7cdbb; --ui-ink:#233953;
-  --ui-muted:#53565e; --ui-accent:#743742; --ui-on-accent:#eee5d4; --ui-line:#a49c8d;
-  --edition-blue:#304965; --edge:#6d7b87; --header-focus:50%; --ui-scheme:light;
-  --chart-primary:#536984; --chart-secondary:#925760;
-  --chart-labels:var(--ui-ink); --chart-paper:var(--ui-panel); --chart-grid:var(--ui-line);
+/* The section router selects an ink and paper independently of masthead and backdrop. */
+html[data-theme] {
+  --ground:#e3d9c7; --ui-panel:#faf4e5; --ui-raised:#e1d9c7;
+  --ui-ink:#20314d; --ui-muted:#51596b; --ui-accent:#354c78; --ui-on-accent:#fffaeb;
+  --binding:#304965; --binding-ink:#fff3db; --ui-scheme:light;
+  --ui-line:color-mix(in srgb,var(--ui-accent) 44%,var(--ui-panel));
+  --edition-blue:var(--binding); --edge:var(--ui-accent); --header-focus:50%;
+  --chart-primary:var(--ui-accent); --chart-secondary:#a14b48;
+  --chart-labels:var(--ui-ink); --chart-paper:var(--ui-panel); --chart-grid:#a8a5a7;
+}
+html[data-theme="teal"] {
+  --ground:#e7e4d5; --ui-panel:#faf4e6; --ui-raised:#d6dfce;
+  --ui-ink:#203b39; --ui-muted:#52645e; --ui-accent:#156056; --binding:#103f3f; --chart-grid:#9aa99b;
+}
+html[data-theme="brass"] {
+  --ground:#ede2ce; --ui-panel:#faf1df; --ui-raised:#e0d2b8;
+  --ui-ink:#382f24; --ui-muted:#675b49; --ui-accent:#785323; --binding:#52432c; --chart-grid:#afa18e;
+}
+html[data-theme="terracotta"] {
+  --ground:#eddbcc; --ui-panel:#fcf0df; --ui-raised:#eacdbc;
+  --ui-ink:#3c2b32; --ui-muted:#71584f; --ui-accent:#893d31; --binding:#65352f; --chart-grid:#b99b91;
+}
+html[data-theme="archive"] {
+  --ground:#dbddca; --ui-panel:#f1eddc; --ui-raised:#d2d4bc;
+  --ui-ink:#34392c; --ui-muted:#59604c; --ui-accent:#505b32; --binding:#3b4530; --chart-grid:#a4a68f;
+}
+html[data-theme="plum"] {
+  --ground:#281d29; --ui-panel:#372734; --ui-raised:#4d3646;
+  --ui-ink:#f5e8dc; --ui-muted:#d6bfc3; --ui-accent:#efb5bd; --ui-on-accent:#35202b;
+  --binding:#4d283e; --chart-grid:#907586; --ui-scheme:dark; --chart-secondary:#dcc38c;
+}
+html[data-theme="signal"] {
+  --ground:#172a2e; --ui-panel:#21383c; --ui-raised:#2e474b;
+  --ui-ink:#e6f0df; --ui-muted:#bad0c7; --ui-accent:#a2d7ba; --ui-on-accent:#142e28;
+  --binding:#183d3c; --chart-grid:#73988a; --ui-scheme:dark; --chart-secondary:#e1bf8b;
 }
 html[data-cover="cedent"] {
   --jacket:url("./art/observatory/ring-sea.webp");
@@ -310,7 +338,7 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
 #theme-picker [data-reset-charts] { min-height:38px; border:0; padding:4px 0; color:var(--ui-accent); background:none; text-decoration:underline; cursor:pointer; }
 
 /* Only the drawn line changes ink, preserving fills and photographic artwork. */
-:root { --art-ink:var(--ui-ink); --art-paper:var(--ground); --folio-accent:var(--ui-accent); }
+:root { --art-ink:var(--ui-accent); --art-paper:var(--ground); --folio-accent:var(--ui-accent); }
 @media screen {
   .panel-grid .panel svg :is([stroke="#34312c"],[stroke="#4b443a"]) { stroke:var(--art-ink); }
   html[data-theme] {

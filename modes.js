@@ -34,6 +34,8 @@
     if (!isNovelRoute) lockNovel();
     const was = current;
     setMode(mode);
+    const collection = isNovelRoute ? "thicker-papers" : parts[1] === "doomer" ? "doomer" : "yohaku";
+    document.dispatchEvent(new CustomEvent("oddly-section", {detail: mode === "prototypes" ? collection : mode}));
     if (mode === "comics") {
       document.title = "Oddly Enough · The Funny Pages";
       // #comics is the comics-only feed; the bare address keeps the original mixed feed.
@@ -46,7 +48,7 @@
     top();
     try {
       if (mode === "today") await showToday();
-      if (mode === "prototypes") await showPrototypes(parts.slice(1));
+      if (mode === "prototypes") await showPrototypes(collection, parts.slice(1));
       if (mode === "news") await showNews(parts.slice(1));
       if (mode === "uplink") await showUplink(parts.slice(1));
     } catch (error) {
@@ -80,13 +82,13 @@
     location.hash = "#prototypes/" + event.target.value;
   });
 
-  async function showPrototypes(parts) {
+  async function showPrototypes(collection, parts) {
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
-    if (parts[0] === "doomer") {
+    if (collection === "doomer") {
       const {showDoomer} = await import("./js/doomer.js?v=f0f899463f");
       if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
-    } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
+    } else if (collection === "thicker-papers") {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
       const {showYohaku} = await import("./yohaku/reader.js?v=99ee0ad986");
