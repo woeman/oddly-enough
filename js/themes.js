@@ -1,61 +1,142 @@
-// Read the saved edition before the first paint, including preferences from the original picker.
+// Apply saved appearance before the first paint. Backdrops and mastheads have separate catalogues.
 (() => {
   'use strict';
   const themes = {
-    paper: ['Newsprint', 'Aged ivory stock', '#e6d8bb'],
-    slate: ['Carbon', 'Soft charcoal', '#222429'],
-    observatory: ['Observatory', 'Vintage sci-fi', '#0b212b'],
-    dusk: ['Afterglow', 'Desert colour drift', '#493447'],
-    ripple: ['Tidepool', 'Coastal rock pool', '#153b39'],
-    swirl: ['Marbled Vinyl', 'Liquid light show', '#3b1935'],
-    wave: ['Chromascope', 'Spectral ribbons', '#1b2144'],
-    fire: ['Matchbox', 'Woodcut flames', '#341a13'],
-    spiral: ['Hypnotic Spiral', 'Turning optical print', '#281c25'],
+    slate: ['Warm Charcoal', 'Ivory on graphite', '#292726'],
+    midnight: ['Midnight Blue', 'Parchment and copper', '#1c2b38'],
+    olive: ['Dark Olive', 'Wheat and old brass', '#2c3026'],
+    paper: ['Soft Linen', 'Warm, low-glare paper', '#d8cdbb'],
     magma: ['Magma Bed', 'Slow basalt current', '#312321'],
     aurora: ['Ghost Aurora', 'Polar light curtains', '#192430'],
-    foil: ['Peacock Foil', 'Iridescent featherwork', '#1a2e30'],
-    tram: ['Last Tram to the Hadal Zone', 'Light in the deep', '#10292c'],
-    organ: ['The Weather Organ', 'Rain, pipes and salt', '#392c38'],
-    moth: ['The Moth That Ate the Broadcast', 'Wings and phosphor', '#282525'],
-    lunar: ['Side B of the Moon', 'Stylus and lunar dust', '#292735']
+    observatory: ['Observatory', 'Vintage sci-fi', '#0b212b'],
+    ripple: ['Tidepool', 'Coastal rock pool', '#153b39'],
+    dusk: ['Afterglow', 'Desert colour drift', '#493447']
   };
-  const illustrated = new Set(['tram', 'organ', 'moth', 'lunar']);
-  const moving = new Set(['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral', 'magma', 'aurora', 'foil', ...illustrated]);
+  const covers = {
+    paper:'Newsprint', slate:'Carbon', observatory:'Observatory', dusk:'Afterglow', ripple:'Tidepool',
+    swirl:'Marbled Vinyl', wave:'Chromascope', fire:'Matchbox', spiral:'Hypnotic Spiral',
+    magma:'Magma Bed', aurora:'Ghost Aurora', foil:'Peacock Foil', tram:'Last Tram to the Hadal Zone',
+    organ:'The Weather Organ', moth:'The Moth That Ate the Broadcast', lunar:'Side B of the Moon'
+  };
+  const overprinted = new Set(['observatory','ripple','tram','organ','moth','lunar']);
+  const moving = new Set(['magma','aurora','ripple','dusk']);
+  const scopes = {
+    all:['Whole site', ''], today:['Today','#todayView'], comics:['Comics','#main, #lightbox'],
+    prototypes:['Prototypes','#protoView'], news:['News','#newsView'], uplink:['Uplink','#uplinkView'],
+    navigation:['Navigation','.dock.modes, .mast-actions']
+  };
+  const roles = {
+    body:['Body text','p,li,dd,blockquote,td,.column-body,.news-rail-desc,.bubble,.dm-prose,.yh-prose','--ui-ink'],
+    label:['Labels and captions','small,time,label,summary,figcaption,.today-kicker,.edition-label,.stamp,.news-eyebrow,.chip-label,.dm-folio,.yh-folio','--ui-muted'],
+    link:['Links and controls','a,button,select,.today-link','--ui-accent'],
+    heading:['Headings','h1,h2,h3,h4,h5,h6,h1 a,h2 a,h3 a,h4 a,.news-rail-headline','--ui-ink']
+  };
   const key = 'oddly-enough-background-v1';
   const root = document.documentElement;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const valid = value => typeof value === 'string' && Object.hasOwn(themes, value);
-  function brightness(value) {
-    return Number.isFinite(value) ? Math.min(140, Math.max(25, Math.round(value / 5) * 5)) : 100;
+  const hex = value => typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value);
+  const known = (list,value) => typeof value === 'string' && Object.hasOwn(list,value);
+  const matchCover = theme => known(covers,theme) ? theme : 'slate';
+  const ranges = {
+    brightness:['Backdrop brightness',25,140,100],
+    mastLight:['Masthead brightness',25,140,100],
+    fade:['Masthead fade',0,100,0]
+  };
+  function level(name, value) {
+    const [, min, max, initial] = ranges[name];
+    return Number.isFinite(value) ? Math.max(min, Math.min(max, Math.round(value / 5) * 5)) : initial;
+  }
+  function readInks(saved) {
+    const inks = {};
+    for (const theme of Object.keys(themes)) {
+      for (const scope of Object.keys(scopes)) {
+        for (const role of Object.keys(roles)) {
+          const colour = saved?.[theme]?.[scope]?.[role];
+          if (!hex(colour)) continue;
+          inks[theme] ||= {};
+          (inks[theme][scope] ||= {})[role] = colour;
+        }
+      }
+    }
+    return inks;
   }
   function read() {
     let saved;
-    try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* Private browsing. */ }
-    const theme = valid(saved?.theme) ? saved.theme : 'paper';
-    return {theme, cover:valid(saved?.cover) ? saved.cover : theme,
-      linked:saved?.linked !== false, motion:saved?.motion !== false, brightness:brightness(saved?.brightness)};
+    try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* Storage may be disabled. */ }
+    const theme = known(themes,saved?.theme) ? saved.theme : 'slate';
+    const retired = known(covers,saved?.theme) && !known(themes,saved.theme);
+    const cover = retired && saved.linked !== false ? saved.theme :
+      known(covers,saved?.cover) ? saved.cover : matchCover(theme);
+    return {theme, cover, linked:saved?.linked !== false && !retired, motion:saved?.motion !== false,
+      brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight),
+      fade:level('fade',saved?.fade), expanded:saved?.expanded === true,
+      inks:readInks(saved?.inks)};
   }
   let prefs = read();
-  let canvas, dialog, opener, effects, loading;
+  let canvas, dialog, opener, effects, loading, toggle, inkStyle;
+  const controls = () => dialog.querySelector('form').elements;
+  const currentCover = () => prefs.linked ? matchCover(prefs.theme) : prefs.cover;
+  function store() {
+    try { localStorage.setItem(key, JSON.stringify(prefs)); } catch { /* Keep the in-memory choices. */ }
+  }
   function setLight() {
-    const level = prefs.brightness;
-    root.style.setProperty('--backdrop-filter', level === 100 ? 'none' : 'brightness('+level+'%)');
+    root.style.setProperty('--backdrop-filter', 'brightness('+prefs.brightness+'%)');
+    root.style.setProperty('--mast-light', prefs.mastLight+'%');
+    root.style.setProperty('--mast-opacity', String(1 - prefs.fade / 100));
     if (!dialog) return;
-    const slider = dialog.querySelector('#oe-brightness');
-    slider.value = level;
-    slider.setAttribute('aria-valuetext', level+' percent');
-    dialog.querySelector('output[for="oe-brightness"]').value = level+'%';
-    dialog.querySelector('.reset-light').disabled = level === 100;
+    for (const [name, [, , , initial]] of Object.entries(ranges)) {
+      const slider = controls()[name];
+      slider.value = prefs[name];
+      slider.setAttribute('aria-valuetext', prefs[name]+' percent');
+      dialog.querySelector('output[for="'+slider.id+'"]').value = prefs[name]+'%';
+      dialog.querySelector('[data-reset="'+name+'"]').disabled = prefs[name] === initial;
+    }
+  }
+  // Generate only explicit reader overrides. Scope and selector names come from these catalogues.
+  function applyInks() {
+    const palette = prefs.inks[prefs.theme] || {};
+    const rules = [];
+    for (const [scope,[,selector]] of Object.entries(scopes)) {
+      const target = selector || 'main,.dock.modes,.mast-actions,.proprietor-note,#lightbox,dialog:not(#theme-picker)';
+      for (const [role,[,elements]] of Object.entries(roles)) {
+        const colour = palette[scope]?.[role];
+        if (!hex(colour)) continue;
+        rules.push(':where('+target+') :where('+elements+'){color:'+colour+' !important}');
+        if (scope === 'all' || scope === 'news') {
+          rules.push('cedent-folio::part('+role+'){color:'+colour+' !important}');
+        }
+      }
+    }
+    if (!inkStyle && rules.length) {
+      inkStyle = document.createElement('style');
+      inkStyle.media = 'screen';
+      document.head.append(inkStyle);
+    }
+    if (inkStyle) inkStyle.textContent = rules.join('\n');
+    if (!dialog) return;
+    const form = controls(), scope = form.scope.value, role = form.role.value;
+    const own = palette[scope]?.[role], inherited = palette.all?.[role];
+    const fallback = getComputedStyle(root).getPropertyValue(roles[role][2]).trim();
+    form.ink.value = hex(own) ? own : hex(inherited) ? inherited : fallback;
+    dialog.querySelector('.ink-value').textContent = form.ink.value;
+    dialog.querySelector('[data-clear-ink]').disabled = !hex(own);
   }
   function apply() {
-    const {theme, linked, motion} = prefs;
-    const cover = linked ? theme : prefs.cover;
+    const {theme, linked, motion, expanded} = prefs;
+    const cover = currentCover();
     root.dataset.theme = theme;
     root.dataset.cover = cover;
-    setLight();
+    root.dataset.mastSize = expanded ? 'full' : 'slim';
     root.classList.toggle('has-jacket', cover !== 'observatory');
-    root.classList.toggle('has-lettering', cover !== 'observatory' && cover !== 'ripple' && !illustrated.has(cover));
+    root.classList.toggle('has-lettering', !overprinted.has(cover));
     document.querySelector('meta[name="theme-color"]').content = themes[theme][2];
+    setLight();
+    applyInks();
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', String(expanded));
+      toggle.title = expanded ? 'Reduce masthead' : 'Enlarge masthead';
+      toggle.setAttribute('aria-label', toggle.title);
+    }
     if (!canvas) return;
     const animated = moving.has(theme);
     const play = animated && motion && !reducedMotion.matches && !document.hidden;
@@ -68,79 +149,98 @@
       }).catch(() => { loading = undefined; });
     }
     if (dialog) {
-      const controls = dialog.querySelector('form').elements;
-      dialog.querySelector('.scene-preview').hidden = !illustrated.has(theme);
-      if (!illustrated.has(theme)) preview(false);
-      controls.backdrop.value = theme;
-      controls.linked.checked = linked;
-      controls.cover.value = cover;
-      controls.cover.disabled = linked;
-      controls.cover.closest('label').hidden = linked;
-      controls.motion.checked = animated && motion && !reducedMotion.matches;
-      controls.motion.disabled = !animated || reducedMotion.matches;
+      const form = controls();
+      form.backdrop.value = theme;
+      form.linked.checked = linked;
+      form.cover.value = cover;
+      form.motion.checked = animated && motion && !reducedMotion.matches;
+      form.motion.disabled = !animated || reducedMotion.matches;
       dialog.querySelector('.motion-status').textContent = !animated ? 'Still background' : reducedMotion.matches ? 'Reduced motion is on' : '';
     }
   }
-  function save() {
-    try { localStorage.setItem(key, JSON.stringify(prefs)); } catch { /* Keep the in-memory choice. */ }
-    apply();
-  }
-  // A gallery link changes only the backdrop. Keep the reader's light and motion settings.
+  function save() { store(); apply(); }
   const page = new URL(location.href);
-  const requested = page.searchParams.get('backdrop');
-  if (illustrated.has(requested)) {
-    prefs.theme = requested;
-    save();
-    page.searchParams.delete('backdrop');
+  const requested = page.searchParams.get('backdrop'), jacket = page.searchParams.get('masthead');
+  // Older gallery bookmarks now open their artwork as a masthead.
+  if (known(themes,requested)) prefs.theme = requested;
+  const selectedCover = known(covers,jacket) ? jacket : known(covers,requested) && !known(themes,requested) ? requested : null;
+  if (selectedCover) { prefs.cover = selectedCover; prefs.linked = false; }
+  if (known(themes,requested) || selectedCover) {
+    store();
+    page.searchParams.delete('backdrop'); page.searchParams.delete('masthead');
     history.replaceState(history.state, '', page);
-  } else {
-    apply();
   }
+  apply();
+
   function preview(on) {
     root.classList.toggle('preview-backdrop', on);
     const button = dialog.querySelector('.scene-preview');
-    button.textContent = on ? 'Back to themes' : 'View backdrop';
+    button.textContent = on ? 'Back to settings' : 'View backdrop';
     button.setAttribute('aria-pressed', String(on));
   }
+  function rangeControl(name) {
+    const [title,min,max] = ranges[name];
+    const id = name === 'brightness' ? 'oe-brightness' : 'oe-'+name;
+    return '<div class="appearance-range"><label for="'+id+'">'+title+'</label><output for="'+id+'"></output>'+
+      '<input id="'+id+'" name="'+name+'" type="range" min="'+min+'" max="'+max+'" step="5">'+
+      '<button type="button" data-reset="'+name+'" aria-label="Reset '+title.toLowerCase()+'">Reset</button></div>';
+  }
+  const options = list => Object.entries(list).map(([id, value]) =>
+    '<option value="'+id+'">'+(Array.isArray(value) ? value[0] : value)+'</option>').join('');
   function buildPicker() {
     dialog = document.createElement('dialog');
     dialog.id = 'theme-picker';
-    dialog.setAttribute('aria-labelledby', 'theme-heading');
-    const entries = Object.entries(themes);
-    const options = entries.map(([id, [name, description]]) => {
+    dialog.setAttribute('aria-labelledby','theme-heading');
+    const swatches = Object.entries(themes).map(([id,[name,description,colour]]) => {
       const thumb = moving.has(id) ? 'art/theme-backdrops/'+id+'-preview.webp' :
-        id === 'observatory' ? 'art/observatory/ring-sea-small.webp' : 'art/theme-headers/'+id+'-small.webp';
-      return '<label class="theme-option"><input type="radio" name="backdrop" value="'+id+'"><img src="'+thumb+'" alt="" width="144" height="44"><span class="option-caption"><strong>'+name+'</strong><small>'+description+'</small></span></label>';
+        id === 'observatory' ? 'art/observatory/ring-sea-small.webp' : '';
+      return '<label class="theme-option"><input type="radio" name="backdrop" value="'+id+'">'+
+        (thumb ? '<img src="'+thumb+'" alt="" width="144" height="42">' : '<span class="ink-paper" style="background-color:'+colour+'"></span>')+
+        '<span class="option-caption"><strong>'+name+'</strong><small>'+description+'</small></span></label>';
     }).join('');
-    const covers = entries.map(([id, [name]]) => '<option value="'+id+'">'+name+'</option>').join('');
     dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
-      '<form>'+
-      '<div class="masthead-settings"><label><input type="checkbox" name="linked"> Match masthead to backdrop</label>'+
-      '<label class="cover-choice">Masthead<select name="cover">'+covers+'</select></label></div>'+
-      '<div class="backdrop-light"><label for="oe-brightness">Backdrop brightness</label><output for="oe-brightness" aria-hidden="true"></output>'+
-      '<div class="light-track"><span class="light-sample" aria-hidden="true"></span>'+
-      '<input id="oe-brightness" name="brightness" type="range" min="25" max="140" step="5" value="100"></div>'+
-      '<button type="button" class="reset-light" aria-label="Reset backdrop brightness">Reset</button></div>'+
-      '<fieldset><legend>Backdrop</legend><div class="theme-options">'+options+'</div></fieldset>'+
-      '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer></form>';
+      '<form><fieldset><legend>Backdrop</legend><div class="theme-options">'+swatches+'</div></fieldset>'+
+      '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
+      rangeControl('brightness')+
+      '<details class="appearance-group"><summary>Masthead</summary><div class="masthead-settings">'+
+      '<div class="mast-sample" aria-hidden="true"><span></span></div>'+
+      '<label class="cover-choice">Artwork<select name="cover">'+options(covers)+'</select></label>'+
+      '<label><input type="checkbox" name="linked"> Match masthead to backdrop</label></div>'+
+      rangeControl('mastLight')+rangeControl('fade')+'</details>'+
+      '<details class="appearance-group"><summary>Text colours</summary><p>Choose colours for this backdrop.</p>'+
+      '<label class="ink-field">Apply to<select name="scope">'+options(scopes)+'</select></label>'+
+      '<label class="ink-field">Text<select name="role">'+options(roles)+'</select></label>'+
+      '<label class="ink-field">Colour<span><output class="ink-value"></output> <input type="color" name="ink"></span></label>'+
+      '<button type="button" data-clear-ink>Use inherited colour</button></details></form>';
     document.body.append(dialog);
-    dialog.querySelector('#oe-brightness').oninput = event => {
-      prefs.brightness = brightness(event.target.valueAsNumber);
-      setLight();
+    const form = dialog.querySelector('form');
+    function changeInk(value) {
+      const palette = prefs.inks[prefs.theme] ||= {};
+      const colours = palette[form.elements.scope.value] ||= {};
+      const role = form.elements.role.value;
+      if (value) colours[role] = value; else delete colours[role];
+      applyInks();
+    }
+    form.oninput = ({target}) => {
+      if (known(ranges,target.name)) { prefs[target.name] = level(target.name,target.valueAsNumber); setLight(); }
+      if (target.name === 'ink') changeInk(target.value);
     };
-    dialog.querySelector('.reset-light').onclick = () => { prefs.brightness = 100; save(); };
-    dialog.querySelector('form').onchange = event => {
-      const input = event.target;
-      if (input.name === 'backdrop') prefs.theme = input.value;
-      if (input.name === 'cover') prefs.cover = input.value;
-      if (input.name === 'linked') {
-        if (!input.checked) prefs.cover = prefs.theme;
-        prefs.linked = input.checked;
+    form.onchange = ({target}) => {
+      switch (target.name) {
+        case 'scope': case 'role': applyInks(); return;
+        case 'backdrop': prefs.theme = target.value; break;
+        case 'cover': prefs.cover = target.value; prefs.linked = false; break;
+        case 'linked': prefs.cover = currentCover(); prefs.linked = target.checked; break;
+        case 'motion': prefs.motion = target.checked; break;
+        case 'ink': changeInk(target.value); break;
+        default: if (known(ranges,target.name)) prefs[target.name] = level(target.name,target.valueAsNumber);
       }
-      if (input.name === 'motion') prefs.motion = input.checked;
-      if (input.name === 'brightness') prefs.brightness = brightness(input.valueAsNumber);
       save();
     };
+    for (const button of form.querySelectorAll('[data-reset]')) {
+      button.onclick = () => { const name = button.dataset.reset; prefs[name] = ranges[name][3]; save(); };
+    }
+    form.querySelector('[data-clear-ink]').onclick = () => { changeInk(null); store(); };
     dialog.querySelector('.scene-preview').onclick = () => preview(!root.classList.contains('preview-backdrop'));
     dialog.querySelector('.theme-done').onclick = () => dialog.close();
     dialog.addEventListener('click', event => {
@@ -152,6 +252,11 @@
   }
   document.addEventListener('DOMContentLoaded', () => {
     canvas = document.getElementById('theme-backdrop');
+    toggle = document.querySelector('.mast-toggle');
+    if (toggle) {
+      toggle.hidden = false;
+      toggle.onclick = () => { prefs.expanded = !prefs.expanded; save(); };
+    }
     for (const button of document.querySelectorAll('[data-open-themes]')) {
       button.hidden = false;
       button.addEventListener('click', () => {

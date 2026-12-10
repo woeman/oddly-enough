@@ -4,7 +4,7 @@ const CACHE_NAME = `${CACHE_PREFIX}c2ee550fe9`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
-const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral","magma","aurora","foil","tram","organ","moth","lunar"];
+const MOVING_PLATES = ["dusk","ripple","magma","aurora","tram","organ","moth","lunar"];
 const SHELL_URLS = [
   "./",
   "./index.html",
