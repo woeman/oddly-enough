@@ -5,7 +5,7 @@ import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=2d01fa0863";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=8a6cefa7f3";
+const NEWS_CSS = "./news.css?v=37beb21623";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
@@ -112,13 +112,16 @@ class EditionFigures extends HTMLElement {
     const chart = charts.find(c => c.series?.every(id => byId[id]?.series?.points?.length));
     const colourOf = id => SERIES_COLOURS[chart?.series.indexOf(id)] || "#e9dcc0";
     const storyLink = id => { const story = stories.find(s => s.id === id); return story ? `<a class="fig-story" href="${story.href}">Read the story ↗</a>` : ""; };
+    // A figure can name the lens that explains it, e.g. oil prices through Signal, rates through Macro.
+    const LENS_NAMES = {spectrum: "Spectrum", prism: "Prism", ethos: "Ethos", signal: "Signal", macro: "Macro", geopol: "Geopol", game: "Game", behav: "Behav"};
+    const lensLink = item => item?.story && LENS_NAMES[item.lens] && stories.some(s => s.id === item.story) ? `<a class="fig-lens" href="${route(item.story)}/${item.lens}">See it through ${LENS_NAMES[item.lens]} →</a>` : "";
     this.innerHTML = `<section class="figure-board" aria-labelledby="figTitle">
       <div class="figure-heading"><h2 id="figTitle">Key figures</h2><span>${escape(metrics[0].asOf.split("·")[0])}</span></div>
       ${chart ? `<figure class="fig-chart">
         <figcaption><span class="fig-chart-title">${escape(chart.title)}</span>
         <span class="fig-legend">${chart.series.map(id => `<span><i style="background:${colourOf(id)}"></i>${escape(byId[id].short || byId[id].label)}</span>`).join("")}</span></figcaption>
         <div class="fig-plot" tabindex="0" role="img" aria-label="${escape(chart.title)}. ${escape(chart.caption || "")}"><div class="fig-tip" hidden></div></div>
-        <p class="fig-chart-caption">${escape(chart.caption || "")} ${storyLink(chart.story)}</p>
+        <p class="fig-chart-caption">${escape(chart.caption || "")} ${storyLink(chart.story)} ${lensLink(chart)}</p>
         <details class="fig-table"><summary>Show the data</summary><table><thead><tr><th scope="col">Took effect</th>${chart.series.map(id => `<th scope="col">${escape(byId[id].short)}</th>`).join("")}</tr></thead><tbody>${
           [...new Set(chart.series.flatMap(id => byId[id].series.points.map(p => p[0])))].sort().map(d => `<tr><td>${dayFmt.format(new Date(toTime(d)))}</td>${chart.series.map(id => `<td>${pct(valueAt(byId[id].series.points, toTime(d)))}</td>`).join("")}</tr>`).join("")
         }</tbody></table><p>${chart.series.map(id => `${escape(byId[id].short)}: ${escape(byId[id].series.note)}`).join(". ")}.</p></details>
@@ -129,7 +132,7 @@ class EditionFigures extends HTMLElement {
         <p class="figure-change">${escape(m.change)}</p>
         ${m.series?.points?.length ? sparkline(m.series, colourOf(m.id)) : m.gauge ? gauge(m.gauge) : ""}
         <p class="figure-source">${escape(m.asOf)} · <a href="${safeSource(m.url)}" target="_blank" rel="noopener noreferrer">${escape(m.source)}</a></p>
-        ${storyLink(m.story)}
+        <p class="fig-links">${storyLink(m.story)} ${lensLink(m)}</p>
       </article>`).join("")}</div>
     </section>`;
     if (chart) this.drawChart(chart.series.map(id => ({id, name: byId[id].short || byId[id].label, tag: byId[id].tag, colour: colourOf(id), ...byId[id].series})));
@@ -273,6 +276,19 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
   let story = stories.find(s => s.id === storyId) || stories[0];
   let def = defs.find(d => d.id === lensId) || bestLens(story);
 
+  // The short version first: the story in a line, the verdict, and the lenses worth opening.
+  const verdictStrip = (s, here) => {
+    const tl = s.tldr, fitOf = id => readingFor(s, id)?.fit?.level;
+    const hot = defs.filter(d => fitOf(d.id) === "blazing");
+    return `<section class="fw-verdict" aria-label="The short version">
+      <div class="fw-verdict-art" data-art-slot="fw-verdict-${escape(s.id)}" data-art-size="480x320" data-art-brief="Small engraved vignette for this story, in the Cedent etching style; see editorial/art-slots.md" aria-hidden="true"></div>
+      <div class="fw-verdict-text"><p class="news-eyebrow">The short version</p>
+      <p class="fw-verdict-line">${escape(tl.line)}</p>
+      ${tl.verdict ? `<p class="fw-verdict-call">${escape(tl.verdict)}</p>` : ""}
+      ${hot.length ? `<p class="fw-verdict-start"><span>Start with</span> ${hot.map(d => `<a href="${route(s.id)}/${d.id}" data-lens="${d.id}"${d.id === here.id ? ' aria-current="true"' : ""}>${fitIcon("blazing")}${escape(d.name)}</a>`).join("")}<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}">⚡ Every lens in brief</button></p>` : ""}</div>
+    </section>`;
+  };
+
   const draw = () => {
     const entry = readingFor(story, def.id);
     document.title = def.name + " · " + story.title + " · Oddly Enough";
@@ -291,10 +307,13 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
           return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
         }).join("")}</nav>
+        <p class="fw-legend">${fitIcon("blazing")}<b>Blazing</b> goes to the heart of the story <span aria-hidden="true">·</span> ${fitIcon("smouldering")}<b>Smouldering</b> useful but secondary <span aria-hidden="true">·</span> ${fitIcon("frosted")}<b>Frosted</b> a stretch</p>
       </div>
+      ${story.tldr ? verdictStrip(story, def) : ""}
       <section class="lens-stage" data-shape="${def.id}" aria-labelledby="lensTitle">
         <div class="lens-left">
           <div class="lens-object${fit ? ` wx-${escape(fit.level)}` : ""}">${weather(fit?.level)}${objectHTML(def, entry)}</div>
+          ${["ethos", "macro", "game", "behav", "geopol", "signal"].includes(def.id) ? '<p class="fw-calibration">Diagram values are the desk’s editorial judgement, not measurements.</p>' : ""}
           <p class="lens-summary">${escape(entry?.summary || def.blurb)}</p>
           ${fit ? `<p class="lens-fit fit-${escape(fit.level)}">${fitIcon(fit.level)}<span><b>${escape(FIT[fit.level]?.[0] || fit.level)}</b> · ${escape(fit.reason)}</span></p>` : ""}
         </div>
@@ -331,21 +350,25 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
         <div><dt>Watching next</dt><dd>${escape(facts.watch)}</dd></div>
         ${sparIndex >= 0 ? `<div><dt>Sparring partner</dt><dd><button type="button" class="spar-link" data-point="${sparIndex}" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][sparIndex % 7]}">${escape(facts.spar)} →</button></dd></div>` : ""}
       </dl>` : "";
-      stage.querySelector(".lens-reading").innerHTML = card + factsHTML + (take?.length ?
+      const parody = def.id === "spectrum" && /^Far /.test(position.key);
+      const parodyNote = parody ? `<p class="fw-parody"><b>Parody voice.</b> A derisive composite written to show how this end of the dial sneers. It is not a real quote and not reporting.</p>` : "";
+      stage.querySelector(".lens-reading").innerHTML = card + factsHTML + parodyNote + (take?.length ?
         `<h3>${escape(position.key)}</h3>${take.map(p => `<p>${withConcepts(p, concepts, used)}</p>`).join("")}` :
         `<h3>${escape(position.key)}</h3><p class="fw-question">${escape(position.question)}</p><p class="fw-missing">No reading written for this position yet.</p>`);
       const long = entry?.deep?.[position.key];
       const sources = entry?.sources || [];
       deep.innerHTML = long?.length ? `<header><p class="news-eyebrow">Deep read · ${escape(def.name)}</p><h2>${escape(position.key)}</h2><p class="fw-deep-q">${escape(position.question)}</p></header>
-        <div class="fw-deep-body">${long.map(p => `<p>${withConcepts(p, concepts, used)}</p>`).join("")}</div>` :
+        <details class="fw-deep-more"${lensState.deepOpen ? " open" : ""}><summary>Read the deep read <span>${long.length} paragraphs · about ${Math.max(1, Math.round(long.join(" ").split(/\s+/).length / 220))} min</span></summary>
+        <div class="fw-deep-body">${long.map((p, i) => parody && i === long.length - 1 ? `<div class="fw-tell"><p class="news-eyebrow">The tell</p><p>${withConcepts(p, concepts, used)}</p></div>` : `<p>${withConcepts(p, concepts, used)}</p>`).join("")}</div></details>` :
         `<header><p class="news-eyebrow">Deep read · ${escape(def.name)}</p><h2>${escape(position.key)}</h2><p class="fw-deep-q">${escape(position.question)}</p></header><p class="fw-deep-soon">The long read for this position is still being written.</p>`;
-      if (entry?.takeaway) deep.insertAdjacentHTML("beforeend", `<div class="fw-takeaway"><p class="news-eyebrow">The takeaway · ${escape(def.name)}</p><p>${withConcepts(entry.takeaway, concepts, used)}</p></div>`);
+      if (entry?.takeaway) deep.querySelector("header").insertAdjacentHTML("afterend", `<div class="fw-takeaway"><p class="news-eyebrow">The takeaway · ${escape(def.name)}</p><p>${withConcepts(entry.takeaway, concepts, used)}</p></div>`);
       if (used.size) deep.insertAdjacentHTML("beforeend", `<aside class="fw-concepts" aria-label="Concepts in this reading"><h3>Concepts in this reading</h3><dl>${[...used].map(id => {
         const c = concepts[id];
         return `<div id="concept-${id}"><dt>${escape(c.name)}</dt><dd>${escape(c.gist)}<span class="fw-origin">From ${conceptOrigin(c)}${safeSource(c.url) ? ` · <a href="${safeSource(c.url)}" target="_blank" rel="noopener noreferrer">Read ↗</a>` : ""}</span></dd></div>`;
       }).join("")}</dl></aside>`);
       deep.insertAdjacentHTML("beforeend", `<aside class="fw-sources"><h3>Sources &amp; further reading</h3><ul><li><a href="${story.href}">Cedent ${escape(edition.no)}: ${escape(story.title)}</a> <span>· the story as published</span></li>${sources.map(s => `<li>${safeSource(s.url) ? `<a href="${safeSource(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>` : escape(s.label)}${s.note ? ` <span>· ${escape(s.note)}</span>` : ""}</li>`).join("")}</ul></aside>`);
     };
+    deep.addEventListener("toggle", event => { if (event.target.matches(".fw-deep-more")) lensState.deepOpen = event.target.open; }, true);
     stage.querySelector(".lens-points").addEventListener("keydown", event => {
       if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
       const buttons = [...stage.querySelectorAll(".lens-points button")];

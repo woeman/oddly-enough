@@ -45,7 +45,8 @@
      ]
     ],
     "until": "2026-12-10"
-   }
+   },
+   "lens": "macro"
   },
   {
    "id": "rba",
@@ -102,7 +103,8 @@
      ]
     ],
     "until": "2026-12-10"
-   }
+   },
+   "lens": "macro"
   },
   {
    "id": "brent",
@@ -127,7 +129,8 @@
       "note": "Earlier in the conflict (Insurance Journal, via Bloomberg)"
      }
     ]
-   }
+   },
+   "lens": "signal"
   }
  ],
  "charts": [
@@ -140,7 +143,8 @@
     "rba"
    ],
    "caption": "The RBA has raised five times in 2026 and the Fed twice since September. The gap between them is now 0.60 percentage points.",
-   "story": "fed"
+   "story": "fed",
+   "lens": "macro"
   }
  ],
  "stories": [
