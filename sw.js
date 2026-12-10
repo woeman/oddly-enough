@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}6a0c86d9b7`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}358c1810f8`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -41,16 +41,16 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=8f01c8a024",
-  "./modes.js?v=abe2443b96",
-  "./news.css?v=4a65a4f646",
-  "./js/news.js?v=817dea3802",
-  "./js/news-instruments.js?v=99941d7198",
+  "./modes.js?v=cb3d5c8bb2",
+  "./news.css?v=c1796011ed",
+  "./js/news.js?v=6349a518ee",
+  "./js/news-instruments.js?v=61a1d9e279",
   "./js/framework-objects.js?v=2d01fa0863",
-  "./data/news/frameworks.json?v=e3cc27e38c",
-  "./data/news/concepts.json?v=e3cc27e38c",
-  "./data/news/desk.json?v=e3cc27e38c",
-  "./data/news/interim.json?v=e3cc27e38c",
-  "./data/news/glossary.json?v=e3cc27e38c",
+  "./data/news/frameworks.json?v=dea91c03c9",
+  "./data/news/concepts.json?v=dea91c03c9",
+  "./data/news/desk.json?v=dea91c03c9",
+  "./data/news/interim.json?v=dea91c03c9",
+  "./data/news/glossary.json?v=dea91c03c9",
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=03d0d9629d",
   "./js/doomer.js?v=4752ed7299",
@@ -63,10 +63,10 @@ const SHELL_URLS = [
   "./art/pressman/pressman-48.png",
   "./js/cedent-folio.js?v=8e81b54b9a",
   "./cedent-folio.css?v=e60aed89ca",
-  "./data/cedent/press/no-3.css?v=e3cc27e38c",
-  "./data/cedent/press/no-4.css?v=e3cc27e38c",
-  "./data/cedent/press/no-3.json?v=e3cc27e38c",
-  "./data/cedent/press/no-4.json?v=e3cc27e38c",
+  "./data/cedent/press/no-3.css?v=dea91c03c9",
+  "./data/cedent/press/no-4.css?v=dea91c03c9",
+  "./data/cedent/press/no-3.json?v=dea91c03c9",
+  "./data/cedent/press/no-4.json?v=dea91c03c9",
   "./manifest.webmanifest?v=0877a895b6",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=99ee0ad986",
@@ -75,13 +75,13 @@ const SHELL_URLS = [
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=6b32eb9282",
   "./data/doomer/anthology.json?v=326ebe1c43",
-  "./data/news/satire-2026-12-09.json?v=e3cc27e38c",
-  "./data/news.json?v=e3cc27e38c",
-  "./data/cedent/index.json?v=e3cc27e38c",
-  "./data/cedent/no-1.json?v=e3cc27e38c",
-  "./data/cedent/no-2.json?v=e3cc27e38c",
-  "./data/cedent/no-3.json?v=e3cc27e38c",
-  "./data/cedent/no-4.json?v=e3cc27e38c",
+  "./data/news/satire-2026-12-09.json?v=dea91c03c9",
+  "./data/news.json?v=dea91c03c9",
+  "./data/cedent/index.json?v=dea91c03c9",
+  "./data/cedent/no-1.json?v=dea91c03c9",
+  "./data/cedent/no-2.json?v=dea91c03c9",
+  "./data/cedent/no-3.json?v=dea91c03c9",
+  "./data/cedent/no-4.json?v=dea91c03c9",
 ].map(path => new URL(path, APP_URL).href);
 const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,
