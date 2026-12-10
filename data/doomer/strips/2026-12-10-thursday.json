@@ -3,11 +3,32 @@
   "date": "2026-12-10",
   "title": {
     "en": "Three Thursday sketches",
-    "ru": "Три наброска одного четверга"
+    "ru": "Три четверговые зарисовки"
   },
   "dek": {
     "en": "In which interest rates rise, a chief executive is paid one dollar, a football match ends in nothing, and a man in Wollongong takes all three personally.",
     "ru": "в которых повышается ставка, генеральному директору платят доллар, футбольный матч оканчивается ничем, а один человек в Вуллонгонге принимает всё это на свой счёт."
+  },
+  "edition": {
+    "reader": "editions/doomer/2026-12-10/index.html",
+    "pdf": "editions/doomer/2026-12-10/phone.pdf",
+    "plate": "editions/doomer/2026-12-10/panels/packet.webp",
+    "alt": {
+      "en": "Lev turns the packet of chocolate biscuits face down in the trolley seat.",
+      "ru": "Лев переворачивает пачку шоколадного печенья лицевой стороной вниз в детском сиденье тележки."
+    },
+    "blurb": {
+      "en": "The good biscuits cost eighty cents more. Mum’s coming.",
+      "ru": "Хорошее печенье на восемьдесят центов дороже. А вечером придёт мама."
+    },
+    "pages": {
+      "before-you-begin": 1,
+      "ample-reserves": 2,
+      "the-exit-package": 5,
+      "the-woodwork": 8,
+      "half-past-seven": 10,
+      "facts": 11
+    }
   },
   "sections": [
     {
