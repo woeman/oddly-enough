@@ -1,12 +1,6 @@
 {
-  "title": {
-    "en": "D O O M E R",
-    "ru": "Д У М Е Р"
-  },
-  "subtitle": {
-    "en": "An anthology of small catastrophes",
-    "ru": "Антология малых катастроф"
-  },
+  "title": { "en": "D O O M E R", "ru": "Д У М Е Р" },
+  "subtitle": { "en": "An anthology of small catastrophes", "ru": "Антология малых катастроф" },
   "cover": {
     "picture": "art/doomer/cover.webp",
     "width": 311,
