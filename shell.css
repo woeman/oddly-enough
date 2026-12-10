@@ -1,6 +1,37 @@
 /* App shell refinements shared by every mode. Loaded last so it can settle the chrome
    that the older stylesheets each set for their own section. */
 @media screen {
+  /* Outside Comics and Today the masthead is a skinny band. The jacket picture keeps its full
+     width and scale and is cropped top and bottom around the lettering, so the logo stays big. */
+  body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print {
+    min-height: clamp(110px, 14vw, 210px); padding-block: 14px;
+  }
+  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print {
+    min-height: clamp(112px, 14vw, 210px); padding-block: 0;
+  }
+  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .observatory-mast::before {
+    background-position: center var(--slim-focus, var(--header-focus, 50%));
+  }
+  /* Where each jacket's lettering sits, so the crop centres on it. */
+  html[data-cover="paper"] { --slim-focus: 50%; }
+  html[data-cover="magma"] { --slim-focus: 46%; }
+  html[data-cover="fire"] { --slim-focus: 60%; }
+  html[data-cover="slate"] { --slim-focus: 50%; }
+  html[data-cover="aurora"] { --slim-focus: 46%; }
+  html[data-cover="dusk"] { --slim-focus: 36%; }
+  html[data-cover="foil"] { --slim-focus: 47%; }
+  html[data-cover="spiral"] { --slim-focus: 47%; }
+  html[data-cover="swirl"] { --slim-focus: 54%; }
+  /* Swirl's lettering is two lines, so its band is taller. */
+  html.has-jacket[data-cover="swirl"] body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print { min-height: clamp(150px, 19vw, 280px); }
+  @media (max-width: 700px) {
+    body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-subtitle { display: none; }
+  }
+  html[data-cover="wave"] { --slim-focus: 42%; }
+
+  /* Uplink: let the theme's backdrop show in the margins around the feed. */
+  html[data-theme] #uplinkView.uplink-scope { background: transparent; }
+
   /* On wide screens the dock is a full-width bar on the bottom edge, not a panel over the reading column. */
   @media (min-width: 901px) {
     body.observatory .dock.modes {
