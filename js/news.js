@@ -2,7 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=29";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=fw2";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=fw3";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -345,9 +345,12 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
     if (rest[0] === "peeved") { showPeeved(view, desk.peevedEditions || [], rest[1]); return; }
     if (rest[0] === "frameworks") {
       const edition = ced.editions.find(ed => ed.id === desk.edition);
-      const defs = await getJSON("./data/news/frameworks.json").then(f => f.frameworks || []).catch(() => []);
+      const [defs, concepts] = await Promise.all([
+        getJSON("./data/news/frameworks.json").then(f => f.frameworks || []).catch(() => []),
+        getJSON("./data/news/concepts.json").then(c => c.concepts || {}).catch(() => ({})),
+      ]);
       if (!active()) return;
-      showFrameworks(view, resolveStories(desk, edition), edition, defs, rest[1], rest[2]);
+      showFrameworks(view, resolveStories(desk, edition), edition, defs, rest[1], rest[2], concepts);
       return;
     }
     const [news, satire] = await Promise.all([getJSON("./data/news.json"), getJSON("./data/news/satire-2026-12-09.json")]);

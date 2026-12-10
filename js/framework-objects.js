@@ -35,21 +35,38 @@ function spectrum(def) {
 const RAYS = ["#e2483f", "#ef8a32", "#e9c440", "#5fb35a", "#3ea5c9", "#5b6fd6", "#a160c8"];
 function prism(def, data) {
   const n = def.positions.length;
-  const apex = [150, 34], base = [[92, 192], [208, 192]];
-  const exit = [176, 116];
+  const apex = [140, 40], base = [[80, 206], [200, 206]];
+  const exit = [168, 124];
   const rays = def.positions.map((p, i) => {
-    const y = 26 + i * (178 / (n - 1)), x = 324;
+    const y = 22 + i * (204 / (n - 1)), x = 252;
     const focus = data?.focus === p.key;
-    return `<g class="fo-part" data-point="${i}" role="presentation" style="--ray:${RAYS[i % RAYS.length]}"><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-hit"/><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-ray"/><circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/><text x="${x + 10}" y="${y + 4.5}" class="fo-ray-label">${esc(p.key)}${focus ? " ★" : ""}</text></g>`;
+    return `<g class="fo-part" data-point="${i}" role="presentation" style="--ray:${RAYS[i % RAYS.length]}"><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-hit"/><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-ray"/><circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
+      <g transform="translate(${x + 9} ${y - 9}) scale(.75)" class="fo-emblem">${EMBLEMS[p.emblem] || ""}</g>
+      <text x="${x + 30}" y="${y + 1}" class="fo-ray-label">${esc(p.key)}${focus ? " ★" : ""}</text>${p.tag ? `<text x="${x + 30}" y="${y + 12}" class="fo-ray-tag">${esc(p.tag)}</text>` : ""}</g>`;
   }).join("");
-  return `<svg class="fo-svg" viewBox="0 0 420 236" aria-hidden="true">
+  return `<svg class="fo-svg" viewBox="0 0 520 246" aria-hidden="true">
     <defs><linearGradient id="foGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset=".55" stop-color="#bfe3ef" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".32"/></linearGradient></defs>
-    <path d="M8 132L124 112" class="fo-beam"/>
+    <path d="M6 140L114 120" class="fo-beam"/>
     ${rays}
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
     <path d="M${apex}L${base[0]}" class="fo-glass-edge"/>
-  </svg><p class="fo-caption">${data?.focus ? `★ Sharpest lens on this story: <b>${esc(data.focus)}</b>` : "White light in, seven schools of thought out."}</p>`;
+  </svg>${data?.focus ? `<p class="fo-caption">★ Sharpest lens on this story: <b>${esc(data.focus)}</b></p>` : ""}`;
 }
+
+// Emblems for the Prism thinkers, drawn on a 24-unit grid.
+const EMBLEMS = {
+  pin: '<path d="M5 19 16 8"/><circle cx="18" cy="6" r="2.6"/><path d="M4 20l1.2-1.2"/>',
+  cog: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2.1 2.1M15.9 15.9 18 18M6 18l2.1-2.1M15.9 8.1 18 6"/><circle cx="12" cy="12" r="6.2"/>',
+  pump: '<path d="M8 21V9h6v12M6 21h10M14 12h3v3M11 9V5M6 5h9"/><path d="M18 17c0 1.4-.9 2-1.5 2s-1.5-.6-1.5-2c0-.9 1.5-2.8 1.5-2.8S18 16.1 18 17Z"/>',
+  tag: '<path d="M3.5 12.5 12 4h8v8l-8.5 8.5z"/><circle cx="16" cy="8" r="1.5"/><path d="M8.5 13.5h5M9.5 16h3"/>',
+  helicopter: '<path d="M4 6h16M12 6v3"/><path d="M6.5 14a5.5 4 0 0 1 11 0v1h-11z"/><path d="M17.5 13H22M8 18v2M16 18v2M6 20h12"/>',
+  pawn: '<circle cx="12" cy="6.5" r="2.6"/><path d="M9.5 10.5h5L13.5 15h-3zM8 19c0-2 1.5-4 4-4s4 2 4 4zM6.5 21h11"/>',
+  tablet: '<path d="M6 4h12v16H6z"/><path d="M6 4c0-1 .8-1.5 2-1.5h8c1.2 0 2 .5 2 1.5M9 8.5h6M9 11.5h6M9 14.5h4"/>',
+  scales: '<path d="M12 3v17M7 20h10M5 6h14"/><path d="M5 6 2.5 12h5zM19 6l-2.5 6h5z"/><path d="M2.5 12a2.5 1.4 0 0 0 5 0M16.5 12a2.5 1.4 0 0 0 5 0"/>',
+  laurel: '<path d="M12 21c-5-2-7.5-6.5-7-13M12 21c5-2 7.5-6.5 7-13"/><path d="M5.6 11.5c-1.6-.3-2.6-1.4-2.6-2.8 1.5 0 2.5.9 2.8 2.2M6.8 15c-1.6.1-2.8-.8-3.2-2.1 1.5-.3 2.7.4 3.3 1.6M18.4 11.5c1.6-.3 2.6-1.4 2.6-2.8-1.5 0-2.5.9-2.8 2.2M17.2 15c1.6.1 2.8-.8 3.2-2.1-1.5-.3-2.7.4-3.3 1.6M5 8c-.6-1.5-.1-3 1-3.8.6 1.4.3 2.8-.8 3.7M19 8c.6-1.5.1-3-1-3.8-.6 1.4-.3 2.8.8 3.7"/>',
+  ballot: '<path d="M4 11h16v9H4zM9 14h6"/><path d="M8 11V4h8v7M10.5 7.5l1.2 1.2 2.3-2.4"/>',
+};
+export const emblem = key => EMBLEMS[key] ? `<svg class="thinker-emblem" viewBox="0 0 24 24" aria-hidden="true">${EMBLEMS[key]}</svg>` : "";
 
 function ethos(def, data) {
   const v = [[200, 26], [52, 206], [348, 206]];
@@ -62,8 +79,8 @@ function ethos(def, data) {
     return `<path d="M${lerp(v[0], v[1])}L${lerp(v[0], v[2])}M${lerp(v[1], v[0])}L${lerp(v[1], v[2])}M${lerp(v[2], v[0])}L${lerp(v[2], v[1])}"/>`;
   }).join("");
   const anchors = [["middle", 0, -12], ["start", -42, 22], ["end", 42, 22]];
-  const corners = def.positions.map((p, i) => `<g class="fo-part" data-point="${i}" role="presentation"><circle cx="${v[i][0]}" cy="${v[i][1]}" r="22" class="fo-hit"/><circle cx="${v[i][0]}" cy="${v[i][1]}" r="9" class="fo-dot"/><text x="${v[i][0] + anchors[i][1]}" y="${v[i][1] + anchors[i][2]}" text-anchor="${anchors[i][0]}" class="fo-corner">${esc(p.key)} · ${Math.round(w[i] / total * 100)}%</text></g>`).join("");
-  return `<svg class="fo-svg" viewBox="0 0 400 236" aria-hidden="true">
+  const corners = def.positions.map((p, i) => `<g class="fo-part" data-point="${i}" role="presentation"><circle cx="${v[i][0]}" cy="${v[i][1]}" r="22" class="fo-hit"/><circle cx="${v[i][0]}" cy="${v[i][1]}" r="9" class="fo-dot"/><text x="${v[i][0] + anchors[i][1]}" y="${v[i][1] + anchors[i][2]}" text-anchor="${anchors[i][0]}" class="fo-corner">${esc(p.key)} · ${Math.round(w[i] / total * 100)}%</text>${p.full ? `<text x="${v[i][0] + anchors[i][1]}" y="${v[i][1] + anchors[i][2] + (i ? 14 : -14)}" text-anchor="${anchors[i][0]}" class="fo-corner-who">${esc(p.full)}</text>` : ""}</g>`).join("");
+  return `<svg class="fo-svg" viewBox="0 -14 400 264" aria-hidden="true">
     <defs><radialGradient id="foWeight"><stop offset="0" stop-color="var(--news-amber)" stop-opacity=".55"/><stop offset="1" stop-color="var(--news-amber)" stop-opacity="0"/></radialGradient></defs>
     <path d="M${v[0]}L${v[1]}L${v[2]}Z" class="fo-tri"/>
     <g class="fo-grid">${grid}</g>

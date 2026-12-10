@@ -11,6 +11,9 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [], warnings = [];
 const load = path => JSON.parse(readFileSync(path, "utf8"));
 const defs = load(join(ROOT, "data/news/frameworks.json")).frameworks;
+const concepts = load(join(ROOT, "data/news/concepts.json")).concepts;
+for (const [id, c] of Object.entries(concepts)) for (const k of ["name", "gist", "who", "work", "year"]) if (!c[k]) errors.push(`concept ${id}: missing "${k}"`);
+const conceptRefs = (text, where) => { for (const [, id] of String(text).matchAll(/\{\{([a-z0-9-]+)(?:\|[^}]+)?\}\}/g)) if (!concepts[id]) errors.push(`${where}: unknown concept "${id}" (add it to data/news/concepts.json)`); };
 const file = process.argv[2] ? resolve(process.argv[2]) : join(ROOT, "data/news/desk.json");
 const input = load(file);
 const stories = Array.isArray(input.stories) ? input.stories : [input];
@@ -60,6 +63,11 @@ for (const story of stories) {
       else if (words(paras) > 140) warnings.push(`${where} › ${key}: ${words(paras)} words; aim for 30–100`);
     }
     for (const key of Object.keys(entry.positions || {})) if (!def.positions.some(p => p.key === key)) errors.push(`${where}: unknown position "${key}" (check spelling against data/news/frameworks.json)`);
+    if (!["blazing", "smouldering", "frosted"].includes(entry.fit?.level) || !entry.fit?.reason) errors.push(`${where}: "fit" needs a level (blazing, smouldering or frosted) and a reason`);
+    if (!entry.takeaway) warnings.push(`${where}: no "takeaway" yet`);
+    for (const {key} of def.positions) if (!entry.deep?.[key]?.length) warnings.push(`${where} › ${key}: no deep read yet`);
+    for (const k of Object.keys(entry.deep || {})) if (!def.positions.some(p => p.key === k)) errors.push(`${where}: deep read for unknown position "${k}"`);
+    for (const text of [entry.summary, entry.takeaway, ...Object.values(entry.positions || {}).flat(), ...Object.values(entry.deep || {}).flat()]) if (text) conceptRefs(text, where);
     checkObject(def.id, entry, where, def);
   }
 }
