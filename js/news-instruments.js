@@ -25,7 +25,6 @@ const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matche
 // ---------- Tabs shared by every news page ----------
 const TABS = [
   ["dashboard", "#news", "Dashboard", "Headlines & key figures"],
-  ["cedent", "#news/cedent", "Cedent", "Today’s satirical paper"],
   ["interim", "#news/interim", "Interim", "Intraday updates"],
   ["frameworks", "#news/frameworks", "Frameworks", "Eight lenses on a story"],
 ];

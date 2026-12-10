@@ -9,7 +9,7 @@ const requests = new WeakMap();
 let readerFocus = "";
 const state = {
   publication: "all", topic: "all", date: "all",
-  openStories: new Set(), openDates: new Map(), openBriefs: new Set(), teaserOpen: false,
+  openStories: new Set(), openDates: new Map(), openBriefs: new Set(),
 };
 const publications = [
   ["all", "All publications"], ["cedent", "Cedent"],
@@ -135,47 +135,48 @@ function renderArchive(view, records) {
   });
 }
 
-// The front is a teaser, a rail of headlines and the day's glossary. The Cedent edition itself lives on
-// its own page, so the dashboard shows one picture, one headline and one line of the brief.
-function teaserHTML(latest, ced, desk, current, stories) {
+// The front: the edition's engraving and lead with one obvious way into the full Cedent, a scrolling
+// box of the day's headlines beside it, then the sarcastic glossary and a quote under both.
+function teaserHTML(latest, ced, desk, current) {
   const href = `#news/cedent/${encodeURIComponent(latest.id)}`;
-  const picks = (latest.briefings || []).slice(0, 3);
-  const dek = picks.length ? `In this issue: ${picks.map(pick => pick.title).join(" · ")}` : (ced.about || "");
-  const panel = picks.map((pick, index) => {
-    const page = Math.max(1, Math.min(latest.pages.length, Number(pick.page) || 1));
-    const analysis = stories.find(story => story.brief === index);
-    const anchor = /^block-\d+$/.test(pick.anchor || "") ? `/${pick.anchor}` : "";
-    return `<li><h3 class="news-teaser-item">${esc(pick.title)}</h3><p class="news-brief-summary">${esc(pick.summary)}</p><p class="news-brief-reason"><strong>Why it matters</strong> ${esc(pick.reason)}</p><a class="news-link" href="${href}/${page}${anchor}">Read the section <span aria-hidden="true">↗</span></a>${analysis ? ` <a class="news-link" href="#news/frameworks/${encodeURIComponent(analysis.id)}">See it through the frameworks</a>` : ""}</li>`;
-  }).join("");
-  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${current && desk.leadArt ? `<a class="edition-engraving" href="${href}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · Satire</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2>${dek ? `<p class="news-teaser-dek">${esc(dek)}</p>` : ""}<div class="news-teaser-actions">${panel ? `<button type="button" class="news-link news-teaser-toggle" aria-expanded="${state.teaserOpen}" aria-controls="newsTeaserPanel">Inside the edition</button>` : ""}<a class="news-link" href="${href}">Read Cedent <span aria-hidden="true">↗</span></a></div>${panel ? `<div class="news-teaser-panel" id="newsTeaserPanel" role="region" aria-label="Inside the edition"${state.teaserOpen ? "" : " hidden"}><ol class="news-teaser-list">${panel}</ol></div>` : ""}</article>`;
+  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${current && desk.leadArt ? `<a class="edition-engraving" href="${href}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · ${esc(latest.date || "")}</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2><a class="news-cedent-cta" href="${href}"><span class="news-cedent-cta-kicker">The full paper</span><span class="news-cedent-cta-label">Read Cedent ${esc(latest.no)}</span><span class="news-cedent-cta-meta">${latest.pages?.length ? `${latest.pages.length} pages · ` : ""}${latest.words ? `${Number(latest.words).toLocaleString("en-AU")} words · ` : ""}illustrated satire</span><span class="news-cedent-cta-arrow" aria-hidden="true">→</span></a></article>`;
 }
 
-// Up to ten smaller headlines: the edition's own stories first, then reported stories and dispatches.
+// First sentence of a paragraph, clipped to a line or two.
+const firstLine = text => {
+  const plain = String(text || "").replace(/<[^>]+>/g, "").trim();
+  const sentence = (plain.match(/^.*?[.!?](?=\s|$)/) || [plain])[0];
+  return sentence.length > 120 ? sentence.slice(0, 117).replace(/\s+\S*$/, "") + "…" : sentence;
+};
+
+// Up to fifteen headlines: the edition's own stories first, then reported stories and dispatches.
 function railItems(latest, stories, records) {
-  const items = stories.map(story => ({kicker: `Cedent ${latest.no}`, title: story.title, href: story.href}));
+  const items = stories.map(story => ({kicker: `Cedent ${latest.no}`, title: story.title, desc: story.tldr?.line || story.summary || "", href: story.href}));
   for (const record of records) {
     if (record.publication === "cedent") continue;
-    items.push({kicker: record.publication === "dispatches" ? "Dispatch" : "Reported", title: record.item.title || record.item.headline, record: record.id});
+    const item = record.item;
+    items.push({kicker: record.publication === "dispatches" ? `Dispatch${item.kicker ? " · " + item.kicker.split("·")[0].trim() : ""}` : `Reported${item.kicker ? " · " + item.kicker.split("·")[0].trim() : ""}`,
+      title: item.title || item.headline, desc: firstLine(item.standfirst || item.summary || (item.satire || [])[0] || (item.report || [])[0]), record: record.id});
   }
-  return items.filter(item => item.title).slice(0, 10);
+  return items.filter(item => item.title).slice(0, 15);
 }
 
 function railHTML(items) {
   if (!items.length) return "";
-  return `<nav class="news-rail" aria-labelledby="newsRailTitle"><h2 id="newsRailTitle" class="news-rail-title">Headlines</h2><ol class="news-rail-list">${items.map(item => `<li>${item.href
+  return `<nav class="news-rail" aria-labelledby="newsRailTitle"><h2 id="newsRailTitle" class="news-rail-title">Headlines <span>${items.length} today · scroll</span></h2><ol class="news-rail-list" tabindex="0">${items.map(item => `<li>${item.href
     ? `<a class="news-rail-item" href="${esc(item.href)}">`
-    : `<button type="button" class="news-rail-item" data-open-record="${esc(item.record)}">`}<span class="news-type">${esc(item.kicker)}</span><span class="news-rail-headline">${esc(item.title)}</span>${item.href ? "</a>" : "</button>"}</li>`).join("")}</ol></nav>`;
+    : `<button type="button" class="news-rail-item" data-open-record="${esc(item.record)}">`}<span class="news-type">${esc(item.kicker)}</span><span class="news-rail-headline">${esc(item.title)}</span>${item.desc ? `<span class="news-rail-desc">${esc(item.desc)}</span>` : ""}${item.href ? "</a>" : "</button>"}</li>`).join("")}</ol></nav>`;
 }
 
 // Terms and definitions are written text in data/news/glossary.json; each term is a phrase that
 // appears in the edition's own stories in desk.json. Shown only for the edition they were written for.
 function glossaryHTML(extra, desk, stories) {
   if (!extra || extra.edition !== desk.edition) return "";
-  const terms = (extra.glossary || []).filter(entry => entry.term && entry.define).slice(0, 4);
+  const terms = (extra.glossary || []).filter(entry => entry.term && entry.define).slice(0, 8);
   const quote = extra.quote?.text ? extra.quote : null;
   if (!terms.length && !quote) return "";
   const source = id => stories.find(story => story.id === id);
-  return `<section class="news-glossary-wrap" aria-label="Glossary and quote of the day">${terms.length ? `<div class="news-glossary" aria-labelledby="newsGlossaryTitle"><h2 id="newsGlossaryTitle">Glossary of the day</h2><p class="news-glossary-note">The terms are the stories’ own. The definitions are the paper’s opinion.</p><dl class="news-glossary-grid">${terms.map(entry => {
+  return `<section class="news-glossary-wrap" aria-label="Glossary and quote of the day">${terms.length ? `<div class="news-glossary" aria-labelledby="newsGlossaryTitle"><h2 id="newsGlossaryTitle">Glossary of the day</h2><p class="news-glossary-note">The day’s key words, defined with no respect whatsoever. The terms are the stories’ own; the definitions are the paper’s opinion.</p><dl class="news-glossary-grid">${terms.map(entry => {
     const story = source(entry.story);
     return `<div class="news-glossary-pair"><dt>${esc(entry.term)}</dt><dd>${esc(entry.define)}${story ? ` <a class="news-glossary-from" href="#news/frameworks/${encodeURIComponent(story.id)}">As used in: ${esc(story.title)}</a>` : ""}</dd></div>`;
   }).join("")}</dl></div>` : ""}${quote ? `<figure class="news-quote"><p class="news-quote-line">${esc(quote.text)}</p><figcaption>Quote of the day${quote.note ? ` · ${esc(quote.note)}` : ""}</figcaption></figure>` : ""}</section>`;
@@ -195,9 +196,10 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   view.innerHTML = `<div class="news-desk">
     <div class="desk-banner" data-art-slot="news-dashboard-banner" data-art-size="1600x300" data-art-brief="Engraved newsroom banner in the Cedent etching style: compositors, a ticker tape, a rate chart pinned to the wall" aria-hidden="true"></div><header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
-      ${latest ? teaserHTML(latest, ced, desk, current, stories) : ""}
+      ${latest ? teaserHTML(latest, ced, desk, current) : ""}
       ${railHTML(railItems(latest, stories, records))}
       ${current && desk.metrics?.length ? '<aside class="desk-figures" aria-label="Key figures"><edition-figures></edition-figures></aside>' : ""}
+      ${glossaryHTML(extra, desk, stories)}
     </section>
     <section aria-labelledby="newsArchiveTitle"><h2 id="newsArchiveTitle">Browse the archive</h2><details class="news-filter-toggle"${state.publication !== "all" || state.topic !== "all" || state.date !== "all" ? " open" : ""}><summary>Filter the archive</summary><form class="news-filters" aria-label="Filter the news archive">
       <label class="news-filter" for="newsPublication"><span>Publication</span><select id="newsPublication" name="publication">${optionList(publications, state.publication)}</select></label>
@@ -205,7 +207,6 @@ function showDashboard(view, news, ced, satire, desk, extra) {
       <label class="news-filter" for="newsDate"><span>Publication date</span><select id="newsDate" name="date">${optionList([["all", "All dates · Newest first"], ...dates.map(date => [date, dateLabel(date)])], state.date)}</select></label>
       <button class="news-reset" type="button" data-reset>Reset filters</button>
     </form></details><p class="news-results-count" role="status" aria-live="polite" aria-atomic="true"></p><div class="news-archive"></div></section>
-    ${glossaryHTML(extra, desk, stories)}
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
@@ -223,13 +224,6 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   };
   // Delegate only inside this rendered desk, so subsequent routes cannot accumulate handlers.
   view.querySelector(".news-desk").addEventListener("click", event => {
-    const toggle = event.target.closest(".news-teaser-toggle");
-    if (toggle) {
-      state.teaserOpen = toggle.getAttribute("aria-expanded") !== "true";
-      toggle.setAttribute("aria-expanded", String(state.teaserOpen));
-      view.querySelector("#newsTeaserPanel").hidden = !state.teaserOpen;
-      return;
-    }
     const reset = event.target.closest("[data-reset]");
     if (reset) {
       state.publication = state.topic = state.date = "all";
