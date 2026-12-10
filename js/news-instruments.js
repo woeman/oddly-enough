@@ -1,7 +1,19 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs} from "./framework-objects.js?v=fw1";
+import {objectHTML, glyphs} from "./framework-objects.js?v=fw2";
+
+// The stylesheet travels with this script, so a cached index.html can never pair
+// new markup with an old news.css. Bump NEWS_CSS with every news.css change.
+const NEWS_CSS = "./news.css?v=fw2";
+export function ensureNewsCSS() {
+  const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
+  if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
+  const link = document.createElement("link");
+  link.rel = "stylesheet"; link.href = NEWS_CSS;
+  link.addEventListener("load", () => links.forEach(old => old.remove()), {once: true});
+  document.head.append(link);
+}
 
 const escape = value => String(value ?? "").replace(/[&<>"']/g, c => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
@@ -12,11 +24,10 @@ const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matche
 
 // ---------- Tabs shared by every news page ----------
 const TABS = [
-  ["desk", "#news", "Desk", "Front page & archive"],
-  ["cedent", "#news/cedent", "Cedent", "Specialist satire"],
-  ["frameworks", "#news/frameworks", "Frameworks", "Eight lenses on a story"],
-  ["peeved", "#news/peeved", "Peeved", "Football & punditry"],
+  ["dashboard", "#news", "Dashboard", "Headlines & key figures"],
+  ["cedent", "#news/cedent", "Cedent", "Today’s satirical paper"],
   ["interim", "#news/interim", "Interim", "Intraday updates"],
+  ["frameworks", "#news/frameworks", "Frameworks", "Eight lenses on a story"],
 ];
 export function newsTabs(current) {
   return `<nav class="news-tabs" aria-label="News sections"><div class="news-tabs-track">${TABS.map(([id, href, name, sub]) =>
@@ -159,7 +170,7 @@ class EditionFigures extends HTMLElement {
       plot.querySelector("svg")?.remove();
       plot.insertAdjacentHTML("afterbegin", `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">
         <g class="fig-grid">${grid.join("")}</g><g class="fig-ticks">${ticks.join("")}</g>${gap}
-        ${series.map(s => `<path d="${stepPath(s.points, s.until, x, y)}" class="fig-glow" stroke="${s.colour}"/><path d="${stepPath(s.points, s.until, x, y)}" class="fig-line" stroke="${s.colour}"/>`).join("")}
+        ${series.map(s => `<path d="${stepPath(s.points, s.until, x, y)}" class="fig-glow" fill="none" stroke="${s.colour}" stroke-width="9" stroke-opacity=".16"/><path d="${stepPath(s.points, s.until, x, y)}" class="fig-line" fill="none" stroke="${s.colour}" stroke-width="2.4"/>`).join("")}
         ${ends.map(e => `<circle cx="${x(t1).toFixed(1)}" cy="${y(e.v).toFixed(1)}" r="5" fill="${e.s.colour}" stroke="#0f262b" stroke-width="2"/><text class="fig-end" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy - 3).toFixed(1)}">${pct(e.v)}</text><text class="fig-end-name" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy + 11).toFixed(1)}">${escape(narrow ? e.s.tag || e.s.name : e.s.name)}</text>`).join("")}
         <g class="fig-cross" visibility="hidden"><line y1="${m.t}" y2="${H - m.b}"/>${series.map(s => `<circle r="5" fill="${s.colour}" stroke="#0f262b" stroke-width="2"/>`).join("")}</g>
       </svg>`);
