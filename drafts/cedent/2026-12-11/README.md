@@ -53,3 +53,17 @@ The available European equity report still quoted 10:04 GMT. No closing figure o
 ## 06:12 AEDT · 11 December
 
 **Desk check.** The 18:43 UTC live update on 10 December still gave no confidence-vote tally. The earlier 18:30 UTC time was an estimate. No material revision to the overnight picture inventory was verified in this check. [Jerusalem live coverage](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates) · [Reuters oil report](https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/) · [APRA releases](https://www.apra.gov.au/news-and-publications) · [Bureau of Meteorology outlook](https://www.bom.gov.au/climate/outlooks/)
+
+## 07:08 AEDT · 11 December · Final check
+
+### The roll call
+
+![An indigo desk microphone rises from a wooden desk, with curved chamber benches receding into pale paper.](roll-call.webp)
+
+**Caption** · Israel’s Knesset began a roll-call vote on Gadi Eisenkot’s proposed government on 10 December.
+
+**World politics · 600 × 224 WebP · 11 Dec, 07:08 AEDT.** The microphone and benches are an editorial interpretation. The Guardian reported voting under way at 19:53 UTC, and Reuters confirmed it at 20:00 UTC. A final tally was still unverified at the 20:08 UTC cutoff. [Guardian live report](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates) · [Reuters](https://www.reuters.com/world/middle-east/israeli-parliament-begins-vote-eisenkot-government-netanyahus-fate-2026-12-10/) · [Associated Press](https://apnews.com/article/8058feabbbbea403437d9d1872545ffa)
+
+**Oil settlement.** The Wall Street Journal’s 14:54 New York update put US crude at US$81.91 per barrel at settlement, down 0.1%. The earlier US$90.38 figure in this log was an intraday quote for Brent, a different benchmark. [Market report](https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846)
+
+**Ready for review:** [Whyalla steelworks](whyalla.webp), [household emergency funds](household.webp), [November temperature chart](november-temperature.png) and [the roll call](roll-call.webp). The chart’s [source observations](era5-global-monthly.csv) and [plotting script](plot-november.py) accompany it. [Review PR #50](https://github.com/woeman/oddly-enough/pull/50).
