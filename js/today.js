@@ -11,7 +11,7 @@ const getJSON = async path => {
   return response.json();
 };
 const getDoomer = async path => {
-  const response = await fetch(path + "?v=52dd0e1159", {cache: "no-cache"}); // stamp:doomer-data
+  const response = await fetch(path + "?v=326ebe1c43", {cache: "no-cache"}); // stamp:doomer-data
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
 };
