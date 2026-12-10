@@ -57,6 +57,11 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   const picker = page.locator("#theme-picker");
   const toggle = page.locator(".mast-toggle");
   const mast = page.locator("#mast-plate");
+  // Phones reach the theme picker through the More sheet; desktop has a Theme tab.
+  async function openThemes() {
+    if (await page.locator(".dock-more").isVisible()) await page.locator(".dock-more").click();
+    await page.locator("[data-open-themes]:visible").first().click();
+  }
   async function expectAppearance(cover, backdrop, palette = "brass") {
     const state = await root.evaluate(el => [el.dataset.theme, el.dataset.cover, el.dataset.backdrop]);
     if (state.join("/") !== [palette,cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
@@ -65,13 +70,13 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.goto(base + "#prototypes/yohaku/ja/1");
   await page.locator(".yh-story").waitFor();
   await expectAppearance("cedent","paper","teal");
-  await page.locator("[data-open-themes]:visible").click();
+  await openThemes();
   await picker.locator('[name="palette"]').selectOption("plum");
   await picker.getByRole("button", {name:"Done"}).click();
   await page.locator('.dock a[data-mode="comics"]').click();
   await page.reload();
   await expectAppearance("cedent","paper","plum");
-  await page.locator("[data-open-themes]:visible").click();
+  await openThemes();
   await picker.locator('[name="palette"]').selectOption("auto");
   await picker.getByRole("button", {name:"Done"}).click();
   await expectAppearance("cedent","paper","terracotta");
@@ -85,10 +90,13 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     await page.reload();
     await expectAppearance(cover,backdrop);
   }
-  const compactHeight = (await mast.boundingBox()).height;
-  await toggle.click();
-  if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
-  await page.locator("[data-open-themes]:visible").click();
+  // Phones keep a fixed logo strip; the enlarge toggle is a desktop feature.
+  if (size === "desktop") {
+    const compactHeight = (await mast.boundingBox()).height;
+    await toggle.click();
+    if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
+  } else await toggle.evaluate(el => el.click());
+  await openThemes();
   await picker.getByText("Masthead", {exact:true}).click();
   const backdropSelect = picker.locator('[name="backdrop"]');
   const coverSelect = picker.locator('[name="cover"]');

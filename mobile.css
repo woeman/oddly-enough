@@ -1,6 +1,6 @@
 /* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
    phone query so the desktop layout is untouched. */
-html body.observatory .mast-actions .mast-theme { display:none; }
+body.observatory .dock.modes .dock-more { display:none; }
 
 @media screen and (max-width:700px) {
   /* ---------- Colour: one even paper ---------- */
@@ -12,35 +12,62 @@ html body.observatory .mast-actions .mast-theme { display:none; }
   html[data-stock="plain"] body.observatory .observatory-mast { background:var(--ui-panel); }
   html[data-stock="plain"] body.observatory::before { display:none !important; }
 
-  /* ---------- Masthead: shorter, with the buttons tucked in the corner ---------- */
-  html[data-mast-size="slim"] { --mast-height:76px; }
-  html[data-cover="cedent"] .mast-signature { padding:6px 0 14px; }
-  html[data-cover="cedent"][data-mast-size="slim"] .cedent-wordmark { width:min(64vw,270px); max-width:64%; }
-  html[data-cover] body.observatory .mast-actions { top:6px; left:auto; right:6px; gap:4px; }
-  html[data-cover] body.observatory .mast-actions :is(a,button) {
-    min-height:32px; min-width:32px; padding:0 7px; border-radius:999px;
-    background:color-mix(in srgb,var(--ui-panel) 82%,transparent); box-shadow:none;
-    font:600 11px/1 Georgia,serif; letter-spacing:0;
-  }
-  html[data-cover] body.observatory .mast-actions .surprise { width:32px; padding:6px; }
-  .mast-actions .note-link { font-size:0 !important; width:32px; justify-content:center; }
-  .mast-actions .note-link::before { content:"AI"; font:700 11px/1 Georgia,serif; letter-spacing:.02em; }
-  html body.observatory .mast-actions .mast-theme { display:inline-flex; align-items:center; justify-content:center; cursor:pointer; color:inherit; border:1px solid var(--ui-line); }
-  .mast-theme svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; }
-  html[data-cover="cedent"] .mast-signature,
-  html[data-cover] .mast-signature { justify-content:center; align-items:flex-start; padding-left:10px; }
-  .mast-toggle { height:24px; }
-  .mast-toggle svg { width:26px; height:12px; }
+  /* ---------- Masthead: a thin logo strip. Tapping the logo goes to Today. ---------- */
+  html[data-mast-size] { --mast-height:54px; }
+  html[data-mast-size] body.observatory .observatory-mast .mast-print { padding-block:0; }
+  html[data-cover] body.observatory .mast-actions, body.observatory .mast-toggle { display:none !important; }
+  html[data-cover] .mast-signature { inset:0; align-items:center; justify-content:center; padding:0 12px 3px; }
+  html[data-cover="cedent"] .cedent-wordmark { width:auto; height:36px; max-width:80%; }
 
-  /* ---------- Bottom bar: five tabs, Theme lives in the masthead ---------- */
-  body.observatory .dock.modes .theme-trigger { display:none !important; }
+  /* ---------- Bottom bar: Comics, News, Uplink, More ---------- */
+  body.observatory .dock.modes :is(.theme-trigger,a[data-mode="today"],a[data-mode="prototypes"]) { display:none !important; }
   html[data-theme] body.observatory .dock.modes { padding:0 0 env(safe-area-inset-bottom); }
-  html[data-theme] body.observatory .dock.modes a[data-mode] {
-    flex:1 1 0; min-height:54px; padding:5px 0 6px; gap:3px; border:0;
-    font:600 11.5px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif !important; letter-spacing:0 !important;
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.dock-more) {
+    display:flex; flex:1 1 0; flex-direction:column; align-items:center; justify-content:center;
+    min-height:56px; padding:6px 0; gap:3px; border:0; cursor:pointer;
+    font:600 12.5px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif !important; letter-spacing:0 !important;
   }
-  body.observatory .dock.modes svg { width:21px; height:21px; }
-  main, .mode-view { padding-bottom:calc(70px + env(safe-area-inset-bottom)) !important; }
+  html[data-theme] body.observatory .dock.modes .dock-more { background:var(--binding); color:var(--binding-ink); }
+  html[data-theme] body.observatory .dock.modes .dock-more.dock-on {
+    background:var(--ui-panel); color:var(--ui-accent); box-shadow:inset 0 -3px var(--ui-accent);
+  }
+  body.observatory .dock.modes svg { width:22px; height:22px; }
+  .dock-more svg { fill:currentColor; stroke:none; }
+  main, .mode-view { padding-bottom:calc(72px + env(safe-area-inset-bottom)) !important; }
+
+  /* The More sheet rises from the bottom edge. */
+  #moreSheet {
+    box-sizing:border-box; position:fixed; inset:auto 0 0; width:100%; max-width:none; max-height:88dvh; margin:0;
+    padding:6px 16px calc(14px + env(safe-area-inset-bottom)); overflow:auto;
+    border:0; border-top:3px solid var(--ui-accent); border-radius:14px 14px 0 0;
+    color:var(--ui-ink); background:var(--ui-panel); color-scheme:var(--ui-scheme); box-shadow:0 -10px 40px #0008;
+  }
+  #moreSheet::backdrop { background:#0e0c128c; }
+  #moreSheet .more-head { display:flex; align-items:center; justify-content:space-between; }
+  #moreSheet h2 { margin:0; font:700 22px/1.2 Georgia,serif; }
+  #moreSheet .more-close { width:44px; height:44px; margin-right:-10px; border:0; background:none; color:inherit; font:28px/1 Georgia,serif; cursor:pointer; }
+  #moreSheet .more-label { margin:10px 0 4px; color:var(--ui-muted); font:600 13px/1.3 system-ui,sans-serif; }
+  #moreSheet .more-list { display:grid; border-top:1px solid var(--ui-line); }
+  #moreSheet .more-list :is(a,button) {
+    display:grid; gap:1px; min-height:52px; padding:8px 2px; text-align:left; cursor:pointer;
+    color:var(--ui-ink); background:none; border:0; border-bottom:1px solid var(--ui-line); text-decoration:none;
+  }
+  #moreSheet .more-list :is(a,button)[hidden] { display:none; }
+  #moreSheet .more-list b { font:700 17px/1.25 Georgia,serif; }
+  #moreSheet .more-list span { color:var(--ui-muted); font:14px/1.3 system-ui,sans-serif; }
+  #moreSheet .more-list a[aria-current] b { color:var(--ui-accent); }
+  #moreSheet .more-list a[aria-current] b::after { content:" ·  you are here"; font:italic 400 13px Georgia,serif; }
+
+  /* The AI disclaimer fits on one screen: a small plate beside the title, then the text. */
+  .proprietor-dialog { width:calc(100vw - 16px); max-height:calc(100dvh - 16px); }
+  .proprietor-note { grid-template-columns:76px 1fr; align-items:center; }
+  .proprietor-note .note-plate { grid-row:auto; width:76px; height:76px; max-height:none; margin:12px 0 0 12px; border:1px solid var(--ui-line); border-radius:50%; object-fit:cover; object-position:50% 30%; }
+  .proprietor-note .note-heading { padding:12px 14px 0 12px; }
+  .proprietor-note .note-label { margin-bottom:2px; }
+  .proprietor-note h1 { font-size:20px; line-height:1.15; }
+  .proprietor-note .note-text { grid-column:1 / -1; padding:8px 14px 14px; }
+  .proprietor-note .note-text p { margin:0 0 8px; font-size:14px; line-height:1.42; }
+  .proprietor-note .note-accept { width:100%; min-height:44px; margin-top:2px; padding:8px 14px; }
 
   /* ---------- Shared density ---------- */
   #main, #newsView { margin-block-start:0; }
