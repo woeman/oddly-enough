@@ -1,0 +1,39 @@
+# The Cedent · Friday 11 December 2026
+
+**Overnight picture desk | First check, 03:11 AEDT (16:11 UTC, 10 December).** This is the cumulative review inventory. The issue index and reader are on the publication branch. All captions below sit outside the artwork.
+
+## Whyalla gets a preferred bidder
+
+![Indigo sketch of a worker passing beneath a gantry, with a steel coil in the foreground and furnace stacks beyond.](whyalla.webp)
+
+**Caption** · The Commonwealth and South Australian governments have selected M Resources for exclusive negotiations over Whyalla Steelworks.
+
+**Front page · 820 × 615 WebP · 11 Dec, 03:11 AEDT.** Editorial illustration of a steelworks. The coil and worker are an imagined industrial scene. The sale still has to be negotiated. The 10 December joint release confirms the selection that ABC reported was expected earlier that day. [Joint announcement](https://www.pm.gov.au/media/building-stronger-future-whyalla) · [Whyalla press conference](https://www.pm.gov.au/media/press-conference-whyalla-0) · [ABC reporting](https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082)
+
+## The emergency tin
+
+![A hand reaches across a kitchen table towards three coins beside an upturned biscuit tin and a folded sheet of paper.](household.webp)
+
+**Caption** · One in five Australian households could not raise $2,000 within a week for an unexpected expense, according to the ABS General Social Survey.
+
+**Shop Floor · household economy · 820 × 615 WebP · 11 Dec, 03:11 AEDT.** The ABS published the survey at 11:30 AEDT on 10 December and described financial stress indicators as broadly steady over the year. The tin is an editorial interpretation of a short deadline for finding cash. The survey measured ability to raise money, which can include sources beyond personal savings. [ABS release](https://www.abs.gov.au/media-centre/media-releases/australians-maintaining-strong-social-connections-while-facing-financial-and-time-pressures)
+
+## The November record
+
+![Line chart of global November temperature anomalies from 1940 to 2026. The series fluctuates upward and reaches its highest point, 2.05°C above the estimated 1850–1900 November mean, in 2026.](november-temperature.png)
+
+**Caption** · November 2026 averaged 2.05°C above the estimated pre-industrial November mean. Copernicus identifies it as the first calendar month in the ERA5 record above 2°C.
+
+**Front page · climate data figure · 1312 × 832 PNG · 11 Dec, 03:11 AEDT.** Each point is one November. The plot uses the original four-decimal observations, including 2.0485°C in 2026. The 2°C figure describes a single month. Range 1940–2026. Units are degrees Celsius relative to the 1850–1900 November mean. Source C3S/ECMWF, ERA5. [Original monthly CSV, archived](era5-global-monthly.csv) · [Plot script](plot-november.py) · [Source CSV](https://climate.copernicus.eu/sites/default/files/2026-12/C3S_Bulletin_temp_202611_Fig1_timeseries_anomalies_ref1991-2020_global_November_DATA.csv) · [Copernicus bulletin](https://climate.copernicus.eu/surface-air-temperature-november-2026) · [9 December release](https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels)
+
+## Overnight baseline for subsequent checks
+
+| Desk | Verified by the cutoff | What would change the story |
+|---|---|---|
+| US economy | At 08:30 EST on 10 December the Labor Department reported 193,000 initial claims, seasonally adjusted, for the week ending 5 December, up 12,000. [Department of Labor](https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf) · [Reuters, 13:43 UTC](https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/) | A revision or fresh labour-market release. |
+| Markets | No. 4 already led with the Fed increase. The 9 December implementation directive puts the target range at 4–4.25%, effective 10 December. [Federal Reserve](https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf) | A market close or a new policy decision with a timestamp. |
+| Oil and shipping | Reuters recorded Brent at US$90.38 per barrel at 13:45 GMT on 10 December amid concern over tanker attacks. This is an intraday quote. No. 4 already covered tanker risk. [Reuters](https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/) | Settlement, independently confirmed traffic changes, or a dated marine insurance notice. |
+| Australian politics | Labor MP Gordon Reid backed a gas export tax in a 10 December ABC interview and left the rate open. [ABC](https://www.abc.net.au/news/2026-12-10/federal-politics-live-blog-labor-mp-calls-for-gas-tax/107481082) | A government proposal or a published costing. |
+| Reinsurance | AM Best affirmed the ratings of Group Ark Insurance Limited at 07:43 EST on 10 December. The Bermuda vehicle reinsures the group’s corporate member at Lloyd’s and writes third-party business. [AM Best](https://news.ambest.com/pr/PressContent.aspx?altsrc=2&refnum=38184) | New renewal terms or evidence on losses or capacity. |
+
+**Art reference.** No. 4’s Chip Baron and Fed/RBA plates are 820 × 615. Its tanker vignette is 600 × 224. The folio sets navy ink on warm cream paper (#172640 and #f7f0df). Both new sketches use the larger plate format with crosshatched indigo ink.
