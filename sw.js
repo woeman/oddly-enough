@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}280f4b0e43`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}aef2abaa8e`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -10,7 +10,7 @@ const SHELL_URLS = [
   "./index.html",
   "./style.css?v=aa0838cf3a",
   "./observatory.css?v=ae9e14a9fc",
-  "./themes.css?v=c752a24963",
+  "./themes.css?v=3c31995ae2",
   "./js/themes.js?v=31456edf9b",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
@@ -41,11 +41,11 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=8f01c8a024",
-  "./modes.js?v=effe7e0641",
-  "./news.css?v=d29ffb2c4a",
-  "./js/news.js?v=697ff359d2",
-  "./js/news-instruments.js?v=10dd8612e4",
-  "./js/framework-objects.js?v=e97c5c1aed",
+  "./modes.js?v=b3a868c79f",
+  "./news.css?v=17fbdadb8d",
+  "./js/news.js?v=8dedb57f63",
+  "./js/news-instruments.js?v=129ac274d2",
+  "./js/framework-objects.js?v=0e1dc83003",
   "./data/news/frameworks.json?v=a824382060",
   "./data/news/concepts.json?v=a824382060",
   "./data/news/desk.json?v=a824382060",
