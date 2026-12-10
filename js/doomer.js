@@ -88,7 +88,7 @@ function folio(page, lang) {
 // Each picture is also a button that opens it full screen (see openPicture).
 function figure(card, alt, eager, lang) {
   const size = card.width && card.height ? ` width="${card.width}" height="${card.height}"` : "";
-  return `<figure class="dm-figure"><button type="button" class="dm-zoom" data-picture="${esc(card.picture)}" aria-label="${esc(UI[lang].enlarge)}"><img src="${esc(card.picture)}" alt="${esc(alt)}"${size} decoding="async" loading="${eager ? "eager" : "lazy"}"></button></figure>`;
+  return `<figure class="dm-figure"><button type="button" class="dm-zoom" data-picture="${esc(card.picture)}" aria-label="${esc(UI[lang].enlarge)} · ${esc(alt)}"><img src="${esc(card.picture)}" alt="${esc(alt)}"${size} decoding="async" loading="${eager ? "eager" : "lazy"}"></button></figure>`;
 }
 
 function cardHTML(card, index, section, lang) {
@@ -127,15 +127,17 @@ function yohakuPage(page, lang, before, after, size) {
     }).join("");
     body = `${strip.facts.intro ? `<p><em>${rich(pick(strip.facts.intro, lang))}</em></p>` : ""}${items}`;
   } else {
-    body = page.section.cards.map(card => {
+    body = page.section.cards.map((card, index) => {
       const paragraphs = (card[lang] || card.en || []).map(p => `<p>${rich(p)}</p>`).join("");
-      return card.kind === "aside" ? `<blockquote aria-label="${esc(t.aside)}">${paragraphs}</blockquote>` : paragraphs;
+      if (card.kind === "aside") return `<blockquote aria-label="${esc(t.aside)}">${paragraphs}</blockquote>`;
+      if (!card.picture) return paragraphs;
+      const plate = figure(card, pick(card.alt, lang), index === 0, lang);
+      return `<div class="dm-illustrated-beat">${plate}<div>${paragraphs}</div></div>`;
     }).join("");
   }
   const prev = before ? `<a href="${route(lang, before.strip.id, before.id)}">← ${esc(t.prev)}<strong>${esc(pageTitle(before, lang))}</strong></a>` : `<a href="${route(lang)}">← ${esc(t.contents)}</a>`;
   const next = after ? `<a href="${route(lang, after.strip.id, after.id)}">${esc(t.next)} →<strong>${esc(pageTitle(after, lang))}</strong></a>` : `<a href="${route(lang)}">${esc(t.end)} ↗</a>`;
-  // Yohaku's story page sets a picture beside the text on wide screens. These strips have no pictures yet,
-  // so keep one centred column, and give the narrator's asides a quiet rule. Scoped to .dm-yohaku only.
+  // The prose keeps its book measure. Illustrated beats add a facing plate on wide screens.
   const style = `<style>.yh-book:has(.dm-yohaku){--yh-ink:#23343d;--yh-muted:#62635d;--yh-rule:#cfc9bb;--yh-copper:#8f502d;--novel-ink:var(--yh-ink);margin-top:0}.dm-yohaku.yh-story{display:block}.dm-yohaku :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn){grid-column:auto;max-width:39rem;margin-inline:auto}.dm-yohaku .yh-prose blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--yh-rule,#cfc9bb);color:var(--yh-muted,#62635d);font-style:italic}.dm-yohaku .yh-prose blockquote em{font-style:normal}.dm-yohaku .yh-prose a{color:var(--yh-copper,#8f502d);text-decoration:underline;text-underline-offset:3px}</style>`;
   return `${style}<article class="yh-story dm-yohaku">
     <header class="yh-title"><span class="yh-folio">${esc(folio)}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span></header>
@@ -163,10 +165,12 @@ function openPicture(view, button, lang) {
   if (!dialog) {
     dialog = document.createElement("dialog");
     dialog.className = "dm-viewer";
+    dialog.lang = lang;
+    dialog.setAttribute("aria-label", UI[lang].enlarge);
     dialog.innerHTML = `<form method="dialog"><button class="dm-viewer-close" aria-label="${esc(UI[lang].close)}">×</button></form><img alt=""><p></p>`;
     dialog.addEventListener("click", event => { if (event.target === dialog || event.target.tagName === "IMG") dialog.close(); });
     dialog.addEventListener("close", () => { document.body.classList.remove("dm-viewer-open"); dialog.returnTo?.focus({preventScroll: true}); });
-    view.querySelector(".dm-book").append(dialog);
+    view.append(dialog);
   }
   const big = dialog.querySelector("img");
   big.src = img.currentSrc || img.src;
@@ -234,8 +238,14 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       // Newest strip first in the contents; reading order stays chronological.
       const contents = [...strips].reverse().map(strip => {
         if (strip.edition) return illustratedIssue(strip, pages, lang);
-        const entries = pages.filter(p => p.strip === strip).map(p => `<li><a href="${route(lang, strip.id, p.id)}"><span class="dm-no">${p.facts ? "§" : two(p.section.number ?? 0)}</span><span>${esc(pageTitle(p, lang))}<small lang="${other}">${esc(pageTitle(p, other))}</small></span><span aria-hidden="true">↗</span></a></li>`).join("");
-        return `<section class="dm-issue"><h3><span>${esc(dateLabel(strip.date, lang))}</span>${esc(pick(strip.title, lang))}</h3>${strip.dek ? `<p class="dm-dek">${rich(pick(strip.dek, lang))}</p>` : ""}<ol>${entries}</ol></section>`;
+        const front = strip.frontispiece;
+        const frieze = front ? figure(front, pick(front.alt, lang), false, lang) : "";
+        const entries = pages.filter(p => p.strip === strip).map(p => {
+          const plate = p.section?.cards.find(card => card.picture);
+          const end = plate ? `<img class="dm-index-plate" src="${esc(plate.picture)}" alt="" width="${plate.width}" height="${plate.height}" loading="lazy" decoding="async">` : "↗";
+          return `<li><a href="${route(lang, strip.id, p.id)}"><span class="dm-no">${p.facts ? "§" : two(p.section.number ?? 0)}</span><span>${esc(pageTitle(p, lang))}<small lang="${other}">${esc(pageTitle(p, other))}</small></span><span aria-hidden="true">${end}</span></a></li>`;
+        }).join("");
+        return `<section class="dm-issue"><h3><span>${esc(dateLabel(strip.date, lang))}</span>${esc(pick(strip.title, lang))}</h3>${strip.dek ? `<p class="dm-dek">${rich(pick(strip.dek, lang))}</p>` : ""}${frieze}<ol>${entries}</ol></section>`;
       }).join("");
       const first = pages.find(page => page.strip === strips[strips.length - 1]);
       const resume = lastRead(pages);

@@ -305,9 +305,15 @@ html.doomer-edition {
 .doomer-edition .art {background: var(--dm-night)}
 .doomer-edition .meta, .doomer-edition .source-date {color: var(--dm-brass)}
 .doomer-edition .orn img {filter: brightness(0) invert(.85) sepia(.13) saturate(1.9) hue-rotate(292deg)}
+.doomer-edition .cover .copyblock {
+  container-type: inline-size;
+  display: block;
+  min-width: 0;
+}
 .doomer-edition .cover h1 {
-  font: 500 clamp(34px,6vw,67px)/1.12 Georgia,serif;
-  letter-spacing: .04em;
+  font: 500 clamp(24px, 16cqi, 67px)/1.12 Georgia,serif;
+  letter-spacing: .2em;
+  white-space: nowrap;
 }
 .doomer-edition .items button:enabled:hover {
   background: var(--dm-inset);
@@ -381,4 +387,49 @@ html.doomer-edition {
 }
 @media (max-width: 370px) {
   .doomer-edition .bar {flex-wrap: wrap; gap: 0 8px; padding-block: 4px}
+}
+
+/* Keep each illustration with its passage in the Friday reader. */
+.dm-yohaku .dm-illustrated-beat {
+  margin-block: 1.4em 2em;
+}
+.dm-yohaku .dm-illustrated-beat > .dm-figure {
+  position: static;
+  grid-area: auto;
+  margin: 0 0 1em;
+  max-width: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--dm-rule);
+  background: var(--dm-night);
+}
+.dm-yohaku .dm-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+.dm-issue li a:has(.dm-index-plate) {
+  grid-template-columns: 28px minmax(0, 1fr) clamp(58px, 8vw, 86px);
+}
+.dm-issue > .dm-figure {margin: 1rem 0; border: 1px solid var(--dm-rule)}
+.dm-issue > .dm-figure img {max-height: none}
+.dm-index-plate {display: block; width: 100%; height: auto}
+@media (min-width: 1100px) {
+  #protoView[data-prototype="doomer"]:has(.dm-illustrated-beat) {max-width: 1320px}
+  #protoView .dm-yohaku .yh-prose:has(.dm-illustrated-beat) {
+    max-width: none;
+  }
+  .dm-yohaku .dm-illustrated-beat {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 48px);
+    align-items: start;
+    margin-block: 2em;
+  }
+  .dm-yohaku .dm-illustrated-beat > .dm-figure {margin: 0}
+  .dm-yohaku .yh-prose:has(.dm-illustrated-beat) > blockquote {
+    max-width: 39rem;
+    margin-inline: auto;
+  }
 }

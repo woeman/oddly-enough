@@ -50,6 +50,40 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  // Each illustrated sketch is reachable through the same route readers use.
+  for (const chapter of ["median-query", "new-teammates", "two-more-rises", "direct-line"]) {
+    const lang = size === "phone" ? "en" : "ru";
+    route = `#prototypes/doomer/${lang}/2026-12-11-friday/${chapter}`;
+    await page.goto(base + route);
+    const plates = page.locator(".dm-illustrated-beat .dm-zoom");
+    await plates.first().waitFor();
+    if (await plates.count() !== 4) problems.push(`${size} ${chapter}: expected four illustrations`);
+    for (const image of await plates.locator("img").all()) {
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate(img => img.decode());
+    }
+    await plates.first().click();
+    await page.locator(".dm-viewer[open] img").evaluate(img => img.decode());
+    await page.keyboard.press("Escape");
+    await page.locator(".dm-viewer").waitFor({state: "hidden"});
+    if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1))
+      problems.push(`${size} ${chapter}: horizontal overflow`);
+  }
+  route = "editions/doomer/2026-12-10/index.html";
+  await page.goto(base + route);
+  for (const width of size === "phone" ? [320, 390] : [966, 1100, 1440]) {
+    await page.setViewportSize({width, height: viewport.height});
+    const fits = await page.locator(".cover h1").evaluate(title => {
+      const text = document.createRange();
+      text.selectNodeContents(title);
+      const box = text.getBoundingClientRect();
+      const column = title.getBoundingClientRect();
+      return text.getClientRects().length === 1 && box.width > 0 &&
+        box.left >= column.left - 1 && box.right <= column.right + 1;
+    });
+    if (!fits) problems.push(`DOOMER masthead wraps or overflows at ${width}px`);
+  }
+  await page.screenshot({path: join(SHOTS, `${size}-doomer-cover.png`)});
   await context.close();
 }
 await browser.close();

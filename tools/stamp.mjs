@@ -26,6 +26,7 @@ const mode = process.argv.includes("--check") ? "check" : process.argv.includes(
 
 // Files that may contain stamps. Big standalone pages (backdrop-gallery.html) are left alone.
 const SOURCES = ["index.html", "proprietors-note.html", "sw.js", "app.js", "modes.js",
+  ...walk("editions/doomer").filter(f => f.endsWith("/index.html")),
   ...walk("js").filter(f => f.endsWith(".js")), ...walk("uplink").filter(f => f.endsWith(".js")),
   ...walk("yohaku").filter(f => f.endsWith(".js"))];
 
