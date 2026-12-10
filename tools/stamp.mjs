@@ -34,7 +34,23 @@ const GROUPS = {
   "news-data": ["data/news.json", "data/news/", "data/cedent/"],
   "doomer-data": ["data/doomer/"],
   "uplink-data": ["data/uplink/"],
+  "art-slots": ["art/slots/"],
 };
+
+// The art-slot manifest lists the pictures in art/slots/, so the page asks only for files that exist.
+{
+  const dir = join(ROOT, "art/slots");
+  if (existsSync(dir)) {
+    const ids = readdirSync(dir).filter(f => /^[a-z0-9-]+\.webp$/.test(f)).map(f => f.slice(0, -5)).sort();
+    const manifest = JSON.stringify({slots: ids}, null, 1) + "\n";
+    const path = join(dir, "index.json");
+    const current = existsSync(path) ? readFileSync(path, "utf8") : "";
+    if (current !== manifest) {
+      if (mode === "write") writeFileSync(path, manifest);
+      else if (mode === "check") { console.error("art/slots/index.json is out of date. Run: node tools/stamp.mjs"); process.exit(1); }
+    }
+  }
+}
 
 const STATIC = /(["'`(])(\.\/|\.\.\/)?([A-Za-z0-9_./-]+?\.(?:js|mjs|css|json|webmanifest|txt|md|html))\?v=([A-Za-z0-9._-]*)/g;
 const ANY = /\?v=([A-Za-z0-9._-]*)/g;

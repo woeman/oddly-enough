@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}5db0751150`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}cc794d151d`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -40,10 +40,10 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=c372cdad29",
-  "./modes.js?v=98d5673421",
+  "./app.js?v=8f01c8a024",
+  "./modes.js?v=2ce7131491",
   "./news.css?v=37beb21623",
-  "./js/news.js?v=6d26bd9eb9",
+  "./js/news.js?v=4ec1c44162",
   "./js/news-instruments.js?v=15b6f22726",
   "./js/framework-objects.js?v=2d01fa0863",
   "./data/news/frameworks.json?v=b203ed3270",
@@ -53,7 +53,7 @@ const SHELL_URLS = [
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=405d3c2a03",
   "./js/doomer.js?v=d167413273",
-  "./shell.css?v=c75991b44a",
+  "./shell.css?v=7d85841d5b",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=085ee1cbe7",
   "./proprietors-note.html",

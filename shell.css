@@ -43,3 +43,21 @@
 #main .chip-label { margin-right: 2px; opacity: .7; font: 700 9px/1 ui-monospace, "Courier New", monospace; letter-spacing: .2em; text-transform: uppercase; }
 #main .chip-count { display: inline-block; min-width: 1.6em; margin-left: 3px; padding: 1px 4px; border-radius: 9px; background: color-mix(in srgb, currentColor 18%, transparent); font-size: 10px; text-align: center; }
 @media (min-width: 901px) { #main .chips { flex-wrap: wrap; overflow: visible; row-gap: 10px; } }
+
+/* Art slots (js/art-slots.js, editorial/art-slots.md). Hidden until a picture exists. */
+[data-art-slot]:not(.has-art) { display: none; }
+[data-art-slot].has-art { display: block; aspect-ratio: var(--art-ratio, 3 / 2); background: var(--art) center / cover no-repeat; }
+html.show-art-slots [data-art-slot] {
+  position: relative; display: block !important; min-height: 90px; aspect-ratio: var(--art-ratio, 3 / 2);
+  outline: 2px dashed #c0563f; outline-offset: -2px;
+  background: repeating-linear-gradient(135deg, #c0563f14 0 12px, transparent 12px 24px) !important;
+}
+html.show-art-slots [data-art-slot].has-art { background: var(--art) center / cover no-repeat !important; }
+html.show-art-slots [data-art-slot]::after {
+  content: "ART SLOT · " attr(data-art-slot) " · " attr(data-art-size) " · " attr(data-art-brief);
+  position: absolute; inset: auto 6px 6px; padding: 4px 6px; color: #fff; background: #7a2f20e6;
+  font: 600 10px/1.35 ui-monospace, monospace; letter-spacing: .02em; text-transform: none;
+}
+.feed-banner.has-art, .shelf-art.has-art { margin: 14px 0 4px; border: 1px solid #00000026; }
+.empty-art.has-art { width: min(100%, 360px); margin: 18px auto 0; }
+#newsView .desk-banner.has-art { margin: 0 0 12px; }

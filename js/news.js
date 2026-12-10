@@ -167,7 +167,7 @@ function showDashboard(view, news, ced, satire, desk) {
   // Drop a stale filter if a later publication update removed its date entirely.
   if (state.date !== "all" && !dates.includes(state.date)) state.date = "all";
   view.innerHTML = `<div class="news-desk">
-    <header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
+    <div class="desk-banner" data-art-slot="news-dashboard-banner" data-art-size="1600x300" data-art-brief="Engraved newsroom banner in the Cedent etching style: compositors, a ticker tape, a rate chart pinned to the wall" aria-hidden="true"></div><header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
       ${latest ? `<article class="news-latest">${current && desk.leadArt ? `<a class="edition-engraving" href="#news/cedent/${encodeURIComponent(latest.id)}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"}</p><h2>${esc(latest.lead)}</h2><p class="news-latest-meta">${esc(latest.date)} · ${latest.pages.length} sections · Satire</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read Cedent ↗</a></article>` : ""}
       ${briefings(records, latest, stories)}

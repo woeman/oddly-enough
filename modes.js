@@ -2,11 +2,11 @@
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
 //   #comics · #prototypes[/yohaku/<language>/<story>|/thicker-papers|/<chapter>|/doomer/<language>/<strip>/<sketch>] · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
-  const MODES = ["comics", "prototypes", "news", "uplink"];
-  const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
+  const MODES = ["today", "comics", "prototypes", "news", "uplink"];
+  const views = {today: $("#todayView"), comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
   let current = null, lastHash = null;
 
-  const failNote = (what) => `<p class="empty">${esc(what)} could not load. Please try again when connected.</p>`;
+  const failNote = (what) => `<div class="empty-art" data-art-slot="offline" data-art-size="600x400" data-art-brief="The printing press with its plug pulled out, a cat asleep on the paper tray" aria-hidden="true"></div><p class="empty">${esc(what)} could not load. Please try again when connected.</p>`;
   const top = () => scrollTo({top: 0, behavior: "auto"});
 
   function setMode(mode) {
@@ -28,7 +28,8 @@
     // Back/Forward can change the chapter while a plate is open; dismiss it before routing.
     closePrototypeArt();
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
-    const mode = MODES.includes(parts[0]) ? parts[0] : "comics";
+    // The bare address opens TODAY; unknown routes fall back to Comics.
+    const mode = MODES.includes(parts[0]) ? parts[0] : parts.length ? "comics" : "today";
     const isNovelRoute = mode === "prototypes" && (parts[1] === "thicker-papers" || /^\d+$/.test(parts[1] || ""));
     if (!isNovelRoute) lockNovel();
     const was = current;
@@ -44,6 +45,7 @@
     lastHash = location.hash;
     top();
     try {
+      if (mode === "today") await showToday();
       if (mode === "prototypes") await showPrototypes(parts.slice(1));
       if (mode === "news") await showNews(parts.slice(1));
       if (mode === "uplink") await showUplink(parts.slice(1));
@@ -64,7 +66,7 @@
   }
 
   function prototypeNavigation(collection) {
-    return `<nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
+    return `<div class="shelf-art" data-art-slot="shelf-${collection}" data-art-size="1600x300" data-art-brief="Banner for the ${collection} shelf, matching that collection’s own palette" aria-hidden="true"></div><nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
       <option value="yohaku"${collection === "yohaku" ? " selected" : ""}>Yohaku · 余白について</option>
       <option value="thicker-papers"${collection === "thicker-papers" ? " selected" : ""}>Thicker Papers · ${novelEdition ? "Unlocked" : "Locked"}</option>
       <option value="doomer"${collection === "doomer" ? " selected" : ""}>D O O M E R · Д У М Е Р</option>
@@ -327,11 +329,17 @@
     if (el) window.scrollTo({top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 16), behavior: "auto"});
   }
 
+  // ---------- TODAY: one card from each section ----------
+  async function showToday() {
+    const {showToday: renderToday} = await import("./js/today.js?v=26358b1dfa");
+    if (current === "today") await renderToday(views.today, {sketches: SKETCHES, openComic});
+  }
+
   // ---------- NEWS: compact dashboard and a section-by-section Cedent reader ----------
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=6d26bd9eb9");
+    const {showNews: renderNews} = await import("./js/news.js?v=4ec1c44162");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
