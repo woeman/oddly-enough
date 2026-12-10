@@ -103,27 +103,15 @@ The parchment, charcoal and muted green treatment is scoped to Prototypes. Comic
 
 Edition 17 centres the cover frontispiece within its wider desktop page; the art and manuscript are unchanged. Live checks confirmed all five images load, chapter links land below the fixed header, and the enlarged viewer supports full-size scrolling, Escape dismissal and focus return.
 
-## Satirical Anthology (edition 19)
+## D O O M E R (replaces the Satirical Anthology)
 
-The **Prototype collection** dropdown separates **Thicker Papers · Volume One** from **Satirical Anthology · 25 stories**. The existing chapter links and manuscript remain intact. The anthology starts at `#prototypes/anthology` and displays one complete, independent story at a time, with category and story dropdowns and previous/next navigation.
+**D O O M E R · Д У М Е Р** is a bilingual anthology of small catastrophes: comic sketches in which Lev, in Wollongong, takes large faraway news personally. It opens from the Prototypes shelf at `#prototypes/doomer` and follows the Yohaku layout: a title page with the cropped cover photograph, a narrator's overview and contents grouped by date, then one page per sketch, then a dark **Behind the sketches** page with the plain facts and sources. English and Russian switch in place and the choice is remembered.
 
-| Category | Stories |
-| --- | --- |
-| Education & institutions | 1, 8, 12, 17, 22 |
-| Australian life & exchange | 2, 7, 13, 21 |
-| Dining & status | 3, 9, 18, 23 |
-| Nostalgia & memory | 4, 14 |
-| AI & agency | 5, 10, 15, 19, 24 |
-| Collecting & value | 6, 11, 16, 20, 25 |
+Routes: `#prototypes/doomer/<en|ru>` for the title page, `#prototypes/doomer/<en|ru>/<strip-id>/<section-id>` for a sketch, and `…/<strip-id>/facts` for that day's facts.
 
-`data/anthology/source.txt` is the supplied manuscript copied byte-for-byte. `data/anthology/stories.json` preserves every original story title and narrative paragraph, with additional display titles, category metadata, image dimensions and descriptive alternatives. The working title of story 14 is retained. The original characters and settings are illustrated without branded film characters or trading cards.
+Content is plain JSON in `data/doomer/`: `anthology.json` holds the title, overview and list of strips, and each strip is one file in `data/doomer/strips/`. `data/doomer/README.md` describes the format and `data/doomer/GROK-PROMPT.md` is a reusable prompt for drafting new strips. Run `node tests/doomer-check.mjs` before committing a strip. Pictures live in `art/doomer/<date>/`.
 
-Each story has its own 1024 × 1536 WebP plate under `art/anthology/`: three detailed horizontal scenes, read from top to bottom, with the complete composition visible in the page. On wider screens the artwork and full prose sit side by side; narrower screens stack them. **Read the text** jumps past the plate. The enlarged native dialog supports full-size inspection, scrolling, Escape dismissal and return of focus to the opening button. Only the selected story's illustration loads.
-
-Deep links use `#prototypes/anthology/<category>/<story-id>`; `all` retains the manuscript's original order for previous/next navigation. Selecting a category keeps the current story if it belongs to that category, otherwise it opens the category's first story. Unknown category or story values fall back to a valid selection. Back and Forward restore the selections. Category and collection controls retain keyboard focus across changes, and a route change dismisses open artwork.
-
-The app shell, manifest and service-worker cache advance to edition 19. The small anthology module, styles and story data are cached with the shell; individual plates are cached after viewing. The anthology uses no external image host or additional runtime dependency. Edition 18's collapsed News stories, Comics and Uplink remain available.
-
+The Satirical Anthology's reader, story data and 25 plates were removed. Yohaku keeps its own text and art and is unaffected. The prototype shelf styles moved to `prototypes.css`.
 
 ## News desk (edition 22)
 

@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v32-desk1`;
+const CACHE_NAME = `${CACHE_PREFIX}v32-doomer1`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -40,14 +40,15 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=32",
-  "./modes.js?v=desk1",
+  "./modes.js?v=doomer1",
   "./news.css?v=desk1",
   "./js/news.js?v=desk1",
   "./js/news-instruments.js?v=desk1",
   "./data/news/desk.json?v=29",
   "./data/news/interim.json?v=29",
-  "./anthology.css?v=19",
-  "./js/anthology.js?v=19",
+  "./prototypes.css?v=doomer1",
+  "./doomer.css?v=doomer1",
+  "./js/doomer.js?v=doomer1",
   "./js/disclaimer.js?v=19",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
@@ -66,7 +67,7 @@ const SHELL_URLS = [
   "./yohaku/ja.txt",
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=20",
-  "./data/anthology/stories.json",
+  "./data/doomer/anthology.json",
   "./data/news/satire-2026-12-09.json?v=29",
   "./data/news.json?v=29",
   "./data/cedent/index.json?v=29",

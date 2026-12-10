@@ -161,7 +161,7 @@
   #main .post h2 { color: #f4e5ca; }
   #main .post .number { color: #b9cac7; }
   #main .transcript, #main .art-figure figcaption { background: #10232c; }
-  #main .post, .observatory .anthology-story-head h3, .observatory .anthology-prose, .observatory .anthology-filters { scroll-margin-top: 16px; }
+  #main .post { scroll-margin-top: 16px; }
   #newsView .picker, #newsView .numbers-box { background-color: #152d37; border-color: #657d7e; }
   #uplinkView { margin-block-start: 12px; }
   .observatory #protoView { margin-block-start: clamp(14px, 3vw, 36px); }

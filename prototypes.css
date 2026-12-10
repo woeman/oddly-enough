@@ -1,0 +1,13 @@
+/* The prototype shelf: the collection picker shared by every Prototypes reader. */
+.prototype-shelf { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 24px; margin: 0 0 18px; padding: 16px 20px; border: 1px solid #737b68; background: #2c342a; color: #d7d9c2; }
+.prototype-shelf > span { font: 10px/1.6 ui-monospace, 'Courier New', monospace; letter-spacing: .15em; text-transform: uppercase; }
+.prototype-shelf label { display: grid; min-width: 0; gap: 5px; }
+.prototype-shelf label > span { color: #b8bea7; font: 10px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .08em; text-transform: uppercase; }
+.prototype-shelf select { min-width: 0; width: 100%; min-height: 46px; padding: 10px 36px 10px 12px; border: 1px solid #89927a; border-radius: 0; color: #ece9d7; background: #3b4535; color-scheme: dark; font: 17px/1.3 Georgia, serif; cursor: pointer; text-overflow: ellipsis; }
+#protoView .prototype-shelf :focus-visible { outline-color: #d6cf9b; }
+@media (max-width: 600px) {
+  .prototype-shelf { grid-template-columns: 1fr; gap: 10px; padding: 14px; }
+  .prototype-shelf > span { display: none; }
+  .prototype-shelf select { font-size: 16px; }
+}
+@media print { .prototype-shelf { display: none !important; } }
