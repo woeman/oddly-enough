@@ -50,6 +50,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  const facingColours = [];
   // Each illustrated sketch is reachable through the same route readers use.
   for (const chapter of ["median-query", "new-teammates", "two-more-rises", "direct-line"]) {
     const lang = size === "phone" ? "en" : "ru";
@@ -57,6 +58,25 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     await page.goto(base + route);
     const plates = page.locator(".dm-illustrated-beat .dm-zoom");
     await plates.first().waitFor();
+    const opening = page.locator(".dm-facing .dm-illustrated-beat").first();
+    const surface = await opening.evaluate(beat => {
+      const article = beat.closest("article"), title = beat.querySelector("h1");
+      const image = beat.querySelector("figure").getBoundingClientRect();
+      const prose = beat.querySelector(".dm-prose").getBoundingClientRect();
+      return {
+        paper: getComputedStyle(article).backgroundColor,
+        ink: getComputedStyle(beat.querySelector(".dm-prose")).color,
+        composed: innerWidth >= 1100
+          ? image.right <= title.getBoundingClientRect().left && image.right <= prose.left
+          : title.getBoundingClientRect().bottom <= image.top && image.bottom <= prose.top
+      };
+    });
+    facingColours.push(surface);
+    if (!surface.composed) problems.push(`${size} ${chapter}: opening spread overlaps`);
+    if (chapter === "median-query") {
+      await opening.scrollIntoViewIfNeeded();
+      await page.screenshot({path: join(SHOTS, `${size}-doomer-friday.png`)});
+    }
     if (await plates.count() !== 4) problems.push(`${size} ${chapter}: expected four illustrations`);
     for (const image of await plates.locator("img").all()) {
       await image.scrollIntoViewIfNeeded();
@@ -69,8 +89,19 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1))
       problems.push(`${size} ${chapter}: horizontal overflow`);
   }
+  route = "#prototypes/doomer/en/2026-12-11-friday/facts";
+  await page.goto(base + route);
+  const facts = page.locator(".dm-facing-facts");
+  await facts.waitFor();
+  facingColours.push(await facts.evaluate(el => ({paper: getComputedStyle(el).backgroundColor})));
   route = "editions/doomer/2026-12-10/index.html";
   await page.goto(base + route);
+  const thursday = await page.locator(".strip-app").evaluate(book => ({
+    paper: getComputedStyle(book).backgroundColor,
+    ink: getComputedStyle(book.querySelector(".story-copy")).color
+  }));
+  if (facingColours.some(c => c.paper !== thursday.paper || (c.ink && c.ink !== thursday.ink)))
+    problems.push(`${size}: Friday paper or body ink differs from the Thursday edition`);
   for (const width of size === "phone" ? [320, 390] : [966, 1100, 1440]) {
     await page.setViewportSize({width, height: viewport.height});
     const fits = await page.locator(".cover h1").evaluate(title => {

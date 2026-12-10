@@ -112,39 +112,32 @@ function factsHTML(strip, lang) {
   return `<div class="dm-facts">${strip.facts.intro ? `<p class="dm-facts-intro">${rich(pick(strip.facts.intro, lang))}</p>` : ""}${items}${sources ? `<h2>${esc(t.sources)}</h2><ul class="dm-sources" lang="en">${sources}</ul>` : ""}</div>`;
 }
 
-// Strips with "layout": "yohaku" are read like the Yohaku prototype: one quiet column of prose on paper,
-// using Yohaku's own classes from yohaku/reader.css. Cards run on as paragraphs, the narrator's asides
-// are set off as quotations, and the facts follow in the same column.
-function yohakuPage(page, lang, before, after, size) {
-  const t = UI[lang], other = lang === "en" ? "ru" : "en", strip = page.strip;
-  const sketches = strip.sections.filter(s => s.number > 0).length;
-  const folio = page.facts ? dateLabel(strip.date, lang) : `${t.sketch} ${two(page.section.number)} / ${two(sketches)}`;
+// Thursday's facing-page composition, with one illustration for each passage on Friday.
+function facingPage(page, lang, navigation) {
+  const {strip, section} = page, t = UI[lang];
+  const other = lang === "en" ? "ru" : "en";
+  const count = strip.sections.filter(s => s.number > 0).length;
+  const folio = page.facts ? dateLabel(strip.date, lang) : two(section.number) + " / " + two(count);
+  const title = `<header class="dm-opening-title">
+    <span class="dm-folio">${esc(pick(strip.title, lang))} · ${esc(folio)}</span>
+    <h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1>
+    <p lang="${other}">${esc(pageTitle(page, other))}</p></header>`;
   let body;
   if (page.facts) {
-    const items = strip.facts.items.map(item => {
-      const section = strip.sections.find(s => s.id === item.section);
-      return `<p><strong>${esc(section ? pick(section.title, lang) : "")}.</strong> ${rich(item[lang] || item.en)}${item.source ? ` <a href="${esc(item.source)}" target="_blank" rel="noopener">${esc(t.source)} →</a>` : ""}</p>`;
-    }).join("");
-    body = `${strip.facts.intro ? `<p><em>${rich(pick(strip.facts.intro, lang))}</em></p>` : ""}${items}`;
+    body = title + factsHTML(strip, lang);
   } else {
-    body = page.section.cards.map((card, index) => {
+    body = section.cards.map((card, i) => {
+      const heading = i === 0 ? title : "";
       const paragraphs = (card[lang] || card.en || []).map(p => `<p>${rich(p)}</p>`).join("");
-      if (card.kind === "aside") return `<blockquote aria-label="${esc(t.aside)}">${paragraphs}</blockquote>`;
-      if (!card.picture) return paragraphs;
-      const plate = figure(card, pick(card.alt, lang), index === 0, lang);
-      return `<div class="dm-illustrated-beat">${plate}<div>${paragraphs}</div></div>`;
+      if (card.kind === "aside") return `${heading}<aside class="dm-aside" aria-label="${esc(t.aside)}">${paragraphs}</aside>`;
+      if (!card.picture) return `${heading}<div class="dm-prose">${paragraphs}</div>`;
+      const plate = figure(card, pick(card.alt, lang), i === 0, lang);
+      const note = card.calligraphy?.ru;
+      const ornament = note ? `<p class="dm-ornament" lang="ru">${esc(note)}</p>` : "";
+      return `<section class="dm-illustrated-beat">${heading}${plate}<div class="dm-prose">${paragraphs}${ornament}</div></section>`;
     }).join("");
   }
-  const prev = before ? `<a href="${route(lang, before.strip.id, before.id)}">← ${esc(t.prev)}<strong>${esc(pageTitle(before, lang))}</strong></a>` : `<a href="${route(lang)}">← ${esc(t.contents)}</a>`;
-  const next = after ? `<a href="${route(lang, after.strip.id, after.id)}">${esc(t.next)} →<strong>${esc(pageTitle(after, lang))}</strong></a>` : `<a href="${route(lang)}">${esc(t.end)} ↗</a>`;
-  // The prose keeps its book measure. Illustrated beats add a facing plate on wide screens.
-  const style = `<style>.yh-book:has(.dm-yohaku){--yh-ink:#23343d;--yh-muted:#62635d;--yh-rule:#cfc9bb;--yh-copper:#8f502d;--novel-ink:var(--yh-ink);margin-top:0}.dm-yohaku.yh-story{display:block}.dm-yohaku :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn){grid-column:auto;max-width:39rem;margin-inline:auto}.dm-yohaku .yh-prose blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--yh-rule,#cfc9bb);color:var(--yh-muted,#62635d);font-style:italic}.dm-yohaku .yh-prose blockquote em{font-style:normal}.dm-yohaku .yh-prose a{color:var(--yh-copper,#8f502d);text-decoration:underline;text-underline-offset:3px}</style>`;
-  return `${style}<article class="yh-story dm-yohaku">
-    <header class="yh-title"><span class="yh-folio">${esc(folio)}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span></header>
-    <div class="yh-text-tools"><button type="button" class="yh-size" aria-pressed="${size === "large"}">${esc(t.larger)}</button></div>
-    <div class="yh-prose">${body}</div>
-    <nav class="yh-turn" aria-label="${esc(t.contents)}">${prev}${next}</nav>
-  </article>`;
+  return `<article class="dm-story dm-facing${page.facts ? " dm-facing-facts" : ""}">${body}${navigation}</article>`;
 }
 
 function lastRead(pages) {
@@ -183,7 +176,7 @@ function openPicture(view, button, lang) {
 
 // One set of page-level listeners for the whole session; they act only while DOOMER is showing.
 let reader = null;
-const showing = () => reader && reader.view.isConnected && !reader.view.hidden && (reader.view.dataset.prototype === "doomer" || !!reader.view.querySelector(".dm-yohaku"));
+const showing = () => reader && reader.view.isConnected && !reader.view.hidden && reader.view.dataset.prototype === "doomer";
 function updateProgress() {
   if (!showing()) return;
   const bar = reader.view.querySelector(".dm-progress span");
@@ -232,7 +225,10 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
     const title = pick(book.title, lang);
     document.title = (page ? pageTitle(page, lang) + " · " : "") + "D O O M E R · Oddly Enough";
     const langSwitch = `<div class="dm-langs" role="group" aria-label="${esc(t.language)}">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="${l === lang}">${l === "en" ? "English" : "Русский"}</button>`).join("")}</div>`;
-    const tools = `<div class="dm-tools">${page ? `<a class="dm-back" href="${route(lang)}">← ${esc(t.back)}</a>` : `<span class="dm-imprint">${esc(t.imprint)}</span>`}${langSwitch}</div>`;
+    // Older strips used "yohaku" to request the facing-page layout.
+    const facing = page && ["facing", "yohaku"].includes(page.strip.layout);
+    const sizeButton = `<button type="button" class="dm-size" aria-pressed="${view.dataset.typeSize === "large"}">${esc(t.larger)}</button>`;
+    const tools = `<div class="dm-tools">${page ? `<a class="dm-back" href="${route(lang)}">← ${esc(t.back)}</a>` : `<span class="dm-imprint">${esc(t.imprint)}</span>`}${facing ? sizeButton : ""}${langSwitch}</div>`;
     let html;
     if (!page) {
       // Newest strip first in the contents; reading order stays chronological.
@@ -266,29 +262,24 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       const before = pages[at - 1], after = pages[at + 1];
       const prev = before ? `<a href="${route(lang, before.strip.id, before.id)}">← ${esc(t.prev)}<strong>${esc(pageTitle(before, lang))}</strong></a>` : `<a href="${route(lang)}">← ${esc(t.contents)}</a>`;
       const next = after ? `<a href="${route(lang, after.strip.id, after.id)}">${esc(t.next)} →<strong>${esc(pageTitle(after, lang))}</strong></a>` : `<a href="${route(lang)}">${esc(t.end)} ↗</a>`;
-      const section = page.section;
-      const body = page.facts ? factsHTML(page.strip, lang) : section.cards.map((card, i) => cardHTML(card, i, section, lang)).join("");
-      const setting = section?.setting ? `<p class="dm-setting">${esc(pick(section.setting, lang))}</p>` : "";
-      html = `<article class="dm-story${page.facts ? " dm-story-facts" : ""}">
-        <header class="dm-title"><span class="dm-folio">${esc(folio(page, lang))}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span>${setting}</header>
-        <div class="dm-text-tools"><button type="button" class="dm-size" aria-pressed="${view.dataset.typeSize === "large"}">${esc(t.larger)}</button></div>
-        <div class="dm-cards${page.facts ? "" : " dm-cards-sketch"}">${body}</div>
-        <nav class="dm-turn" aria-label="${esc(t.contents)}" aria-describedby="dmKeys">${prev}${next}</nav>
-        <p class="dm-keys" id="dmKeys">${esc(t.keys)}</p>
-      </article>`;
+      const navigationLinks = `<nav class="dm-turn" aria-label="${esc(t.contents)}"${facing ? "" : ' aria-describedby="dmKeys"'}>${prev}${next}</nav>`;
+      if (facing) {
+        html = facingPage(page, lang, navigationLinks);
+      } else {
+        const section = page.section;
+        const body = page.facts ? factsHTML(page.strip, lang) : section.cards.map((card, i) => cardHTML(card, i, section, lang)).join("");
+        const setting = section?.setting ? `<p class="dm-setting">${esc(pick(section.setting, lang))}</p>` : "";
+        html = `<article class="dm-story${page.facts ? " dm-story-facts" : ""}">
+          <header class="dm-title"><span class="dm-folio">${esc(folio(page, lang))}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span>${setting}</header>
+          <div class="dm-text-tools">${sizeButton}</div>
+          <div class="dm-cards${page.facts ? "" : " dm-cards-sketch"}">${body}</div>
+          ${navigationLinks}
+          <p class="dm-keys" id="dmKeys">${esc(t.keys)}</p>
+        </article>`;
+      }
     }
     const progress = page ? `<div class="dm-progress" aria-hidden="true"><span></span></div>` : "";
-    const yohaku = page?.strip.layout === "yohaku";
-    // Stay a DOOMER page so the shell keeps the chosen backdrop around the frame (Yohaku's own
-    // stylesheet hides it for the Yohaku prototype); the Yohaku look comes from its classes alone.
-    view.dataset.prototype = "doomer";
-    if (yohaku) {
-      const back = `<a class="yh-back" href="${route(lang)}">← ${esc(t.back)}</a>`;
-      const switcher = `<div class="yh-langs" role="group" aria-label="${esc(t.language)}">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="${l === lang}">${l === "en" ? "English" : "Русский"}</button>`).join("")}</div>`;
-      view.innerHTML = `${navigation}<div class="yh-book" lang="${lang === "ru" ? "ru" : "en-AU"}"><div class="yh-tools">${back}${switcher}</div>${yohakuPage(page, lang, pages[at - 1], pages[at + 1], view.dataset.typeSize)}</div>`;
-    } else {
-      view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${progress}${tools}${html}</div>`;
-    }
+    view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${progress}${tools}${html}</div>`;
     reader = {view, prev: page ? (pages[at - 1] ? route(lang, pages[at - 1].strip.id, pages[at - 1].id) : route(lang)) : null, next: page && pages[at + 1] ? route(lang, pages[at + 1].strip.id, pages[at + 1].id) : null, lang};
     if (page) { try { localStorage.setItem(LAST_KEY, page.strip.id + "/" + page.id); } catch {} }
     if (page && pages[at + 1]) prefetch(pages[at + 1]);
@@ -302,7 +293,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       render();
       view.querySelector(`[data-lang="${lang}"]`).focus({preventScroll: true});
     });
-    view.querySelector(".dm-size, .yh-size")?.addEventListener("click", event => {
+    view.querySelector(".dm-size")?.addEventListener("click", event => {
       const large = view.dataset.typeSize !== "large";
       view.dataset.typeSize = large ? "large" : "normal";
       event.currentTarget.setAttribute("aria-pressed", String(large));
