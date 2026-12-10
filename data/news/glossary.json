@@ -21,13 +21,31 @@
       "term": "risk premium",
       "story": "hormuz",
       "define": "The fee a distant party pays a nearby party for the privilege of the fire being somewhere else. The underwriters collect it; the sailors receive a hazard bonus, if that."
+    },
+    {
+      "term": "hotline",
+      "story": "nvidia",
+      "define": "A phone line installed so that staff can report wrongdoing directly to nobody. Considered a success if it rings, and a triumph if no one answers."
+    },
+    {
+      "term": "retention stock",
+      "story": "nvidia",
+      "define": "Fifteen million dollars handed to executives so that they do not leave the scene. Known elsewhere as an alibi with a vesting schedule."
+    },
+    {
+      "term": "independence",
+      "story": "fed",
+      "define": "The freedom of twelve unelected people to disappoint everyone equally, including the President, who has asked for his disappointment back."
+    },
+    {
+      "term": "chokepoint",
+      "story": "hormuz",
+      "define": "A narrow stretch of water where the world's economy goes to hold its breath, and where a man with a speedboat can feel like a central bank."
     }
   ],
   "quote": {
-    "text": "Every formal rule was observed to the letter, which is how the informal ones got away.",
-    "story": "nvidia",
-    "lens": "prism",
-    "concept": "formal-informal-institutions",
-    "note": "Prism · North on formal and informal institutions"
+    "text": "A central bank is a monarch who may only say “not yet” in eight tones of voice.",
+    "story": "fed",
+    "note": "Cedent No. 4 · The Crown, on the Fed"
   }
 }
