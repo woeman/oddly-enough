@@ -1,17 +1,55 @@
-/* D O O M E R · the Yohaku reading surface, left out in the rain. */
-/* The app themes also paint a fixed canvas and paper/slate pseudo-elements. */
-html:has(body[data-mode="prototypes"] #protoView[data-prototype="doomer"]:not([hidden])),
+/* DOOMER uses the Yohaku book frame from observatory.css, with a rain-grey stock. */
+html.doomer-edition,
+html:has(body[data-mode="prototypes"] #protoView[data-prototype="doomer"]:not([hidden])) {
+  --dm-ground: #263138;
+  --dm-paper: #b7c1c3;
+  --dm-inset: #aab5b8;
+  --dm-ink: #232c32;
+  --dm-muted: #414c53;
+  --dm-rule: #79888b;
+  --dm-night: #303a41;
+  --dm-pale: #e2e3dc;
+  --dm-plum: #593449;
+  --dm-gutter: clamp(16px, 4vw, 48px);
+  --dm-frame: calc(100% - clamp(20px, 6vw, 88px));
+  --dm-frame-limit: 990px;
+  background: var(--dm-ground) !important;
+}
 html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden])) {
-  background: #fff !important;
-  color: #26222b;
+  background: var(--dm-ground) !important;
 }
 html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden]))::before,
 html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden]))::after,
 html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden])) #theme-backdrop {
   display: none !important;
 }
-#protoView[data-prototype="doomer"] {--dm-ink:#26222b;--dm-muted:#67606b;--dm-rule:#c7bfb3;--dm-night:#23202a;--dm-plum:#713c52;--dm-paper:#fff;--novel-ink:var(--dm-ink);max-width:980px;width:100%;margin:0 auto;padding:12px clamp(16px,4.5vw,52px) calc(112px + env(safe-area-inset-bottom));color:var(--dm-ink);background:#fff;box-sizing:border-box}
-#protoView[data-prototype="doomer"] .prototype-shelf {grid-template-columns:1fr;justify-items:end;padding:0 0 10px;margin:0;border:0;border-bottom:1px solid var(--dm-rule);background:none}
+#protoView[data-prototype="doomer"], .doomer-edition .strip-app {
+  box-sizing: border-box;
+  width: var(--dm-frame);
+  max-width: var(--dm-frame-limit);
+  margin-inline: auto;
+}
+#protoView[data-prototype="doomer"] {
+  --novel-ink: var(--dm-ink);
+  margin-top: clamp(14px, 3vw, 36px);
+  padding: 0 0 calc(98px + env(safe-area-inset-bottom));
+  color: var(--dm-ink);
+  background: transparent;
+}
+.dm-book, .doomer-edition .strip-app {
+  border: 1px solid var(--dm-rule);
+  background: var(--dm-paper);
+  box-shadow: 0 4px 0 #1d262a, 0 10px 28px #10171b66;
+}
+.dm-book { padding-inline: var(--dm-gutter); }
+@media (max-width: 640px) {
+  #protoView[data-prototype="doomer"], .doomer-edition .strip-app { width: calc(100% - 20px); }
+}
+@media (min-width: 1100px) {
+  #protoView[data-prototype="doomer"]:has(.dm-story),
+  .doomer-edition .strip-app:has(.card:not(.cover,[hidden])) { max-width: 1320px; }
+}
+#protoView[data-prototype="doomer"] .prototype-shelf {grid-template-columns:1fr;justify-items:end;padding:7px var(--dm-gutter);margin:0;border:1px solid var(--dm-rule);border-bottom:0;background:var(--dm-night)}
 #protoView[data-prototype="doomer"] .prototype-shelf>span,#protoView[data-prototype="doomer"] .prototype-shelf label>span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #protoView[data-prototype="doomer"] .prototype-shelf label {width:min(100%,270px)}
 #protoView[data-prototype="doomer"] .prototype-shelf select {color:var(--dm-ink);color-scheme:light;background:var(--dm-paper);border:1px solid #a49ca3;border-radius:3px;min-height:44px;font:500 14px/1.3 system-ui,sans-serif;padding:7px 10px}
@@ -28,7 +66,7 @@ html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doo
 .dm-imprint,.dm-folio,.dm-no,.dm-label,.dm-setting,.dm-issue h3 span {font:600 11px/1.5 ui-monospace,"Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dm-plum)}
 
 /* Title page: the night-time cover card from the phone edition, beside the overview. */
-.dm-cover {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start;border-block:1px solid var(--dm-rule);padding-block:22px 30px;gap:clamp(20px,4vw,48px)}
+.dm-cover {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;border-block:1px solid var(--dm-rule);padding-block:22px 30px;gap:clamp(20px,4vw,48px)}
 .dm-cover-art {position:sticky;top:90px;background:var(--dm-night);padding:clamp(12px,2vw,18px);box-shadow:0 18px 40px #19161f40}
 .dm-cover-art img {display:block;width:100%;height:auto;aspect-ratio:311/414;object-fit:cover}
 .dm-cover h1 {margin:4px 0 8px;color:var(--dm-ink);font:400 clamp(40px,6.4vw,76px)/1 Georgia,serif;letter-spacing:.06em;white-space:nowrap}
@@ -93,20 +131,21 @@ html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doo
 
 @media(max-width:640px){
   .dm-cover {display:flex;flex-direction:column;align-items:stretch;gap:18px;padding-top:0;border-top:0}
-  .dm-cover-art {position:static;margin-inline:calc(-1 * clamp(16px,4.5vw,52px));padding:0;box-shadow:none}
+  .dm-cover-art {position:static;margin-inline:calc(-1 * var(--dm-gutter));padding:0;box-shadow:none}
   .dm-cover-art img {aspect-ratio:4/3;object-position:50% 40%;max-height:58svh}
   .dm-cover h1 {font-size:clamp(34px,11vw,50px)}
   .dm-issue ol {grid-template-columns:1fr}
   .dm-title {margin:8px 0 10px}
-  .dm-figure {margin-inline:calc(-1 * clamp(16px,4.5vw,52px))}
-  .dm-aside,.dm-facts {margin-inline:calc(-1 * clamp(16px,4.5vw,52px))}
+  .dm-figure {margin-inline:calc(-1 * var(--dm-gutter))}
+  .dm-aside,.dm-facts {margin-inline:calc(-1 * var(--dm-gutter))}
 }
 @media print{.dm-tools,.dm-text-tools,.dm-turn,.prototype-shelf {display:none!important}.dm-figure img{max-height:70mm;object-fit:contain}.dm-aside,.dm-facts{color:#000;background:none;border:1px solid #000}}
 
 /* ===== Reading polish ===== */
 /* A thin plum thread across the top of a sketch page shows how far through it you are. */
-.dm-progress {position:sticky;top:0;z-index:5;height:3px;margin:0 calc(-1 * clamp(16px,4.5vw,52px));background:#c7bfb366}
+.dm-progress {position:sticky;top:0;z-index:5;height:3px;margin:0 calc(-1 * var(--dm-gutter));background:var(--dm-rule)}
 .dm-progress span {display:block;height:100%;background:var(--dm-plum);transform:scaleX(0);transform-origin:0 50%;transition:transform .12s linear}
+.dm-aside em {color:#e1bdca}
 .dm-starts {display:flex;flex-wrap:wrap;gap:10px 26px}
 #protoView .dm-resume {color:var(--dm-ink)}
 .dm-keys {display:none;max-width:39rem;margin:-8px auto 0;color:var(--dm-muted);font:13px/1.5 system-ui,sans-serif;text-align:center}
@@ -126,13 +165,11 @@ body.dm-viewer-open {overflow:hidden}
 .dm-viewer-close {width:46px;height:46px;border:1px solid #8a7f90;border-radius:50%;color:#f1ece4;background:#26222bcc;font:28px/1 Georgia,serif;cursor:pointer}
 
 /* Text-only panels sit in a framed caption box, so they hold their place beside the pictures. */
-.dm-card-text .dm-prose {padding:clamp(18px,3vw,26px);border:1px solid var(--dm-rule);border-left:3px solid var(--dm-plum);background:#efe9df}
+.dm-card-text .dm-prose {padding:clamp(18px,3vw,26px);border:1px solid var(--dm-rule);border-left:3px solid var(--dm-plum);background:var(--dm-inset)}
 
 /* Desktop: a sketch reads like a comic page, two panels to a row, left to right. Narrator's
    asides break across the full width. The contents and the facts spread out to match. */
-@media (min-width:1000px) {
-  #protoView[data-prototype="doomer"] {max-width:1240px}
-  .dm-cover {grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+@media (min-width:1100px) {
   .dm-cover-type {max-width:40rem}
   .dm-cards-sketch {max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,3.4vw,48px);align-items:start;counter-reset:panel}
   .dm-cards-sketch .dm-card {margin:0;display:flex;flex-direction:column;align-self:stretch}
@@ -152,18 +189,18 @@ body.dm-viewer-open {overflow:hidden}
   .dm-turn {max-width:none}
   #protoView[data-type-size="large"] .dm-cards-sketch .dm-prose {font-size:clamp(21px,1.8vw,24px)}
 }
-@media (min-width:1000px) and (max-height:760px) {.dm-cards-sketch .dm-figure img {max-height:70vh}}
+@media (min-width:1100px) and (max-height:760px) {.dm-cards-sketch .dm-figure img {max-height:70vh}}
 @media (prefers-reduced-motion:reduce) {.dm-progress span {transition:none}}
 @media print {.dm-progress,.dm-keys {display:none!important}.dm-cards-sketch {display:block}}
 
-/* White reading paper, with the archive plate and the introduction sharing one ink palette. */
+/* The same rain-grey stock runs through the introduction and the archive. */
 #protoView[data-prototype="doomer"] :is(.dm-cover,.dm-cover-type,.dm-overview,.dm-index) {
-  background: #fff;
+  background: transparent;
   color: var(--dm-ink);
   text-shadow: none;
 }
-#protoView[data-prototype="doomer"] .dm-overview p {color:#30292f}
-.dm-cover-art {padding:0;box-shadow:none;border:1px solid #d1c6c2}
+#protoView[data-prototype="doomer"] .dm-overview p {color:var(--dm-ink)}
+.dm-cover-art {padding:0;box-shadow:none;border:1px solid var(--dm-rule)}
 .dm-overview {max-width:57ch;line-height:1.65}
 .dm-overview summary,.dm-chapters summary {
   width:fit-content; cursor:pointer; padding:10px 0; min-height:44px;
@@ -173,28 +210,28 @@ body.dm-viewer-open {overflow:hidden}
 #protoView .dm-index > h2 {font:italic 400 clamp(30px,4vw,46px)/1.1 Georgia,serif;margin:0 0 18px}
 .dm-edition {
   display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
-  border-block:1px solid #90717a;background:white;
+  border-block:1px solid var(--dm-rule);background:var(--dm-inset);
 }
 .dm-edition-plate {position:relative;min-height:310px;overflow:hidden;background:#3b3436}
 .dm-edition-plate img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 57%}
 .dm-edition-copy {padding:clamp(22px,3.4vw,46px);align-self:center;min-width:0}
-.dm-edition time {display:block;color:#703d51;font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.10em;text-transform:uppercase}
-.dm-edition h3 {margin:12px 0 4px;font:400 clamp(36px,4.4vw,65px)/1.01 Georgia,serif;letter-spacing:-.035em;text-wrap:balance;color:#292329}
+.dm-edition time {display:block;color:var(--dm-plum);font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.10em;text-transform:uppercase}
+.dm-edition h3 {margin:12px 0 4px;font:400 clamp(36px,4.4vw,65px)/1.01 Georgia,serif;letter-spacing:-.035em;text-wrap:balance;color:var(--dm-ink)}
 #protoView .dm-edition h3 a {color:inherit}
-.dm-edition-script {margin:8px 0 14px;color:#763e52;font:italic 18px/1.3 Georgia,serif}
-.dm-edition-blurb {color:#332b31;margin:0 0 12px;max-width:30ch;font:400 19px/1.45 Georgia,serif}
+.dm-edition-script {margin:8px 0 14px;color:var(--dm-plum);font:italic 18px/1.3 Georgia,serif}
+.dm-edition-blurb {color:var(--dm-ink);margin:0 0 12px;max-width:30ch;font:400 19px/1.45 Georgia,serif}
 .dm-edition-actions {display:flex;flex-wrap:wrap;align-items:center;gap:5px 18px}
 #protoView .dm-read,#protoView .dm-pdf {display:inline-flex;align-items:center;gap:14px;min-height:44px;font:600 14px/1.35 system-ui,sans-serif}
-#protoView .dm-read {background:#673548;color:#fff;padding:10px 17px}
+#protoView .dm-read {background:var(--dm-plum);color:var(--dm-pale);padding:10px 17px}
 #protoView .dm-read:hover {background:#472535}
-#protoView .dm-pdf {color:#673548;text-decoration:underline;text-underline-offset:4px}
-.dm-chapters {margin-top:14px;border-top:1px solid #d7c9cb}
+#protoView .dm-pdf {color:var(--dm-plum);text-decoration:underline;text-underline-offset:4px}
+.dm-chapters {margin-top:14px;border-top:1px solid var(--dm-rule)}
 .dm-chapters ul {list-style:none;margin:0;padding:0}
 #protoView .dm-chapters a {display:inline-flex;align-items:center;min-height:44px;color:#542d3c;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px) {
   .dm-edition {grid-template-columns:1fr}
   .dm-edition-plate {min-height:0;aspect-ratio:1.85}
-  .dm-edition-copy {padding:19px 2px 15px}
+  .dm-edition-copy {padding:19px var(--dm-gutter) 15px}
   .dm-cover-art {margin-inline:0;border:0}
   .dm-cover-art img {aspect-ratio:1.9;object-position:50% 44%;max-height:230px}
   .dm-index {margin-top:24px}
@@ -203,4 +240,57 @@ body.dm-viewer-open {overflow:hidden}
 @media (min-width:641px) {
   .dm-cover-art {position:static}
   .dm-cover-art img {aspect-ratio:1.12;object-position:50% 38%;max-height:390px}
+}
+
+/* The dated comic uses the same outer frame and inner margin as the archive.
+   Keep the panels together and set the story beneath them at Yohaku's text measure. */
+.doomer-edition {
+  --ink: var(--dm-ink);
+  --paper: var(--dm-paper);
+  --wine: var(--dm-plum);
+  --night: var(--dm-night);
+  --edge: var(--dm-rule);
+}
+.doomer-edition .strip-app {
+  padding: 0;
+  margin-block: clamp(14px, 3vw, 36px);
+}
+.doomer-edition .bar, .doomer-edition .controls {
+  padding-inline: var(--dm-gutter);
+  color: var(--dm-pale);
+  background: var(--dm-night);
+}
+.doomer-edition select {
+  color-scheme: dark;
+  color: var(--dm-pale);
+  background: var(--dm-ground);
+  border-color: var(--dm-rule);
+}
+.doomer-edition :is(.bar button, .controls button):enabled:hover,
+.doomer-edition .bar a:hover {color: #f0ccd7}
+.doomer-edition :is(.copyblock, .narrator, .sources) {padding-inline: var(--dm-gutter)}
+.doomer-edition .story-copy {line-height: 1.65; letter-spacing: normal}
+.doomer-edition .card:not(.cover) .copyblock,
+.doomer-edition div.sources > *, .doomer-edition .narrator > p {
+  max-width: 39rem;
+  margin-inline: auto;
+}
+.doomer-edition .card:not(.cover) .copyblock {box-sizing: content-box}
+.doomer-edition .cover, .doomer-edition .narrator {background: var(--dm-night); color: var(--dm-pale)}
+.doomer-edition dialog {background: var(--dm-paper); color: var(--dm-ink)}
+.doomer-edition .items button {border-color: var(--dm-rule)}
+.doomer-edition .card.sources {padding: 0}
+.doomer-edition .sources a {color: var(--dm-plum)}
+.doomer-edition .meter {background: #738087}
+.doomer-edition .meter i {background: #d9bac3}
+.doomer-edition[data-mode="parallel"] .card:not(.cover) .copyblock {max-width: none}
+@media (min-width: 1100px) {
+  .doomer-edition .card:not(.cover) .copyblock,
+  .doomer-edition div.sources > *, .doomer-edition .narrator > p {max-width: 36rem}
+  .doomer-edition[data-mode="parallel"] .card:not(.cover) .copyblock,
+  .doomer-edition[data-mode="parallel"] div.sources > *,
+  .doomer-edition[data-mode="parallel"] .narrator > p {max-width: 74rem}
+}
+@media (max-width: 370px) {
+  .doomer-edition .bar {flex-wrap: wrap; gap: 0 8px; padding-block: 4px}
 }
