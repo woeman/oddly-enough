@@ -49,3 +49,7 @@ The available European equity report still quoted 10:04 GMT. No closing figure o
 **London close.** The FTSE 100 finished Thursday 10 December at 10,877.32, down 0.92% from Wednesday’s record close. The FTSE 250 fell 0.91%. This supplies a closing figure for the UK markets brief. The earlier entry refers to the separate pan-European index. [Reuters closing report](https://www.reuters.com/world/uk/ftse-100-slips-financials-energy-stocks-drag-2026-12-10/)
 
 **Politics watch.** Live reporting updated at 18:08 UTC still described debate on the proposed Israeli government. The confidence vote remains the next verifiable event. [Guardian live coverage](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates)
+
+## 06:12 AEDT · 11 December
+
+**Desk check.** The 18:43 UTC live update on 10 December still gave no confidence-vote tally. The earlier 18:30 UTC time was an estimate. No material revision to the overnight picture inventory was verified in this check. [Jerusalem live coverage](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates) · [Reuters oil report](https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/) · [APRA releases](https://www.apra.gov.au/news-and-publications) · [Bureau of Meteorology outlook](https://www.bom.gov.au/climate/outlooks/)
