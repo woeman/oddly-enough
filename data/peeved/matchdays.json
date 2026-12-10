@@ -1,0 +1,48 @@
+{
+  "matchdays": [
+    {
+      "id": "cl-md6-2026-12-09",
+      "date": "Wednesday 9 December 2026",
+      "competition": "Champions League · Matchday 6",
+      "issue": "PEEVED Issue 04",
+      "matches": [
+        {
+          "id": "liv-mad",
+          "home": "Liverpool",
+          "away": "Real Madrid",
+          "score": "2–1",
+          "synopsis": "Four before the tea went cold. Liverpool actually managed to keep a clean sheet for longer than it takes to boil a kettle, which counts as progress. Madrid looked like a side that had already booked the flight home. Carragher is going to have feelings about this.",
+          "pundits": {
+            "carragher": "Look, I've said it before and I'll say it again: if you can't defend a lead against this Madrid side at home, you shouldn't be in the competition. Credit where it's due though — they actually looked like they cared for ninety minutes. First time in a while.",
+            "neville": "Standards. That's the word. Madrid turned up thinking it was a warm-up. Liverpool treated it like a final. That's the difference between a club that still believes and one that's waiting for the summer. United could learn something here, not that they will.",
+            "owen": "The movement of the front three was excellent. They stretched Madrid's centre-backs constantly. That's how you create the second goal. Simple, really. You just have to run in behind at the right moment."
+          }
+        },
+        {
+          "id": "ars-por",
+          "home": "Arsenal",
+          "away": "Porto",
+          "score": "0–4",
+          "synopsis": "Arsenal conceded four at home to Porto. Four. The Emirates has seen some things, but this felt personal. Someone is going to have to explain the full-backs to the nation tomorrow morning.",
+          "pundits": {
+            "carragher": "You can't concede four at home in the Champions League and then act surprised. The full-backs were so far advanced they needed passports to get back. Absolute shambles.",
+            "neville": "This is what happens when you play the high line without the intensity. Porto just waited and then ran. It's not complicated. I've been saying this about certain teams for years.",
+            "owen": "Porto's striker had three clear chances and took them all. That's the difference. When you get in those positions you have to be clinical. Arsenal weren't."
+          }
+        },
+        {
+          "id": "bay-ben",
+          "home": "Bayern",
+          "away": "Benfica",
+          "score": "3–0",
+          "synopsis": "Bayern did the Bayern thing. Three goals, no drama, home in time for the post-match interview where everyone pretends it was harder than it was.",
+          "pundits": {
+            "carragher": "Efficient. Boringly efficient. That's what you want when you've got the quality. No need to make it complicated.",
+            "neville": "This is the level. Control the game, take your chances, don't give them any. Simple. Some teams in England still haven't worked that out.",
+            "owen": "The striker's positioning was perfect all night. He was always available. That's the kind of movement that creates goals even when the defence is well organised."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "PEEVED",
+  "strapline": "The beautiful game. The interested parties. Football, sulking.",
+  "about": "Satirical football dashboard. Scores and results from reporting; synopses and pundit takes are invented satire. Carragher, Neville and Owen at their sharpest.",
+  "pundits": [
+    {"id": "carragher", "name": "Jamie Carragher", "style": "Scouse directness, no-nonsense, will tell you exactly who bottled it"},
+    {"id": "neville", "name": "Gary Neville", "style": "Passionate, slightly unhinged when United are involved, obsessed with standards"},
+    {"id": "owen", "name": "Michael Owen", "style": "Calm, analytical, then suddenly very certain about a striker's movement"}
+  ]
+}
