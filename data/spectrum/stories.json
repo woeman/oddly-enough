@@ -1,0 +1,216 @@
+{
+  "stories": [
+    {
+      "id": "nvidia-2026-12-06",
+      "dateISO": "2026-12-06",
+      "title": "Nvidia’s board, its returning founder, and the President in the room",
+      "kicker": "Governance & markets",
+      "factsheet": [
+        "On 12 November Nvidia said founder Jensen Huang had resigned as CEO; Colette Kress stepped in and a chair was appointed.",
+        "On 23 November the board voted unanimously to reinstate Huang. Shares rose ~31% that day. More than $855bn in paper value had evaporated in the interim.",
+        "President Trump told CNBC he was “represented in the board meeting”.",
+        "Shareholder suits allege concealment and that the board ignored red flags (unproven). An older case settled for $290m, mostly paid by insurers."
+      ],
+      "columns": {
+        "pay-packet": {
+          "columnist": "Nell Dwyer / Kit Vale",
+          "headline": "The Committee Confirms It Is a Committee",
+          "deck": "On Nvidia's board, its returning king and the President who says he was in the room",
+          "body": [
+            "In 1848 Marx and Engels wrote: “The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie.” For a hundred and seventy-eight years the bourgeoisie has denied it. On 23 November the President of the United States went on CNBC and said he was “represented in the board meeting” of the world's most valuable chipmaker.",
+            "Consider the fortnight. The king abdicates. More than $855 billion of paper wealth evaporates. Eleven days later the same board votes unanimously that the king was a fine king after all, on the strength of input from senior levels of the US government. The shares rise 31.48 per cent. This is called the discipline of the market. It lasted eleven days.",
+            "Meanwhile, a fine for misleading investors in an older case, $290 million, will be paid mostly by insurers. Losses socialised, profits privatised, and the invoice sent to everyone who has ever bought a policy.",
+            "Lenin described the age of finance capital as “the merging or coalescence of the banks with industry”. Nvidia reported $99 billion of investments and $25 billion more committed, much of it in the very labs that buy its chips. It sells the shovels, funds the miners and owns a stake in the gold."
+          ],
+          "drawsOn": "Karl Marx and Friedrich Engels, The Communist Manifesto (1848); V. I. Lenin, Imperialism, the Highest Stage of Capitalism (1917).",
+          "references": [
+            {"quote": "The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie.", "cite": "Marx & Engels, Manifesto of the Communist Party (1848), ch. 1", "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm"},
+            {"quote": "the merging or coalescence of the banks with industry", "cite": "Lenin, Imperialism (1917), ch. III", "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch03.htm"}
+          ],
+          "themes": ["class", "finance capital", "socialised losses"]
+        },
+        "kitchen-table": {
+          "columnist": "Maya Bell",
+          "headline": "Two Lawsuits, One Dodgy Oyster, and a Boomerang",
+          "deck": "On Nvidia's lawsuits and its chief executive's eleven-day holiday, in plain English",
+          "body": [
+            "Nvidia's November is easy to mix up, so let's untangle it over a cuppa.",
+            "First, the boomerang. On 12 November the company said its founder had resigned as chief executive. On 23 November the board voted unanimously to bring him back. The shares jumped about 31 per cent in a day.",
+            "Second, the lawsuits, which are still going. A securities class action is the guests suing the restaurant. A derivative suit is the restaurant's owners suing the people running the place. Nvidia faces both. They allege a relationship was concealed and that the board ignored red flags. Neither has been proven in court.",
+            "John Rawls suggested designing rules from behind a veil of ignorance, as if you didn't know whether you'd end up the founder, a director or the pensioner who owns a few shares through super. You'd want a chair who isn't the boss, a plan for who takes over, and an inquiry that finishes before anyone decides it's all fine."
+          ],
+          "drawsOn": "John Rawls, A Theory of Justice (1971), the veil of ignorance.",
+          "references": [],
+          "themes": ["governance", "plain English", "veil of ignorance"]
+        },
+        "sunday-ledger": {
+          "columnist": "Frances Ward",
+          "headline": "What a Board Is For",
+          "deck": "On Nvidia's governance after the founder who left and came back",
+          "body": [
+            "Boards are dull on purpose. Their job is to be the person at the table who asks “are you sure?” In November Nvidia's board accepted its founder's resignation, appointed its first-ever chair, and eleven days later voted unanimously to bring the founder back.",
+            "A board that reverses itself in eleven days has either learned something or been told something. The board says it is now satisfied with Mr Huang's candour on input from senior levels of the US government. A committee of independent directors says its own investigation will proceed to conclusion. One normally finishes the inquiry and then reaches the verdict.",
+            "Berle and Means observed that the modern corporation separates ownership from control. Nvidia's owners are largely pension funds who rely on the board. When the board's most important decision of the year is shaped by a phone call from the capital, the owners have good reason to ask who else was."
+          ],
+          "drawsOn": "Adolf Berle and Gardiner Means, The Modern Corporation and Private Property (1932); Edmund Burke.",
+          "references": [
+            {"quote": "A state without the means of some change is without the means of its conservation.", "cite": "Edmund Burke, Reflections on the Revolution in France (1790)", "url": "https://archive.org/stream/worksofrighthono04burkiala/worksofrighthono04burkiala_djvu.txt"}
+          ],
+          "themes": ["governance", "ownership vs control", "institutions"]
+        },
+        "last-straw": {
+          "columnist": "Hector Pike",
+          "headline": "The Board That Sacked the King, Then Missed Him",
+          "deck": "On Nvidia's eleven-day interregnum, and the government that says it had a seat at the table",
+          "body": [
+            "In the space of eleven days Nvidia's board accepted the resignation of its founder, watched more than $855 billion of other people's money go over the side, and then voted unanimously to put the founder back. The shares rose 31.48 per cent in a day.",
+            "Adam Smith saw the type coming in 1776. Directors who manage other people's money rather than their own will never guard it as anxiously as partners guard their own.",
+            "The board says it is confident Mr Huang's return “poses no national security risk”, on the strength of input from senior levels of the United States government. The President told CNBC he was “represented in the board meeting”. We have spent a century keeping the government out of the boardroom, and it turns out all it ever had to do was pull up a chair.",
+            "The lesson of the fortnight is not more rules. It is fewer guests. Put the owners in the room, show the President the door, and let the people whose money it is supply the vigilance Smith said they would."
+          ],
+          "drawsOn": "Adam Smith, The Wealth of Nations (1776), Book V.",
+          "references": [],
+          "themes": ["private property", "government in the boardroom", "vigilance"]
+        }
+      }
+    },
+    {
+      "id": "rba-2026-12-06",
+      "dateISO": "2026-12-06",
+      "title": "The Reserve Bank’s six-to-three vote",
+      "kicker": "Rates & households",
+      "factsheet": [
+        "On 3 November the RBA board raised the cash rate 0.25pp to 4.85%. The vote was 6–3.",
+        "Majority cited inflation forecasts still above 3% until late 2027.",
+        "Dissenters cited delayed impact of earlier rises, rising unemployment and a soft housing market (new lending fell sharply).",
+        "Offset account balances may be cushioning the effect of the rises."
+      ],
+      "columns": {
+        "pay-packet": {
+          "columnist": "Nell Dwyer",
+          "headline": "Six to Three: A Plague on Both Your Houses",
+          "deck": "On the Reserve Bank's rate decision, and why nobody deserves the applause",
+          "body": [
+            "Everyone is certain which side to take in the Reserve Bank's six-to-three vote. The hawks say the three dissenters are soft. The doves say the six are cruel. I should like to annoy everybody.",
+            "Comrades, stop cheering the dissent as if three people who wanted to wait were storming the Winter Palace. They wanted an economy with demand restrained, exactly like the majority, only a month later.",
+            "Michał Kalecki pointed out in 1943 that under permanent full employment the “sack” would “cease to play its role as a disciplinary measure”. A policy that treats rising unemployment as a regrettable but acceptable price of lower inflation should be made to say, out loud, who pays that price and who collects."
+          ],
+          "drawsOn": "Michał Kalecki, “Political Aspects of Full Employment” (1943).",
+          "references": [
+            {"quote": "the ‘sack’ would cease to play its role as a disciplinary measure", "cite": "Kalecki, Political Aspects of Full Employment (1943)", "url": "https://portside.org/node/32003/printable/print"}
+          ],
+          "themes": ["class", "unemployment as discipline", "who pays"]
+        },
+        "kitchen-table": {
+          "columnist": "Jo Tran",
+          "headline": "Offset Accounts and Other Cushions",
+          "deck": "On the Reserve Bank's 6–3 vote and why your budget should expect a long hold",
+          "body": [
+            "The Reserve Bank board voted six to three last month to lift the cash rate to 4.85 per cent, which means three of the nine would have been happy to leave your mortgage alone.",
+            "The minutes said big balances in mortgage offset accounts could be weakening the effect of rate rises: the money you parked against the loan has been cushioning the blow. CommBank says it is now seeing signs households are “pulling back on non-fuel spending”.",
+            "John Maynard Keynes famously scolded economists who could only promise that things would settle down in the long run. His point was that the storm is the bit you actually live through.",
+            "So here is mine. Treat “on hold” as a decent outcome, budget as if it stays there, and keep a little air in the cushion."
+          ],
+          "drawsOn": "John Maynard Keynes, A Tract on Monetary Reform (1923).",
+          "references": [],
+          "themes": ["households", "offset accounts", "long run"]
+        },
+        "sunday-ledger": {
+          "columnist": "Frances Ward",
+          "headline": "The Arithmetic of a 6–3 Vote",
+          "deck": "On the Reserve Bank's November rise and what households should assume",
+          "body": [
+            "Numbers first. On 3 November the Reserve Bank's board raised the cash rate by 0.25 percentage points to 4.85 per cent. The vote was six to three.",
+            "Both the majority and the dissenters can be right, which is what makes this a judgement and not a calculation. Frank Knight drew the useful line between risk, which can be measured, and uncertainty, which cannot. The neutral rate sits firmly in the second category. A six-to-three vote is what uncertainty looks like when it is written down.",
+            "The prudent household or firm should assume rates stay about here for some time, test its budget at half a point higher, and treat any cut as a bonus rather than a plan."
+          ],
+          "drawsOn": "Frank Knight, Risk, Uncertainty and Profit (1921).",
+          "references": [],
+          "themes": ["uncertainty", "risk vs uncertainty", "prudence"]
+        },
+        "last-straw": {
+          "columnist": "Hector Pike",
+          "headline": "Nine People, One Price, No Idea",
+          "deck": "On the Reserve Bank's six-to-three decision to lift the cash rate to 4.85 per cent",
+          "body": [
+            "On 3 November nine people sat in a room and set the price of money for every borrower in the country. Six voted to lift it to 4.85 per cent. Three wanted to wait. Nobody thought to ask the borrowers.",
+            "Friedrich Hayek explained the trouble in 1945. The knowledge an economy runs on is scattered in fragments among millions of people and can never be gathered into one office. Prices are how it travels. An interest rate is meant to be such a price. In Martin Place it is instead a show of hands.",
+            "My favourite line in those minutes is the worry that large balances in mortgage offset accounts may be weakening the effect of the rises. The planners are cross that households saved. This is the eternal complaint of the central committee: the people will keep doing things."
+          ],
+          "drawsOn": "Friedrich Hayek, “The Use of Knowledge in Society” (1945).",
+          "references": [],
+          "themes": ["dispersed knowledge", "central planning", "offset accounts"]
+        }
+      }
+    },
+    {
+      "id": "ai-jobs-2026-12-06",
+      "dateISO": "2026-12-06",
+      "title": "Qantas, AI washing and 850 jobs",
+      "kicker": "Work & technology",
+      "factsheet": [
+        "Qantas announced 850 job cuts and an AI-driven overhaul, with some corporate work moving offshore (mainly India) via Accenture.",
+        "The Australian Services Union accused the airline of “using AI to launder” the cuts.",
+        "The RBA said AI had not yet led to widespread job losses, seeing only “tentative signs of adjustment”."
+      ],
+      "columns": {
+        "pay-packet": {
+          "columnist": "Wilfred Bloom-Ashby",
+          "headline": "What Robert Owen Would Do With a Robot",
+          "deck": "On Qantas, the offshoring of jobs, and who should get the dividend from machines",
+          "body": [
+            "Robert Owen ran the New Lanark mills two centuries ago, shortened his workers' hours, opened a school for their children, and still turned a profit. He did it because he believed that people are formed by their circumstances, and that circumstances can be improved.",
+            "Now Qantas will cut 850 jobs and move some corporate work offshore in an AI-driven overhaul. The Services Union calls the AI a laundering service. The board calls it transformation. I say we are arguing about the wrong thing. We are fighting over whose fault it is, when we should be asking who gets the dividend.",
+            "If the machines can do the work, the question isn't who to blame but who gets the time."
+          ],
+          "drawsOn": "Robert Owen, A New View of Society (1813); Thomas More, Utopia (1516).",
+          "references": [],
+          "themes": ["utopia", "dividend from machines", "who gets the time"]
+        },
+        "kitchen-table": {
+          "columnist": "Dr Priya Anand-Hale",
+          "headline": "Who Takes the Blame for a Job Cut?",
+          "deck": "On Qantas, “AI washing” and who should carry the cost of change",
+          "body": [
+            "When a company says “AI is changing how we work” and 850 jobs go, is the robot responsible, or the budget? Qantas said its cuts came with an AI-driven overhaul and some work moving offshore. The Australian Services Union said it was “using AI to launder” the cuts.",
+            "In 1930 Keynes gave this worry a name, technological unemployment. He was cheerful about it: “But this is only a temporary phase of maladjustment.” The question for us is who pays for the maladjustment.",
+            "Let firms adapt, but make the transition fairer, with proper notice, retraining, genuine consultation and honest disclosure about what is behind a cut. If a company says it's AI, it should show its workings."
+          ],
+          "drawsOn": "John Maynard Keynes, “Economic Possibilities for our Grandchildren” (1930).",
+          "references": [
+            {"quote": "due to our discovery of means of economising the use of labour outrunning the pace at which we can find new uses for labour", "cite": "Keynes, Economic Possibilities for our Grandchildren (1930)", "url": "https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm"}
+          ],
+          "themes": ["technological unemployment", "transition", "honest disclosure"]
+        },
+        "sunday-ledger": {
+          "columnist": "Tobias Wren",
+          "headline": "The Robot Is Not the Culprit",
+          "deck": "On “AI washing” and the Qantas job cuts",
+          "body": [
+            "There is an old commercial habit of giving a hard decision a friendly face. Last century it was “rationalisation”. Then it was “right-sizing”. Now, it appears, the face is a robot.",
+            "David Ricardo would recognise the underlying movement. Work goes where it can be done relatively more cheaply. The aggregate is cold comfort to the person standing in it. That is why a decent society adds retraining and a safety net. It is not a reason for firms to pretend the weather did it.",
+            "The honest position is the dull one. A company may restructure, offshore or automate, but it owes its shareholders, staff and customers a true account of which. Say what you did."
+          ],
+          "drawsOn": "David Ricardo, On the Principles of Political Economy and Taxation (1817), comparative advantage.",
+          "references": [],
+          "themes": ["comparative advantage", "honest account", "AI washing"]
+        },
+        "last-straw": {
+          "columnist": "Rufus Salt",
+          "headline": "The Robot Did It, Officer",
+          "deck": "On Qantas, 850 jobs, and the great Australian alibi",
+          "body": [
+            "Qantas says its 850 redundancies are part of an AI-driven overhaul with Accenture, and that some corporate work is moving offshore, primarily to India. The Australian Services Union says the airline is “using AI to launder” the cuts.",
+            "Joseph Schumpeter called the whole business creative destruction. The destruction is real and often unfair. It is also not optional.",
+            "The Reserve Bank says AI has “not yet led to widespread job losses”. The cure for a bad alibi is a sharper auditor, not a law forcing firms to keep people they no longer need. The robot did not take your job. Your employer did, and the robot is a very agreeable alibi. Do not ban the alibi. Make them sign it."
+          ],
+          "drawsOn": "Joseph Schumpeter, Capitalism, Socialism and Democracy (1942), creative destruction.",
+          "references": [
+            {"quote": "incessantly revolutionizes the economic structure from within, incessantly destroying the old one, incessantly creating a new one", "cite": "Schumpeter, Capitalism, Socialism and Democracy, ch. VII", "url": "https://msuweb.montclair.edu/~lebelp/SchumpeterChapter7.pdf"}
+          ],
+          "themes": ["creative destruction", "alibi", "no new departments"]
+        }
+      }
+    }
+  ]
+}
