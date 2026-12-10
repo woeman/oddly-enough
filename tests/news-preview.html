@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Oddly Enough · Responsive news check</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 16px; color: #ecdfc5; background: #071d27; font: 14px/1.5 system-ui, sans-serif; }
+    header { max-width: 1100px; margin: 0 auto 14px; }
+    h1 { margin: 0 0 8px; font-size: 20px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button, a { min-height: 44px; padding: 10px 14px; border: 1px solid #79938e; color: #f2dfba; background: #14343f; font: inherit; cursor: pointer; }
+    button[aria-pressed="true"] { color: #102c35; background: #efc995; }
+    :focus-visible { outline: 3px solid #ffe2af; outline-offset: 2px; }
+    output { display: block; min-height: 24px; margin-top: 8px; }
+    iframe { display: block; width: 390px; height: 844px; margin: auto; border: 1px solid #79938e; background: #0b202a; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive news check</h1>
+    <nav aria-label="Preview controls">
+      <button type="button" data-width="320" aria-pressed="false">320 px</button>
+      <button type="button" data-width="390" aria-pressed="true">390 px</button>
+      <button type="button" data-width="900" aria-pressed="false">900 px</button>
+      <button type="button" id="checkLayout">Check layout</button>
+      <a href="../?edition=22#news">Open the app</a>
+    </nav>
+    <output id="result" role="status" aria-live="polite">390 px preview. Use the app controls below to check each view.</output>
+  </header>
+  <iframe title="Oddly Enough news preview" src="../?edition=22#news"></iframe>
+  <script>
+    const frame = document.querySelector('iframe');
+    const output = document.querySelector('output');
+    document.querySelectorAll('[data-width]').forEach(button => button.addEventListener('click', () => {
+      frame.style.width = button.dataset.width + 'px';
+      document.querySelectorAll('[data-width]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      output.textContent = button.dataset.width + ' px preview. Select Check layout after the page settles.';
+    }));
+    document.querySelector('#checkLayout').addEventListener('click', () => {
+      const doc = frame.contentDocument;
+      const width = doc.documentElement.clientWidth;
+      const scroll = doc.documentElement.scrollWidth;
+      const view = doc.querySelector('#newsView');
+      const visibleSections = view.querySelectorAll('.cedent-section').length;
+      const dates = [...view.querySelectorAll('.news-date-summary time')].map(item => item.dateTime);
+      const ordered = dates.every((date, index) => index === 0 || dates[index - 1] >= date);
+      output.textContent = `${width} px viewport; ${scroll} px document. ${scroll <= width ? 'No horizontal page overflow.' : 'Horizontal overflow detected.'} ${visibleSections ? visibleSections + ' Cedent section rendered.' : 'Archive dates ' + (ordered ? 'newest first.' : 'out of order.')}`;
+    });
+  </script>
+</body>
+</html>

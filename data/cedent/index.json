@@ -1,7 +1,54 @@
 {
  "title": "Cedent",
- "about": "Money, risk and the people who pass it on: the satirical reinsurance paper, briefly called Sedent before the Crown overruled the courtier who wrote it.",
+ "about": "Money, risk and the people who pass it on: the satirical reinsurance paper.",
  "editions": [
+  {
+   "id": "no-4",
+   "no": "No. 4",
+   "date": "Thursday 10 December 2026",
+   "dateISO": "2026-12-10",
+   "pages": [
+    "Front page",
+    "The Shop Floor",
+    "The Penthouse & The Pier",
+    "Markets",
+    "The Nightcap & The Funny Pages",
+    "The Colophon"
+   ],
+   "words": 17456,
+   "lead": "The homework arrives at 4:41pm, the sums are right, and the school admits it has no hall monitor",
+   "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-4.html",
+   "topics": [
+    "economy",
+    "technology",
+    "world",
+    "politics",
+    "insurance"
+   ],
+   "briefings": [
+    {
+     "title": "Nvidia’s filing and its controls",
+     "summary": "Cedent follows Nvidia’s late quarterly filing, unchanged figures and ineffective disclosure controls.",
+     "reason": "Disclosure quality affects investor confidence and directors’ liability exposure.",
+     "page": 1,
+     "anchor": "block-5"
+    },
+    {
+     "title": "The Fed raises rates",
+     "summary": "The issue follows the Fed’s move to 4.00–4.25% and the market reaction, with the RBA holding at 4.85%.",
+     "reason": "The interest-rate gap affects borrowing costs, currencies and Australian market expectations.",
+     "page": 1,
+     "anchor": "block-84"
+    },
+    {
+     "title": "Hormuz risk, falling oil",
+     "summary": "The issue examines shipping attacks near Hormuz alongside a fall in Brent crude prices.",
+     "reason": "Oil prices and marine insurance costs can move in different directions.",
+     "page": 1,
+     "anchor": "block-30"
+    }
+   ]
+  },
   {
    "id": "no-3",
    "no": "No. 3",
@@ -15,7 +62,15 @@
     "The Colophon"
    ],
    "words": 8230,
-   "lead": "An indictment arrives next door, the homework falls due, and the Baron goes before the spies"
+   "lead": "An indictment arrives next door, the homework falls due, and the Baron goes before the spies",
+   "dateISO": "2026-12-09",
+   "topics": [
+    "economy",
+    "technology",
+    "world",
+    "politics",
+    "insurance"
+   ]
   },
   {
    "id": "no-2",
@@ -30,7 +85,15 @@
     "The Colophon"
    ],
    "words": 6793,
-   "lead": "The Baron’s fortnight: reinstated, interrogated, delayed, and a fifth lighter"
+   "lead": "The Baron’s fortnight: reinstated, interrogated, delayed, and a fifth lighter",
+   "dateISO": "2026-12-08",
+   "topics": [
+    "economy",
+    "technology",
+    "world",
+    "politics",
+    "insurance"
+   ]
   },
   {
    "id": "no-1",
@@ -45,7 +108,12 @@
     "The Colophon"
    ],
    "words": 4371,
-   "lead": "Fender-benders up, patience down: motor claims take the scenic route"
+   "lead": "Fender-benders up, patience down: motor claims take the scenic route",
+   "dateISO": "2026-12-05",
+   "topics": [
+    "economy",
+    "insurance"
+   ]
   }
  ]
 }

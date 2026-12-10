@@ -82,10 +82,10 @@ The separate Sunday publication is not automatically synced into this feed.
 The bottom dock switches between four modes, routed by hash so Back and deep links work:
 - **COMICS** (`#comics`): the comics-only feed of every strip in `assets/comics/`. The bare address still opens the original mixed feed, and the category chips (All, Saved, …) and the ✧ button work as before.
 - **PROTOTYPES** (`#prototypes`, `#prototypes/<chapter>`): “Thicker Papers”, Volume One, chapters one to four, revision v6: the Lemony Snicket-style satirical novel of the college diploma system. The markdown manuscript is committed byte-for-byte as `data/thicker-papers/v6.md` and rendered by a small safe markdown renderer in `modes.js` (HTML escaped first; headings, paragraphs, italics, bold, hard line breaks, `---` rules, `\* \* \*` section breaks shown as ⁂, blockquotes). A header and a contents list built from the chapter headings sit above the text.
-- **NEWS** (`#news`, `#news/cedent/<no-1|no-2|no-3>[/<page>]`), top to bottom:
-  1. A Sedent/Cedent volume dropdown (No. 3, No. 2, No. 1). Picking a volume expands the full text edition, all six pages.
-  2. The three reported stories from `data/news.json` (Edition No. 05, 8 December).
-  3. “Today’s dispatches · 9 December 2026” (`data/news/satire-2026-12-09.json`): seven satirical items on the day’s news. Each card separates the “Satire” commentary from “What was reported”, with linked sources.
+- **NEWS** (`#news`): a compact dashboard with the newest Cedent edition, three expandable reading briefs, and a single archive ordered by publication date, newest first. Publication, topic and date dropdowns filter the archive; older date groups and stories stay collapsed until opened.
+  - `#news/cedent/<no-1|no-2|no-3|no-4>[/<page>]` opens the dedicated Cedent reader, one section at a time. Edition and section selectors, contents links, previous/next links and browser Back are supported.
+  - Cedent No. 4 (10 December 2026) is the newest imported issue. Reported stories remain dated 8 December, and the dispatch archive remains dated 9 December; the dashboard displays those dates instead of presenting old items as today's news.
+  - Filters and opened items are preserved during the session. The publication is labelled **Cedent** throughout the navigation and masthead; the original authors' historical naming jokes remain in the issue text.
 
 - **UPLINK** (`#uplink`): Intergram's business feed, copied from woeman/intergram (`uplink/js/`, `data/uplink/`, scoped styles in `uplink/uplink.css`). It loads only when first opened; its pictures come from Intergram's published `media/` folder on the same site.
 
@@ -123,3 +123,14 @@ Each story has its own 1024 × 1536 WebP plate under `art/anthology/`: three det
 Deep links use `#prototypes/anthology/<category>/<story-id>`; `all` retains the manuscript's original order for previous/next navigation. Selecting a category keeps the current story if it belongs to that category, otherwise it opens the category's first story. Unknown category or story values fall back to a valid selection. Back and Forward restore the selections. Category and collection controls retain keyboard focus across changes, and a route change dismisses open artwork.
 
 The app shell, manifest and service-worker cache advance to edition 19. The small anthology module, styles and story data are cached with the shell; individual plates are cached after viewing. The anthology uses no external image host or additional runtime dependency. Edition 18's collapsed News stories, Comics and Uplink remain available.
+
+
+## News desk (edition 22)
+
+The dashboard replaces the separate date blocks and inline six-page Cedent dump. `js/news.js` loads only when News is opened; `news.css` is scoped to the news view and retains the Observatory artwork and palette. Briefings come from the latest indexed issue, explain why each topic matters, and link to the relevant passage. Satirical commentary and reporting remain labelled, with the original source links.
+
+Cedent No. 4 was imported from `woeman/sunday-papers/site/library/cedent/no-4.html` (source blob `d04b3c291a953ffb4551b986132cb5f622867247`). The six-section text edition preserves the authored prose, headings, captions, definitions, all 19 tables and the five internal page links. As with the earlier app text editions, illustrated plates and SVG charts are not reproduced. Source metadata is recorded in `data/cedent/no-4.json`. The source's editorial status identifies this as the current issue; no whole-issue publication time was supplied, so only its publication date is shown. The reported-story update time is displayed separately.
+
+Publication ordering uses `dateISO` / `publishedAt` metadata. New Cedent issues belong at the top of `data/cedent/index.json`; supply dates, topics, section labels and optional `briefings` to update the dashboard. This is an imported publication archive, not an automatic live-news synchronisation.
+
+Edition 22 includes the news module, stylesheet and Cedent No. 4 in the service-worker shell. Existing artwork and other reading modes are retained. For a manual responsive check, open `tests/news-preview.html`, choose 320, 390 or 900 pixels, navigate within the embedded app and select **Check layout**. The preview is excluded from indexing and is not linked in the app navigation.
