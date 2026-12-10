@@ -50,6 +50,32 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  // CSS sprite URLs resolve relative to the consuming stylesheet, including in the folio shadow root.
+  for (let n = 1; n <= 6; n++) {
+    route = `#news/cedent/no-4/${n}`;
+    await page.goto(base + route);
+    const folio = page.locator("cedent-folio");
+    await folio.locator("#p" + n).waitFor({state: "attached"});
+    await page.waitForFunction(() => [...document.querySelector("cedent-folio").shadowRoot.querySelectorAll("link")].every(link => link.sheet));
+    const art = await folio.evaluate(async (host, pageNumber) => {
+      const root = host.shadowRoot;
+      const backgrounds = [...root.querySelectorAll(".wing-art, .strip-band .strip span")];
+      const urls = [...root.querySelectorAll("img")].map(img => img.src);
+      for (const element of backgrounds) {
+        const value = getComputedStyle(element).backgroundImage;
+        const url = /^url\(["']?(.*?)["']?\)$/.exec(value)?.[1];
+        if (!url) throw new Error("Missing Cedent background on page " + pageNumber);
+        urls.push(url);
+      }
+      await Promise.all([...new Set(urls)].map(async src => {
+        const image = new Image();
+        image.src = src;
+        await image.decode();
+      }));
+      return {panels: root.querySelectorAll(".strip-band .strip span").length};
+    }, n);
+    if (n === 6 && art.panels !== 3) problems.push(`${size} Cedent: expected three colophon panels`);
+  }
   const facingColours = [];
   // Each illustrated sketch is reachable through the same route readers use.
   for (const chapter of ["median-query", "new-teammates", "two-more-rises", "direct-line"]) {
