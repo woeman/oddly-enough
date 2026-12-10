@@ -1,7 +1,7 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=2d01fa0863";
+import {objectHTML, glyphs, emblem, rayInk} from "./framework-objects.js?v=2d01fa0863";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
@@ -63,7 +63,7 @@ export function coverage(story, def) {
 }
 
 // ---------- Key figures ----------
-const SERIES_COLOURS = ["#d0832c", "#3a9fd0"]; // validated for the board's #0f262b surface
+const SERIES_COLOURS = ["var(--chart-primary)", "var(--chart-secondary)"];
 const monthFmt = new Intl.DateTimeFormat("en-AU", {month: "short", year: "numeric", timeZone: "UTC"});
 const dayFmt = new Intl.DateTimeFormat("en-AU", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"});
 const toTime = iso => Date.parse(iso + "T00:00:00Z");
@@ -85,9 +85,9 @@ function sparkline(series, colour) {
   const line = stepPath(pts, series.until || pts.at(-1)[0], x, y);
   const last = pts.at(-1)[1];
   const id = "sg" + Math.random().toString(36).slice(2, 8);
-  return `<svg class="fig-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${colour}" stop-opacity=".38"/><stop offset="1" stop-color="${colour}" stop-opacity="0"/></linearGradient></defs>
+  return `<svg class="fig-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${colour}" stop-opacity=".17"/><stop offset="1" stop-color="${colour}" stop-opacity="0"/></linearGradient></defs>
     <path d="${line}V${H}H${x(t0).toFixed(1)}Z" fill="url(#${id})"/><path d="${line}" fill="none" stroke="${colour}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
-    <circle cx="${x(t1).toFixed(1)}" cy="${y(last).toFixed(1)}" r="3.5" fill="${colour}" stroke="#0f262b" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+    <circle cx="${x(t1).toFixed(1)}" cy="${y(last).toFixed(1)}" r="3.5" fill="${colour}" stroke="var(--chart-paper)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
 function gauge(g) {
@@ -109,7 +109,7 @@ class EditionFigures extends HTMLElement {
     if (!metrics.length) { this.hidden = true; return; }
     const byId = Object.fromEntries(metrics.map(m => [m.id, m]));
     const chart = charts.find(c => c.series?.every(id => byId[id]?.series?.points?.length));
-    const colourOf = id => SERIES_COLOURS[chart?.series.indexOf(id)] || "#e9dcc0";
+    const colourOf = id => SERIES_COLOURS[chart?.series.indexOf(id)] || "var(--chart-primary)";
     const storyLink = id => { const story = stories.find(s => s.id === id); return story ? `<a class="fig-story" href="${story.href}">Read the story ↗</a>` : ""; };
     // A figure can name the lens that explains it, e.g. oil prices through Signal, rates through Macro.
     const LENS_NAMES = {spectrum: "Spectrum", prism: "Prism", ethos: "Ethos", signal: "Signal", macro: "Macro", geopol: "Geopol", game: "Game", behav: "Behav"};
@@ -133,6 +133,7 @@ class EditionFigures extends HTMLElement {
         <p class="figure-source">${escape(m.asOf)} · <a href="${safeSource(m.url)}" target="_blank" rel="noopener noreferrer">${escape(m.source)}</a></p>
         <p class="fig-links">${storyLink(m.story)} ${lensLink(m)}</p>
       </article>`).join("")}</div>
+      <button type="button" class="fig-settings" data-open-chart-settings>Chart colours</button>
     </section>`;
     if (chart) this.drawChart(chart.series.map(id => ({id, name: byId[id].short || byId[id].label, tag: byId[id].tag, colour: colourOf(id), ...byId[id].series})));
   }
@@ -163,7 +164,7 @@ class EditionFigures extends HTMLElement {
         for (let i = 0; i < edges.length - 1; i++) {
           const a = valueAt(series[0].points, edges[i]), b = valueAt(series[1].points, edges[i]);
           if (a == null || b == null || a === b) continue;
-          gap += `<rect x="${x(edges[i]).toFixed(1)}" width="${(x(edges[i + 1]) - x(edges[i])).toFixed(1)}" y="${y(Math.max(a, b)).toFixed(1)}" height="${(y(Math.min(a, b)) - y(Math.max(a, b))).toFixed(1)}" fill="${a > b ? series[0].colour : series[1].colour}" opacity=".13"/>`;
+          gap += `<rect x="${x(edges[i]).toFixed(1)}" width="${(x(edges[i + 1]) - x(edges[i])).toFixed(1)}" y="${y(Math.max(a, b)).toFixed(1)}" height="${(y(Math.min(a, b)) - y(Math.max(a, b))).toFixed(1)}" fill="${a > b ? series[0].colour : series[1].colour}" opacity=".075"/>`;
         }
       }
       // End labels, nudged apart so they never collide.
@@ -172,9 +173,9 @@ class EditionFigures extends HTMLElement {
       plot.querySelector("svg")?.remove();
       plot.insertAdjacentHTML("afterbegin", `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">
         <g class="fig-grid">${grid.join("")}</g><g class="fig-ticks">${ticks.join("")}</g>${gap}
-        ${series.map(s => `<path d="${stepPath(s.points, s.until, x, y)}" class="fig-glow" fill="none" stroke="${s.colour}" stroke-width="9" stroke-opacity=".16"/><path d="${stepPath(s.points, s.until, x, y)}" class="fig-line" fill="none" stroke="${s.colour}" stroke-width="2.4"/>`).join("")}
-        ${ends.map(e => `<circle cx="${x(t1).toFixed(1)}" cy="${y(e.v).toFixed(1)}" r="5" fill="${e.s.colour}" stroke="#0f262b" stroke-width="2"/><text class="fig-end" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy - 3).toFixed(1)}">${pct(e.v)}</text><text class="fig-end-name" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy + 11).toFixed(1)}">${escape(narrow ? e.s.tag || e.s.name : e.s.name)}</text>`).join("")}
-        <g class="fig-cross" visibility="hidden"><line y1="${m.t}" y2="${H - m.b}"/>${series.map(s => `<circle r="5" fill="${s.colour}" stroke="#0f262b" stroke-width="2"/>`).join("")}</g>
+        ${series.map(s => `<path d="${stepPath(s.points, s.until, x, y)}" class="fig-line" stroke-dasharray="${s === series[1] ? '6 3' : 'none'}" fill="none" stroke="${s.colour}" stroke-width="2.4"/>`).join("")}
+        ${ends.map(e => `<circle cx="${x(t1).toFixed(1)}" cy="${y(e.v).toFixed(1)}" r="5" fill="${e.s.colour}" stroke="var(--chart-paper)" stroke-width="2"/><text class="fig-end" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy - 3).toFixed(1)}">${pct(e.v)}</text><text class="fig-end-name" x="${(x(t1) + 10).toFixed(1)}" y="${(e.yy + 11).toFixed(1)}">${escape(narrow ? e.s.tag || e.s.name : e.s.name)}</text>`).join("")}
+        <g class="fig-cross" visibility="hidden"><line y1="${m.t}" y2="${H - m.b}"/>${series.map(s => `<circle r="5" fill="${s.colour}" stroke="var(--chart-paper)" stroke-width="2"/>`).join("")}</g>
       </svg>`);
       if (!reduceMotion() && !animated) plot.querySelectorAll(".fig-line").forEach(path => {
         const len = path.getTotalLength();
@@ -341,13 +342,13 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       if (readout) readout.textContent = position.key;
       const used = new Set();
       const take = entry?.positions?.[position.key];
-      const card = position.school ? `<div class="thinker-card" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][index % 7]}">${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
+      const card = position.school ? `<div class="thinker-card" style="--ray:${rayInk(index)}">${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
       const facts = entry?.cards?.[position.key];
       const sparIndex = facts ? def.positions.findIndex(p => p.key === facts.spar) : -1;
       const factsHTML = facts ? `<dl class="thinker-facts">
         <div><dt>Verdict</dt><dd class="verdict-stamp">${escape(facts.verdict)}</dd></div>
         <div><dt>Watching next</dt><dd>${escape(facts.watch)}</dd></div>
-        ${sparIndex >= 0 ? `<div><dt>Sparring partner</dt><dd><button type="button" class="spar-link" data-point="${sparIndex}" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][sparIndex % 7]}">${escape(facts.spar)} →</button></dd></div>` : ""}
+        ${sparIndex >= 0 ? `<div><dt>Sparring partner</dt><dd><button type="button" class="spar-link" data-point="${sparIndex}" style="--ray:${rayInk(sparIndex)}">${escape(facts.spar)} →</button></dd></div>` : ""}
       </dl>` : "";
       const parody = def.id === "spectrum" && /^Far /.test(position.key);
       const parodyNote = parody ? `<p class="fw-parody"><b>Parody voice.</b> A derisive composite written to show how this end of the dial sneers. It is not a real quote and not reporting.</p>` : "";

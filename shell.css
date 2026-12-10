@@ -67,19 +67,42 @@ html.show-art-slots [data-art-slot]::after {
 #newsView .desk-banner.has-art { margin: 0 0 12px; }
 
 @media screen {
-  /* Hairline borders and book typography carry the hierarchy on the shared editorial surfaces. */
-  html[data-theme] { --panel-rule:color-mix(in srgb,var(--ui-line) 52%,var(--ui-panel)); }
-  html[data-theme] #todayView :is(.today-head,.today-card),
-  html[data-theme] #main :is(.feed-heading,.post),
-  html[data-theme] .observatory #protoView .prototype-shelf,
-  html[data-theme] #newsView :is(.news-dashboard,.news-desk-head,.news-rail,.news-teaser,.news-tabs) {
-    border-color:var(--panel-rule); border-radius:5px; box-shadow:none;
+  /* One reading surface for the spread. Illustrated backgrounds keep a quiet layer behind the type. */
+  html[data-theme] {
+    --panel-rule:color-mix(in srgb,var(--ui-muted) 26%,transparent);
+    --reading-stock:transparent;
   }
-  #todayView .today-head { border-top:1px solid var(--ui-line); }
-  #todayView .today-plate img { border-radius:4px 4px 0 0; }
-  html[data-theme] #main :is(.chips button,#reshuffleFeed,.actions button),
-  html[data-theme] #todayView .today-more a,
-  html[data-theme] .mast-actions :is(a,button) { border-color:var(--panel-rule); border-radius:4px; box-shadow:none; }
+  html[data-stock="illustrated"] { --reading-stock:color-mix(in srgb,var(--ground) 96%,transparent); }
+  html[data-theme] #todayView .today,html[data-theme] #main .feed,
+  html[data-theme] #newsView .news-dashboard { background:var(--reading-stock); }
+  html[data-theme] #todayView :is(.today-head,.today-card), html[data-theme] #main .post,
+  html[data-theme] #newsView :is(.desk-front,.news-rail,.news-teaser,.news-desk-header),
+  html[data-theme] .observatory #protoView .prototype-shelf {
+    border:0; border-radius:0; box-shadow:none;
+  }
+  html[data-theme] #todayView :is(.today-head,.today-card),html[data-theme] #main .post,
+  html[data-theme] #newsView :is(.news-rail,.news-teaser) { background:transparent; }
+  html[data-theme] #todayView .today-head,html[data-theme] #main .post,
+  html[data-theme] #newsView .news-rail-item { border-bottom:1px solid var(--panel-rule); }
+  html[data-theme] #todayView .today-card { border-top:1px solid var(--panel-rule); }
+  html[data-theme] #todayView .today-head { border-bottom:0; margin-bottom:8px; }
+  html[data-theme] #main .post::before { content:none; }
+  html[data-theme] #main .feed-heading, html[data-theme] #newsView :is(.desk-dateline,.news-tabs) {
+    background:var(--reading-stock); border:0; border-radius:0; border-bottom:1px solid var(--panel-rule); box-shadow:none;
+  }
+  html[data-theme] #main .chips { background:var(--reading-stock); }
+  html[data-theme] #main .chips button:not(.active):not(:hover),
+  html[data-theme] #todayView .today-more a { background:transparent; border-color:transparent; box-shadow:none; }
+  html[data-theme] #main .chips button.active { background:var(--ui-raised); color:var(--ui-ink); border-color:transparent;
+    box-shadow:inset 0 -2px var(--ui-accent); }
+  html[data-theme] #newsView .news-tabs a { border:0; }
+  html[data-theme] #newsView .news-tabs a[aria-current] { background:transparent; }
+  html[data-theme] #newsView .news-tabs strong { font-family:Georgia,serif; letter-spacing:.045em; }
+  html[data-theme] #main :is(#reshuffleFeed,.actions button), html[data-theme] .mast-actions :is(a,button) {
+    border-color:var(--panel-rule); border-radius:3px; box-shadow:none;
+  }
+  html[data-theme] #todayView .today-more { background:var(--reading-stock); }
+  html[data-theme] #todayView .today-more a { text-decoration:underline; text-underline-offset:.25em; }
   html[data-theme] #todayView :is(.today-kicker,.today-more a),html[data-theme] #main :is(.edition-label,.stamp,.chip-label) {
     font:600 12px/1.4 Georgia,serif; letter-spacing:.07em; text-transform:none;
   }
@@ -88,7 +111,7 @@ html.show-art-slots [data-art-slot]::after {
   }
   html[data-theme] body.observatory .dock.modes { box-shadow:0 -1px var(--panel-rule); }
   html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) {
-    font-family:Georgia,serif; font-size:12px; letter-spacing:.035em; border-color:var(--panel-rule);
+    font-family:Georgia,serif; font-size:12px; letter-spacing:.035em; border-color:transparent;
   }
   @media(max-width:700px) {
     html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) { font-size:10px; letter-spacing:0; }

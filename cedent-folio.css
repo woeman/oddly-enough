@@ -82,3 +82,15 @@
 h1[tabindex="-1"]:focus{outline:none}:focus-visible{outline:3px solid #ae6740;outline-offset:2px}a:hover{text-decoration:underline}.newsprint .plate img{height:auto}.table-window:focus-visible{outline-offset:-3px}
 @media(max-width:720px){.utility{padding-inline:13px;font-size:11px}.utility label{font-size:0}.utility select{font:12px/1.2 var(--label);max-width:165px;min-height:35px}.titlelock{padding:5px 10px 8px}.titlelock a{font-size:58px}.titlelock span{font-size:8px}.dateline{font-size:9px;padding:6px 14px}.dateline em{display:none}.section-tabs{display:none}.mobile-sections{display:block;border-bottom:1px solid var(--rule);padding:0 14px}.mobile-sections summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;cursor:pointer;font:italic 15px Georgia,serif}.mobile-sections summary span{font:600 12px var(--label);color:var(--rust)}.mobile-sections nav{display:grid;grid-template-columns:1fr 1fr;padding-bottom:8px}.newsprint{padding:17px 15px 24px}.lead-spread{grid-template-columns:1fr;gap:14px}.cover-title{font-size:clamp(29px,7.8vw,45px);line-height:1.065}.lead-copy>.deck{font-size:17px}.lead-copy>.kicker{margin-bottom:8px}.lead-spread figcaption{font-size:13px}.newsprint .body p,.cover-story>.body p{font-size:17px;line-height:1.62}.story-float,.brief .story-float,.l3 .story-float,.newsprint #p6 .colophon-portrait{width:100%;max-width:none;float:none;margin:12px 0}.strip-panels{grid-template-columns:1fr;gap:15px}.desk-heading img{width:66px;height:78px}.desk-heading>div>div{font-size:15px}.desk-heading{gap:8px}.table-window table{font-size:14px}.newsprint .table-window :is(td,th){word-break:normal}.folio-pager{font-size:12px}.archive-frieze .wing{display:none}}
 @media print{.utility,.section-tabs,.mobile-sections,.folio-pager{display:none}.folio{box-shadow:none}.newsprint{padding:0}.newsprint details.jfold>summary{display:none}}
+
+@media screen {
+  /* The newspaper retains its own typography while its SVG plots inherit the chosen chart paper and inks. */
+  .newsprint svg.chart {
+    --ink:var(--chart-primary,#536984); --ink-2:var(--chart-secondary,#925760);
+    --paper:var(--chart-paper,#f4eddd); --rust:var(--chart-secondary,#925760);
+    background:var(--paper);
+  }
+  .newsprint .chart :is(.gmin,.gmaj,.ax,.axm,.fr1,.fr2) { stroke:var(--chart-grid,#aaa498); }
+  .newsprint .chart .tk:not(.tagt):not(.rt) { fill:var(--chart-labels,#172640); }
+  .newsprint .chart .ghost { stroke:var(--chart-secondary,#925760); }
+}
