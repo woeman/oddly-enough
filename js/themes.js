@@ -10,27 +10,44 @@
     swirl: ['Marbled Vinyl', 'Liquid light show', '#3b1935'],
     wave: ['Chromascope', 'Spectral ribbons', '#1b2144'],
     fire: ['Matchbox', 'Woodcut flames', '#341a13'],
-    spiral: ['Hypnotic Spiral', 'Turning optical print', '#281c25']
+    spiral: ['Hypnotic Spiral', 'Turning optical print', '#281c25'],
+    magma: ['Magma Bed', 'Slow basalt current', '#312321'],
+    aurora: ['Ghost Aurora', 'Polar light curtains', '#192430'],
+    foil: ['Peacock Foil', 'Iridescent featherwork', '#1a2e30']
   };
-  const moving = new Set(['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral']);
+  const moving = new Set(['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral', 'magma', 'aurora', 'foil']);
   const key = 'oddly-enough-background-v1';
   const root = document.documentElement;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const valid = value => typeof value === 'string' && Object.hasOwn(themes, value);
+  function brightness(value) {
+    return Number.isFinite(value) ? Math.min(140, Math.max(25, Math.round(value / 5) * 5)) : 100;
+  }
   function read() {
     let saved;
     try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* Private browsing. */ }
     const theme = valid(saved?.theme) ? saved.theme : 'paper';
     return {theme, cover:valid(saved?.cover) ? saved.cover : theme,
-      linked:saved?.linked !== false, motion:saved?.motion !== false};
+      linked:saved?.linked !== false, motion:saved?.motion !== false, brightness:brightness(saved?.brightness)};
   }
   let prefs = read();
   let canvas, dialog, opener, effects, loading;
+  function setLight() {
+    const level = prefs.brightness;
+    root.style.setProperty('--backdrop-filter', level === 100 ? 'none' : 'brightness('+level+'%)');
+    if (!dialog) return;
+    const slider = dialog.querySelector('#oe-brightness');
+    slider.value = level;
+    slider.setAttribute('aria-valuetext', level+' percent');
+    dialog.querySelector('output[for="oe-brightness"]').value = level+'%';
+    dialog.querySelector('.reset-light').disabled = level === 100;
+  }
   function apply() {
     const {theme, linked, motion} = prefs;
     const cover = linked ? theme : prefs.cover;
     root.dataset.theme = theme;
     root.dataset.cover = cover;
+    setLight();
     root.classList.toggle('has-jacket', cover !== 'observatory');
     root.classList.toggle('has-lettering', cover !== 'observatory' && cover !== 'ripple');
     document.querySelector('meta[name="theme-color"]').content = themes[theme][2];
@@ -40,7 +57,7 @@
     canvas.hidden = !animated;
     if (effects) effects.set(theme, play);
     else if (play && !loading) {
-      loading = import('./theme-motion.js?v=30').then(module => {
+      loading = import('./theme-motion.js?v=31').then(module => {
         effects = module.createBackdrop(canvas);
         apply();
       }).catch(() => { loading = undefined; });
@@ -77,9 +94,18 @@
       '<form>'+
       '<div class="masthead-settings"><label><input type="checkbox" name="linked"> Match masthead to backdrop</label>'+
       '<label class="cover-choice">Masthead<select name="cover">'+covers+'</select></label></div>'+
+      '<div class="backdrop-light"><label for="oe-brightness">Backdrop brightness</label><output for="oe-brightness" aria-hidden="true"></output>'+
+      '<div class="light-track"><span class="light-sample" aria-hidden="true"></span>'+
+      '<input id="oe-brightness" name="brightness" type="range" min="25" max="140" step="5" value="100"></div>'+
+      '<button type="button" class="reset-light" aria-label="Reset backdrop brightness">Reset</button></div>'+
       '<fieldset><legend>Backdrop</legend><div class="theme-options">'+options+'</div></fieldset>'+
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer></form>';
     document.body.append(dialog);
+    dialog.querySelector('#oe-brightness').oninput = event => {
+      prefs.brightness = brightness(event.target.valueAsNumber);
+      setLight();
+    };
+    dialog.querySelector('.reset-light').onclick = () => { prefs.brightness = 100; save(); };
     dialog.querySelector('form').onchange = event => {
       const input = event.target;
       if (input.name === 'backdrop') prefs.theme = input.value;
@@ -89,6 +115,7 @@
         prefs.linked = input.checked;
       }
       if (input.name === 'motion') prefs.motion = input.checked;
+      if (input.name === 'brightness') prefs.brightness = brightness(input.valueAsNumber);
       save();
     };
     dialog.querySelector('.theme-done').onclick = () => dialog.close();

@@ -1,18 +1,24 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v30`;
+const CACHE_NAME = `${CACHE_PREFIX}v31`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
-const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral"];
+const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral","magma","aurora","foil"];
 const SHELL_URLS = [
   "./",
   "./index.html",
   "./style.css?v=19",
   "./observatory.css?v=21",
-  "./themes.css?v=30",
-  "./js/themes.js?v=30",
-  "./js/theme-motion.js?v=30",
+  "./themes.css?v=31",
+  "./js/themes.js?v=31",
+  "./js/theme-motion.js?v=31",
   "./art/theme-backdrops/newsprint.webp",
+  "./art/theme-headers/magma.webp",
+  "./art/theme-headers/magma-small.webp",
+  "./art/theme-headers/aurora.webp",
+  "./art/theme-headers/aurora-small.webp",
+  "./art/theme-headers/foil.webp",
+  "./art/theme-headers/foil-small.webp",
   "./art/theme-headers/spiral.webp",
   "./art/theme-headers/spiral-small.webp",
   ...MOVING_PLATES.map(name => "./art/theme-backdrops/" + name + "-preview.webp"),
@@ -33,7 +39,7 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=30",
+  "./app.js?v=31",
   "./modes.js?v=29",
   "./news.css?v=30",
   "./js/news.js?v=29",

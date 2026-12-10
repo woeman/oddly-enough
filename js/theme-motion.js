@@ -1,5 +1,5 @@
 // Animate the print itself. The canvas has a CSS poster underneath while a texture loads.
-const plates = ['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral'];
+const plates = ['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral', 'magma', 'aurora', 'foil'];
 const vertex = `
 attribute vec2 position;
 varying vec2 screen;
@@ -59,9 +59,20 @@ void main() {
     q.x += rise*(.018*plume + .006*sin(uv.y*29.+time*1.65+uv.x*24.));
     q.y += rise*.012*sin(uv.x*27.-time*.95+uv.y*7.);
     light = .028*cos(uv.y*15.+time*1.1+2.*sin(uv.x*18.));
-  } else {
+  } else if (mode == 5) {
     // Rotate in physical screen space so the spiral stays circular at any aspect ratio.
     q = .5 + turn((screen-.5)*viewport/length(viewport),time*.085)*.97;
+  } else if (mode == 6) {
+    // A downward current even at its slowest point. Neighbouring lanes slide past each other.
+    float slip = .018*(sin(uv.x*9.+time*.17)-sin(uv.x*9.))
+               + .006*(sin(uv.x*24.-time*.23)-sin(uv.x*24.));
+    q.y = fract(uv.y - time*.012 + slip);
+  } else if (mode == 7) {
+    vec3 sky = texture2D(plate,uv).rgb;
+    float curtain = (1.-smoothstep(.57,.81,uv.y))*smoothstep(.07,.38,sky.g);
+    q.x += curtain*(.016*sin(uv.x*8.+time*.23)+.007*cos(uv.y*11.-time*.32));
+    q.y += curtain*.012*sin(uv.x*17.+time*.30);
+    light = curtain*.045*sin(uv.x*11.-time*.25);
   }
   vec3 ink = texture2D(plate, clamp(q,.001,.999)).rgb;
   if (mode == 0) ink += vec3(light,light*.22,-light*.73);
@@ -72,6 +83,16 @@ void main() {
     ink *= 1.+.16*pow(travel,4.);
   }
   if (mode == 4) ink += light * vec3(ink.r,ink.g*.71,0.);
+  if (mode == 7) ink += light*vec3(.43,.82,.68);
+  if (mode == 8) {
+    // The engraving stays still. Only the reflection travels across its raised metal.
+    float angle = uv.x+.50*uv.y+.055*sin(uv.y*11.+uv.x*7.);
+    float offset = angle-(.76+.78*sin(time*.14-.63));
+    float sheen = exp(-offset*offset*30.);
+    float relief = smoothstep(.05,.63,dot(ink,vec3(.27,.61,.12)));
+    vec3 patina = mix(vec3(.27,.63,.66),vec3(.94,.67,.34),smoothstep(-.19,.19,offset));
+    ink += sheen*relief*.32*patina;
+  }
   gl_FragColor = vec4(ink,1.);
 }`;
 
@@ -101,7 +122,7 @@ function webglPainter(canvas, gl) {
   return {
     load(image) {
       gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);
-      gl.uniform2f(uniform.picture,image.naturalWidth,image.naturalHeight);
+      gl.uniform2f(uniform.picture,image.width,image.height);
     },
     draw(index, t) {
       gl.viewport(0,0,canvas.width,canvas.height);
@@ -123,7 +144,7 @@ function flatPainter(canvas) {
     clear() { c.clearRect(0,0,canvas.width,canvas.height); },
     draw(index, t) {
       const w = canvas.width, h = canvas.height;
-      const iw = image.naturalWidth, ih = image.naturalHeight;
+      const iw = image.width, ih = image.height;
       if (plates[index] === 'spiral') {
         const side = Math.hypot(w,h)/.97;
         c.save(); c.translate(w/2,h/2); c.rotate(-t*.085);
@@ -133,6 +154,37 @@ function flatPainter(canvas) {
       const fit = Math.max(w/iw,h/ih)/.94;
       const viewW = w/fit, viewH = h/fit;
       const x0 = (iw-viewW)/2, y0 = (ih-viewH)/2;
+      if (plates[index] === 'magma') {
+        const period = ih*fit;
+        for (let x=0; x<w; x+=5) {
+          const sx=x0+x/fit, u=sx/iw;
+          const slip=.018*(Math.sin(u*9+t*.17)-Math.sin(u*9))+.006*(Math.sin(u*24-t*.23)-Math.sin(u*24));
+          const shift=((t*.012-slip)*period-y0*fit)%period;
+          const top=shift>0 ? shift-period : shift;
+          const strip=Math.min(5,w-x);
+          c.drawImage(image,sx,0,strip/fit,ih,x,top,strip,period);
+          c.drawImage(image,sx,0,strip/fit,ih,x,top+period,strip,period);
+        }
+        return;
+      }
+      if (plates[index] === 'foil') {
+        c.drawImage(image,x0,y0,viewW,viewH,0,0,w,h);
+        const sweep=(.5+.79*Math.sin(t*.14-.63))*w;
+        const glint=c.createLinearGradient(sweep-w*.24,h*.38,sweep+w*.24,h*.62);
+        glint.addColorStop(0,'transparent'); glint.addColorStop(.42,'rgba(135,200,205,.25)');
+        glint.addColorStop(.57,'rgba(244,201,135,.38)'); glint.addColorStop(1,'transparent');
+        c.save(); c.globalCompositeOperation='soft-light'; c.fillStyle=glint; c.fillRect(0,0,w,h); c.restore();
+        return;
+      }
+      if (plates[index] === 'aurora') {
+        for (let y=0; y<h; y+=4) {
+          const sky=Math.max(0,Math.min(1,(.77-(y0+y/fit)/ih)*5));
+          const dx=sky*viewW*(.011*Math.sin(y/h*7+t*.23)+.006*Math.sin(y/h*14-t*.27));
+          const length=Math.min(4,h-y);
+          c.drawImage(image,x0+dx,y0+y/fit,viewW,length/fit,0,y,w,length);
+        }
+        return;
+      }
       const speed = [.10,.9,.31,.48,1.1][index], amp = [.004,.005,.015,.017,.019][index];
       for (let y=0; y<h; y+=4) {
         const p = y/h, phase = p*(index===1?43:12) + t*speed;
@@ -143,6 +195,23 @@ function flatPainter(canvas) {
       }
     }
   };
+}
+
+// Feather the ends of a single overhead photograph into a continuous band.
+// Both renderers use this same join as the current crosses the viewport.
+function makeLavaLoop(image) {
+  const join = Math.max(2,Math.round(image.height*.14));
+  const tile = document.createElement('canvas');
+  tile.width=image.width; tile.height=image.height-join;
+  const c=tile.getContext('2d');
+  if (!c) return image;
+  c.drawImage(image,0,0);
+  for (let y=0; y<join; y++) {
+    const s=y/(join-1);
+    c.globalAlpha=1-s*s*(3-2*s);
+    c.drawImage(image,0,tile.height+y,tile.width,1,0,y,tile.width,1);
+  }
+  return tile;
 }
 
 export function createBackdrop(canvas) {
@@ -185,7 +254,8 @@ export function createBackdrop(canvas) {
         const pending = new Image();
         pending.onload = () => {
           if (request!==ticket || !painter) return;
-          painter.load(pending); image=pending; size(); paint(); schedule();
+          image=theme==='magma' ? makeLavaLoop(pending) : pending;
+          painter.load(image); size(); paint(); schedule();
         };
         pending.src=path;
       }
