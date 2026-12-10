@@ -15,15 +15,22 @@ html:has(body[data-mode="prototypes"] #protoView[data-prototype="doomer"]:not([h
   --dm-gutter: clamp(16px, 4vw, 48px);
   --dm-frame: calc(100% - clamp(20px, 6vw, 88px));
   --dm-frame-limit: 990px;
-  background: var(--dm-ground) !important;
 }
-html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden])) {
-  background: var(--dm-ground) !important;
-}
-html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden]))::before,
-html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden]))::after,
-html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doomer"]:not([hidden])) #theme-backdrop {
-  display: none !important;
+
+/* The shell already has these backdrop layers. Give the standalone edition
+   the same stacking order while keeping the reading frame opaque. */
+@media screen {
+  .doomer-edition body {
+    display: flow-root;
+    isolation: isolate;
+  }
+  .doomer-edition body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
 }
 #protoView[data-prototype="doomer"], .doomer-edition .strip-app {
   box-sizing: border-box;
@@ -259,7 +266,7 @@ body.dm-viewer-open {overflow:hidden}
 
 /* The dated comic uses the same outer frame and inner margin as the archive.
    Keep the panels together and set the story beneath them at Yohaku's text measure. */
-.doomer-edition {
+html.doomer-edition {
   --ink: var(--dm-ink);
   --paper: var(--dm-paper);
   --wine: var(--dm-plum);
