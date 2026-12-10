@@ -1,0 +1,16 @@
+{
+  "edition": "no-4",
+  "leadArt": "art/cedent/bell.webp",
+  "leadArtAlt": "A quarterly filing passes through the SEC window beneath a disabled alarm bell.",
+  "metrics": [
+    {"label":"US federal funds target range","value":"4.00–4.25%","change":"Raised by 0.25 percentage points","asOf":"9 Dec 2026 · US decision","source":"Federal Reserve","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm","story":"fed"},
+    {"label":"Australian cash rate target","value":"4.85%","change":"Held steady","asOf":"8 Dec 2026 · Australian decision","source":"Reserve Bank of Australia","url":"https://www.rba.gov.au/media-releases/2026/mr-26-33.html","story":"fed"},
+    {"label":"Brent crude futures","value":"US$89.70","change":"Per barrel · down US$1.05 at settlement","asOf":"9 Dec 2026 · market close","source":"Reuters","url":"https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/","story":"hormuz"}
+  ],
+  "stories": [
+    {"id":"nvidia","brief":0,"readings":{}},
+    {"id":"fed","brief":1,"readings":{}},
+    {"id":"hormuz","brief":2,"readings":{}}
+  ],
+  "peevedEditions": []
+}

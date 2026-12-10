@@ -512,3 +512,99 @@
 body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:none}
 #newsView .news-latest .desk-portrait{float:right;width:clamp(64px,9vw,105px);height:auto;margin:0 0 12px 16px;border-radius:50%;border:2px solid #af956b}
 @media(max-width:720px){#newsView[data-news-view="folio"]{padding:0 0 80px}}
+
+/* Edition desk: the instruments sit inside the same jacket as the newspaper. */
+#newsView .desk-dateline, #newsView .figure-heading, #newsView .figure-controls {
+  display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+}
+#newsView .desk-dateline {
+  padding: .8rem 1.15rem; color: var(--news-paper); background: var(--news-deep);
+  border: 1px solid var(--news-line); border-top: 3px double var(--news-amber);
+}
+#newsView .desk-dateline h1 { margin: 0; font: italic 700 clamp(21px,4vw,32px)/1.18 Georgia,serif; }
+#newsView .desk-dateline time, #newsView .figure-heading { font: 650 .72rem/1.4 ui-monospace,monospace; }
+#newsView edition-figures { display: block; }
+#newsView .figure-board {
+  position: relative; isolation: isolate; padding: 1.05rem clamp(1rem,3.8vw,2.45rem) 1.2rem;
+  border: 1px solid #5e7878; border-top: 0;
+  color: #faeed7; background: radial-gradient(ellipse at 83% 100%,#285254 0%,transparent 52%),#0f262b;
+}
+#newsView .figure-board::before {
+  content: ""; position: absolute; z-index: -1; inset: 0 0 0 60%; pointer-events: none;
+  background: repeating-linear-gradient(0deg,transparent 0 18px,#b8d5c810 18px 19px),repeating-linear-gradient(90deg,transparent 0 18px,#b8d5c810 18px 19px);
+}
+#newsView .figure-heading { color: #ddc594; letter-spacing: .1em; text-transform: uppercase; }
+#newsView .figure-heading h2 { color: inherit; font: inherit; margin: 0; }
+#newsView .figure-face { touch-action: pan-y; }
+#newsView .figure-label { margin: .75rem 0 .15rem; font: 600 clamp(1rem,2vw,1.16rem)/1.22 Georgia,serif; color: #eee6d4; }
+#newsView .figure-value { display: block; font: 600 clamp(2.3rem,7vw,4rem)/1.07 Georgia,serif; color: #ffe4ac; font-variant-numeric: tabular-nums lining-nums; letter-spacing: -.045em; }
+#newsView .figure-change { margin: .3rem 0; color: #e0ece0; font-size: 1rem; }
+#newsView .figure-source { margin: .4rem 0 0; color: #c4d1cb; font: .75rem/1.5 ui-monospace,monospace; }
+#newsView .figure-board a { color: #f8dec0; text-underline-offset: .19em; }
+#newsView .figure-story { display: inline-flex; min-height: 44px; align-items:center; font-size: .88rem; }
+#newsView .figure-controls { justify-content: end; position: absolute; right: 1rem; bottom: 1rem; gap: 4px; }
+#newsView .figure-controls button { min-height: 44px; min-width: 44px; padding: .4rem .65rem; border: 1px solid #64847d; background: #102d32; color: #f7e4bc; cursor: pointer; font: 650 .85rem/1.2 ui-monospace,monospace; }
+#newsView .figure-board [hidden] {display:none}
+#newsView .desk-contents { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); background: var(--news-panel); border: 1px solid var(--news-line); border-top: 0; }
+#newsView .desk-contents a { min-width:0; padding: .8rem 1.05rem; color:var(--news-paper); text-decoration:none; }
+#newsView .desk-contents a + a {border-inline-start:1px solid var(--news-line)}
+#newsView .desk-contents strong {display:block;font:700 clamp(1rem,2vw,1.25rem)/1.3 Georgia,serif}
+#newsView .desk-contents span {display:block;margin-top:.2rem;color:var(--news-muted);font-size:.8rem}
+#newsView .desk-contents a:hover strong {text-decoration:underline}
+#newsView .desk-front {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(1rem,3vw,2rem)}
+#newsView .desk-front .news-latest {border:0;padding:0;align-self:start}
+#newsView .edition-engraving {display:block; margin-bottom:.9rem;}
+#newsView .edition-engraving img {display:block;width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;object-position:center 48%;border:1px solid var(--news-line)}
+#newsView .desk-front .news-latest h2 {font:700 clamp(1.45rem,3vw,2.2rem)/1.1 Georgia,serif;}
+#newsView .desk-front .news-briefings {display:block;margin:0;align-self:start}
+#newsView .desk-front .news-brief {border:0;border-top:1px solid var(--news-line);padding:.7rem 0}
+#newsView .desk-front .news-brief-kicker {display:none}
+#newsView .desk-work {background:var(--news-panel);color:var(--news-paper);border:1px solid var(--news-line);border-top:3px double var(--news-amber);padding:clamp(1rem,4vw,2.2rem)}
+#newsView .desk-work a {color:var(--news-amber);text-underline-offset:.2em}
+#newsView .desk-work h1 {font:700 clamp(1.8rem,4vw,2.8rem)/1.08 Georgia,serif;margin:.5rem 0}
+#newsView .story-picker {display:block;margin:1.3rem 0;max-width:38rem}
+#newsView .story-picker select {display:block;width:100%;max-width:100%}
+#newsView .story-heading {margin:1rem 0 1.5rem;max-width:65ch}
+#newsView .lens-selector {display:flex;flex-wrap:wrap;border-block:1px solid var(--news-line);gap:2px;padding:.3rem 0}
+#newsView .lens-selector a, #newsView .lens-points button {display:inline-flex;min-height:44px;align-items:center;justify-content:center;padding:.55rem .8rem;font:600 .85rem/1.3 ui-monospace,monospace}
+#newsView .lens-selector a {color:var(--news-paper);text-decoration:none}
+#newsView .lens-selector [aria-current], #newsView .lens-points [aria-pressed=true] {background:var(--ui-accent,#efc18f);color:var(--ui-on-accent,#172c33)}
+#newsView .lens-stage h2 {font:italic 650 1.5rem/1.2 Georgia,serif}
+#newsView .lens-points {display:flex;flex-wrap:wrap;gap:4px}
+#newsView .lens-points button {cursor:pointer;color:var(--news-paper);border:1px solid var(--news-line);background:var(--news-deep)}
+#newsView [data-shape=spectrum] .lens-points button, #newsView [data-shape=signal] .lens-points button {flex:1 1 70px;position:relative}
+#newsView [data-shape=spectrum] .lens-points {border-top:3px solid var(--news-amber);padding-top:5px}
+#newsView [data-shape=game] .lens-points, #newsView [data-shape=behav] .lens-points {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:36rem}
+#newsView [data-shape=prism] .lens-points button {border-top:4px solid var(--band,#c16e63)}
+#newsView [data-shape=prism] button:nth-child(2) {--band:#c48b56}
+#newsView [data-shape=prism] button:nth-child(3) {--band:#d0b462}
+#newsView [data-shape=prism] button:nth-child(4) {--band:#88a97f}
+#newsView [data-shape=prism] button:nth-child(5) {--band:#78a8b5}
+#newsView [data-shape=prism] button:nth-child(6) {--band:#8c93c0}
+#newsView [data-shape=prism] button:nth-child(7) {--band:#b98eaf}
+#newsView .lens-reading {margin-top:1.2rem;border-inline-start:3px solid var(--news-amber);padding:.15rem 1rem}
+#newsView .desk-work summary {cursor:pointer;padding:.55rem 0}
+#newsView .peeved-shelf header {border-bottom:3px double var(--news-line);margin:1.2rem 0}
+@media(max-width:720px) {
+  #newsView .desk-front {grid-template-columns:1fr}
+  #newsView .desk-contents a {padding:.6rem .45rem}
+  #newsView .desk-contents span {font-size:.72rem;line-height:1.3}
+}
+@media(max-width:420px) {
+  #newsView .figure-board {padding-bottom:.55rem}
+  #newsView .figure-controls {position:static;justify-content:flex-start;margin-top:.2rem}
+}
+#newsView .interim-page > header {margin:1.3rem 0;padding-bottom:.7rem;border-bottom:3px double var(--news-line)}
+#newsView .wire-item {padding-block:1.1rem;border-bottom:1px solid var(--news-line);max-width:72ch}
+#newsView .wire-item time,#newsView .wire-sources {font:.8rem/1.5 ui-monospace,monospace;color:var(--news-muted)}
+#newsView .wire-item h2 {margin:.4rem 0;font:700 clamp(1.4rem,3vw,2rem)/1.14 Georgia,serif}
+#newsView .wire-figures {display:flex;flex-wrap:wrap;gap:1rem;border-block:1px solid var(--news-line);padding:1rem 0}
+#newsView .wire-figures div {flex:1 1 130px}
+#newsView .wire-figures dd {margin:0}
+#newsView .wire-figures strong, #newsView .wire-figures small {display:block}
+#newsView .wire-figures strong {color:var(--news-amber);font:700 1.7rem/1.4 Georgia,serif}
+@media(max-width:620px) {
+  #newsView .desk-contents {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #newsView .desk-contents a:nth-child(3) {border-inline-start:0}
+  #newsView .desk-contents a:nth-child(n+3) {border-top:1px solid var(--news-line)}
+}
