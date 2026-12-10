@@ -1,8 +1,8 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=bb34115d03";
+import {renderFolio} from "./cedent-folio.js?v=51b4e00ff6";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=afed5de7f2";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=d7856562f5";
 
 const cache = new Map();
 const requests = new WeakMap();
