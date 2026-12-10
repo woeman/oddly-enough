@@ -931,8 +931,8 @@ function card(s, i, inReader = false, eager = false) {
     : "";
   return `<article class="post"${inReader ? "" : ' id="comic-' + esc(s.id) + '"'}>
     <div class="post-head"><span class="stamp">${esc(s.format === "ad" ? "Advertisement · " + s.category : s.category)}</span><span class="number">ODDLY / ${String(i + 1).padStart(3, "0")}</span></div>
-    <h2${inReader ? ' id="readerTitle"' : ""}>${esc(s.title)}</h2>${media}${transcript}
-    <div class="post-actions"><span class="source">${esc(s.source)}</span><div class="actions">
+    <h2${inReader ? ' id="readerTitle"' : ""}>${esc(s.title)}</h2>${media}${inReader ? transcript : ""}
+    <div class="post-actions">${inReader ? "" : transcript}<span class="source">${esc(s.source)}</span><div class="actions">
       <button type="button" data-save="${esc(s.id)}" class="${saved ? "saved" : ""}" aria-pressed="${saved}" aria-label="${saved ? "Unsave" : "Save"} ${esc(s.title)}">${saved ? "♥" : "♡"}</button>
       ${inReader ? "" : '<button type="button" data-zoom="' + esc(s.id) + '" aria-label="Enlarge ' + esc(s.title) + '">⤢</button>'}
     </div></div></article>`;
