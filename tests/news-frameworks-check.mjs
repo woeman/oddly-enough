@@ -53,6 +53,7 @@ for (const story of stories) {
   if (story.readings && Object.keys(story.readings).length) warnings.push(`${sid}: "readings" is the old format; move it under "frameworks"`);
   if (!story.tldr?.line) warnings.push(`${sid}: no "tldr" yet`);
   else {
+    if (!story.tldr.verdict) warnings.push(`${sid} › tldr: no "verdict" naming the lenses that matter and the ones that don't`);
     if (story.tldr.line.length > 140) warnings.push(`${sid} › tldr: the line runs to ${story.tldr.line.length} characters; aim for under 140`);
     for (const [lens, text] of Object.entries(story.tldr.lenses || {})) {
       if (!defs.some(d => d.id === lens)) errors.push(`${sid} › tldr: "${lens}" is not a framework`);
