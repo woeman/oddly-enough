@@ -7,7 +7,7 @@
     matchbox: ['Matchbox Soot', 'Soot brown and faded red', '#302825'],
     slate: ['Warm Charcoal', 'Ivory on graphite', '#292726'],
     midnight: ['Midnight Blue', 'Parchment and copper', '#1c2b38'],
-    olive: ['Dark Olive', 'Wheat and old brass', '#2c3026'],
+    olive: ['Faded Olive', 'Grey olive and warm linen', '#343532'],
     paper: ['Soft Linen', 'Warm, low-glare paper', '#d8cdbb'],
     magma: ['Magma Bed', 'Slow basalt current', '#312321'],
     aurora: ['Ghost Aurora', 'Polar light curtains', '#192430'],
@@ -27,7 +27,7 @@
     'cedent-inverse': {name:'Cedent Inverse', cover:'slate', ink:'#f7f0df', brightness:100, mastLight:90, fade:20},
     slate: {name:'Charcoal Press', cover:'slate', ink:'#efe5d3', brightness:100, mastLight:100, fade:0},
     midnight: {name:'Blue Hour', cover:'observatory', ink:'#ede6d8', brightness:100, mastLight:85, fade:20},
-    olive: {name:'Olive Cloth', cover:'moth', ink:'#eee5cd', brightness:100, mastLight:80, fade:30},
+    olive: {name:'Olive Cloth', cover:'moth', ink:'#e4e1d6', brightness:100, mastLight:75, fade:40},
     matchbox: {name:'Matchbox', cover:'fire', ink:'#f2debc', brightness:100, mastLight:85, fade:15},
     magma: {name:'Magma', cover:'magma', ink:'#f3dfce', brightness:70, mastLight:90, fade:15}
   };
