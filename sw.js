@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v22`;
+const CACHE_NAME = `${CACHE_PREFIX}v23`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -11,16 +11,16 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=22",
-  "./modes.js?v=22",
-  "./news.css?v=22",
-  "./js/news.js?v=22",
+  "./app.js?v=23",
+  "./modes.js?v=23",
+  "./news.css?v=23",
+  "./js/news.js?v=23",
   "./anthology.css?v=19",
   "./js/anthology.js?v=19",
   "./js/disclaimer.js?v=19",
   "./proprietors-note.html",
   "./icon.svg?v=19",
-  "./manifest.webmanifest?v=22",
+  "./manifest.webmanifest?v=23",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=20",
   "./yohaku/reader.css?v=20",
@@ -28,13 +28,13 @@ const SHELL_URLS = [
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=20",
   "./data/anthology/stories.json",
-  "./data/news/satire-2026-12-09.json",
-  "./data/news.json",
-  "./data/cedent/index.json",
-  "./data/cedent/no-1.json",
-  "./data/cedent/no-2.json",
-  "./data/cedent/no-3.json",
-  "./data/cedent/no-4.json",
+  "./data/news/satire-2026-12-09.json?v=23",
+  "./data/news.json?v=23",
+  "./data/cedent/index.json?v=23",
+  "./data/cedent/no-1.json?v=23",
+  "./data/cedent/no-2.json?v=23",
+  "./data/cedent/no-3.json?v=23",
+  "./data/cedent/no-4.json?v=23",
 ].map(path => new URL(path, APP_URL).href);
 const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,
