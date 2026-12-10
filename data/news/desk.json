@@ -279,6 +279,43 @@
        "That predicts overlapping demands, competition for the most visible result, and a settlement shaped as much by agency incentives as by the harm done. George Stigler went further with {{regulatory-capture|regulatory capture}}, the idea that industries end up steering the agencies meant to police them. With a company this central to the American economy, capture and crusade are both plausible.",
        "Buchanan would add the Senate. A megabill carrying tighter AI-chip export controls “in the wake of the Nvidia scandal” shows politicians turning a firm's failure into their own legislative wins."
       ]
+     },
+     "cards": {
+      "Smith": {
+       "verdict": "Unsurprised",
+       "watch": "Whether shareholders use their say on pay",
+       "spar": "Friedman"
+      },
+      "Marx": {
+       "verdict": "Cynical",
+       "watch": "Who pays the fines: the firm or its insurers",
+       "spar": "Friedman"
+      },
+      "Keynes": {
+       "verdict": "Nervous",
+       "watch": "AI spending by Nvidia's customers",
+       "spar": "Hayek"
+      },
+      "Hayek": {
+       "verdict": "Mostly trusting",
+       "watch": "What the investigations find that the price couldn't",
+       "spar": "Keynes"
+      },
+      "Friedman": {
+       "verdict": "Rules are the job",
+       "watch": "The size of any penalty, and who pays it",
+       "spar": "Marx"
+      },
+      "North": {
+       "verdict": "Norms failed",
+       "watch": "Who the new compliance chief reports to",
+       "spar": "Buchanan"
+      },
+      "Buchanan": {
+       "verdict": "Wary of regulators",
+       "watch": "How many agencies claim a scalp",
+       "spar": "North"
+      }
      }
     },
     "ethos": {
@@ -567,6 +604,19 @@
       ]
      }
     }
+   },
+   "tldr": {
+    "line": "Nvidia's numbers were right, but it admits nobody was checking. The market shrugged and rose 2.28%.",
+    "lenses": {
+     "prism": "Informal rules failed first. Managers of other people's money relax.",
+     "ethos": "The duty to disclose was breached, whatever the share price did.",
+     "signal": "The shock travels through lawsuits and D&O premiums, not the stock.",
+     "spectrum": "Left: who is it run for? Right: whose side is it on?",
+     "geopol": "Washington wants the chips sold and controlled at the same time.",
+     "game": "Self-reporting is the regulator's bribe to escape a costly stalemate.",
+     "behav": "Investors anchored on unchanged numbers and missed the warning.",
+     "macro": "Barely registers, unless the AI investment boom loses its nerve."
+    }
    }
   },
   {
@@ -703,6 +753,43 @@
        "Buchanan would also turn the lens on the Fed. Officials want prestige and independence, and fighting inflation visibly earns both. That is not cynical, just realistic. Good outcomes come from good rules, not from trusting anyone's motives.",
        "His larger complaint was {{deficit-bias|deficit bias}}: democracies spend more than they tax once the old balanced-budget discipline goes. From that angle, monetary policy keeps having to clean up after fiscal policy, which is exactly the situation the Fed is in."
       ]
+     },
+     "cards": {
+      "Smith": {
+       "verdict": "Sensible filter",
+       "watch": "Which speculative projects stop getting funded at 4.25%",
+       "spar": "Marx"
+      },
+      "Marx": {
+       "verdict": "Rigged",
+       "watch": "The unemployment rate over 2027",
+       "spar": "Friedman"
+      },
+      "Keynes": {
+       "verdict": "Worried",
+       "watch": "Business investment and the ten-year yield",
+       "spar": "Friedman"
+      },
+      "Hayek": {
+       "verdict": "Sceptical",
+       "watch": "Credit-fuelled projects unwinding",
+       "spar": "Keynes"
+      },
+      "Friedman": {
+       "verdict": "Vindicated",
+       "watch": "Inflation expectations, then the lags",
+       "spar": "Keynes"
+      },
+      "North": {
+       "verdict": "Watchful",
+       "watch": "Whether leaning on the Fed becomes a habit",
+       "spar": "Buchanan"
+      },
+      "Buchanan": {
+       "verdict": "Suspicious",
+       "watch": "The President's next move against the Fed",
+       "spar": "North"
+      }
      }
     },
     "ethos": {
@@ -992,6 +1079,19 @@
       ]
      }
     }
+   },
+   "tldr": {
+    "line": "The Fed raised rates 12–0 over the President's objections. The real fight is over who controls money.",
+    "lenses": {
+     "spectrum": "Both extremes want the Fed answerable to someone. The centre fights over who.",
+     "prism": "Friedman sees the cure, Keynes the cost, Buchanan the motive.",
+     "signal": "It reaches Australia through a weaker dollar, not Martin Place.",
+     "macro": "Demand is pulled left to cool inflation, with a lag of a year or more.",
+     "game": "A game of chicken. The Fed won't swerve, so the White House must.",
+     "ethos": "The mandate is clear. Who bears the pain is not.",
+     "geopol": "America sets its rates for America. Australia absorbs them.",
+     "behav": "A fully expected hike still made markets lurch for an afternoon."
+    }
    }
   },
   {
@@ -1130,6 +1230,43 @@
        "Rhetoric is cheap for the people who make it and expensive for the people who live with it. The bill falls on shippers, crews and, eventually, motorists.",
        "Buchanan would also ask who benefits from the London talks. Traders, producers and shipping companies all gain from an export framework that suits them. That may be good policy, but it is also lobbying with a diplomatic setting."
       ]
+     },
+     "cards": {
+      "Smith": {
+       "verdict": "Trade adapts",
+       "watch": "Cargo transfers off India",
+       "spar": "Marx"
+      },
+      "Marx": {
+       "verdict": "Crews pay",
+       "watch": "Hazard pay against war-risk premiums",
+       "spar": "Smith"
+      },
+      "Keynes": {
+       "verdict": "Uneasy",
+       "watch": "Whether uncertainty dents business confidence",
+       "spar": "Hayek"
+      },
+      "Hayek": {
+       "verdict": "Price knows best",
+       "watch": "The weekly US inventory figures",
+       "spar": "Keynes"
+      },
+      "Friedman": {
+       "verdict": "Not inflation, yet",
+       "watch": "Whether central banks treat a spike as inflation",
+       "spar": "Keynes"
+      },
+      "North": {
+       "verdict": "Insurance holds",
+       "watch": "War-risk premiums, voyage by voyage",
+       "spar": "Buchanan"
+      },
+      "Buchanan": {
+       "verdict": "Cheap talk",
+       "watch": "The next victory claim from either government",
+       "spar": "North"
+      }
      }
     },
     "ethos": {
@@ -1414,6 +1551,19 @@
        "Cass Sunstein added {{probability-neglect|probability neglect}}: when a risk is frightening, people focus on the worst case and ignore how likely it is. Readers expect a price spike. The barrel data says the oil is still arriving."
       ]
      }
+    }
+   },
+   "tldr": {
+    "line": "Tankers are burning, yet oil fell to a two-week low. The risk is moving through insurance, not the barrel.",
+    "lenses": {
+     "prism": "Hayek's price signal: the barrel knows what the headlines miss.",
+     "signal": "Premiums and freight carry the shock, voyage by voyage.",
+     "geopol": "A chokepoint is only a weapon while the world depends on it.",
+     "game": "Deterrence at sea is chicken, and the threats keep both sides swerving.",
+     "behav": "Vivid fires beat dull inventory tables. Look for the dull number.",
+     "spectrum": "Left: who's paid to take the risk? Right: who's paid to end it?",
+     "ethos": "Billions of fuel budgets weighed against a few thousand crews.",
+     "macro": "A supply risk that hasn't hit supply. Inventories are rising."
     }
    }
   }

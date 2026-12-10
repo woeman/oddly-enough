@@ -51,6 +51,22 @@ function checkObject(id, entry, where, def) {
 for (const story of stories) {
   const sid = story.id || "(story without id)";
   if (story.readings && Object.keys(story.readings).length) warnings.push(`${sid}: "readings" is the old format; move it under "frameworks"`);
+  if (!story.tldr?.line) warnings.push(`${sid}: no "tldr" yet`);
+  else {
+    if (story.tldr.line.length > 140) warnings.push(`${sid} › tldr: the line runs to ${story.tldr.line.length} characters; aim for under 140`);
+    for (const [lens, text] of Object.entries(story.tldr.lenses || {})) {
+      if (!defs.some(d => d.id === lens)) errors.push(`${sid} › tldr: "${lens}" is not a framework`);
+      else if (typeof text !== "string" || !text.trim()) errors.push(`${sid} › tldr › ${lens}: empty`);
+      else if (text.length > 90) warnings.push(`${sid} › tldr › ${lens}: ${text.length} characters; keep it under 90`);
+    }
+    for (const d of defs) if (!story.tldr.lenses?.[d.id]) warnings.push(`${sid} › tldr: no line for ${d.id}`);
+  }
+  const prismDef = defs.find(d => d.id === "prism"), cards = story.frameworks?.prism?.cards;
+  if (prismDef && cards) for (const [key, card] of Object.entries(cards)) {
+    if (!prismDef.positions.some(p => p.key === key)) errors.push(`${sid} › prism › cards: "${key}" is not a Prism thinker`);
+    if (!card.verdict || !card.watch) errors.push(`${sid} › prism › cards › ${key}: needs "verdict" and "watch"`);
+    if (card.spar && !prismDef.positions.some(p => p.key === card.spar)) errors.push(`${sid} › prism › cards › ${key}: sparring partner "${card.spar}" is not a Prism thinker`);
+  }
   for (const def of defs) {
     const where = `${sid} › ${def.id}`;
     const entry = story.frameworks?.[def.id];
