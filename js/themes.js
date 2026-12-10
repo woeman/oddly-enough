@@ -46,14 +46,14 @@
     canvas.hidden = !animated;
     if (effects) effects.set(theme, play);
     else if (animated && !loading) {
-      loading = import('./theme-motion.js?v=28').then(module => {
+      loading = import('./theme-motion.js?v=29').then(module => {
         effects = module.createBackdrop(canvas);
         sync();
       }).catch(() => { loading = undefined; });
     }
     if (dialog) {
       dialog.querySelector('input[value="'+theme+'"]').checked = true;
-      toggle.checked = motion && !reducedMotion.matches;
+      toggle.checked = animated && motion && !reducedMotion.matches;
       toggle.disabled = !animated || reducedMotion.matches;
       status.textContent = !animated ? 'Still background' : reducedMotion.matches ? 'Reduced motion is on' : '';
     }

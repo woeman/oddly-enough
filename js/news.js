@@ -1,6 +1,6 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=28";
+import {renderFolio} from "./cedent-folio.js?v=29";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -47,7 +47,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=28`, {cache: "no-cache"}).then(response => {
+    cache.set(path, fetch(`${path}?v=29`, {cache: "no-cache"}).then(response => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
