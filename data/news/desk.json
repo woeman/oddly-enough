@@ -152,7 +152,7 @@
      "summary": "Every position agrees the controls failed. They split on who should pay for it, and on whether Washington’s closeness to the company is the scandal or the solution.",
      "positions": {
       "Far left": [
-       "The confession is that the board ran the company for itself. Employee hotline reports went unescalated and disclosures the Code of Conduct required were never made. Meanwhile four executives receive retention stock worth about $15m each. From this position, the material weakness is in ownership, not in internal controls."
+       "The world's most valuable chipmaker admits its own staff rang the alarm and nobody picked up, and the market's response is to give it a 2% pay rise. The founder takes a theatrical $1 salary; four lieutenants get $15m each for staying in the room. If a warehouse worker ignored a safety report, they'd be fired by lunch. Here they are retained."
       ],
       "Centre-left": [
        "The cost of weak controls lands on pension funds, ordinary shareholders and, through directors’ and officers’ cover, every company that buys insurance. This position would push for stronger whistleblower protection and faster SEC enforcement, so that investors are not left owning the uncertainty."
@@ -164,13 +164,53 @@
        "Self-reporting the Taiwan deliveries and cutting the founder’s salary to $1 show governance working, if late. This position warns against regulatory overreach that would punish shareholders a second time, and prefers that the board and auditors fix what they found."
       ],
       "Far right": [
-       "A national-sovereignty argument would frame the export-control inquiry as the real story: America’s most valuable chipmaker may have let controlled products leak abroad. From this position the remedy is tighter state direction of strategic firms, whatever the board’s preferences."
+       "While Washington's regulators fuss over hotline procedures, the real scandal is that America's crown-jewel technology may have walked out of the door to a foreign customer. A company this strategic should not be left to a board of venture capitalists and compliance consultants. Nationalise the conscience, if not the company."
       ]
      },
      "fit": {
       "level": "smouldering",
       "reason": "Politics enters through Washington’s closeness to the company, but this is mostly a governance story."
-     }
+     },
+     "takeaway": "Every position agrees that the controls failed. The left asks who the company is run for, the right asks whose side it is on. The centre is arguing about something smaller and more useful: who checks the people at the top, and whether anyone can prove it before the next filing.",
+     "deep": {
+      "Far left": [
+       "Start with the headline the company would prefer you skipped. Item 4 of the 10-Q says its disclosure controls were “not effective” as of 25 October, because of a failure to set an appropriate tone at the top, relationships not reported as its own Code of Conduct requires, and hotline reports that were never escalated. Workers raised concerns. The system built to hear them did not.",
+       "Now look at who was looked after. The founder cut his salary to $1 and forfeited about $189m of unvested equity, a gesture the press will call contrition. Four executive officers, including the CFO and the general counsel, receive retention stock worth $15m each. From here the lesson is obvious: when control fails at the top, the people at the top are paid to stay.",
+       "And the market cheered. The shares rose 2.28% on a confession, because revenue of $115.84bn and net income of $65.29bn will forgive almost anything. That is the far-left point in one number: in a system run for shareholders, a broken conscience is a governance footnote, provided the profits are intact.",
+       "Listen for the tell: “the board ran the company for itself”, “paid to stay”, “a broken conscience”. The far left reads every governance failure as proof that ownership, not procedure, is the problem."
+      ],
+      "Centre-left": [
+       "The centre-left worries about who ends up holding the risk. A failure of controls is the classic opening of a securities lawsuit, and class actions and derivative suits followed in November and December. Pension funds own a large slice of Nvidia through index funds, so ordinary savers carry the uncertainty.",
+       "The fix this position wants is practical: stronger whistleblower protection, so that a hotline report cannot sit unescalated, and faster enforcement, so investors are not left waiting years for an answer. Albert Hirschman would call the hotline a channel of {{exit-voice|voice}}. When voice fails, the only option left to investors is exit, and selling is a blunt instrument.",
+       "There is also a fairness point about the pay. A $1 salary at the top and $15m retention grants beneath it is a signal about whose loyalty the company prizes. Shareholders get a say on pay, and this is a year to use it."
+      ],
+      "Centre": [
+       "The centrist reading starts with what did not happen. Nothing was restated. Every figure matched the 17 November release. The filing arrived within its extension, so it counts as timely. The market's calm is not irrational: the sums were right.",
+       "What did happen is serious but specific. Management says the weaknesses could lead to a future misstatement that “would not be prevented or detected in time”. That is a statement about tomorrow's numbers, not yesterday's. The test is whether the remediation plan works and is audited before the next filing.",
+       "So the centre wants evidence before legislation. Several investigations are under way, by the SEC, the Justice and Commerce departments and several states. An investigation is not a finding, and nobody at Nvidia has been charged. Wait for the facts, then fix what they show."
+      ],
+      "Centre-right": [
+       "The centre-right sees a company correcting itself, late but in public. It self-reported its concerns about Taiwan deliveries, its founder took a $1 salary, and it has appointed its first chief compliance officer in 33 years. That is how markets are meant to discipline firms: through disclosure, pressure from investors, and pay.",
+       "The worry is overreach. Several agencies and states are investigating at once, and every one of them gains from a visible scalp. If the fines are “material”, shareholders pay twice: once for the governance failure, and again for the penalty.",
+       "This position would rather the board and auditors finish the job they have started. There is one awkward detail: reports differ on whether the new compliance chief reports to the board or to the founder. If it is the founder, the centre-right should be the first to object."
+      ],
+      "Far right": [
+       "The far-right story is not about hotlines. It is about China, sovereignty and a company that has grown too big to be trusted with itself. The filing says Nvidia is reviewing “certain Taiwan deliveries of controlled products involving one customer”. To this position, that is a national-security breach dressed up as a compliance footnote.",
+       "Notice how the derision is aimed. The targets are “globalist boards”, “Davos governance” and “compliance consultants”, all of them soft and cosmopolitan and too busy with codes of conduct to guard the nation's crown jewels. The Senate's megabill, which would tighten export controls on AI chips “in the wake of the Nvidia scandal”, is welcomed as a start.",
+       "The remedy is state direction of strategic firms: export licences, board seats, perhaps a golden share. When you hear a private company described as a national asset that has betrayed the nation, you are at the right-hand end of the dial."
+      ]
+     },
+     "sources": [
+      {
+       "label": "SEC EDGAR: Nvidia filings (10-Q and 8-K, 9 December 2026)",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810",
+       "note": "Item 4 is the controls disclosure"
+      },
+      {
+       "label": "House committees: Jensen Huang transcribed interview",
+       "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+      }
+     ]
     },
     "prism": {
      "summary": "North’s institutions do the most work here: the formal rules held, and the informal ones (tone at the top) failed.",
@@ -201,6 +241,44 @@
      "fit": {
       "level": "blazing",
       "reason": "Who controls a company, and how its information reaches markets, is core economics."
+     },
+     "takeaway": "The economists agree that a company this profitable can still be badly governed. Smith and North say why: managers of other people's money relax, and informal rules fail before formal ones. Hayek warns that the share price cannot see what the hotline never reported.",
+     "deep": {
+      "Smith": [
+       "Smith did not trust joint-stock companies. Their directors, he wrote, manage other people's money rather than their own, so “it cannot well be expected” that they would watch over it with the same anxious vigilance as partners in a private firm. “Negligence and profusion, therefore, must always prevail, more or less,” he concluded.",
+       "That is the {{separation-ownership-control|separation of ownership and control}}, two centuries before economists named it. Nvidia's shareholders own the company, but they could not see that hotline reports were going unescalated. Only the people running it could, and they did not act.",
+       "Smith would not be surprised by the market's 2.28% rise either. He thought shareholders in such companies rarely troubled themselves with the business and were content with their dividend. Revenue up 103% is a very large dividend of reassurance."
+      ],
+      "Marx": [
+       "Marx would read the filing as a document about capital looking after itself. The earlier $290m settlement was mostly paid by insurers, which means the cost was spread across every policyholder in the pool while the surplus stayed inside the firm.",
+       "He would linger on the pay. The founder's $1 salary is a symbolic sacrifice; his wealth is in shares, not wages. The $15m retention grants to four executives are capital paying its managers to stay loyal. To Marx, the managerial class are the officers of capital, and officers are paid to keep their posts in a storm.",
+       "And the controls? Marx expected capitalist firms to be governed by the pursuit of surplus, with rules bent when they get in the way. A Code of Conduct that was not followed would confirm his view that ethics in a firm are decoration on the balance sheet."
+      ],
+      "Keynes": [
+       "Keynes would look past the accounts to confidence. Spending on AI capacity is driven less by measurable returns than by {{animal-spirits|animal spirits}}, a spontaneous urge to act rather than to wait. Nvidia sits at the centre of that boom, and the boom runs on belief.",
+       "A governance scare at the anchor firm could chill investment far beyond Santa Clara. If the labs and cloud companies that buy Nvidia's chips start to wonder what else they do not know, they might delay orders. That is how one firm's problem becomes an economy's problem.",
+       "So far the signs point the other way: the share price rose. Keynes would treat that as a reprieve rather than a verdict. Confidence, he wrote, can collapse for reasons that look trivial afterwards."
+      ],
+      "Hayek": [
+       "Hayek argued that prices pool knowledge scattered across millions of people, which no single mind could gather. That is the {{knowledge-problem|knowledge problem}}, and the share price is a fine example of the solution at work. On the day of the filing, the market's verdict was that the sums were sound and the controls could be fixed.",
+       "Hayek would also see the limit. A price can only aggregate knowledge that reaches the market. Hotline reports that were never escalated never reached anyone. The price was efficient with respect to what was known, which is exactly what Eugene Fama's {{efficient-markets|efficient-market hypothesis}} claims, and no more.",
+       "So the Hayekian lesson cuts both ways. Trust the price to process information, but remember that a firm's controls are part of how information is produced in the first place."
+      ],
+      "Friedman": [
+       "Friedman famously argued that the social responsibility of business is to increase its profits, so long as it stays within the rules of the game. Nvidia has the first half beyond doubt: net income of $65.29bn on revenue of $115.84bn.",
+       "The second half is the question. Investigations into export controls, unreported relationships and a hotline that went quiet are about the rules of the game. On Friedman's own terms, compliance is not a soft extra bolted onto profit. It is a condition of earning it.",
+       "Friedman would also be sceptical of the regulators. He thought government intervention often caused more harm than the failure it was meant to fix. He would want the penalties, if any, to fall on the people who broke the rules, not on the shareholders who did not."
+      ],
+      "North": [
+       "Douglass North drew a line between formal rules, such as laws and filing deadlines, and informal constraints, such as norms, conventions and codes of behaviour. Institutions work when both layers hold. Formal rules alone are never enough. This is his account of {{formal-informal-institutions|formal and informal institutions}}.",
+       "Nvidia's formal rules held. The filing arrived within its extension, the auditors signed, and nothing was restated. Its informal rules failed: the tone at the top, the habit of reporting relationships, the instinct to escalate a complaint. Those are exactly what Item 4 lists.",
+       "North's point is that informal norms change slowly and cannot be legislated into existence. A new compliance officer is a formal fix. Whether people now pick up the phone when the hotline rings is the informal one, and it will take longer."
+      ],
+      "Buchanan": [
+       "Buchanan's {{public-choice|public choice}} theory treats regulators as people with their own interests, not as neutral guardians. Count the investigators here: the SEC, the Justice and Commerce departments, and several states. Each has a budget to justify and a reputation to build.",
+       "That predicts overlapping demands, competition for the most visible result, and a settlement shaped as much by agency incentives as by the harm done. George Stigler went further with {{regulatory-capture|regulatory capture}}, the idea that industries end up steering the agencies meant to police them. With a company this central to the American economy, capture and crusade are both plausible.",
+       "Buchanan would add the Senate. A megabill carrying tighter AI-chip export controls “in the wake of the Nvidia scandal” shows politicians turning a firm's failure into their own legislative wins."
+      ]
      }
     },
     "ethos": {
@@ -224,6 +302,24 @@
      "fit": {
       "level": "blazing",
       "reason": "A duty to disclose that went unmet is an ethical question first."
+     },
+     "takeaway": "This is mostly a story about duty. The obligation to disclose did not depend on whether disclosure would move the numbers, and it was not met. The consequences so far are mild, but that luck does not repair the breach.",
+     "deep": {
+      "Duties": [
+       "Kant's {{categorical-imperative|categorical imperative}} asks whether you could will your rule to be universal. Try it here: “A company may leave hotline reports unescalated whenever the numbers are good.” Universalised, no hotline would mean anything, and the whole practice of reporting would collapse.",
+       "That is why the deontologist is unmoved by the rising share price. The Code of Conduct required certain relationships to be disclosed, and they were not. The duty was breached when the disclosures were withheld, not when anyone noticed.",
+       "W. D. Ross added that we often face several {{prima-facie-duties|prima facie duties}} at once: fidelity, non-maleficence, justice. A board owes fidelity to shareholders, but also honesty to regulators and protection to the employees who reported concerns. Ignoring the hotline failed all three."
+      ],
+      "Consequences": [
+       "Bentham's {{principle-of-utility|principle of utility}} judges acts by their effects on everyone's happiness. On that measure the harm so far is small: no restatement, a rising share price, and revenue that continues to grow.",
+       "The consequentialist does not stop at the day's result, though. The filing warns that future misstatements “would not be prevented or detected in time” and that fines are “reasonably possible and could be material”. A utilitarian prices that expected harm, weighted by its probability, and it is not zero.",
+       "There is also a wider consequence. If the market rewards a confession about broken controls, other companies learn that controls matter little. A utilitarian might support a stiff penalty for exactly that reason: not because this harm was large, but because the lesson would be costly."
+      ],
+      "Virtues": [
+       "Aristotle asked what a person of good character would do, and he placed virtue at the {{golden-mean|mean}} between two extremes. Courage sits between cowardice and recklessness; candour sits between secrecy and indiscretion.",
+       "The founder's $1 salary and forfeited equity are a gesture of contrition. Virtue ethics asks whether the gesture reflects lasting character or is simply good public relations. Virtue is a habit, Aristotle said, not a single act. It shows over years, not in one filing.",
+       "The test will be next year's hotline. If complaints are escalated promptly and the new compliance chief reports to the board rather than to the founder, the gesture will look like the start of a habit. If not, it will look like theatre."
+      ]
      }
     },
     "signal": {
@@ -247,7 +343,36 @@
      "fit": {
       "level": "blazing",
       "reason": "The shock travels through lawsuits and D&O insurance, a clear transmission chain."
-     }
+     },
+     "takeaway": "The filing moved the share price up, so the shock is not in the stock. It travels through lawsuits and insurance: from Item 4, to the courts, to the premium every listed company pays for directors' cover.",
+     "deep": {
+      "Event": [
+       "The 10-Q arrived at 4:41pm Eastern on 9 December, 8:41am the next morning in Sydney, and 49 minutes before the deadline on its five-day extension. It was Nvidia's first late filing since September 2006.",
+       "Every figure matched the 17 November release: revenue of $115.84bn, up 103%, and net income of $65.29bn, with no restatement. The news was in Item 4. Management concluded that its disclosure controls and procedures were “not effective” as of 25 October, because of material weaknesses first flagged in its late-filing notice.",
+       "Alongside it came investigations by the SEC, the Justice and Commerce departments and several states, a review of “certain Taiwan deliveries of controlled products involving one customer”, and new shareholder lawsuits."
+      ],
+      "Transmission": [
+       "A control failure is the usual first chapter of a securities lawsuit. Plaintiffs' lawyers argue that investors bought shares on information the company could not vouch for. Class actions and derivative suits were filed in November and December.",
+       "The next link is directors' and officers' (D&O) insurance, which pays defence costs and settlements when directors are sued. Insurers mostly paid Nvidia's earlier $290m settlement. Underwriters will now reprice the risk until the remediated controls have been tested, and the renewal season is 1 January.",
+       "This is a classic case of {{moral-hazard|moral hazard}}: when insurance covers the cost of a failure, the insured has less reason to prevent it. Underwriters respond by charging more, demanding better controls, or both."
+      ],
+      "Exposure": [
+       "Shareholders own the uncertainty and, ultimately, any fine. The filing says penalties “could be material” but gives no range, so the cost cannot yet be priced.",
+       "D&O insurers carry defence costs and settlements. Because they pool risk across many companies, a large loss at one firm raises premiums for every listed company that buys cover. That is how one company's governance failure reaches a pension fund that never held Nvidia.",
+       "Directors carry personal exposure in derivative suits, where shareholders sue on the company's behalf. That risk is a big part of why boards buy D&O cover in the first place."
+      ]
+     },
+     "sources": [
+      {
+       "label": "SEC EDGAR: Nvidia filings",
+       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810",
+       "note": "10-Q and 8-K, 9 December 2026"
+      },
+      {
+       "label": "House calendar: closed hearing, 10 December",
+       "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+      }
+     ]
     },
     "macro": {
      "summary": "Little macro effect on its own. The channel to watch is AI investment demand if confidence in the sector cracks.",
@@ -270,6 +395,22 @@
      "fit": {
       "level": "frosted",
       "reason": "One firm’s filing barely moves the economy."
+     },
+     "takeaway": "One firm's filing barely registers in the economy. The macro risk is indirect: Nvidia anchors the AI investment boom, and if confidence in the anchor slipped, business investment would feel it.",
+     "deep": {
+      "Demand": [
+       "Nvidia's investments of $99bn, plus $25bn committed, help fund the very labs and cloud companies that buy its chips. Spending on AI capacity has become a noticeable share of business investment in the United States.",
+       "That is where the {{accelerator|accelerator principle}} comes in. Investment depends on expected changes in demand, not its level, so small shifts in sentiment can produce large swings in spending. A governance scare that made buyers hesitate would show up as weaker investment, a demand effect.",
+       "No such slowdown has been reported. The share price rose on the filing, and the orders keep coming. The demand dial shifts slightly left, as a risk rather than an event."
+      ],
+      "Supply": [
+       "Supply would only be affected if the export-control investigations led to new restrictions on shipments. Until they report, Nvidia's productive capacity and its customers' access to chips are unchanged.",
+       "The Senate's proposed megabill, which would tighten export controls on AI chips, is the wild card. Tighter controls would narrow the markets Nvidia can serve, but they would not reduce how many chips it can make."
+      ],
+      "Policy response": [
+       "The policy response here is regulatory, not monetary. No central bank would move rates because of one firm's controls, however large the firm.",
+       "The relevant tools are SEC enforcement, export licences and possibly new law. Those affect the structure of the industry over years, not the business cycle over quarters."
+      ]
      }
     },
     "geopol": {
@@ -293,6 +434,21 @@
      "fit": {
       "level": "smouldering",
       "reason": "The export-control inquiry links to US–China rivalry, but it is a side plot."
+     },
+     "takeaway": "The export-control inquiry puts Nvidia where commerce meets rivalry. Washington wants the chips sold and controlled at the same time, and this filing shows how hard it is to do both.",
+     "deep": {
+      "Actors": [
+       "Nvidia's board and management, the SEC, the Justice and Commerce departments and several states are the visible actors. Behind them is Washington's broader strategy of controlling where advanced chips go.",
+       "Congress is an actor too. The founder appears before the House Intelligence Committee in a closed, classified hearing, and the Senate's megabill would tighten export controls on AI chips."
+      ],
+      "Interests": [
+       "Nvidia wants to sell everywhere it legally can, including across Asia. Washington wants its most advanced chips kept out of rival hands. Henry Farrell and Abraham Newman call this {{weaponised-interdependence|weaponised interdependence}}: states that control the chokepoints of global networks can turn them into tools of coercion.",
+       "Advanced chips are one of those chokepoints. The review of “certain Taiwan deliveries of controlled products involving one customer” is where the firm's commercial interest and the state's strategic interest meet."
+      ],
+      "Constraints": [
+       "Nvidia has promised to self-report any violation, which narrows its room to manoeuvre with regulators. It cannot easily argue its way out of a breach it has disclosed.",
+       "Washington is constrained too. Nvidia's market value is a large part of the American stock market, and a penalty heavy enough to hurt the company would hurt pension funds and voters. A {{realism|realist}} would say the state will protect the national champion while disciplining it in public."
+      ]
      }
     },
     "game": {
@@ -344,6 +500,25 @@
      "fit": {
       "level": "smouldering",
       "reason": "A disclosure game with regulators is in play, but its payoffs are still hidden."
+     },
+     "takeaway": "Enforcement is a game in which the company chooses how much to disclose and the regulator chooses how hard to punish. Policy rewards self-reporting precisely to pull both sides out of the stable but costly cell where the firm hides and the regulator throws the book.",
+     "deep": {
+      "Both cooperate": [
+       "Nvidia discloses fully and regulators credit the cooperation with lower penalties. The case closes sooner, and both sides save time and money. The company's pledge to self-report any violation suggests it is aiming for this cell.",
+       "This is the outcome enforcement policy tries to make attractive. In a repeated game, Robert Axelrod showed, the {{shadow-of-the-future|shadow of the future}} sustains cooperation: both sides know they will meet again."
+      ],
+      "A acts alone": [
+       "Nvidia minimises what it discloses while regulators stay lenient. That is the best outcome for the firm. A hotline that “was not escalated” could have bought it, until the weakness came to light.",
+       "The temptation of this cell is exactly why the game needs enforcement. Without the threat of discovery, minimising would always pay."
+      ],
+      "B acts alone": [
+       "Nvidia discloses everything, and regulators impose the maximum penalty anyway. That is the worst outcome for the firm and the reason companies hesitate to self-report.",
+       "Regulators know this, which is why they publish cooperation credits. A firm that is punished for honesty teaches every other firm to stay quiet."
+      ],
+      "Both defect": [
+       "Nvidia minimises and regulators pursue the maximum penalty. The result is long litigation and a lasting discount on the shares.",
+       "Under these stylised payoffs, it is also the {{nash-equilibrium|Nash equilibrium}}: neither side gains by changing its move alone. That is the structure of the {{prisoners-dilemma|prisoner's dilemma}}, and it explains why cooperation has to be built through rules and repetition rather than goodwill."
+      ]
      }
     },
     "behav": {
@@ -371,6 +546,25 @@
      "fit": {
       "level": "smouldering",
       "reason": "Investors anchoring on unchanged numbers is real, but secondary."
+     },
+     "takeaway": "Investors anchored on numbers that did not change and treated a confession about controls as a non-event. The behavioural lesson is that what is absent from a story, such as a restatement, can matter more than what is present.",
+     "deep": {
+      "Anchoring": [
+       "Revenue of $115.84bn and net income of $65.29bn arrived unchanged from the 17 November release. Those figures became the {{anchoring|anchor}}. With the numbers fine, the confession about controls felt minor.",
+       "That gets the logic backwards. Controls govern whether future numbers can be trusted. Anchoring on the past figures made the forward-looking warning, that misstatements “would not be prevented or detected in time”, easy to discount."
+      ],
+      "Loss aversion": [
+       "Investors had watched more than $855bn of paper value vanish in November. {{loss-aversion|Loss aversion}} means losses weigh more than equal gains. The relief of not losing again may explain part of the 2.28% rise.",
+       "It also shapes the board's behaviour. Admitting a weakness feels like a loss, which is one reason companies delay disclosure until a deadline forces it."
+      ],
+      "Herding": [
+       "Nvidia is a core holding for index funds and AI portfolios. Selling means stepping away from the crowd, and if the crowd turns out to be right, standing apart is costly. Buying on the filing was the easy choice.",
+       "There is a halo at work as well. Edward Thorndike's {{halo-effect|halo effect}} describes how one strong impression colours judgements of everything else. A company with Nvidia's growth gets the benefit of the doubt on governance."
+      ],
+      "Availability": [
+       "No vivid recent example comes to mind of a control failure leading to a restatement at a company this large. The {{availability|availability heuristic}} makes that risk feel remote.",
+       "When an example does come along, the reaction will probably be sharp. Risks that feel impossible tend to be priced at zero until the moment they are not."
+      ]
      }
     }
    }
@@ -808,7 +1002,7 @@
      "summary": "The left asks who profits from the risk premium, the right asks who protects the shipping lanes, and the centre watches the price.",
      "positions": {
       "Far left": [
-       "Crews face attacks near-daily while traders profit from volatility and war-risk underwriters re-rate every voyage. This position asks why the people at risk are sailors and the people paid are in London."
+       "Sailors are being shot at near-daily so that a trader in London can enjoy a volatile Tuesday. The crew gets danger money, if they are lucky; the underwriter gets a premium every sunrise; the oil company gets its barrel. Funny how the war always seems to find the people on deck and never the people on the trading floor."
       ],
       "Centre-left": [
        "Fuel prices hit lower-income households hardest. This position would support targeted relief if prices rise again, and diplomacy over escalation to keep the strait open."
@@ -820,20 +1014,61 @@
        "Free navigation underpins trade. This position supports naval protection for shipping, and the US-convened London talks on bolstering exports, as a defence of open markets."
       ],
       "Far right": [
-       "A sovereignty argument focuses on energy independence. America’s rising crude stocks are the reason the price fell. From this position the lesson is to produce more at home and depend less on the Gulf."
+       "Two burning tankers a week, and the West's response is a conference in London. A regime that boasts it will control the strait “permanently” is not deterred by talks about export logistics. Drill at home, arm the escorts, and stop asking Gulf producers for permission to have a petrol price."
       ]
      },
      "fit": {
       "level": "smouldering",
       "reason": "Energy security splits left and right, but the story is mostly markets and war."
-     }
+     },
+     "takeaway": "The left asks who is paid to take the risk, and the right asks who is paid to remove it. Both ends treat the falling oil price as a cover story. The centre treats it as information: supply is adapting, and the job is to keep it that way without a wider war.",
+     "deep": {
+      "Far left": [
+       "Six vessels attacked in the Gulf of Oman in two weeks, according to the Joint Maritime Information Center, and the threat level raised to substantial. Who carries that risk? The crews, first and last. They are the only people in this story who cannot reprice it.",
+       "Everyone else can. War-risk underwriters re-rate hull, cargo and crew cover voyage by voyage, so every attack becomes a fresh premium. Traders profit from the volatility. The physical oil keeps moving: Gulf exports held at 88% of their 2025 average in November. The barrel is fine. The sailor is not.",
+       "So the far-left reading is that the market has found a way to turn danger into revenue while leaving the danger exactly where it was. Washington's talks in London were with traders, producers and shipping companies. Nobody invited the seafarers' unions.",
+       "Listen for the tell: “danger turned into revenue”, “nobody invited the crews”. The far left reads a war economy as a class system, with labour on deck and capital on the trading floor."
+      ],
+      "Centre-left": [
+       "The centre-left starts with the household budget. Fuel costs take a bigger bite from lower-income families, and an oil shock is one of the most regressive price rises there is. Brent at $89.70 is a relief compared with the peak above $125, but it is still well above where it traded before the conflict.",
+       "This position would prepare targeted relief in case prices rise again, rather than broad fuel-tax cuts that mostly help those who drive the most. It would back diplomacy over escalation, because a closed strait would hurt the poor first.",
+       "It also cares about the crews. International maritime law puts duties on flag states and shipowners. The centre-left would push for safe-passage arrangements and for seafarers' right to refuse to sail into a declared danger zone."
+      ],
+      "Centre": [
+       "The centrist reads the oil price as evidence. Brent fell $1.05 to its lowest close in more than two weeks, because US crude stocks rose 2.4m barrels, petrol 4.4m and distillates 5.9m. The physical market is well supplied, despite the headlines.",
+       "That is not complacency. It is the market doing its job: rerouting cargoes, drawing on inventories and pricing risk through insurance rather than through the barrel. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman altogether.",
+       "The centre's policy is to let that adaptation continue, protect shipping without widening the war, and watch the insurance market for the first sign that the adaptation is breaking down."
+      ],
+      "Centre-right": [
+       "Free navigation is a foundation of the open trading system, and the centre-right sees defending it as a core task of a strong state. Naval protection for merchant shipping is a public good that markets cannot supply on their own.",
+       "This position supports the US-convened talks in London on bolstering exports, and sees them as a sensible complement to deterrence: keep the oil flowing while making attacks costly.",
+       "It also notes what the market has achieved on its own. Insurance, rerouting and inventories have absorbed a shooting war at sea with a falling price. Government's job is to defend the rules, not to replace the market that works within them."
+      ],
+      "Far right": [
+       "The far-right reading begins with humiliation. The IRGC says Iran will control Hormuz “permanently”, attacks shipping near-daily, and the response from the West is a meeting. To this position, that is a failure of nerve.",
+       "Notice where the derision lands: on “talks”, “conferences” and “international partners”, all treated as words for weakness. The rising US crude stockpile is not market adaptation here. It is proof that America never needed the Gulf in the first place.",
+       "The remedy is energy nationalism: drill more, refine at home, and use force freely to keep the lanes open. When you hear diplomacy described as surrender and self-sufficiency as the only security, you are at the right-hand end of the dial."
+      ]
+     },
+     "sources": [
+      {
+       "label": "UKMTO: JMIC maritime security advisories",
+       "url": "https://www.ukmto.org/",
+       "note": "threat levels for the Gulf of Oman"
+      },
+      {
+       "label": "EIA: Weekly Petroleum Status Report",
+       "url": "https://www.eia.gov/petroleum/supply/weekly/",
+       "note": "US crude, petrol and distillate stocks"
+      }
+     ]
     },
     "prism": {
      "summary": "Hayek’s price signal explains the paradox: dispersed information about supply outweighs dramatic headlines.",
      "focus": "Hayek",
      "positions": {
       "Smith": [
-       "Trade finds a way. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman. When a route is closed, competition among traders opens another."
+       "Trade finds a way. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman. When a route closes, competition among traders opens another, and nobody has to plan it."
       ],
       "Marx": [
        "Insurance turns the risk to crews into a commodity priced per voyage. The capital in hull and cargo is covered; the labour on deck is covered last."
@@ -857,6 +1092,44 @@
      "fit": {
       "level": "blazing",
       "reason": "A price falling during a war is Hayek’s price signal at work."
+     },
+     "takeaway": "A falling price during a shooting war is Hayek's point exactly: the price knows about the barrels the headlines miss. The other schools explain who pays for the adaptation (Marx), what could still break it (Keynes), and what keeps trade moving through a war zone (North).",
+     "deep": {
+      "Smith": [
+       "Smith's market is a network of people each pursuing their own interest, and in doing so supplying what others need. Nobody in London decided that cargoes would be transferred off India to avoid the Gulf of Oman. Shipowners worked it out for themselves.",
+       "He would also recognise marine insurance. In The Wealth of Nations, he described the insurance trade as one that gives great security to the fortunes of private people, by spreading the loss that would ruin one person among many. A war-risk premium is that principle at work on a dangerous voyage.",
+       "Smith would be wary of the governments here. Both sides claim victory over the same strait. He tended to trust the merchant's ledger more than the minister's speech."
+      ],
+      "Marx": [
+       "Marx would see insurance turning the risk to human life into a commodity with a daily price. Hull and cargo are insured at their market value. The crew are insured too, but they cannot sell their way out of the danger the way capital can.",
+       "He would also note the location of the profit. Underwriters in London, traders in Geneva and producers in the Gulf all gain from the risk premium. The sailors who bear the risk physically earn a hazard bonus, if that.",
+       "For Marx, war at sea is a reminder that capital's circulation depends on labour moving physical goods through dangerous places. The futures price can fall while the price paid in danger rises."
+      ],
+      "Keynes": [
+       "Keynes would distinguish risk, which can be priced, from uncertainty, which cannot. War-risk underwriters can price the probability of an attack on the next voyage. Nobody can price the chance that the strait closes completely.",
+       "So far uncertainty has raised insurance costs without reducing spending on oil. Keynes would watch whether it spreads into business confidence more widely, and whether firms start delaying investment because energy costs feel unknowable.",
+       "He would also note the role of stocks. Inventories are a buffer against uncertainty: they let the economy keep running while the future is unclear. Rising US crude stocks buy time."
+      ],
+      "Hayek": [
+       "This is Hayek's story. In The Use of Knowledge in Society, he argued that the price system pools knowledge that no single person holds. Readers see burning tankers. The price reflects millions of barrels still moving, rising inventories and cargoes quietly rerouted. That is the {{knowledge-problem|knowledge problem}} being solved in real time.",
+       "Hayek used tin as his example: when tin becomes scarce, users economise without needing to know why. The same is happening with oil. Refiners, traders and shipowners each act on their small piece of knowledge, and the price coordinates them.",
+       "A two-week low on Brent is not the market ignoring the war. It is the market reporting that, so far, the war has not reduced supply as much as the headlines suggest."
+      ],
+      "Friedman": [
+       "Friedman would separate a change in one relative price from inflation in general. A rise in oil prices makes oil dearer relative to other goods. It becomes inflation only if the central bank accommodates it with easier money.",
+       "Falling oil prices take pressure off central banks, including the Fed, which has just raised rates. If the strait closed and oil spiked again, Friedman would warn against letting a supply shock turn into a lasting rise in prices, the mistake of the 1970s.",
+       "He would also trust the market's adaptation more than the government's. Rerouting and rising inventories are private solutions to a public problem."
+      ],
+      "North": [
+       "North would point to marine insurance as one of the oldest institutions of trade. Its rules, built up over centuries, let ships sail through danger by pricing risk rather than refusing it. That institutional machinery is why the oil keeps flowing.",
+       "War-risk cover sits outside the ordinary marine policy and is re-rated voyage by voyage. That arrangement is an institution adapting to circumstances: it keeps trade possible while making each voyage carry its own risk.",
+       "North would also note the role of the state. Freedom of navigation is a rule that depends on navies being willing to enforce it. The JMIC, a multinational naval information centre, is the formal institution behind the threat levels the insurers use."
+      ],
+      "Buchanan": [
+       "Buchanan's {{public-choice|public choice}} lens looks at what officials gain. The IRGC claims it will control Hormuz “permanently”. The US Treasury Secretary says Iran can no longer export oil. Both statements serve domestic audiences.",
+       "Rhetoric is cheap for the people who make it and expensive for the people who live with it. The bill falls on shippers, crews and, eventually, motorists.",
+       "Buchanan would also ask who benefits from the London talks. Traders, producers and shipping companies all gain from an export framework that suits them. That may be good policy, but it is also lobbying with a diplomatic setting."
+      ]
      }
     },
     "ethos": {
@@ -874,12 +1147,30 @@
        "Keeping oil flowing protects household budgets worldwide. That benefit is weighed against risk to a few thousand seafarers. A consequentialist asks whether rerouting changes that balance."
       ],
       "Virtues": [
-       "Two governments claim total victory over the same strait. Prudence and honesty are in short supply."
+       "Two governments claim total victory over the same strait, and the oil price contradicts them both. Virtue ethics asks for prudence and honesty, and both are in short supply. The quiet courage belongs to the crews who still sail."
       ]
      },
      "fit": {
       "level": "smouldering",
       "reason": "The duty of care to crews is real, but it sits behind the economics."
+     },
+     "takeaway": "Duty and consequences pull against each other. Keeping oil flowing protects billions of household budgets, but it does so by asking a few thousand seafarers to sail into danger. Any honest answer has to say how much risk to them is acceptable, and who decides.",
+     "deep": {
+      "Duties": [
+       "Owners and states owe a duty of care to crews, whatever the freight rate. In law, the {{duty-of-care|duty of care}} is owed to anyone you can reasonably foresee being harmed by your actions. A crew sent into a zone rated as a substantial threat is plainly foreseeable.",
+       "Kant's {{categorical-imperative|categorical imperative}} adds a further test: never treat people merely as a means. Sending seafarers into danger is permissible only if they genuinely consent, are fairly paid for the risk and are protected as far as possible.",
+       "This position would back the right to refuse to sail into a declared war zone, and would judge companies by whether that right is real in practice."
+      ],
+      "Consequences": [
+       "Bentham's {{principle-of-utility|principle of utility}} weighs the happiness of everyone affected. On one side are billions of people whose fuel, food and heating depend on oil moving through the Gulf. On the other are a few thousand seafarers facing a real risk to their lives.",
+       "A crude utilitarian sum favours keeping the oil flowing. A careful one asks whether rerouting, such as transfers off India, can reduce the risk to crews without much loss of supply. If it can, the utilitarian should prefer it.",
+       "The consequentialist also counts the risk of escalation. If retaliation widened the war and closed the strait, the harm would be enormous. That counts in favour of restraint."
+      ],
+      "Virtues": [
+       "Aristotle's {{golden-mean|golden mean}} places courage between cowardice and recklessness. The crews who keep sailing show courage. The governments trading boasts over the strait are closer to recklessness.",
+       "Virtue ethics also asks about honesty. Two governments claim total victory over the same water, and the oil price contradicts them both. Aristotle valued truthfulness as a virtue in itself. Neither side is displaying it.",
+       "Prudence, practical wisdom, is the master virtue in Aristotle's account. Here it would mean protecting shipping without taking steps that would turn a contained conflict into a wider war."
+      ]
      }
     },
     "signal": {
@@ -903,7 +1194,33 @@
      "fit": {
       "level": "blazing",
       "reason": "The shock moves through insurance and freight rather than the oil price itself."
-     }
+     },
+     "takeaway": "The shock is real, but it is not in the oil price. It travels through insurance and freight, voyage by voyage, and reaches motorists slowly and in small amounts unless the strait closes.",
+     "deep": {
+      "Event": [
+       "The Joint Maritime Information Center says six vessels were attacked in the Gulf of Oman over two weeks, and the attacks have spread beyond the strait itself. It raised the threat level to substantial and warned that ships at Fujairah face a higher risk than others in the region.",
+       "The number of vessels anchored near Fujairah fell by more than 40 between 3 and 6 December, although about 120 remained. At least two ships had turned away from the region by Tuesday."
+      ],
+      "Transmission": [
+       "Hull war, cargo war and crew cover sit outside the ordinary marine policy. Underwriters re-rate them voyage by voyage, so each attack feeds straight into the price of the next journey.",
+       "Rerouting adds cost too: longer voyages, ship-to-ship transfers off India and more time at sea. Together these raise the cost of each delivered barrel even while the futures price falls.",
+       "This is why the futures price is a poor guide to the shock. Brent measures the value of the oil. The insurance and freight markets measure the cost of moving it."
+      ],
+      "Exposure": [
+       "Shipowners and war-risk insurers feel the shock first. Shipowners pay the premiums or turn away; insurers carry the losses when an attack succeeds.",
+       "Refiners pay higher delivered costs, and pass them on. Motorists eventually pay at the pump, slowly and in small amounts, unless the strait closes. If it did, the shock would move from the insurance market into the oil price itself, as it did when Brent passed $125 earlier in the conflict."
+      ]
+     },
+     "sources": [
+      {
+       "label": "UKMTO: JMIC advisories",
+       "url": "https://www.ukmto.org/"
+      },
+      {
+       "label": "EIA: Weekly Petroleum Status Report",
+       "url": "https://www.eia.gov/petroleum/supply/weekly/"
+      }
+     ]
     },
     "macro": {
      "summary": "A supply risk that has not yet shown up in supply. Inventories are building.",
@@ -926,6 +1243,22 @@
      "fit": {
       "level": "smouldering",
       "reason": "A supply risk that has not yet hit supply."
+     },
+     "takeaway": "A supply risk that has not yet hit supply. Inventories are rising and Gulf exports are holding, so the macro effect so far is mildly positive: cheaper fuel than a fortnight ago. The danger is a closure, which would turn a risk into a shock.",
+     "deep": {
+      "Demand": [
+       "Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin. A fall in petrol prices acts like a small tax cut, especially for lower-income households.",
+       "James Hamilton showed that most post-war US recessions were preceded by sharp {{oil-shocks|oil price rises}}. The reverse effect, from falling prices, is smaller and slower. So the demand dial stays near the centre."
+      ],
+      "Supply": [
+       "The threat to supply is real, but supply has actually grown. US crude stocks rose 2.4m barrels to 424.6m, petrol 4.4m and distillates 5.9m. Gulf exports held at 88% of their 2025 average in November.",
+       "So the supply dial moves slightly right despite the headlines. As Phil Flynn of Price Futures Group put it, oil “is somehow finding a way”.",
+       "Inventories are the buffer. They give the market time to reroute before scarcity bites. If the strait closed, they would be drawn down quickly, and the supply dial would swing sharply left."
+      ],
+      "Policy response": [
+       "Washington convened traders, producers and shipping companies in London on 9–10 December to bolster exports. That is a supply-side response through diplomacy, not through interest rates.",
+       "Central banks are watching from a distance. A falling oil price eases inflation pressure, which helps the Fed after its rate rise. A spike would put central banks in a bind: higher inflation and weaker growth at the same time."
+      ]
      }
     },
     "geopol": {
@@ -949,6 +1282,21 @@
      "fit": {
       "level": "blazing",
       "reason": "A chokepoint contest between states is geopolitics in its purest form."
+     },
+     "takeaway": "Hormuz is a chokepoint, and a chokepoint is only a weapon while the world depends on it. Rising inventories and rerouting are quietly weakening Iran's leverage, which is why the rhetoric on both sides is getting louder.",
+     "deep": {
+      "Actors": [
+       "Iran's Revolutionary Guard Corps, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred. The JMIC, a multinational naval information centre, sets the threat levels everyone else uses.",
+       "Each actor has a different relationship with the strait. Iran borders it. The US polices it. Gulf producers depend on it. Shipowners have to sail through it."
+      ],
+      "Interests": [
+       "Iran claims it will control Hormuz “permanently”. Washington's Treasury Secretary says Iran can no longer export oil. Each side needs the other's claim to look false, which is a classic {{realism|realist}} contest over a strategic position.",
+       "Alfred Thayer Mahan argued that {{sea-power|sea power}} is the foundation of national power, because whoever controls the sea lanes controls trade. Hormuz is one of the most important of those lanes, and both sides know it."
+      ],
+      "Constraints": [
+       "Iran's leverage depends on scarcity, and inventories are rising. Every barrel rerouted through India weakens its threat. Farrell and Newman's {{weaponised-interdependence|weaponised interdependence}} works only while others depend on the chokepoint.",
+       "US options are limited by the risk of a wider war. Escalation could close the strait and send prices back towards $125. So both sides are constrained, which is why the contest is being fought with attacks on ships and claims of victory rather than open war."
+      ]
      }
     },
     "game": {
@@ -1000,6 +1348,25 @@
      "fit": {
       "level": "blazing",
       "reason": "Deterrence at sea is a textbook game of chicken."
+     },
+     "takeaway": "Deterrence at sea is a game of chicken. Each side wants the other to back down, and both lose if neither does. Restraint holds only as long as each believes the other might not swerve, which is why the threats are so loud.",
+     "deep": {
+      "Both cooperate": [
+       "Restraint on both sides: attacks stop, shipping normalises and premiums fall. Each side must believe the other will hold, which requires a credible signal of good faith.",
+       "In repeated games, the {{shadow-of-the-future|shadow of the future}} can sustain cooperation. Both sides will be dealing with this strait for decades."
+      ],
+      "A acts alone": [
+       "Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight.",
+       "Thomas Schelling called this kind of move a {{brinkmanship|threat that leaves something to chance}}. Each attack raises the risk of a wider war that neither side fully controls, and that shared risk is what makes the threat work."
+      ],
+      "B acts alone": [
+       "The US strikes and Iran holds back. Washington restores deterrence, and Tehran loses face.",
+       "Glenn Snyder distinguished {{deterrence|deterrence by punishment}}, threatening costs after an attack, from deterrence by denial, making attacks fail. Naval escorts are denial; strikes are punishment. This cell is punishment working."
+      ],
+      "Both defect": [
+       "Both escalate and the strait closes. Brent passed $125 earlier in the conflict, and a closure could send it higher. Both sides lose heavily.",
+       "This is the crash in {{chicken|the game of chicken}}. Its very awfulness keeps both sides away from it, as long as neither miscalculates."
+      ]
      }
     },
     "behav": {
@@ -1027,6 +1394,25 @@
      "fit": {
       "level": "blazing",
       "reason": "Vivid tanker fires against dull inventory data is the availability heuristic exactly."
+     },
+     "takeaway": "The availability heuristic does the most work here. Burning tankers are vivid, inventory tables are dull, and readers expect a price spike that the data does not support. Learning to look for the dull number is the lesson.",
+     "deep": {
+      "Anchoring": [
+       "The $125 peak earlier in the conflict acts as an {{anchoring|anchor}}. At $89.70, oil feels cheap, even though it is well above where it traded before the war.",
+       "Anchors work in both directions. Traders who remember $125 may underreact to a real escalation, because the price still feels far from its high."
+      ],
+      "Loss aversion": [
+       "Shipowners turn away from the region despite high freight rates. {{loss-aversion|Loss aversion}} explains why: losing a hull, and possibly a crew, weighs far more than the gain from one profitable cargo.",
+       "Insurers show the same asymmetry. After an attack, premiums rise sharply. After a quiet week, they fall slowly."
+      ],
+      "Herding": [
+       "More than 40 ships left the Fujairah anchorage in three days. Some of that reflects each owner's own risk assessment. Some of it looks like an {{information-cascade|information cascade}}: when others leave, staying feels reckless.",
+       "Cascades can overshoot. If the threat eased, ships might take time to return, because nobody wants to be first."
+      ],
+      "Availability": [
+       "Burning tankers are memorable and inventory tables are not. The {{availability|availability heuristic}} makes vivid events feel more likely and more important than dull data.",
+       "Cass Sunstein added {{probability-neglect|probability neglect}}: when a risk is frightening, people focus on the worst case and ignore how likely it is. Readers expect a price spike. The barrel data says the oil is still arriving."
+      ]
      }
     }
    }
