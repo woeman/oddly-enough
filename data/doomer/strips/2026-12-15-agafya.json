@@ -32,6 +32,13 @@
           ],
           "calligraphy": {
             "ru": "Отдохни."
+          },
+          "picture": "art/doomer/2026-12-15/the-unlimited-joy-pass.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Beneath a cloud of balloons, Agafya holds out a pink wristband and Kai leans across the steel turnstile with his scanner.",
+            "ru": "Под облаком воздушных шаров Агафья протягивает розовый браслет, а Кай наклоняется к ней со сканером через стальной турникет."
           }
         },
         {
@@ -103,6 +110,13 @@
           ],
           "calligraphy": {
             "ru": "Очередь."
+          },
+          "picture": "art/doomer/2026-12-15/the-queue-or-purgatory-a-different-denomination.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Agafya walks with her head raised beneath the sagging shade cloth while Kai and the waiting crowd bend over their phones along the steel rails.",
+            "ru": "Агафья идёт с поднятой головой под провисшим навесом, а Кай и люди в очереди вдоль стальных ограждений склонились над телефонами."
           }
         },
         {
@@ -174,6 +188,13 @@
           ],
           "calligraphy": {
             "ru": "Фото."
+          },
+          "picture": "art/doomer/2026-12-15/a-confessional-with-a-shutter.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Outside the ride-photo booth, a woman in a pink sash props up her ankle and offers her wrist for Agafya, Kai and her friends to inspect.",
+            "ru": "У фотокиоска женщина в розовой ленте ставит ногу на выступ и протягивает запястье, чтобы Агафья, Кай и подруги могли рассмотреть татуировки."
           }
         },
         {
@@ -262,6 +283,13 @@
           ],
           "calligraphy": {
             "ru": "Крест."
+          },
+          "picture": "art/doomer/2026-12-15/the-brothers-from-thessalonica.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Agafya writes on a folded napkin while the women lean closer and Kai rests his cheek on the hand with the little sun tattoo.",
+            "ru": "Агафья пишет на сложенной салфетке, женщины наклоняются поближе, а Кай подпирает щёку рукой с маленькой татуировкой в виде солнца."
           }
         },
         {
@@ -337,6 +365,13 @@
           ],
           "calligraphy": {
             "ru": "Скамейка."
+          },
+          "picture": "art/doomer/2026-12-15/the-sleeve.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "A heavyset man rests his faded tattooed forearm on his knee and exchanges a sidelong smile with Agafya as the carousel glows behind their bench.",
+            "ru": "Крупный мужчина опирается на колено рукой с выцветшей татуировкой и с улыбкой поглядывает на Агафью, а за скамьёй горят огни карусели."
           }
         },
         {
@@ -420,6 +455,13 @@
           ],
           "calligraphy": {
             "ru": "Вознесение."
+          },
+          "picture": "art/doomer/2026-12-15/the-ascension-per-hour.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "High on the drop tower, Agafya is a small black figure in a ring of dangling feet above striped roofs, balloons and the curve of the coast.",
+            "ru": "Высоко на башне свободного падения среди свесивших ноги пассажиров видна маленькая фигурка Агафьи в чёрном, а далеко внизу — полосатые крыши, воздушные шары и дуга побережья."
           }
         },
         {
@@ -498,6 +540,13 @@
           ],
           "calligraphy": {
             "ru": "Две недели."
+          },
+          "picture": "art/doomer/2026-12-15/the-pen.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Kai steadies Agafya’s left hand with his sun-tattooed hand and touches a blue biro to her skin, the mark still hidden beneath its nib.",
+            "ru": "Кай придерживает левую руку Агафьи своей рукой с татуировкой-солнышком и касается её кожи синей ручкой, под кончиком которой пока не видно следа."
           }
         },
         {
@@ -673,5 +722,14 @@
         }
       ]
     }
-  ]
+  ],
+  "frontispiece": {
+    "picture": "art/doomer/2026-12-15/character-sheet.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": {
+      "en": "Sister Agafya in her black veil and Kai in his marigold polo exchange smiles, with a close study of the little sun on the back of his hand.",
+      "ru": "Сестра Агафья в чёрном апостольнике и Кай в золотисто-жёлтом поло улыбаются друг другу, а рядом крупно показано маленькое солнце на тыльной стороне его ладони."
+    }
+  }
 }

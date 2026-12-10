@@ -32,6 +32,13 @@
           ],
           "calligraphy": {
             "ru": "Д — это дом."
+          },
+          "picture": "art/doomer/2026-12-14/the-tin.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Under the towering white hull in rainy Sydney Harbour, Dmitri hugs the red tin to his chest, Katya holds her folder and Mikhail looks down at his phone.",
+            "ru": "В дождливой Сиднейской бухте под громадным белым бортом лайнера Дмитрий прижимает к груди красную банку, Катя держит папку, а Михаил смотрит в телефон."
           }
         },
         {
@@ -109,6 +116,13 @@
           ],
           "calligraphy": {
             "ru": "Р и С — не то, что кажутся."
+          },
+          "picture": "art/doomer/2026-12-14/all-you-can-eat.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Beside the steaming buffet trays, Dmitri carries one bread roll on a plate while Mikhail steadies a mound of roast meat, potatoes and prawns with both hands.",
+            "ru": "У дымящихся блюд Дмитрий несёт на тарелке одну булочку, а Михаил обеими руками придерживает тарелку с горой мяса, картошки и креветок."
           }
         },
         {
@@ -180,6 +194,13 @@
           ],
           "calligraphy": {
             "ru": "Мемориал — почти тот же."
+          },
+          "picture": "art/doomer/2026-12-14/matching-memorial-ink.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "In the ship’s tattoo parlour, Dmitri holds an open leaflet while the tattooist leans towards him across the counter and black water shows through the porthole.",
+            "ru": "В корабельном тату-салоне Дмитрий держит развёрнутую листовку, мастер наклоняется к нему через стойку, а в иллюминаторе виднеется чёрная вода."
           }
         },
         {
@@ -253,6 +274,13 @@
           ],
           "calligraphy": {
             "ru": "Ё — это Е с глазами."
+          },
+          "picture": "art/doomer/2026-12-14/the-swans.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Past a trolley of folded towels, an open cabin door reveals two white towel swans touching beaks above Dmitri’s small red tin.",
+            "ru": "За тележкой со стопками полотенец видна открытая каюта, где два белых лебедя из махровых полотенец соприкасаются клювами над красной баночкой Дмитрия."
           }
         },
         {
@@ -329,6 +357,13 @@
           ],
           "calligraphy": {
             "ru": "Всё хорошо. Спасибо, не надо."
+          },
+          "picture": "art/doomer/2026-12-14/the-captain-s-cocktail-party.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Dmitri looks up at the chandelier, his champagne flute untouched, as a camera flashes beyond the queue of passengers in evening dress.",
+            "ru": "Дмитрий поднимает взгляд на люстру, держа нетронутый бокал шампанского, а за очередью нарядных пассажиров вспыхивает фотоаппарат."
           }
         },
         {
@@ -422,6 +457,13 @@
           ],
           "calligraphy": {
             "ru": "Море — без адреса."
+          },
+          "picture": "art/doomer/2026-12-14/the-one-place-without-an-address.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "At the stern, Mikhail turns from his phone towards his grandfather, the red tin rests between them and the ship’s pale wake dwindles into darkness.",
+            "ru": "На корме Михаил отрывается от телефона и поворачивается к деду, между ними стоит красная банка, а за бортом в темноте тает светлый след корабля."
           }
         },
         {
@@ -584,5 +626,14 @@
         }
       ]
     }
-  ]
+  ],
+  "frontispiece": {
+    "picture": "art/doomer/2026-12-14/character-sheet.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": {
+      "en": "Dmitri holds his round red tin and looks up at Katya, who carries a folder under her arm, while Mikhail glances over from his phone.",
+      "ru": "Дмитрий держит круглую красную банку и смотрит снизу вверх на Катю с папкой под мышкой, а Михаил поднимает глаза от телефона."
+    }
+  }
 }
