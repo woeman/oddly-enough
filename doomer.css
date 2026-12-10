@@ -1,15 +1,17 @@
-/* DOOMER uses the Yohaku book frame from observatory.css, with a rain-grey stock. */
+/* DOOMER uses the Yohaku book frame from observatory.css, with inks drawn from the Wollongong night scenes. */
 html.doomer-edition,
 html:has(body[data-mode="prototypes"] #protoView[data-prototype="doomer"]:not([hidden])) {
-  --dm-ground: #263138;
-  --dm-paper: #b7c1c3;
-  --dm-inset: #aab5b8;
-  --dm-ink: #232c32;
-  --dm-muted: #414c53;
-  --dm-rule: #79888b;
-  --dm-night: #303a41;
-  --dm-pale: #e2e3dc;
-  --dm-plum: #593449;
+  color-scheme: dark;
+  --dm-ground: #10151c;
+  --dm-paper: #202832;
+  --dm-inset: #2b303a;
+  --dm-ink: #e8ded0;
+  --dm-muted: #bcbac1;
+  --dm-rule: #74727e;
+  --dm-night: #191c25;
+  --dm-pale: #f0e2d2;
+  --dm-plum: #dbaeba;
+  --dm-brass: #c5a67d;
   --dm-gutter: clamp(16px, 4vw, 48px);
   --dm-frame: calc(100% - clamp(20px, 6vw, 88px));
   --dm-frame-limit: 990px;
@@ -41,7 +43,11 @@ html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doo
   background: var(--dm-paper);
   box-shadow: 0 4px 0 #1d262a, 0 10px 28px #10171b66;
 }
-.dm-book { padding-inline: var(--dm-gutter); }
+.dm-book {
+  padding-inline: var(--dm-gutter);
+  background: linear-gradient(138deg, #2b2933, var(--dm-paper) 44%, #1b222b);
+  color: var(--dm-ink);
+}
 @media (max-width: 640px) {
   #protoView[data-prototype="doomer"], .doomer-edition .strip-app { width: calc(100% - 20px); }
 }
@@ -49,19 +55,21 @@ html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doo
   #protoView[data-prototype="doomer"]:has(.dm-story),
   .doomer-edition .strip-app:has(.card:not(.cover,[hidden])) { max-width: 1320px; }
 }
-#protoView[data-prototype="doomer"] .prototype-shelf {grid-template-columns:1fr;justify-items:end;padding:7px var(--dm-gutter);margin:0;border:1px solid var(--dm-rule);border-bottom:0;background:var(--dm-night)}
-#protoView[data-prototype="doomer"] .prototype-shelf>span,#protoView[data-prototype="doomer"] .prototype-shelf label>span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#protoView[data-prototype="doomer"] .prototype-shelf label {width:min(100%,270px)}
-#protoView[data-prototype="doomer"] .prototype-shelf select {color:var(--dm-ink);color-scheme:light;background:var(--dm-paper);border:1px solid #a49ca3;border-radius:3px;min-height:44px;font:500 14px/1.3 system-ui,sans-serif;padding:7px 10px}
+html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf {grid-template-columns:1fr;justify-items:end;padding:7px var(--dm-gutter);margin:0;border:1px solid var(--dm-rule);border-bottom:0;background:var(--dm-night)}
+html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf>span,html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf label>span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf label {width:min(100%,270px)}
+html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf select {color:var(--dm-ink);color-scheme:dark;background:var(--dm-paper);border:1px solid var(--dm-rule);border-radius:3px;min-height:44px;font:500 14px/1.3 system-ui,sans-serif;padding:7px 10px}
 #protoView[data-prototype="doomer"] :focus-visible {outline-color:var(--dm-plum)}
 .dm-book {font:17px/1.55 Georgia,"Times New Roman",serif;font-synthesis:none;text-shadow:none}
 .dm-book * {box-sizing:border-box}
 .dm-book a {text-decoration:none;color:var(--dm-ink)}
-.dm-tools {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
-.dm-langs {display:inline-flex;border:1px solid #8f8791;border-radius:3px;overflow:hidden}
+.dm-tools {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:12px 0}
+.dm-tools .dm-imprint {flex:1 1 8em;color:var(--dm-brass)}
+.dm-langs button:focus-visible {outline-offset:-3px}
+.dm-langs {display:inline-flex;flex-shrink:0;border:1px solid var(--dm-rule);border-radius:2px;overflow:hidden}
 .dm-langs button,.dm-size {font:600 14px/1 system-ui,sans-serif;min-height:44px;background:transparent;color:var(--dm-ink);cursor:pointer}
-.dm-langs button {min-width:78px;border:0;padding:0 14px;border-radius:0}
-.dm-langs button[aria-pressed="true"] {background:var(--dm-night);color:#f1ece4}
+.dm-langs button {min-width:64px;border:0;padding:0 10px;border-radius:0}
+.dm-langs button[aria-pressed="true"] {background:var(--dm-plum);color:var(--dm-night)}
 .dm-back,.dm-start {display:inline-flex;align-items:center;gap:10px;min-height:44px;font:650 15px/1.3 system-ui,sans-serif}
 .dm-imprint,.dm-folio,.dm-no,.dm-label,.dm-setting,.dm-issue h3 span {font:600 11px/1.5 ui-monospace,"Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dm-plum)}
 
@@ -77,6 +85,7 @@ html body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="doo
 .dm-overview p {margin:0 0 .9em}
 .dm-overview p:first-child::first-letter {float:left;margin:.06em .08em 0 0;font-size:3.4em;line-height:.8;color:var(--dm-plum)}
 #protoView .dm-start {color:var(--dm-plum);border-bottom:1px solid currentColor}
+#protoView .dm-start:hover {color:var(--dm-pale)}
 
 /* Contents, grouped by the day the news arrived. */
 .dm-index {margin:32px 0 0}
@@ -193,14 +202,19 @@ body.dm-viewer-open {overflow:hidden}
 @media (prefers-reduced-motion:reduce) {.dm-progress span {transition:none}}
 @media print {.dm-progress,.dm-keys {display:none!important}.dm-cards-sketch {display:block}}
 
-/* The same rain-grey stock runs through the introduction and the archive. */
+/* The introduction and archive share a single reading surface. */
 #protoView[data-prototype="doomer"] :is(.dm-cover,.dm-cover-type,.dm-overview,.dm-index) {
   background: transparent;
   color: var(--dm-ink);
   text-shadow: none;
 }
 #protoView[data-prototype="doomer"] .dm-overview p {color:var(--dm-ink)}
-.dm-cover-art {padding:0;box-shadow:none;border:1px solid var(--dm-rule)}
+.dm-cover-art {
+  padding: clamp(4px, .6vw, 8px);
+  border: 1px solid var(--dm-brass);
+  background: var(--dm-night);
+  box-shadow: 3px 3px 0 var(--dm-inset), 4px 4px 0 var(--dm-rule);
+}
 .dm-overview {max-width:57ch;line-height:1.65}
 .dm-overview summary,.dm-chapters summary {
   width:fit-content; cursor:pointer; padding:10px 0; min-height:44px;
@@ -222,17 +236,17 @@ body.dm-viewer-open {overflow:hidden}
 .dm-edition-blurb {color:var(--dm-ink);margin:0 0 12px;max-width:30ch;font:400 19px/1.45 Georgia,serif}
 .dm-edition-actions {display:flex;flex-wrap:wrap;align-items:center;gap:5px 18px}
 #protoView .dm-read,#protoView .dm-pdf {display:inline-flex;align-items:center;gap:14px;min-height:44px;font:600 14px/1.35 system-ui,sans-serif}
-#protoView .dm-read {background:var(--dm-plum);color:var(--dm-pale);padding:10px 17px}
-#protoView .dm-read:hover {background:#472535}
+#protoView .dm-read {background:var(--dm-plum);color:var(--dm-night);padding:10px 17px}
+#protoView .dm-read:hover {background:var(--dm-pale)}
 #protoView .dm-pdf {color:var(--dm-plum);text-decoration:underline;text-underline-offset:4px}
 .dm-chapters {margin-top:14px;border-top:1px solid var(--dm-rule)}
 .dm-chapters ul {list-style:none;margin:0;padding:0}
-#protoView .dm-chapters a {display:inline-flex;align-items:center;min-height:44px;color:#542d3c;text-decoration:underline;text-underline-offset:3px}
+#protoView .dm-chapters a {display:inline-flex;align-items:center;min-height:44px;color:var(--dm-plum);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px) {
   .dm-edition {grid-template-columns:1fr}
   .dm-edition-plate {min-height:0;aspect-ratio:1.85}
   .dm-edition-copy {padding:19px var(--dm-gutter) 15px}
-  .dm-cover-art {margin-inline:0;border:0}
+  .dm-cover-art {margin-inline:0}
   .dm-cover-art img {aspect-ratio:1.9;object-position:50% 44%;max-height:230px}
   .dm-index {margin-top:24px}
 }
@@ -269,7 +283,28 @@ body.dm-viewer-open {overflow:hidden}
 .doomer-edition :is(.bar button, .controls button):enabled:hover,
 .doomer-edition .bar a:hover {color: #f0ccd7}
 .doomer-edition :is(.copyblock, .narrator, .sources) {padding-inline: var(--dm-gutter)}
-.doomer-edition .story-copy {line-height: 1.65; letter-spacing: normal}
+.doomer-edition .story-copy {
+  color: var(--dm-ink);
+  font-size: clamp(18px, 2.2vw, 21px);
+  line-height: 1.75;
+  letter-spacing: normal;
+}
+.doomer-edition .story-copy p + p {margin-top: .85em}
+.doomer-edition .card {color: var(--dm-ink)}
+.doomer-edition .copyblock h2, .doomer-edition .sources h2 {color: var(--dm-pale)}
+.doomer-edition .bar {border-bottom: 1px solid var(--dm-rule)}
+.doomer-edition .controls {border-top: 1px solid var(--dm-rule)}
+.doomer-edition .art {background: var(--dm-night)}
+.doomer-edition .meta, .doomer-edition .source-date {color: var(--dm-brass)}
+.doomer-edition .orn img {filter: brightness(0) invert(.85) sepia(.13) saturate(1.9) hue-rotate(292deg)}
+.doomer-edition .cover h1 {
+  font: 500 clamp(34px,6vw,67px)/1.12 Georgia,serif;
+  letter-spacing: .04em;
+}
+.doomer-edition .items button:enabled:hover {
+  background: var(--dm-inset);
+  color: var(--dm-pale);
+}
 .doomer-edition .card:not(.cover) .copyblock,
 .doomer-edition div.sources > *, .doomer-edition .narrator > p {
   max-width: 39rem;
@@ -290,6 +325,51 @@ body.dm-viewer-open {overflow:hidden}
   .doomer-edition[data-mode="parallel"] .card:not(.cover) .copyblock,
   .doomer-edition[data-mode="parallel"] div.sources > *,
   .doomer-edition[data-mode="parallel"] .narrator > p {max-width: 74rem}
+}
+/* Match Yohaku's facing illustration and text at desk width. Bilingual
+   pages keep the full measure for their two translations. */
+@media (min-width: 1100px) {
+  .doomer-edition:not([data-mode="parallel"]) .card:has(> .art):has(> .copyblock) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    column-gap: clamp(36px, 4vw, 64px);
+    row-gap: 18px;
+    padding: clamp(24px, 3vw, 40px) var(--dm-gutter);
+    align-content: start;
+    align-items: start;
+  }
+  .doomer-edition:not([data-mode="parallel"]) .card:has(> .copyblock) > .art {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+    height: auto;
+    aspect-ratio: 396 / var(--art-h);
+    border: 1px solid var(--dm-rule);
+  }
+  .doomer-edition:not([data-mode="parallel"]) .card:not(.equaliser) .art > .tier {flex: var(--row) 1 0}
+  .doomer-edition:not([data-mode="parallel"]) .equaliser .art {
+    grid-template-columns: 43.5fr 56.5fr;
+    grid-template-rows: repeat(2,minmax(0,1fr));
+    grid-template-areas: "first last" "second last";
+  }
+  .doomer-edition:not([data-mode="parallel"]) .card > .copyblock {
+    display: block;
+    grid-column: 2;
+    padding: 12px 0 0;
+    margin: 0;
+    min-width: 0;
+  }
+  .doomer-edition:not([data-mode="parallel"]) .card > .narrator {
+    grid-column: 2;
+    padding: 16px 20px;
+    border-left: 2px solid var(--dm-plum);
+  }
+}
+@media (max-width: 640px) {
+  .doomer-edition[data-mode="parallel"] :is(.story-copy p,.fact,.sources h2,.sources h3,.fiction,.source-link,.narrator p,.copyblock h2,.cover-sub) {
+    grid-template-columns: 1fr;
+    gap: .35em;
+  }
 }
 @media (max-width: 370px) {
   .doomer-edition .bar {flex-wrap: wrap; gap: 0 8px; padding-block: 4px}
