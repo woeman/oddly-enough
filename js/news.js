@@ -1,5 +1,7 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
+import {renderFolio} from "./cedent-folio.js?v=25";
+
 const cache = new Map();
 const requests = new WeakMap();
 let readerFocus = "";
@@ -45,7 +47,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=24`, {cache: "no-cache"}).then(response => {
+    cache.set(path, fetch(`${path}?v=25`, {cache: "no-cache"}).then(response => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -162,7 +164,7 @@ function showDashboard(view, news, ced, satire) {
   view.innerHTML = `<div class="news-desk">
     <header class="news-desk-header"><p class="news-eyebrow">Oddly Enough · The news desk</p><h1>The world, in a few pages.</h1><p class="news-desk-subtitle">Start with the essentials. Open the detail when you want it.</p><p class="news-updated">Latest publication: <time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time><br>Reported stories last updated: ${esc(news.updated)}.</p></header>
     <section class="news-dashboard" aria-label="News overview">
-      ${latest ? `<article class="news-latest"><p class="news-eyebrow">Latest Cedent edition</p><h2>Cedent <span>${esc(latest.no)}</span></h2><p class="news-latest-meta"><time datetime="${esc(archiveDate(latest))}">${esc(latest.date)}</time> · ${latest.pages.length} sections · Satire</p><p>${esc(latest.lead)}</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read the latest edition <span aria-hidden="true">↗</span></a></article>` : ""}
+      ${latest ? `<article class="news-latest"><img class="desk-portrait" src="art/pressman/pressman-192.png" alt="" width="108" height="108"><p class="news-eyebrow">Latest Cedent edition</p><h2>Cedent <span>${esc(latest.no)}</span></h2><p class="news-latest-meta"><time datetime="${esc(archiveDate(latest))}">${esc(latest.date)}</time> · ${latest.pages.length} sections · Satire</p><p>${esc(latest.lead)}</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read the latest edition <span aria-hidden="true">↗</span></a></article>` : ""}
       ${briefings(records, latest)}
     </section>
     <section aria-labelledby="newsArchiveTitle"><h2 id="newsArchiveTitle">Browse the archive</h2><form class="news-filters" aria-label="Filter the news archive">
@@ -312,7 +314,9 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
         view.innerHTML = '<div class="news-empty"><h1>That Cedent edition is not in the archive.</h1><p>Choose an available edition from the news desk.</p><a class="news-link" href="#news">Back to the news desk</a></div>';
         return;
       }
-      const edition = await getJSON(`./data/cedent/${encodeURIComponent(metadata.id)}.json`);
+      const illustrated = metadata.format === "illustrated";
+      const edition = await getJSON(`./data/cedent/${illustrated ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
+      if (illustrated) { if (active()) renderFolio(view, ced, edition, page, anchor); return; }
       if (active()) readerHTML(view, ced, edition, page, anchor);
       return;
     }

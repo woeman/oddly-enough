@@ -506,3 +506,8 @@
   #newsView :is(h1, h2, h3, h4, p, a, .news-type, .stamp, .number) { color: #111 !important; }
   #newsView :is(.news-filters, .cedent-controls, .cedent-contents, .cedent-reader-nav, .cedent-pager) { display: none; }
 }
+/* The illustrated newspaper sits directly inside the observatory reader. */
+#newsView[data-news-view="folio"]{max-width:1320px;width:100%;padding:14px clamp(8px,2vw,28px) 100px;margin-inline:auto;overflow:visible}
+body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:none}
+#newsView .news-latest .desk-portrait{float:right;width:clamp(64px,9vw,105px);height:auto;margin:0 0 12px 16px;border-radius:50%;border:2px solid #af956b}
+@media(max-width:720px){#newsView[data-news-view="folio"]{padding:0 0 80px}}
