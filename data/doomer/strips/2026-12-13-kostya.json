@@ -34,6 +34,13 @@
           ],
           "calligraphy": {
             "ru": "К, О и Т — им можно доверить сыр."
+          },
+          "picture": "art/doomer/2026-12-13/the-intake.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Kostya fills the lodge doorway, holding a clipboard by its edges as dawn catches the brass gong and the puddles on the gravel drive.",
+            "ru": "Костя занимает почти весь дверной проём и осторожно держит планшетку за края, а рассветный свет ложится на латунный гонг и лужи на гравийной дорожке."
           }
         },
         {
@@ -123,6 +130,13 @@
           ],
           "calligraphy": {
             "ru": "Утро бывает добрым только по расписанию."
+          },
+          "picture": "art/doomer/2026-12-13/the-wolf-and-the-ox.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Kostya lies face down with one hand hanging over the treatment bed as the laser casts a small red glow on the faded ink across his back.",
+            "ru": "Костя лежит лицом вниз, свесив кисть с узкой кушетки, и на его спине среди выцветших татуировок краснеет пятнышко лазерного света."
           }
         },
         {
@@ -208,6 +222,13 @@
           ],
           "calligraphy": {
             "ru": "Железо не лжёт. Оно просто тяжёлое."
+          },
+          "picture": "art/doomer/2026-12-13/victory-reduced-to-trouble.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Barefoot, hands clasped behind his back, Kostya considers a loaded barbell standing among rolled yoga mats as rain streams from the barn roof.",
+            "ru": "Босой Костя, заложив руки за спину, разглядывает штангу среди свёрнутых ковриков для йоги, а с крыши сарая струится дождь."
           }
         },
         {
@@ -295,6 +316,13 @@
           ],
           "calligraphy": {
             "ru": "Какао остыло. Слёзы — нет."
+          },
+          "picture": "art/doomer/2026-12-13/the-lamp.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Kostya’s broad hands almost hide his little clay cup of cacao as the other guests sit around a low fire at sunset.",
+            "ru": "Крохотная глиняная чашка какао почти скрывается в Костиных ладонях, а за ним в закатном свете гости сидят у небольшого костра."
           }
         },
         {
@@ -388,6 +416,13 @@
           ],
           "calligraphy": {
             "ru": "Широкая душа поместится и на шее."
+          },
+          "picture": "art/doomer/2026-12-13/the-soul-with-a-soft-sign.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Under an outdoor shower beside a tree fern, Kostya closes his eyes and lets the water run over the faded ink above his collar.",
+            "ru": "Под открытым душем рядом с древовидным папоротником Костя закрывает глаза, и вода стекает по выцветшей татуировке над воротником."
           }
         },
         {
@@ -483,6 +518,13 @@
           ],
           "calligraphy": {
             "ru": "Счастье — это когда тебе досталась часть."
+          },
+          "picture": "art/doomer/2026-12-13/the-one-he-kept.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Beside his open hatchback, Kostya sits on a low stone wall and cradles his forearm, where a single curve of ink slips beneath his rolled sleeve.",
+            "ru": "У машины с открытым багажником Костя сидит на низкой каменной ограде, бережно придерживая предплечье, где под закатанным рукавом теряется тонкий росчерк."
           }
         },
         {
@@ -689,5 +731,14 @@
         }
       ]
     }
-  ]
+  ],
+  "frontispiece": {
+    "picture": "art/doomer/2026-12-13/character-sheet.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": {
+      "en": "Kostya stands with his hands in his pockets and his linen shirt pulling at the buttons, beside studies of his downturned face and loosely curled, tattooed hand.",
+      "ru": "Костя стоит, засунув руки в карманы, в тесноватой льняной рубашке, а рядом крупно показаны его лицо в профиль и расслабленная кисть со следами старой татуировки."
+    }
+  }
 }

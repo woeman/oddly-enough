@@ -32,6 +32,13 @@
           ],
           "calligraphy": {
             "ru": "Вера."
+          },
+          "picture": "art/doomer/2026-12-12/the-arrival-of-a-widow.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Vera stands under a flowering frangipani with her battered suitcase at her feet while rain stipples the pool between her and the distant sunbathers.",
+            "ru": "Вера стоит под цветущим франжипани, у её ног потёртый чемодан, а по воде между ней и дальними шезлонгами расходятся круги от дождя."
           }
         },
         {
@@ -106,6 +113,13 @@
           ],
           "calligraphy": {
             "ru": "Навсегда."
+          },
+          "picture": "art/doomer/2026-12-12/love-with-one-letter-wrong.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Vera peers over her glasses, a blue biro poised above the faded ink on a young man’s forearm, while two brown bottles catch the pool lights.",
+            "ru": "Вера смотрит поверх очков, держа синюю ручку над выцветшей татуировкой на предплечье молодого человека, а в стекле двух коричневых бутылок отражаются огни бассейна."
           }
         },
         {
@@ -187,6 +201,13 @@
           ],
           "calligraphy": {
             "ru": "Воин."
+          },
+          "picture": "art/doomer/2026-12-12/the-warrior-of-the-calf.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Beyond a cold glass of lime and ice, Vera’s bespectacled shadow bends across the wet paving towards a guest’s calf, its tattoo blurred to a grey smudge.",
+            "ru": "Рядом со стаканом со льдом и лаймом видна размытая татуировка на икре отдыхающего, а на мокрых плитах — тень склонившейся над ней Веры в очках."
           }
         },
         {
@@ -272,6 +293,13 @@
           ],
           "calligraphy": {
             "ru": "Дыши."
+          },
+          "picture": "art/doomer/2026-12-12/the-soft-sign.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Rain beads on a swimmer’s ribs as Vera points her black eyeliner pencil towards a faded tattoo just below the swimsuit strap.",
+            "ru": "На рёбрах у купальщицы блестят дождевые капли, а Вера указывает чёрным косметическим карандашом на выцветшую татуировку чуть ниже завязки купальника."
           }
         },
         {
@@ -347,6 +375,13 @@
           ],
           "calligraphy": {
             "ru": "Суд идёт!"
+          },
+          "picture": "art/doomer/2026-12-12/the-tribunal.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Vera studies a binder of leafy designs while a Balinese tattooist traces a branch across a client’s back and rain spills from the tin roof.",
+            "ru": "Вера разглядывает в альбоме рисунки листьев, а рядом балийская татуировщица выводит ветку на спине клиента, и с жестяной крыши льёт дождь."
           }
         },
         {
@@ -448,6 +483,13 @@
           ],
           "calligraphy": {
             "ru": "За ваше здоровье!"
+          },
+          "picture": "art/doomer/2026-12-12/without-a-hat.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": {
+            "en": "Vera looks across the empty green-lit pool, her wedding ring lying on the wet tile just beyond her fingertips.",
+            "ru": "Вера смотрит на пустой бассейн с зелёной подсветкой, а на мокрой плитке, чуть поодаль от кончиков её пальцев, лежит обручальное кольцо."
           }
         },
         {
@@ -620,5 +662,14 @@
         }
       ]
     }
-  ]
+  ],
+  "frontispiece": {
+    "picture": "art/doomer/2026-12-12/character-sheet.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": {
+      "en": "Vera appears in profile and full length in her rain-darkened linen coat, with a close view of the thin gold band on her hand.",
+      "ru": "Вера в потемневшем от дождя льняном пальто показана в профиль и в полный рост, а рядом крупным планом видна её рука с тонким золотым кольцом."
+    }
+  }
 }
