@@ -229,6 +229,40 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1))
       problems.push(`${size} ${chapter}: horizontal overflow`);
   }
+  // Keep passage art aligned when the reader changes language or viewport.
+  for (const [edition, chapter] of [
+    ["2026-12-12-vera", "the-arrival-of-a-widow"],
+    ["2026-12-13-kostya", "the-intake"],
+    ["2026-12-14-dmitri", "the-tin"],
+    ["2026-12-15-agafya", "the-unlimited-joy-pass"]
+  ]) {
+    const lang = size === "phone" ? "ru" : "en";
+    route = `#prototypes/doomer/${lang}/${edition}/${chapter}`;
+    await page.goto(base + route);
+    const beats = page.locator(".dm-margin-beat");
+    await beats.first().waitFor();
+    if (await beats.count() < 2) problems.push(size + " " + edition + ": missing margin sketches");
+    for (const beat of await beats.all()) {
+      await beat.scrollIntoViewIfNeeded();
+      const fits = await beat.evaluate(async el => {
+        const img = el.querySelector("img");
+        await img.decode();
+        const art = img.getBoundingClientRect(), copy = el.querySelector(".dm-prose").getBoundingClientRect();
+        if (!img.alt || art.width < 60 || art.left < 0 || art.right > innerWidth) return false;
+        if (innerWidth < 1000) return art.bottom <= copy.top + 1 && copy.width >= el.clientWidth - 1;
+        return el.classList.contains("dm-margin-left") ? art.right <= copy.left : art.left >= copy.right;
+      });
+      if (!fits) problems.push(size + " " + edition + ": sketch or copy extends beyond its column");
+    }
+    if (edition.endsWith("vera")) {
+      const zoom = beats.first().locator("button");
+      await zoom.scrollIntoViewIfNeeded();
+      await page.screenshot({path: join(SHOTS, size + "-doomer-margins.png")});
+      await zoom.click();
+      await page.locator(".dm-viewer[open] img").evaluate(img => img.decode());
+      await page.keyboard.press("Escape");
+    }
+  }
   route = "#prototypes/doomer/en/2026-12-11-friday/facts";
   await page.goto(base + route);
   const facts = page.locator(".dm-facing-facts");

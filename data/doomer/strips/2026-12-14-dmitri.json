@@ -53,6 +53,15 @@
           ],
           "calligraphy": {
             "ru": "Без «и» нет пары."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/the-wristband.webp",
+            "width": 320,
+            "height": 267,
+            "alt": {
+              "en": "A white shipboard wristband curls into a loose ring, its clasp catching the light.",
+              "ru": "Белый корабельный браслет свернулся в кольцо, на застёжке блестит свет."
+            }
           }
         },
         {
@@ -87,6 +96,15 @@
           ],
           "calligraphy": {
             "ru": "Спокойной ночи."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/second-pillow.webp",
+            "width": 378,
+            "height": 342,
+            "alt": {
+              "en": "A dented red tea tin makes a small hollow in a spare cabin pillow.",
+              "ru": "Красная чайная жестянка примяла свободную подушку в каюте."
+            }
           }
         }
       ]
@@ -137,6 +155,15 @@
           ],
           "calligraphy": {
             "ru": "Спасибо, достаточно."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/second-slice.webp",
+            "width": 295,
+            "height": 424,
+            "alt": {
+              "en": "A carver’s fork holds up one almost translucent slice of beef.",
+              "ru": "На поварской вилке висит почти прозрачный ломтик говядины."
+            }
           }
         },
         {
@@ -153,6 +180,15 @@
           ],
           "calligraphy": {
             "ru": "Один и один."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/one-and-one.webp",
+            "width": 357,
+            "height": 310,
+            "alt": {
+              "en": "Two mismatched teacups stand beside a slice of slightly burnt toast.",
+              "ru": "Две разные чашки стоят рядом с ломтиком подгоревшего хлеба."
+            }
           }
         },
         {
@@ -218,6 +254,15 @@
           ],
           "calligraphy": {
             "ru": "Тише."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/blue-wave.webp",
+            "width": 364,
+            "height": 400,
+            "alt": {
+              "en": "A tiny blue wave curves beneath the tattooist’s collar.",
+              "ru": "Из-под воротника татуировщика выглядывает крошечная синяя волна."
+            }
           }
         },
         {
@@ -232,6 +277,15 @@
           ],
           "calligraphy": {
             "ru": "Н — это Надя."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/leningrad-onions.webp",
+            "width": 365,
+            "height": 411,
+            "alt": {
+              "en": "Slivers of onion curl in an old frying pan beside a steaming kettle.",
+              "ru": "В старой сковородке завиваются ломтики лука, рядом дымится чайник."
+            }
           }
         },
         {
@@ -299,6 +353,15 @@
           ],
           "calligraphy": {
             "ru": "Привет — для друзей."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/rommels-cart.webp",
+            "width": 327,
+            "height": 398,
+            "alt": {
+              "en": "A steward’s trolley carries a tower of neatly folded towels.",
+              "ru": "На тележке стюарда высится стопка аккуратно сложенных полотенец."
+            }
           }
         },
         {
@@ -315,6 +378,15 @@
           ],
           "calligraphy": {
             "ru": "До свидания — а не «прощай»."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/phone-card.webp",
+            "width": 373,
+            "height": 345,
+            "alt": {
+              "en": "A thumb rubs the worn corner of a plain prepaid phone card.",
+              "ru": "Большой палец гладит истёртый угол телефонной карточки."
+            }
           }
         },
         {
@@ -381,6 +453,15 @@
           ],
           "calligraphy": {
             "ru": "«Нет» и «да»."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/trivia-night.webp",
+            "width": 372,
+            "height": 353,
+            "alt": {
+              "en": "A microphone and a half-chewed pencil share the corner of a quiz table.",
+              "ru": "На краю стола для викторины лежат микрофон и погрызенный карандаш."
+            }
           }
         },
         {
@@ -412,6 +493,15 @@
           ],
           "calligraphy": {
             "ru": "Светлая память."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/remembrance.webp",
+            "width": 315,
+            "height": 385,
+            "alt": {
+              "en": "A small brass harp casts a repeated pattern of string shadows.",
+              "ru": "Струны маленькой латунной арфы отбрасывают ряд тонких теней."
+            }
           }
         },
         {
@@ -429,6 +519,15 @@
           ],
           "calligraphy": {
             "ru": "Мы."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/the-window-seat.webp",
+            "width": 354,
+            "height": 360,
+            "alt": {
+              "en": "A pair of cabin chairs faces one small oval window.",
+              "ru": "Два кресла в каюте стоят перед одним овальным окном."
+            }
           }
         }
       ]
@@ -480,6 +579,15 @@
           ],
           "calligraphy": {
             "ru": "Вода принимает без бумаг."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/pale-curve.webp",
+            "width": 355,
+            "height": 411,
+            "alt": {
+              "en": "A pale arc of drifting ash dissolves into the ship’s dark wake.",
+              "ru": "Светлая дуга пепла растворяется в тёмном следе корабля."
+            }
           }
         },
         {
@@ -496,6 +604,15 @@
           ],
           "calligraphy": {
             "ru": "Не навсегда. Всегда."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/old-fountain-pen.webp",
+            "width": 350,
+            "height": 257,
+            "alt": {
+              "en": "A teacher’s well-worn capped fountain pen lies beside a closed travel sewing kit.",
+              "ru": "Потёртая учительская перьевая ручка лежит рядом с закрытым дорожным набором для шитья."
+            }
           }
         },
         {
@@ -514,6 +631,15 @@
           ],
           "calligraphy": {
             "ru": "Дом."
+          },
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/cut-band.webp",
+            "width": 331,
+            "height": 295,
+            "alt": {
+              "en": "A short length of cut white wristband lies loose beside a pair of scissors.",
+              "ru": "Рядом с ножницами лежит разрезанный белый браслет."
+            }
           }
         },
         {
@@ -570,7 +696,16 @@
             "Ы ы — a hard “i”; cannot, as a rule, begin a word. мы, “we”. / «ы»: буква, которая не начинает слово.",
             "Е е — “ye”. море, “sea”. / «е»: «йэ».",
             "В в — “v”, though it looks like a B. вода, “water”. / «в», похожая на латинскую B."
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/stilt-house.webp",
+            "width": 378,
+            "height": 347,
+            "alt": {
+              "en": "A tiny timber house on two short stilts leans into a sea breeze.",
+              "ru": "Маленький деревянный домик на двух сваях накренился под морским ветром."
+            }
+          }
         },
         {
           "kind": "panel",
@@ -613,7 +748,16 @@
             "Вода (va-DA) — “water”.",
             "Всегда (fsyeg-DA) — “always”.",
             "Дом (dom) — “home”."
-          ]
+          ],
+          "marginArt": {
+            "picture": "art/doomer/2026-12-14/margins/folded-hedgehog.webp",
+            "width": 376,
+            "height": 343,
+            "alt": {
+              "en": "A hand towel folded like a hedgehog peers over the edge of a bunk.",
+              "ru": "С края койки выглядывает ёжик, сложенный из махрового полотенца."
+            }
+          }
         },
         {
           "kind": "aside",
