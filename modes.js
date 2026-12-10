@@ -82,12 +82,12 @@
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
     if (parts[0] === "doomer") {
-      const {showDoomer} = await import("./js/doomer.js?v=doomer1");
+      const {showDoomer} = await import("./js/doomer.js?v=doomer2");
       if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
     } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
-      const {showYohaku} = await import("./yohaku/reader.js?v=20");
+      const {showYohaku} = await import("./yohaku/reader.js?v=21");
       if (isCurrent()) await showYohaku(views.prototypes, parts[0] === "yohaku" ? parts.slice(1) : [], {navigation:prototypeNavigation("yohaku"), isCurrent});
     }
     if (isCurrent() && focusCollection) {

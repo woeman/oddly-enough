@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v33-fw1-ads30`;
+const CACHE_NAME = `${CACHE_PREFIX}v33-fw2-cols1`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -7,7 +7,7 @@ const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral","magma","a
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=19",
+  "./style.css?v=20",
   "./observatory.css?v=21",
   "./themes.css?v=32",
   "./js/themes.js?v=32",
@@ -40,7 +40,7 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=32-ads30",
-  "./modes.js?v=fw1",
+  "./modes.js?v=fw2",
   "./news.css?v=fw1",
   "./js/news.js?v=fw1",
   "./js/news-instruments.js?v=fw1",
@@ -49,9 +49,10 @@ const SHELL_URLS = [
   "./data/news/desk.json?v=29",
   "./data/news/interim.json?v=29",
   "./prototypes.css?v=doomer1",
-  "./doomer.css?v=doomer1",
-  "./js/doomer.js?v=doomer1",
+  "./doomer.css?v=doomer2",
+  "./js/doomer.js?v=doomer2",
   "./js/disclaimer.js?v=19",
+  "./js/feed-columns.js?v=cols1",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
@@ -64,8 +65,8 @@ const SHELL_URLS = [
   "./data/cedent/press/no-4.json?v=29",
   "./manifest.webmanifest?v=30",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
-  "./yohaku/reader.js?v=20",
-  "./yohaku/reader.css?v=20",
+  "./yohaku/reader.js?v=21",
+  "./yohaku/reader.css?v=21",
   "./yohaku/ja.txt",
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=20",

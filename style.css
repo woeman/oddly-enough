@@ -815,3 +815,30 @@ body.novel-art-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .news-chevron, .news-dropdown > summary.news-summary { transition: none; }
 }
+
+/* ===== Comics feed · desktop columns =====
+   Two columns from 1100px, three on very wide screens (each column stays wide enough to read
+   strip dialogue). js/feed-columns.js turns the grid into a masonry by spanning each card over
+   as many 4px rows as it is tall; without it the cards still sit in an ordinary grid. */
+@media (min-width: 1100px) {
+  #main { max-width: 1400px; padding-inline: 24px; }
+  #main .feed {
+    --feed-gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--feed-gap);
+  }
+  #main .feed.is-masonry { grid-auto-rows: 4px; grid-auto-flow: row dense; row-gap: 0; }
+  #main .feed.is-masonry > .post { margin-bottom: var(--feed-gap); }
+  #main .feed > .post.is-wide, #main .feed > :is(.empty, .loading) { grid-column: 1 / -1; }
+  /* Let portrait ads and photos fill their column instead of letterboxing inside a wide card. */
+  #main .feed .art-figure .artwork,
+  #main .feed .art-figure .artwork[src*="/ad-"] { width: auto; max-width: 100%; max-height: min(980px, 86vh); margin-inline: auto; }
+  #main .feed .art-figure { background: transparent; }
+  #main .feed .post h2 { font-size: clamp(24px, 2.2vw, 32px); }
+  #main .feed .post { scroll-margin-top: 24px; }
+}
+@media (min-width: 1960px) {
+  #main { max-width: 2040px; }
+  #main .feed { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
