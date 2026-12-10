@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}aef2abaa8e`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}4840ffd1f4`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -8,10 +8,10 @@ const MOVING_PLATES = ["dusk","ripple","magma","aurora","tram","organ","moth","l
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=aa0838cf3a",
+  "./style.css?v=1da848af93",
   "./observatory.css?v=ae9e14a9fc",
-  "./themes.css?v=3c31995ae2",
-  "./js/themes.js?v=31456edf9b",
+  "./themes.css?v=ecb6de64e1",
+  "./js/themes.js?v=5a1eb61df4",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",
@@ -40,8 +40,8 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=8f01c8a024",
-  "./modes.js?v=b3a868c79f",
+  "./app.js?v=5344e3c236",
+  "./modes.js?v=e7c62dbac0",
   "./news.css?v=17fbdadb8d",
   "./js/news.js?v=8dedb57f63",
   "./js/news-instruments.js?v=129ac274d2",
@@ -54,9 +54,9 @@ const SHELL_URLS = [
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=b0595ac5ee",
   "./js/doomer.js?v=f0f899463f",
-  "./shell.css?v=9633fdf7ef",
+  "./shell.css?v=ecee65cedd",
   "./js/disclaimer.js?v=04a6dbbad4",
-  "./js/feed-columns.js?v=085ee1cbe7",
+  "./js/feed-columns.js?v=93e90b50bc",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
@@ -69,8 +69,8 @@ const SHELL_URLS = [
   "./data/cedent/press/no-4.json?v=a824382060",
   "./manifest.webmanifest?v=e008f5d2d0",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
-  "./yohaku/reader.js?v=99ee0ad986",
-  "./yohaku/reader.css?v=3182b0ae06",
+  "./yohaku/reader.js?v=4d20c39901",
+  "./yohaku/reader.css?v=3b1f622f3f",
   "./yohaku/ja.txt",
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=6b32eb9282",

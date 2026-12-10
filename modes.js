@@ -91,7 +91,7 @@
     } else if (collection === "thicker-papers") {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
-      const {showYohaku} = await import("./yohaku/reader.js?v=99ee0ad986");
+      const {showYohaku} = await import("./yohaku/reader.js?v=4d20c39901");
       if (isCurrent()) await showYohaku(views.prototypes, parts[0] === "yohaku" ? parts.slice(1) : [], {navigation:prototypeNavigation("yohaku"), isCurrent});
     }
     if (isCurrent() && focusCollection) {
