@@ -7,12 +7,14 @@ html[data-theme="cedent"] {
   --chart-labels:var(--ui-ink); --chart-paper:var(--ui-panel); --chart-grid:var(--ui-line);
 }
 html[data-cover="cedent"] {
-  --jacket:linear-gradient(105deg,#354e69,#2c415c 57%,#344c65);
+  --jacket:url("./art/observatory/ring-sea.webp");
+  --header-focus:56%; --slim-focus:59%;
   --jacket-base:var(--edition-blue);
 }
 html[data-cover="fire"] { --jacket:url("./art/theme-headers/fire.webp"); --jacket-base:#261813; }
 html[data-backdrop="magma"] { --poster:url("./art/theme-backdrops/magma.webp"); }
 @media (max-width:720px) {
+  html[data-cover="cedent"] { --jacket:url("./art/observatory/ring-sea-small.webp"); }
   html[data-backdrop="magma"] { --poster:url("./art/theme-backdrops/magma-mobile.webp"); }
 }
 
@@ -273,16 +275,22 @@ body.observatory .dock.modes .theme-trigger:hover,.note-page .theme-trigger:hove
 #theme-picker .mast-sample { position:relative; height:78px; margin:2px 0 6px; overflow:hidden; border-radius:3px; background:var(--ground); }
 #theme-picker .mast-sample::before { content:""; position:absolute; inset:0; background:var(--jacket,var(--horizon)) center var(--slim-focus,var(--header-focus)) / cover;
   filter:brightness(var(--mast-light)); opacity:var(--mast-opacity); }
+/* The vintage space painting and its original lettered title stay on separate plates. */
+html[data-cover="cedent"] #theme-picker .mast-sample::before,
+html[data-cover="cedent"] body.observatory .observatory-mast::before {
+  background-image:linear-gradient(90deg,#304c6940,#20364d66 50%,#34475a26),var(--jacket);
+  filter:saturate(.58) brightness(var(--mast-light));
+}
 html[data-cover="cedent"] #theme-picker .mast-sample span::after {
-  content:"Oddly Enough"; position:absolute; inset:0; display:grid; place-items:center;
-  color:#ede3ce; font:bold 30px Georgia,serif; letter-spacing:-.055em;
-  opacity:var(--mast-opacity); filter:brightness(var(--mast-light));
+  content:""; position:absolute; inset:0;
+  background:url("./art/observatory/oddly-enough.webp") center / min(66%,280px) auto no-repeat;
+  opacity:var(--mast-opacity); filter:saturate(.54) brightness(var(--mast-light));
 }
 @media screen {
   html[data-cover="cedent"] .mast-signature { align-items:center; justify-content:center; }
   html[data-cover="cedent"] .cedent-wordmark {
-    display:block; color:#eee5d3; font:700 clamp(42px,6.7vw,102px)/1 Georgia,serif;
-    letter-spacing:-.06em; opacity:var(--mast-opacity); filter:brightness(var(--mast-light));
+    display:block; width:clamp(225px,40vw,625px); max-width:78%; height:auto;
+    opacity:var(--mast-opacity); filter:saturate(.54) brightness(var(--mast-light));
   }
   html[data-cover="cedent"] .mast-signature .mast-subtitle { display:none; }
   html[data-cover="cedent"] body.observatory .observatory-mast::after {
@@ -290,7 +298,7 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
   }
   @media (max-width:700px) {
     html[data-cover="cedent"] .mast-signature { padding-top:38px; padding-bottom:15px; }
-    html[data-cover="cedent"] .cedent-wordmark { font-size:clamp(32px,8vw,48px); }
+    html[data-cover="cedent"] .cedent-wordmark { width:clamp(215px,65vw,390px); }
   }
 }
 
