@@ -27,10 +27,13 @@ class CedentFolio extends HTMLElement {
       '<nav class="section-tabs" aria-label="Sections">'+links+'</nav><details class="mobile-sections"><summary>'+esc(shortSections[page.n-1])+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
       '<div class="newsprint">'+(page.n===1?'':'<header class="desk-heading"><div><p>Cedent · '+esc(issue.no)+' / '+page.n+'</p><h1 tabindex="-1">'+esc(page.title)+'</h1>'+(page.blurb?'<div>'+esc(page.blurb)+'</div>':'')+'</div><img src="'+esc(deskSpot)+'" alt="" width="120" height="100"></header>')+
       page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?shortSections[prev.n-1]:'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?shortSections[next.n-1]:'News desk')+' →</a></nav></div>';
+    // Fragment filters resolve within the shadow root, so each edition needs its own definition.
+    const filters = document.getElementById("edition-ink-definitions");
+    if (filters) root.prepend(filters.cloneNode(true));
     // Expose editable text roles to the reader's section-specific ink preferences.
     for (const [role, selector] of Object.entries({
       body:'p,li,dd,td,blockquote', label:'small,time,figcaption,summary,label,.dateline',
-      link:'a,button,select', heading:'h1,h2,h3,h4,h5,h6,h1 a,h2 a,h3 a'
+      link:'a,button,select', heading:'h1,h2,h3,h4,h5,h6,h1 a,h2 a,h3 a,.titlelock a'
     })) {
       for (const element of root.querySelectorAll(selector)) element.part.add(role);
     }

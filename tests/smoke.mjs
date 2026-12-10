@@ -108,6 +108,36 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await page.reload();
   if (await root.getAttribute("data-theme") !== "cedent") problems.push(size + ": fresh visitor default should be Cedent");
+  // Folio filters also resolve inside the shadow root. Compare the rendered drawing to its original.
+  await page.goto(base + "?theme=cedent-inverse#news/cedent/no-4/1");
+  const edition = page.locator("cedent-folio");
+  const engraving = edition.locator(".archive-frieze .art-c img");
+  await engraving.scrollIntoViewIfNeeded();
+  await engraving.evaluate(image => image.decode());
+  await page.waitForFunction(() => [...document.querySelector("cedent-folio").shadowRoot.querySelectorAll("link")].every(link => link.sheet));
+  const themedPlate = await engraving.screenshot();
+  if (await edition.locator(".titlelock a").evaluate(el => getComputedStyle(el).color) !== "rgb(196, 209, 223)")
+    problems.push(size + ": Cedent title lost its inverse ink");
+  await page.locator("[data-open-themes]").click();
+  await picker.locator(".edition-art-settings summary").click();
+  await picker.getByLabel("Match artwork to theme").uncheck();
+  await picker.getByRole("button", {name:"Done"}).click();
+  if (themedPlate.equals(await engraving.screenshot())) problems.push(size + ": folio engraving did not change on screen");
+  await page.reload();
+  await engraving.waitFor({state:"attached"});
+  if (await root.getAttribute("data-artwork") !== "original") problems.push(size + ": original art preference lost on reload");
+  await page.goto(base + "#today");
+  const comic = page.locator(".today-comic-art img");
+  await comic.waitFor();
+  if (await comic.evaluate(el => getComputedStyle(el).filter) !== "none") problems.push(size + ": full-colour comic lost original");
+  await page.locator("[data-open-themes]").click();
+  await picker.locator(".edition-art-settings summary").click();
+  await picker.getByLabel("Match artwork to theme").check();
+  await picker.getByLabel("Include full-colour comics").check();
+  await picker.getByRole("button", {name:"Done"}).click();
+  if (!await comic.evaluate(el => getComputedStyle(el).filter.includes("edition-duotone"))) problems.push(size + ": comic ink option failed");
+  await page.evaluate(key => localStorage.removeItem(key), prefKey);
+  await page.reload();
   // CSS sprite URLs resolve relative to the consuming stylesheet, including in the folio shadow root.
   for (let n = 1; n <= 6; n++) {
     route = `#news/cedent/no-4/${n}`;

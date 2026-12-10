@@ -1369,7 +1369,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
     .fig-chart-title,.fig-chart-caption,.fig-legend,.fig-table table,.fig-table p,.fig-table summary,.fig-gauge-scale,.fig-gauge-note) { color:var(--chart-labels); }
   #newsView .figure-board :is(a,.fig-lens,.fig-gauge-note b,.fig-gauge-mark i,.fig-tip-gap) { color:var(--chart-primary); }
   #newsView .figure-board .fig-tile { background:transparent; border:0; border-top:1px solid color-mix(in srgb,var(--chart-grid) 45%,transparent); border-radius:0; }
-  #newsView .fig-grid line { stroke:var(--chart-grid); stroke-opacity:.5; }
+  #newsView .fig-grid line { stroke:var(--chart-grid); stroke-opacity:.33; stroke-width:.8; }
   #newsView :is(.fig-grid,.fig-ticks) text, #newsView :is(.fig-end,.fig-end-name) { fill:var(--chart-labels); }
   #newsView .fig-end-name { font-family:Georgia,serif; }
   #newsView .fig-legend span:nth-child(2) i { background-image:repeating-linear-gradient(90deg,transparent 0 5px,var(--chart-paper) 5px 7px) !important; }
@@ -1377,7 +1377,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
   #newsView .fig-tip { background:var(--chart-paper); color:var(--chart-labels); border-color:var(--chart-grid); box-shadow:0 2px 8px #0002; }
   #newsView .fig-tip b { color:inherit; }
   #newsView .fig-tip-gap,#newsView .fig-table :is(th,td) { border-color:color-mix(in srgb,var(--chart-grid) 50%,transparent); }
-  #newsView .fig-gauge-track { height:8px; background:color-mix(in srgb,var(--chart-grid) 25%,var(--chart-paper)); box-shadow:none; }
+  #newsView .fig-gauge-track { height:6px; background:color-mix(in srgb,var(--chart-grid) 25%,var(--chart-paper)); box-shadow:none; }
   #newsView .fig-gauge-fill { background:var(--chart-primary); box-shadow:none; }
   #newsView .fig-gauge-prev { background:var(--chart-labels); }
   #newsView .fig-gauge-mark { background:var(--chart-secondary); }
@@ -1391,4 +1391,22 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
   #newsView .fo .fo-arc-glow,#newsView .fo .fo-ray-flame { opacity:0; }
   #newsView .fo-prism .is-focus :is(.fo-ray-label,.fo-ray-end) { fill:var(--chart-labels); filter:none; }
   #newsView .fo-prism .is-on .fo-ray { filter:none; }
+}
+
+@media screen {
+  #newsView .paper-masthead.ced { background:var(--art-paper); color:var(--art-ink); border-color:var(--panel-rule); }
+  #newsView .paper-masthead.ced :is(h2,.ced-tag,.stamp) { color:inherit; }
+}
+
+@media screen {
+  html:not([data-theme="cedent"]) #newsView .news-glossary {
+    --news-sedent:var(--ui-panel); --news-sedent-paper:var(--ui-ink);
+    --news-sedent-rule:var(--panel-rule); --news-sedent-accent:var(--ui-accent);
+  }
+  html:not([data-theme="cedent"]) #newsView .news-glossary .news-glossary-note, html:not([data-theme="cedent"]) #newsView .desk-front .news-glossary h2::after { color:var(--ui-muted); }
+  html:not([data-theme="cedent"]) #newsView .news-glossary-from:hover { color:var(--ui-ink); }
+  #newsView .news-cedent-cta { color:var(--art-ink); background:var(--art-paper); box-shadow:none; border:0;
+    border-block:1px solid var(--panel-rule); border-radius:0; }
+  #newsView .news-cedent-cta:hover { color:var(--art-ink); box-shadow:none; transform:none; }
+  #newsView .news-cedent-cta:hover .news-cedent-cta-label { text-decoration:underline; }
 }

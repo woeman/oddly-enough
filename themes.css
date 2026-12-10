@@ -382,3 +382,20 @@ html:not(.has-lettering) #theme-picker .mast-sample span { position:absolute; in
 .chart-sample .sample-first { stroke:var(--chart-primary); }
 .chart-sample .sample-second { stroke:var(--chart-secondary); stroke-dasharray:4 2; }
 #theme-picker [data-reset-charts] { min-height:38px; border:0; padding:4px 0; color:var(--ui-accent); background:none; text-decoration:underline; cursor:pointer; }
+
+/* Illustrated editions share the same pair of inks across the front page and folio. */
+:root { --art-ink:var(--ui-ink); --art-paper:var(--ground); --folio-accent:var(--ui-accent); }
+html[data-theme="cedent-inverse"] { --art-ink:#c4d1df; }
+html[data-theme="matchbox"] { --art-ink:#7e352b; --art-paper:#e7d3af; --folio-accent:#7d4532; }
+html[data-theme="magma"] { --art-ink:#ded2c8; --art-paper:#302626; }
+html[data-artwork="theme"] { --etching-filter:url(#edition-duotone); }
+html[data-colour-comics="true"] { --comic-filter:url(#edition-duotone); }
+html[data-artwork="original"] { --cartouche-stock:var(--art-paper); }
+@media screen {
+  html[data-artwork="theme"] :is(.today-cedent .today-plate img,.edition-engraving img,.panel-grid .panel svg,
+    [data-art-slot^="today-cedent"].has-art,[data-art-slot="news-dashboard-banner"].has-art) { filter:url(#edition-duotone); }
+  html[data-colour-comics="true"] :is(.artwork,.today-comic-art img,.today-doomer img,.dm-figure img,.dm-viewer img,
+    .dm-index-plate,.dm-cover-art img,.dm-edition-plate img,.novel-plate img,.novel-dialog-stage img) { filter:url(#edition-duotone); }
+}
+#theme-picker .edition-art-settings label { display:flex; gap:9px; align-items:center; min-height:40px; }
+#theme-picker .edition-art-settings label:has(input:disabled) { opacity:.6; }
