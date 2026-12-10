@@ -40,17 +40,18 @@ function prism(def, data) {
   const rays = def.positions.map((p, i) => {
     const y = 22 + i * (204 / (n - 1)), x = 252;
     const focus = data?.focus === p.key;
-    return `<g class="fo-part" data-point="${i}" role="presentation" style="--ray:${RAYS[i % RAYS.length]}"><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-hit"/><path d="M${exit[0]} ${exit[1]}L${x} ${y}" class="fo-ray"/><circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
+    const d = `M${exit[0]} ${exit[1]}L${x} ${y}`;
+    return `<g class="fo-part${focus ? " is-focus" : ""}" data-point="${i}" role="presentation" style="--ray:${RAYS[i % RAYS.length]};--i:${i}"><path d="${d}" class="fo-hit"/><path d="${d}" class="fo-ray" pathLength="100"/>${focus ? `<path d="${d}" class="fo-ray-flame" pathLength="100"/><path d="${d}" class="fo-ray-core" pathLength="100"/>` : ""}<circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
       <g transform="translate(${x + 9} ${y - 9}) scale(.75)" class="fo-emblem">${EMBLEMS[p.emblem] || ""}</g>
-      <text x="${x + 30}" y="${y + 1}" class="fo-ray-label">${esc(p.key)}${focus ? " ★" : ""}</text>${p.tag ? `<text x="${x + 30}" y="${y + 12}" class="fo-ray-tag">${esc(p.tag)}</text>` : ""}</g>`;
+      <text x="${x + 30}" y="${y + 5}" class="fo-ray-label">${esc(p.key)}</text>${focus ? `<g class="fo-flame" transform="translate(${x + 34 + p.key.length * 8.4} ${y - 9}) scale(.6)"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/></g>` : ""}</g>`;
   }).join("");
-  return `<svg class="fo-svg" viewBox="0 0 520 246" aria-hidden="true">
+  return `<svg class="fo-svg" viewBox="0 0 400 246" aria-hidden="true">
     <defs><linearGradient id="foGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset=".55" stop-color="#bfe3ef" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".32"/></linearGradient></defs>
-    <path d="M6 140L114 120" class="fo-beam"/>
+    <path d="M6 140L114 120" class="fo-beam" pathLength="100"/>
     ${rays}
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
     <path d="M${apex}L${base[0]}" class="fo-glass-edge"/>
-  </svg>${data?.focus ? `<p class="fo-caption">★ Sharpest lens on this story: <b>${esc(data.focus)}</b></p>` : ""}`;
+  </svg>${data?.focus ? `<p class="fo-caption fo-sharpest">Sharpest on this story: <b>${esc(data.focus)}</b></p>` : ""}`;
 }
 
 // Emblems for the Prism thinkers, drawn on a 24-unit grid.

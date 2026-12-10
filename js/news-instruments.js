@@ -1,11 +1,11 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=fw3";
+import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=fw4";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=fw3";
+const NEWS_CSS = "./news.css?v=fw4";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
@@ -242,6 +242,25 @@ function withConcepts(text, concepts, used) {
 }
 const conceptOrigin = c => [c.who, c.work ? `<i>${escape(c.work)}</i>` : "", c.year].filter(Boolean).map(v => typeof v === "string" && v.startsWith("<i>") ? v : escape(v)).join(", ");
 
+// The position that matters most on this story: Prism's focus, the heaviest
+// Ethos corner, or the strongest bias. Its pill gets a live flame.
+function sharpestKey(def, entry) {
+  if (!entry) return null;
+  if (entry.focus) return entry.focus;
+  const scores = entry.weights || entry.strength;
+  if (!scores) return null;
+  const [key] = Object.entries(scores).sort((a, b) => b[1] - a[1])[0] || [];
+  return key ?? null;
+}
+
+// Decorative weather for the illustration panel, keyed to the lens's fit.
+function weather(level) {
+  if (level === "frosted") return `<div class="wx" aria-hidden="true"><span class="wx-icicles"></span>${Array.from({length: 14}, (_, i) => `<i class="flake" style="--x:${(i * 37) % 100}%;--d:${6 + (i * 7) % 6}s;--delay:-${(i * 13) % 9}s;--s:${.6 + (i % 4) * .2}"></i>`).join("")}</div>`;
+  if (level === "blazing") return `<div class="wx" aria-hidden="true">${Array.from({length: 9}, (_, i) => `<i class="ember" style="--x:${8 + (i * 29) % 86}%;--d:${3.2 + (i * 5) % 4 * .6}s;--delay:-${(i * 7) % 5}s"></i>`).join("")}</div>`;
+  if (level === "smouldering") return `<div class="wx" aria-hidden="true"><svg class="smoke" viewBox="0 0 60 120"><path d="M30 118c-10-14 10-22 0-38s10-24 0-40-6-22 2-36"/></svg><svg class="smoke smoke-2" viewBox="0 0 60 120"><path d="M30 118c-10-14 10-22 0-38s10-24 0-40-6-22 2-36"/></svg></div>`;
+  return "";
+}
+
 export function showFrameworks(view, stories, edition, defs, storyId, lensId, concepts = {}) {
   view.dataset.newsView = "frameworks";
   if (!stories.length || !defs.length) {
@@ -264,25 +283,40 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const focusIndex = def.positions.findIndex(p => p.key === entry?.focus);
     const start = lensState.position[memoryKey] ?? Math.max(0, focusIndex);
     const fit = entry?.fit;
+    const sharp = sharpestKey(def, entry);
+    const tl = story.tldr;
+    const tldrItems = tl ? [...defs].filter(d => tl.lenses?.[d.id]).sort((a, b) =>
+      (fitRank[readingFor(story, a.id)?.fit?.level] ?? 1) - (fitRank[readingFor(story, b.id)?.fit?.level] ?? 1)) : [];
+    const awake = tldrItems.filter(d => readingFor(story, d.id)?.fit?.level !== "frosted");
+    const asleep = tldrItems.filter(d => readingFor(story, d.id)?.fit?.level === "frosted");
+    const tldrHTML = tl ? `<div class="fw-tldr${lensState.tldr ? " is-open" : ""}">
+            <button type="button" class="tldr-toggle" aria-expanded="${lensState.tldr ? "true" : "false"}" aria-controls="fwTldr"><span class="tldr-bolt" aria-hidden="true">⚡</span><b>TL;DR</b><span class="tldr-hint">${lensState.tldr ? "Hide" : "The whole story in eight lines"}</span><span class="tldr-chev" aria-hidden="true">▾</span></button>
+            <div class="tldr-body" id="fwTldr"><div class="tldr-inner">
+              <p class="tldr-line">${escape(tl.line)}</p>
+              <ul>${awake.map(d => { const lv = readingFor(story, d.id)?.fit?.level; return `<li class="tldr-${lv}${d.id === def.id ? " is-here" : ""}"><a href="${route(story.id)}/${d.id}" data-lens="${d.id}">${fitIcon(lv)}<b>${escape(d.name)}</b></a><span>${escape(tl.lenses[d.id])}</span></li>`; }).join("")}</ul>
+              ${asleep.length ? `<p class="tldr-asleep">${fitIcon("frosted")}<span>Asleep on this story: ${asleep.map(d => `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}">${escape(d.name)}</a> <i>${escape(tl.lenses[d.id])}</i>`).join(" · ")}</span><span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span></p>` : ""}
+            </div></div>
+          </div>` : "";
     view.innerHTML = `<section class="desk-work frameworks-page">
       <div class="fw-bar">
         <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}>${escape(s.title)}</a>`).join("")}</nav>
         <nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
-          return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="fit-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
+          return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
         }).join("")}</nav>
       </div>
       <section class="lens-stage" data-shape="${def.id}" aria-labelledby="lensTitle">
         <div class="lens-left">
-          <div class="lens-object">${objectHTML(def, entry)}</div>
+          <div class="lens-object${fit ? ` wx-${escape(fit.level)}` : ""}">${weather(fit?.level)}${objectHTML(def, entry)}</div>
           <p class="lens-summary">${escape(entry?.summary || def.blurb)}</p>
           ${fit ? `<p class="lens-fit fit-${escape(fit.level)}">${fitIcon(fit.level)}<span><b>${escape(FIT[fit.level]?.[0] || fit.level)}</b> · ${escape(fit.reason)}</span></p>` : ""}
         </div>
         <div class="lens-copy">
           <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
           <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}</h2>
+          ${tldrHTML}
           ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
-          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}">${escape(p.key)}</button>`).join("")}</div>
+          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span></button>`).join("")}</div>
           <div class="lens-reading" aria-live="polite"></div>
         </div>
       </section>
@@ -294,6 +328,8 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       const position = def.positions[index];
       lensState.position[memoryKey] = index;
       stage.querySelectorAll(".lens-points [data-point]").forEach(el => el.setAttribute("aria-pressed", String(Number(el.dataset.point) === index)));
+      const row = stage.querySelector(".lens-points"), pill = row.querySelector(`[data-point="${index}"]`);
+      if (pill && row.scrollWidth > row.clientWidth) row.scrollLeft = Math.max(0, pill.offsetLeft - row.offsetLeft - (row.clientWidth - pill.offsetWidth) / 2);
       stage.querySelectorAll(".fo-part").forEach(el => el.classList.toggle("is-on", Number(el.dataset.point) === index));
       const turn = stage.querySelector(`.fo-part[data-point="${index}"][data-turn]`);
       if (turn) stage.style.setProperty("--turn", turn.dataset.turn + "deg");
@@ -302,7 +338,14 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       const used = new Set();
       const take = entry?.positions?.[position.key];
       const card = position.school ? `<div class="thinker-card" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][index % 7]}">${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
-      stage.querySelector(".lens-reading").innerHTML = card + (take?.length ?
+      const facts = entry?.cards?.[position.key];
+      const sparIndex = facts ? def.positions.findIndex(p => p.key === facts.spar) : -1;
+      const factsHTML = facts ? `<dl class="thinker-facts">
+        <div><dt>Verdict</dt><dd class="verdict-stamp">${escape(facts.verdict)}</dd></div>
+        <div><dt>Watching next</dt><dd>${escape(facts.watch)}</dd></div>
+        ${sparIndex >= 0 ? `<div><dt>Sparring partner</dt><dd><button type="button" class="spar-link" data-point="${sparIndex}" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][sparIndex % 7]}">${escape(facts.spar)} →</button></dd></div>` : ""}
+      </dl>` : "";
+      stage.querySelector(".lens-reading").innerHTML = card + factsHTML + (take?.length ?
         `<h3>${escape(position.key)}</h3>${take.map(p => `<p>${withConcepts(p, concepts, used)}</p>`).join("")}` :
         `<h3>${escape(position.key)}</h3><p class="fw-question">${escape(position.question)}</p><p class="fw-missing">No reading written for this position yet.</p>`);
       const long = entry?.deep?.[position.key];
@@ -342,6 +385,15 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       closePopover(); draw();
       scrollTo({top: y, behavior: "auto"});
       view.querySelector(lensLink ? `[data-lens="${def.id}"]` : `[data-story="${story.id}"]`)?.focus({preventScroll: true});
+      return;
+    }
+    const tldrToggle = event.target.closest(".tldr-toggle");
+    if (tldrToggle) {
+      lensState.tldr = !lensState.tldr;
+      const box = tldrToggle.closest(".fw-tldr");
+      box.classList.toggle("is-open", lensState.tldr);
+      tldrToggle.setAttribute("aria-expanded", String(lensState.tldr));
+      tldrToggle.querySelector(".tldr-hint").textContent = lensState.tldr ? "Hide" : "The whole story in eight lines";
       return;
     }
     const concept = event.target.closest(".concept");

@@ -85,6 +85,10 @@ Each lens entry also carries:
 
 Inside any reading, `{{concept-id}}` or `{{concept-id|shown text}}` marks a concept. The id must exist in `data/news/concepts.json` with `name`, `gist`, `who`, `work` and `year`; the validator rejects unknown ids. Add a concept only when its origin can be named accurately.
 
+Story-level `tldr`: `{"line": "one or two sentences, under 140 characters", "lenses": {"<framework id>": "one punchline under 90 characters", …}}`. It appears under the story title, ordered by fit, with Frosted lenses folded into an "asleep" line.
+
+Prism also takes `cards`: `{"<thinker>": {"verdict": "one or two words", "watch": "the next thing they'd look at", "spar": "<another Prism thinker>"}}`. These appear under the thinker card.
+
 Prism and Ethos position metadata (school, emblem, key idea, and for Ethos a sourced quote) lives in `frameworks.json`, as do each framework's `how` and `use` notes for the small info toggle.
 
 Interim items (`data/news/interim.json`) keep their single `frameworks: [{name, reading}]` list. `editorial/interim-grok.md` covers the morning desk handoff.
