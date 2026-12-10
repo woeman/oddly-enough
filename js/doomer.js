@@ -59,7 +59,7 @@ function remember(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch {}
 
 let dataPromise = null;
 async function fetchJSON(path) {
-  const response = await fetch(DATA_ROOT + path + "?v=20261210-comic", {cache: "no-cache"});
+  const response = await fetch(DATA_ROOT + path + "?v=20261211-friday", {cache: "no-cache"});
   if (!response.ok) throw new Error(`DOOMER ${path} ${response.status}`);
   return response.json();
 }
@@ -136,7 +136,7 @@ function yohakuPage(page, lang, before, after, size) {
   const next = after ? `<a href="${route(lang, after.strip.id, after.id)}">${esc(t.next)} →<strong>${esc(pageTitle(after, lang))}</strong></a>` : `<a href="${route(lang)}">${esc(t.end)} ↗</a>`;
   // Yohaku's story page sets a picture beside the text on wide screens. These strips have no pictures yet,
   // so keep one centred column, and give the narrator's asides a quiet rule. Scoped to .dm-yohaku only.
-  const style = `<style>.dm-yohaku.yh-story{display:block}.dm-yohaku :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn){grid-column:auto;max-width:39rem;margin-inline:auto}.dm-yohaku .yh-prose blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--yh-rule,#cfc9bb);color:var(--yh-muted,#62635d);font-style:italic}.dm-yohaku .yh-prose blockquote em{font-style:normal}.dm-yohaku .yh-prose a{color:var(--yh-copper,#8f502d);text-decoration:underline;text-underline-offset:3px}</style>`;
+  const style = `<style>.yh-book:has(.dm-yohaku){--yh-ink:#23343d;--yh-muted:#62635d;--yh-rule:#cfc9bb;--yh-copper:#8f502d;--novel-ink:var(--yh-ink);margin-top:0}.dm-yohaku.yh-story{display:block}.dm-yohaku :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn){grid-column:auto;max-width:39rem;margin-inline:auto}.dm-yohaku .yh-prose blockquote{margin:1.6em 0;padding:.1em 0 .1em 1.1em;border-left:2px solid var(--yh-rule,#cfc9bb);color:var(--yh-muted,#62635d);font-style:italic}.dm-yohaku .yh-prose blockquote em{font-style:normal}.dm-yohaku .yh-prose a{color:var(--yh-copper,#8f502d);text-decoration:underline;text-underline-offset:3px}</style>`;
   return `${style}<article class="yh-story dm-yohaku">
     <header class="yh-title"><span class="yh-folio">${esc(folio)}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span></header>
     <div class="yh-text-tools"><button type="button" class="yh-size" aria-pressed="${size === "large"}">${esc(t.larger)}</button></div>
@@ -269,7 +269,9 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
     }
     const progress = page ? `<div class="dm-progress" aria-hidden="true"><span></span></div>` : "";
     const yohaku = page?.strip.layout === "yohaku";
-    view.dataset.prototype = yohaku ? "yohaku" : "doomer";
+    // Stay a DOOMER page so the shell keeps the chosen backdrop around the frame (Yohaku's own
+    // stylesheet hides it for the Yohaku prototype); the Yohaku look comes from its classes alone.
+    view.dataset.prototype = "doomer";
     if (yohaku) {
       const back = `<a class="yh-back" href="${route(lang)}">← ${esc(t.back)}</a>`;
       const switcher = `<div class="yh-langs" role="group" aria-label="${esc(t.language)}">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="${l === lang}">${l === "en" ? "English" : "Русский"}</button>`).join("")}</div>`;
