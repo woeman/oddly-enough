@@ -117,7 +117,7 @@ function facingPage(page, lang, navigation) {
   const {strip, section} = page, t = UI[lang];
   const other = lang === "en" ? "ru" : "en";
   const count = strip.sections.filter(s => s.number > 0).length;
-  const folio = page.facts ? dateLabel(strip.date, lang) : two(section.number) + " / " + two(count);
+  const folio = page.facts || !(section.number > 0) ? dateLabel(strip.date, lang) : two(section.number) + " / " + two(count);
   const title = `<header class="dm-opening-title">
     <span class="dm-folio">${esc(pick(strip.title, lang))} · ${esc(folio)}</span>
     <h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1>
@@ -130,10 +130,11 @@ function facingPage(page, lang, navigation) {
       const heading = i === 0 ? title : "";
       const paragraphs = (card[lang] || card.en || []).map(p => `<p>${rich(p)}</p>`).join("");
       if (card.kind === "aside") return `${heading}<aside class="dm-aside" aria-label="${esc(t.aside)}">${paragraphs}</aside>`;
-      if (!card.picture) return `${heading}<div class="dm-prose">${paragraphs}</div>`;
-      const plate = figure(card, pick(card.alt, lang), i === 0, lang);
       const note = card.calligraphy?.ru;
       const ornament = note ? `<p class="dm-ornament" lang="ru">${esc(note)}</p>` : "";
+      // Until a sketch has its picture, its text still carries the calligraphy line.
+      if (!card.picture) return `${heading}<div class="dm-prose">${paragraphs}${ornament}</div>`;
+      const plate = figure(card, pick(card.alt, lang), i === 0, lang);
       return `<section class="dm-illustrated-beat">${heading}${plate}<div class="dm-prose">${paragraphs}${ornament}</div></section>`;
     }).join("");
   }
@@ -239,7 +240,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
         const entries = pages.filter(p => p.strip === strip).map(p => {
           const plate = p.section?.cards.find(card => card.picture);
           const end = plate ? `<img class="dm-index-plate" src="${esc(plate.picture)}" alt="" width="${plate.width}" height="${plate.height}" loading="lazy" decoding="async">` : "↗";
-          return `<li><a href="${route(lang, strip.id, p.id)}"><span class="dm-no">${p.facts ? "§" : two(p.section.number ?? 0)}</span><span>${esc(pageTitle(p, lang))}<small lang="${other}">${esc(pageTitle(p, other))}</small></span><span aria-hidden="true">${end}</span></a></li>`;
+          return `<li><a href="${route(lang, strip.id, p.id)}"><span class="dm-no">${p.facts || !(p.section.number > 0) ? "§" : two(p.section.number)}</span><span>${esc(pageTitle(p, lang))}<small lang="${other}">${esc(pageTitle(p, other))}</small></span><span aria-hidden="true">${end}</span></a></li>`;
         }).join("");
         return `<section class="dm-issue"><h3><span>${esc(dateLabel(strip.date, lang))}</span>${esc(pick(strip.title, lang))}</h3>${strip.dek ? `<p class="dm-dek">${rich(pick(strip.dek, lang))}</p>` : ""}${frieze}<ol>${entries}</ol></section>`;
       }).join("");
