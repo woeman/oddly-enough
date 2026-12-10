@@ -402,7 +402,8 @@ export function createBackdrop(canvas) {
           image=theme==='magma' ? makeLavaLoop(pending) : pending;
           painter.load(image); size(); paint(); schedule();
         };
-        pending.src=path;
+        // Plates belong to the app, including when a nested edition opens them.
+        pending.src = new URL('../' + path, import.meta.url).href;
       }
     }
     size(); schedule();

@@ -62,7 +62,7 @@
     canvas.hidden = !animated;
     if (effects) effects.set(theme, play);
     else if (play && !loading) {
-      loading = import('./theme-motion.js?v=32').then(module => {
+      loading = import('./theme-motion.js?v=33').then(module => {
         effects = module.createBackdrop(canvas);
         apply();
       }).catch(() => { loading = undefined; });
