@@ -592,6 +592,226 @@ const SKETCHES=[
     "caption": "The agent described the block as vacant, although the roots appear to have taken most of it with them.",
     "width": 335,
     "height": 502
+  },
+  {
+    "id": "ad-third-umpire",
+    "title": "Third Umpire Optical",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-11-third-umpire.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "An umpire sights the broken stumps through an observatory telescope. Even a blind umpire could see that. Now he can."
+  },
+  {
+    "id": "ad-southern-cross-removals",
+    "title": "Southern Cross Removals",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-12-southern-cross-removals.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "Nan knits on the verandah as a road train carries off her Queenslander. We moved the whole house. Nan refused to pack."
+  },
+  {
+    "id": "ad-galah-translations",
+    "title": "Galah Translations",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-13-galah-translations.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A pink galah interprets a manager’s announcement for a mechanic. Fluent in management. ‘Restructuring’ means you’re sacked."
+  },
+  {
+    "id": "ad-red-centre-broadband",
+    "title": "Red Centre Broadband",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-14-red-centre-broadband.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "Mum turns the internet crank while Dad types at the family computer. Introducing the family plan. Mum winds. Dad emails."
+  },
+  {
+    "id": "ad-emu-express",
+    "title": "Emu Express",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-15-emu-express.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A postie pedals after the emu carrying his mailbag. Your parcel is out for delivery. So is the bloke catching it."
+  },
+  {
+    "id": "ad-quiet-coast-realty",
+    "title": "Quiet Coast Realty",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-16-quiet-coast-realty.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A wave washes into a coastal flat during the agent’s inspection. Now with direct beach access. Through the kitchen."
+  },
+  {
+    "id": "ad-the-sausage-index",
+    "title": "The Democracy Sausage",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-17-the-sausage-index.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A school polling-place barbecue sells a sausage on bread and charges separately for onions. Your vote is priceless. Onions are two dollars."
+  },
+  {
+    "id": "ad-southern-cross-grid",
+    "title": "Southern Cross Grid",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-18-southern-cross-grid.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "One half of a terrace glows while the other half sits in darkness. Cut your power bill in half. Scheduled blackouts do the rest."
+  },
+  {
+    "id": "ad-wattle-and-daub",
+    "title": "Wattle & Daub Insurance",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-19-wattle-and-daub.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "An insurance assessor visits a flooded pub by tinny. Covered against acts of God. The river was acting alone."
+  },
+  {
+    "id": "ad-civic-paint",
+    "title": "Civic Paint",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-20-civic-paint.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A road painter marks a roundabout around a giant crater. Turn any pothole into a roundabout. One tin of white."
+  },
+  {
+    "id": "ad-the-great-inland-ferry",
+    "title": "The Great Inland Ferry",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-21-the-great-inland-ferry.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A family walks across a dry riverbed past the stranded ferry. Children travel free. So far, everyone walks."
+  },
+  {
+    "id": "ad-wombat-earthworks",
+    "title": "Wombat Earthworks",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-22-wombat-earthworks.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A contractor wombat’s tunnel emerges in the neighbour’s garden. We dig where you want. And occasionally under next door."
+  },
+  {
+    "id": "ad-gumleaf-grammar",
+    "title": "Gumleaf Grammar",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-23-gumleaf-grammar.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "Parents deliver a barrow of salvaged metal to the school bursar. Preparing children for the future. Fees payable in the present."
+  },
+  {
+    "id": "ad-kelpies-on-call",
+    "title": "Kelpies on Call",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-24-kelpies-on-call.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A red kelpie herds office workers into a meeting shed. We get everyone into the same meeting. Getting out is extra."
+  },
+  {
+    "id": "ad-the-bush-telegraph",
+    "title": "The Bush Telegraph",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-25-the-bush-telegraph.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "Neighbours listen in along a sagging telegraph line. Private messages delivered by morning. Public knowledge by lunch."
+  },
+  {
+    "id": "ad-opal-car-parks",
+    "title": "Opal Car Parks",
+    "category": "Outback",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-26-opal-car-parks.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A queue of utes winds around a spiralling underground car park. First hour free. Allow two hours to exit."
+  },
+  {
+    "id": "ad-sundown-pensions",
+    "title": "Sundown Pensions",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-27-sundown-pensions.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A retired couple watch the sea approach their inland home. Retire by the sea. Stay where you are. It’s coming."
+  },
+  {
+    "id": "ad-boomerang-warranties",
+    "title": "Boomerang Warranties",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-28-boomerang-warranties.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "A clerk sends a folded claim sailing back to its owner. No one returns a claim faster. Here’s yours back."
+  },
+  {
+    "id": "ad-the-public-library",
+    "title": "The Last Public Library",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-29-the-public-library.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "Readers enjoy a free library while consultants wait outside with a turnstile. Admission is still free. This has upset several consultants."
+  },
+  {
+    "id": "ad-town-hall-clock",
+    "title": "Councillor’s Clockworks",
+    "category": "Wasteland",
+    "format": "ad",
+    "art": "./assets/comics/in-the-event-of-survival/ad-30-town-hall-clock.webp",
+    "source": "Fictional advertisement · In the Event of Survival",
+    "width": 1024,
+    "height": 1536,
+    "description": "An official adjusts a giant civic clock over an unfinished project. Every project delivered on time. We also supply the clock."
   }
 ];
 const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
