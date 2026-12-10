@@ -137,9 +137,68 @@ function renderArchive(view, records) {
 
 // The front: the edition's engraving and lead with one obvious way into the full Cedent, a scrolling
 // box of the day's headlines beside it, then the sarcastic glossary and a quote under both.
+// The lead engraving rotates through the curated plates in desk.leadArts.
+// The day picks the opening plate, so a reload doesn't restart the cycle on the same picture.
+function leadArtHTML(desk, latest, href) {
+  const arts = desk.leadArts?.length ? desk.leadArts : desk.leadArt ? [{src: desk.leadArt, alt: desk.leadArtAlt}] : [];
+  if (!arts.length) return "";
+  const start = Math.floor(Date.now() / 864e5) % arts.length;
+  const art = arts[start];
+  const link = a => a.page ? `#news/cedent/${encodeURIComponent(latest.id)}/${encodeURIComponent(a.page)}` : href;
+  const dots = arts.length > 1 ? `<span class="lead-dots" role="group" aria-label="Choose an illustration">${arts.map((a, i) => `<button type="button" data-lead="${i}" aria-label="${esc(a.title || `Illustration ${i + 1}`)}"${i === start ? ' aria-current="true"' : ""}></button>`).join("")}</span><button type="button" class="lead-pause" aria-pressed="false" aria-label="Pause the illustrations"></button>` : "";
+  return `<figure class="lead-rotator" data-start="${start}"><div class="lead-frame"><a class="edition-engraving" href="${esc(link(art))}" aria-label="Open the page this illustration comes from"><img src="${esc(art.src)}" alt="${esc(art.alt || "")}" width="1250" height="833"${art.pos ? ` style="object-position:${esc(art.pos)}"` : ""}></a>${dots ? `<div class="lead-controls">${dots}</div>` : ""}</div>${art.title ? `<figcaption><a class="lead-cap" href="${esc(link(art))}">${esc(art.title)}</a></figcaption>` : ""}</figure>`;
+}
+
+function setupLeadRotator(view, desk, latest, href) {
+  const fig = view.querySelector(".lead-rotator");
+  const arts = desk.leadArts;
+  if (!fig || !arts || arts.length < 2) return;
+  const img = fig.querySelector("img"), frame = fig.querySelector(".edition-engraving"), cap = fig.querySelector(".lead-cap");
+  const dots = [...fig.querySelectorAll("[data-lead]")], pauseBtn = fig.querySelector(".lead-pause");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const link = a => a.page ? `#news/cedent/${encodeURIComponent(latest.id)}/${encodeURIComponent(a.page)}` : href;
+  let index = Number(fig.dataset.start) || 0, hovering = false, paused = reduced, timer = 0, token = 0;
+  const preload = i => { const pic = new Image(); pic.src = arts[i].src; return pic; };
+  const show = async i => {
+    const art = arts[i], mine = ++token, pic = preload(i);
+    try { await pic.decode(); } catch { /* show it anyway */ }
+    if (mine !== token || !img.isConnected) return;
+    const swap = () => {
+      img.src = art.src; img.alt = art.alt || ""; img.style.objectPosition = art.pos || "";
+      frame.href = link(art);
+      if (cap) { cap.textContent = art.title || ""; cap.href = link(art); }
+      img.classList.remove("is-fading");
+    };
+    index = i;
+    dots.forEach((dot, n) => dot.toggleAttribute("aria-current", n === i));
+    if (reduced) return swap();
+    img.classList.add("is-fading");
+    setTimeout(swap, 420);
+    preload((i + 1) % arts.length);
+  };
+  const tick = () => {
+    if (!fig.isConnected) return clearInterval(timer);
+    if (!paused && !hovering && !document.hidden) show((index + 1) % arts.length);
+  };
+  const setPaused = value => {
+    paused = value;
+    pauseBtn.setAttribute("aria-pressed", String(value));
+    pauseBtn.setAttribute("aria-label", value ? "Play the illustrations" : "Pause the illustrations");
+  };
+  setPaused(paused);
+  dots.forEach(dot => dot.addEventListener("click", () => show(Number(dot.dataset.lead))));
+  pauseBtn.addEventListener("click", () => setPaused(!paused));
+  fig.addEventListener("pointerenter", () => { hovering = true; });
+  fig.addEventListener("pointerleave", () => { hovering = false; });
+  fig.addEventListener("focusin", () => { hovering = true; });
+  fig.addEventListener("focusout", () => { hovering = false; });
+  preload((index + 1) % arts.length);
+  timer = setInterval(tick, 7000);
+}
+
 function teaserHTML(latest, ced, desk, current) {
   const href = `#news/cedent/${encodeURIComponent(latest.id)}`;
-  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${current && desk.leadArt ? `<a class="edition-engraving" href="${href}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · ${esc(latest.date || "")}</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2><a class="news-cedent-cta" href="${href}"><span class="news-cedent-cta-kicker">The full paper</span><span class="news-cedent-cta-label">Read Cedent ${esc(latest.no)}</span><span class="news-cedent-cta-meta">${latest.pages?.length ? `${latest.pages.length} pages · ` : ""}${latest.words ? `${Number(latest.words).toLocaleString("en-AU")} words · ` : ""}illustrated satire</span><span class="news-cedent-cta-arrow" aria-hidden="true">→</span></a></article>`;
+  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${current ? leadArtHTML(desk, latest, href) : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · ${esc(latest.date || "")}</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2><a class="news-cedent-cta" href="${href}"><span class="news-cedent-cta-kicker">The full paper</span><span class="news-cedent-cta-label">Read Cedent ${esc(latest.no)}</span><span class="news-cedent-cta-meta">${latest.pages?.length ? `${latest.pages.length} pages · ` : ""}${latest.words ? `${Number(latest.words).toLocaleString("en-AU")} words · ` : ""}illustrated satire</span><span class="news-cedent-cta-arrow" aria-hidden="true">→</span></a></article>`;
 }
 
 // First sentence of a paragraph, clipped to a line or two.
@@ -210,6 +269,7 @@ function showDashboard(view, news, ced, satire, desk, extra) {
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
+  if (latest && current) setupLeadRotator(view, desk, latest, `#news/cedent/${encodeURIComponent(latest.id)}`);
   addTabs(view, "dashboard");
   const form = view.querySelector(".news-filters");
   form.addEventListener("submit", event => event.preventDefault());

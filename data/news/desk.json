@@ -2,6 +2,103 @@
  "edition": "no-4",
  "leadArt": "art/cedent/bell.webp",
  "leadArtAlt": "A quarterly filing passes through the SEC window beneath a disabled alarm bell.",
+ "leadArtsNote": "Dashboard rotation, curated from Cedent No. 4: full-scene landscape plates that crop to the wide frame. Spot art on black, portraits, strips, comics and pieces under 700px wide are left out. pos is the CSS object-position focal point; page is the edition page.",
+ "leadArts": [
+  {
+   "src": "art/cedent/no-4/p1-03-the-chip-baron.webp",
+   "alt": "Investors kneel at a mountain of chips. One underwriter brackets the entire pile in his ledger.",
+   "title": "The Chip Baron Accepts Tribute",
+   "page": 1,
+   "pos": "center 15%"
+  },
+  {
+   "src": "art/cedent/no-4/p1-07-chain-of-custody.webp",
+   "alt": "In four adjoining doorways, a risk parcel changes hands until it reaches a waiting customer.",
+   "title": "The Chain of Custody",
+   "page": 1,
+   "pos": "center 40%"
+  },
+  {
+   "src": "art/cedent/no-4/p1-08-fed-and-rba-seesaw.webp",
+   "alt": "An inflation boat passes beneath a seesaw bearing central bankers looking in opposite directions.",
+   "title": "Data-Dependent, Direction-Independent",
+   "page": 1,
+   "pos": "center 20%"
+  },
+  {
+   "src": "art/cedent/no-4/p1-11-risk-free-bond.webp",
+   "alt": "A kneeling bondholder, a yawning trader and a howling dog sit beneath the old Treasury yield.",
+   "title": "He Was Told It Was Risk-Free",
+   "page": 1,
+   "pos": "center 22%"
+  },
+  {
+   "src": "art/cedent/no-4/p1-12-view-from-upstairs.webp",
+   "alt": "An empty chair and open premium ledger overlook an exchange and the houses below it.",
+   "title": "The View from Upstairs",
+   "page": 1,
+   "pos": "center 55%"
+  },
+  {
+   "src": "art/cedent/no-4/p2-04-the-fork-in-the-road.webp",
+   "alt": "From a car dashboard, the road divides between the timber mill and the plantation.",
+   "title": "The Fork in the Road",
+   "page": 2
+  },
+  {
+   "src": "art/cedent/no-4/p2-07-the-adjuster-reports-upstairs.webp",
+   "alt": "A soaked adjuster arrives with the claim. An executive turns his lamp towards the paperwork.",
+   "title": "The Loss Adjuster Reports Upstairs",
+   "page": 2,
+   "pos": "center 35%"
+  },
+  {
+   "src": "art/cedent/no-4/p2-08-policy-wording-in-the-rain.webp",
+   "alt": "Officials shelter policy documents under an umbrella while rain reaches the claimant’s empty chair.",
+   "title": "Cover Protects the Paperwork",
+   "page": 2
+  },
+  {
+   "src": "art/cedent/no-4/p2-09-windscreen-calibration.webp",
+   "alt": "A technician aligns a calibration target with the chipped windscreen while the driver waits.",
+   "title": "Windscreen claims: now a firmware update",
+   "page": 2
+  },
+  {
+   "src": "art/cedent/no-4/p3-02-who-gets-the-keys.webp",
+   "alt": "The director receives a ring of keys. A mill worker waits with a single key in a presentation box.",
+   "title": "Who Gets the Keys",
+   "page": 3,
+   "pos": "center 30%"
+  },
+  {
+   "src": "art/cedent/no-4/p3-05-vip-treatment.webp",
+   "alt": "A server cabinet passes the velvet rope. Several cables trail towards the same socket.",
+   "title": "VIP Treatment for Tech Accumulation",
+   "page": 3,
+   "pos": "center 30%"
+  },
+  {
+   "src": "art/cedent/no-4/p3-07-yield-on-the-pier.webp",
+   "alt": "Investors count a coupon at the end of a pier while a wave rises behind them.",
+   "title": "Yield, Before the Weather Arrives",
+   "page": 3,
+   "pos": "center 30%"
+  },
+  {
+   "src": "art/cedent/no-4/p3-08-below-trigger.webp",
+   "alt": "A missing roof panel frames an assessor checking a wind gauge below its trigger.",
+   "title": "Parametric covers: paid by the anemometer",
+   "page": 3,
+   "pos": "center 40%"
+  },
+  {
+   "src": "art/cedent/no-4/p6-09-the-pressmans-actual-home.webp",
+   "alt": "Gloved hands connect a cable in a cold server aisle.",
+   "title": "The Pressman’s Actual Home",
+   "page": 6
+  }
+ ],
  "metrics": [
   {
    "id": "fed",

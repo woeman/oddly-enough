@@ -1328,3 +1328,33 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .fw-legend { column-gap: .9rem; }
 #newsView .fw-legend > span { display: inline-flex; align-items: center; gap: .3rem; }
 @media (max-width: 560px) { #newsView .fw-legend > span { white-space: normal; } }
+
+/* Lead plate rotator: the dashboard engraving cycles through desk.leadArts. */
+#newsView .lead-rotator { margin: 0 0 .75rem; }
+#newsView .desk-front .news-teaser .lead-rotator .edition-engraving { margin-bottom: 0; overflow: hidden; background: var(--news-sedent-paper); }
+#newsView .lead-rotator .edition-engraving img { transition: opacity .42s ease, transform 7.4s ease-out; transform: scale(1.025); }
+#newsView .lead-rotator .edition-engraving img.is-fading { opacity: 0; transform: scale(1); transition: opacity .42s ease; }
+#newsView .lead-frame { position: relative; }
+#newsView .lead-controls { position: absolute; right: .5rem; bottom: .5rem; display: flex; align-items: center; gap: .3rem; padding: 0 .2rem 0 .35rem; border-radius: 999px; background: rgb(23 38 64 / .72); backdrop-filter: blur(3px); opacity: .55; transition: opacity .2s; }
+#newsView .lead-rotator:is(:hover, :focus-within) .lead-controls { opacity: 1; }
+#newsView .lead-rotator figcaption { margin-top: .45rem; }
+#newsView .lead-cap { color: var(--news-muted); font-size: .84rem; font-style: italic; text-decoration: none; }
+#newsView .lead-cap::before { content: "Plate · "; font-style: normal; letter-spacing: .08em; text-transform: uppercase; font-size: .68rem; color: var(--news-amber); }
+#newsView .lead-cap:hover { color: var(--news-paper); text-decoration: underline; }
+#newsView .lead-dots { display: flex; flex-wrap: nowrap; gap: 2px; flex: 0 0 auto; }
+#newsView .lead-dots button { width: 14px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+#newsView .lead-dots button::after { content: ""; width: 5px; height: 5px; border-radius: 50%; background: rgb(247 240 223 / .45); transition: background .2s, transform .2s; }
+#newsView .lead-dots button:hover::after { background: var(--news-sedent-paper); }
+#newsView .lead-dots button[aria-current]::after { background: var(--news-sedent-accent); transform: scale(1.5); }
+#newsView .lead-pause { flex: 0 0 auto; width: 22px; height: 22px; padding: 0; border: 0; background: none; color: var(--news-sedent-paper); cursor: pointer; font-size: .6rem; line-height: 1; }
+#newsView .lead-pause::before { content: "❚❚"; letter-spacing: -.1em; }
+#newsView .lead-pause[aria-pressed="true"]::before { content: "▶"; }
+#newsView .lead-pause:hover { color: var(--news-sedent-accent); }
+@media (max-width: 1099px) { #newsView .desk-front .news-teaser .lead-rotator .edition-engraving img { aspect-ratio: 1.9; } }
+@media (max-width: 560px) {
+  #newsView .lead-dots button { width: 11px; }
+  #newsView .lead-controls { opacity: .8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #newsView .lead-rotator .edition-engraving img, #newsView .lead-rotator .edition-engraving img.is-fading { transition: none; transform: none; }
+}
