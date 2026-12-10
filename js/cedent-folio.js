@@ -18,7 +18,7 @@ class CedentFolio extends HTMLElement {
     const prev = issue.pages[pageIndex-1], next = issue.pages[pageIndex+1];
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(shortSections[p.n-1] || p.title)+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    root.innerHTML = '<link rel="stylesheet" href="./data/cedent/press/'+issue.id+'.css?v=26"><link rel="stylesheet" href="./cedent-folio.css?v=26">'+
+    root.innerHTML = '<link rel="stylesheet" href="./data/cedent/press/'+issue.id+'.css?v=27"><link rel="stylesheet" href="./cedent-folio.css?v=27">'+
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><span>'+esc(issue.date)+'</span><em>Satirical reinsurance paper</em></div>'+

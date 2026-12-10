@@ -25,8 +25,60 @@
 .newsprint #p6 .lead-block{display:flow-root;padding-top:0}.newsprint #p6 .colophon-portrait{width:40%;max-width:390px;float:right;margin:0 0 20px 26px}.colophon-portrait figcaption{font:700 10px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
 .strip-work{clear:both;margin:18px 0}.strip-panels{display:grid;grid-template-columns:1fr 1fr;gap:12px}.strip-panels>div{border:1px solid var(--hair);background:#fffbef}.strip-panels p{padding:9px 12px;margin:0!important;font:15px/1.45 var(--serif);color:var(--ink)}
 .table-window{max-width:100%;overflow-x:auto;scrollbar-color:#977d57 #e7dfcf}.table-window table{max-width:100%}.newsprint pre{white-space:pre-wrap;overflow-wrap:anywhere}.newsprint img{max-width:100%}
-.newsprint .leads3{grid-template-columns:repeat(2,minmax(0,1fr))!important}.newsprint .leads3>.l3{grid-column:auto!important;grid-row:auto!important;border:0;border-top:2px solid var(--ink);padding:16px 0}.newsprint .leads3 .l3 .body{columns:1!important}.newsprint .leads3 h3{font-size:clamp(25px,2.6vw,37px);line-height:1.1;letter-spacing:-.035em}.archive-frieze{margin-top:34px}
+/* An outline extends beyond a ledger's box. Leave a full gutter between desks. */
+#p1 .leads3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  align-items: start;
+}
+#p1 .leads3 > .l3 {
+  grid-area: auto;
+  padding: 18px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+}
+#p1 .leads3 > .l3:first-child { border-top: 0; }
+#p1 .leads3 .body { columns: 1 !important; }
+#p1 .leads3 h3 {
+  font-size: clamp(25px, 2.6vw, 37px);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+@media (min-width: 900px) {
+  #p1 .leads3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(32px, 3vw, 48px);
+  }
+  #p1 .leads3 > .l3 { border-top: 0; }
+  #p1 .leads-b { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  #p1 .leads-b > .l-w { grid-column: 1; grid-row: 1 / span 2; }
+  #p1 .leads-b > .l-m, #p1 .leads-b > .l-r { grid-column: 2; }
+  #p1 .leads-b > .l-r { border-top: 1px solid var(--hair) !important; }
+}
+.archive-frieze { margin-top: 34px; }
+.archive-frieze .cartouche {
+  left: 30%;
+  top: 44%;
+  width: 40%;
+  height: 23%;
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+.archive-frieze .nameplate {
+  font: bold 8.7cqi/.98 Georgia, serif;
+  letter-spacing: -.055em;
+}
+.archive-frieze .cart-sc { display: none; }
+@container (min-width: 480px) {
+  .archive-frieze .cart-sc {
+    display: block;
+    font: 600 1.45cqi/1.2 var(--label);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+}
 .folio-pager{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:3px double var(--ink);padding:10px clamp(15px,3vw,40px);font-size:14px}.folio-pager a{display:flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-weight:bold}.folio-pager span{font:italic 13px Georgia,serif;white-space:nowrap}
 h1[tabindex="-1"]:focus{outline:none}:focus-visible{outline:3px solid #ae6740;outline-offset:2px}a:hover{text-decoration:underline}.newsprint .plate img{height:auto}.table-window:focus-visible{outline-offset:-3px}
-@media(max-width:720px){.utility{padding-inline:13px;font-size:11px}.utility label{font-size:0}.utility select{font:12px/1.2 var(--label);max-width:165px;min-height:35px}.titlelock{padding:5px 10px 8px}.titlelock a{font-size:58px}.titlelock span{font-size:8px}.dateline{font-size:9px;padding:6px 14px}.dateline em{display:none}.section-tabs{display:none}.mobile-sections{display:block;border-bottom:1px solid var(--rule);padding:0 14px}.mobile-sections summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;cursor:pointer;font:italic 15px Georgia,serif}.mobile-sections summary span{font:600 12px var(--label);color:var(--rust)}.mobile-sections nav{display:grid;grid-template-columns:1fr 1fr;padding-bottom:8px}.newsprint{padding:17px 15px 24px}.lead-spread{grid-template-columns:1fr;gap:14px}.cover-title{font-size:clamp(29px,7.8vw,45px);line-height:1.065}.lead-copy>.deck{font-size:17px}.lead-copy>.kicker{margin-bottom:8px}.lead-spread figcaption{font-size:13px}.newsprint .leads3{display:block!important}.newsprint .leads3>.l3{margin-bottom:18px}.newsprint .body p,.cover-story>.body p{font-size:17px;line-height:1.62}.story-float,.brief .story-float,.l3 .story-float,.newsprint #p6 .colophon-portrait{width:100%;max-width:none;float:none;margin:12px 0}.strip-panels{grid-template-columns:1fr;gap:15px}.desk-heading img{width:66px;height:78px}.desk-heading>div>div{font-size:15px}.desk-heading{gap:8px}.table-window table{font-size:14px}.newsprint .table-window :is(td,th){word-break:normal}.folio-pager{font-size:12px}.archive-frieze .wing{display:none}}
+@media(max-width:720px){.utility{padding-inline:13px;font-size:11px}.utility label{font-size:0}.utility select{font:12px/1.2 var(--label);max-width:165px;min-height:35px}.titlelock{padding:5px 10px 8px}.titlelock a{font-size:58px}.titlelock span{font-size:8px}.dateline{font-size:9px;padding:6px 14px}.dateline em{display:none}.section-tabs{display:none}.mobile-sections{display:block;border-bottom:1px solid var(--rule);padding:0 14px}.mobile-sections summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;cursor:pointer;font:italic 15px Georgia,serif}.mobile-sections summary span{font:600 12px var(--label);color:var(--rust)}.mobile-sections nav{display:grid;grid-template-columns:1fr 1fr;padding-bottom:8px}.newsprint{padding:17px 15px 24px}.lead-spread{grid-template-columns:1fr;gap:14px}.cover-title{font-size:clamp(29px,7.8vw,45px);line-height:1.065}.lead-copy>.deck{font-size:17px}.lead-copy>.kicker{margin-bottom:8px}.lead-spread figcaption{font-size:13px}.newsprint .body p,.cover-story>.body p{font-size:17px;line-height:1.62}.story-float,.brief .story-float,.l3 .story-float,.newsprint #p6 .colophon-portrait{width:100%;max-width:none;float:none;margin:12px 0}.strip-panels{grid-template-columns:1fr;gap:15px}.desk-heading img{width:66px;height:78px}.desk-heading>div>div{font-size:15px}.desk-heading{gap:8px}.table-window table{font-size:14px}.newsprint .table-window :is(td,th){word-break:normal}.folio-pager{font-size:12px}.archive-frieze .wing{display:none}}
 @media print{.utility,.section-tabs,.mobile-sections,.folio-pager{display:none}.folio{box-shadow:none}.newsprint{padding:0}.newsprint details.jfold>summary{display:none}}
