@@ -59,7 +59,7 @@ function remember(lang) { try { localStorage.setItem(LANG_KEY, lang); } catch {}
 
 let dataPromise = null;
 async function fetchJSON(path) {
-  const response = await fetch(DATA_ROOT + path);
+  const response = await fetch(DATA_ROOT + path + "?v=20261210-comic", {cache: "no-cache"});
   if (!response.ok) throw new Error(`DOOMER ${path} ${response.status}`);
   return response.json();
 }

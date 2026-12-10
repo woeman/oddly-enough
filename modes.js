@@ -82,7 +82,7 @@
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
     if (parts[0] === "doomer") {
-      const {showDoomer} = await import("./js/doomer.js?v=doomer3");
+      const {showDoomer} = await import("./js/doomer.js?v=doomer4");
       if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
     } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
