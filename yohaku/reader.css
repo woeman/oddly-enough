@@ -60,11 +60,26 @@ body[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"])::after {di
 @media(max-width:640px){.yh-cover {display:flex;flex-direction:column;align-items:stretch;gap:20px;padding-top:0}.yh-cover h1 {font-size:clamp(38px,9.6vw,50px)}.yh-cover-type>span {font-size:17px}.yh-index ol {grid-template-columns:1fr}.yh-title{margin:8px 0 16px}.yh-tools{padding:10px 0}.yh-story figure{margin-inline:calc(-1 * clamp(16px,4.5vw,52px))}.yh-intro{margin:16px 0 6px}.yh-story .yh-plate{max-height:55svh}.yh-text-tools {padding-top:4px}}
 @media print{.yh-tools,.yh-text-tools,.yh-turn,.prototype-shelf {display:none!important}.yh-plate{max-height:70mm;object-fit:contain}}
 
-/* Desktop: the plate stays in view on the left while the story is read on the right. */
+.yh-plates { display:contents; }
+.yh-extra { display:none; }
+
+/* Desktop facing page: keep the picture sequence in reading order beside the prose. */
 @media (min-width:1100px) {
   body #protoView[data-prototype="yohaku"]:has(.yh-story) {max-width:1320px}
   .yh-story {display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;column-gap:clamp(36px,4vw,64px);align-items:start}
-  .yh-story figure {grid-column:1;grid-row:1 / -1;position:sticky;top:24px;max-width:none;margin:0}
+  .yh-plates {
+    grid-column:1; grid-row:1 / -1; min-width:0;
+    display:grid; gap:clamp(12px,1.8vw,24px); align-content:start;
+  }
+  .yh-story figure {max-width:none;margin:0}
+  .yh-extra {display:block}
+  .yh-extra img {display:block; width:100%; height:auto; object-fit:contain}
+  .yh-scene {width:78%}
+  .yh-scene:last-child {justify-self:end}
+  .yh-ornament {width:min(65%,260px); justify-self:center; mix-blend-mode:multiply}
+  .yh-ornament img {max-height:74px}
+  .yh-plates:has(.yh-ornament) {padding-top:clamp(12px,2vw,28px)}
+  .yh-plates:has(.yh-extra:nth-child(3)) .yh-scene {width:65%}
   .yh-story .yh-plate {max-height:calc(100vh - 64px)}
   .yh-story :is(.yh-title,.yh-text-tools,.yh-prose,.yh-turn) {grid-column:2;max-width:36rem;margin-inline:0}
   .yh-story .yh-title {margin-top:0}
