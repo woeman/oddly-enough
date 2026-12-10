@@ -5,7 +5,7 @@ import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=2d01fa0863";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=c1796011ed";
+const NEWS_CSS = "./news.css?v=21928fdae2";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
