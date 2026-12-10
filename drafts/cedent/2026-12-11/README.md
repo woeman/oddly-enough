@@ -43,3 +43,9 @@
 **Politics watch.** At 16:55 UTC on 10 December, the Knesset was still debating Gadi Eisenkot’s proposed government. The confidence vote was expected around 18:30 UTC (05:30 AEDT). Hold the outcome for a recorded vote. [Guardian live report](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates) · [AP coverage](https://apnews.com/article/3660bfb5a382129737304048e7d66a1b)
 
 The available European equity report still quoted 10:04 GMT. No closing figure or new plate was added. The Australian government, prudential regulator and maritime alert pages were also checked. [Reuters](https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/) · [PM releases](https://www.pm.gov.au/media) · [APRA](https://www.apra.gov.au/news-and-publications) · [UKMTO](https://www.ukmto.org/maritime-security-alerts)
+
+## 05:13 AEDT · 11 December
+
+**London close.** The FTSE 100 finished Thursday 10 December at 10,877.32, down 0.92% from Wednesday’s record close. The FTSE 250 fell 0.91%. This supplies a closing figure for the UK markets brief. The earlier entry refers to the separate pan-European index. [Reuters closing report](https://www.reuters.com/world/uk/ftse-100-slips-financials-energy-stocks-drag-2026-12-10/)
+
+**Politics watch.** Live reporting updated at 18:08 UTC still described debate on the proposed Israeli government. The confidence vote remains the next verifiable event. [Guardian live coverage](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates)
