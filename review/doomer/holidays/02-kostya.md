@@ -1,4 +1,4 @@
-ODDLY ENOUGH / THE HINTERLAND / 18.XII.2026
+ODDLY ENOUGH / THE HINTERLAND / 13.XII.2026
 
 # D O O M E R
 
@@ -18,16 +18,16 @@ If you are fond of tidy beginnings, I must warn you that this is not one, and th
 
 Kostya arrived at Wholeness Ridge on his twelfth day without a drink, a number easily written and not at all easily carried. On the reception form, beside *Name*, he wrote КОСТЯ, in the alphabet he had mostly mislaid.
 
-К, О and Т read as you would hope: three letters who may safely be left alone with the cheese. С looks like a C, says S, and cannot be trusted. Я, an R that has turned round to see who is behind it, says *ya*, and on its own means *I*. A language that spells *I* backwards understands something about people.
+К, О and Т read as you would hope: three letters who may safely be left alone with the cheese. С looks like a C, says S, and cannot be trusted. Я, at the end, says *ya*, and has a story of its own, which belongs to another holiday.
 
 **RU**
 Если вы любите аккуратные начала, предупреждаю: это не из их числа, и вам, пожалуй, милее книга про стену. Стены начинаются аккуратно.
 
 Костя прибыл в «Хребет Целостности» на двенадцатый день без выпивки — число, которое легко записать и совсем нелегко нести. В анкете, напротив слова «Имя», он вывел КОСТЯ — тем алфавитом, который по большей части растерял.
 
-К, О и Т читаются так, как вы надеетесь: три буквы, которых на любой вечеринке можно спокойно оставить наедине с сыром. С похожа на латинскую C, читается «с», и доверять ей нельзя. Я — латинская R, обернувшаяся посмотреть, кто идёт сзади; читается «я» и само по себе значит «я». Язык, пишущий «я» задом наперёд, кое-что понимает про людей.
+К, О и Т читаются так, как вы надеетесь: три буквы, которых на любой вечеринке можно спокойно оставить наедине с сыром. С похожа на латинскую C, читается «с», и доверять ей нельзя. Я, в конце, читается «я», и у неё своя история, которая принадлежит другим каникулам.
 
-*Я — буква, которая оглядывается.*
+*К, О и Т — им можно доверить сыр.*
 
 ### Card 2
 
@@ -40,7 +40,7 @@ He offered a menu. Soul Retrieval was $340. Soul Retrieval Plus, which returned 
 
 "Shall I add a Soul Retrieval?"
 
-"Нет," said Kostya: *nyet*, written with an Н that is secretly an N, an Е that begins with a *y*, and a Т that is simply honest. Its opposite, да, is *da*: a small house (Д) with a plain А on the doorstep. He used the first far more often.
+"Нет," said Kostya: *nyet*, written with an Н that is an N, an Е that begins with a *y*, and a Т that is simply honest. Its opposite, да, is *da*: a Д and a plain А, standing together as if waiting to be let in. He used the first far more often.
 
 **RU**
 Стойка регистрации была цельной плитой старого эвкалипта, отшлифованной до полного забвения собственного происхождения. За ней стоял Джаспер — в овсяном льне.
@@ -51,57 +51,61 @@ He offered a menu. Soul Retrieval was $340. Soul Retrieval Plus, which returned 
 
 — Добавить вам возвращение души?
 
-— Нет, — сказал Костя. Читается «нет», а пишется через Н, которая втайне N, через Е, начинающуюся с «й», и через Т, которая просто честна. Противоположное слово, «да», — маленький домик (Д) и простая А на пороге. Первым словом он пользовался куда чаще.
+— Нет, — сказал Костя. Читается «нет», а пишется через Н, которая на деле N, через Е, начинающуюся с «й», и через Т, которая просто честна. Противоположное слово, «да», — Д и простая А, стоящие рядом, будто ждут, чтобы их впустили. Первым словом он пользовался куда чаще.
 
 *Нет. Короткое слово, долгая оборона.*
 
 ### Card 3
 
 **EN**
-The laser clinic occupied the old stables, where horses had once been persuaded of things, and where people now were. Nurse Imogen, nineteen years in theatres, called her presence "a rostering matter".
+The laser clinic occupied the old stables, where horses had once been persuaded of things, and where people now were. Nurse Deb, nineteen years in theatres, called her presence "a rostering matter".
 
 "I'll need to see everything," she said.
 
-It took some time. A wolf behind the left shoulder. A word across the shoulders; another across the chest. Letters on the wrist, on both forearms, and on the arm once the thickest in the district.
+It took some time. A wolf behind the left shoulder. A word across the shoulders; another across the chest. Letters on the neck, on both forearms, and on the arm that had once won arm-wrestles across the district.
 
-She began with the wolf, which carried a single word: ВОЛК. В looks like a B and says V, which has caused more trouble than any other letter. Л is an L wearing a small roof. *Volk.* Wolf.
+She began with the wolf, which carried a single word: ВОЛК. В looks like a B and says V. Л is an L. *Volk.* Wolf.
 
-"Seventeen years old," said Kostya, of the tattoo. "I thought I was one."
+"I was seventeen," said Kostya. "I thought I was one."
+
+Deb wrote this down under *History*, where it was, I suspect, the only entry that was true.
 
 **RU**
-Лазерная клиника занимала старые конюшни, где когда-то лошадей в чём-то убеждали, а теперь убеждали людей. Медсестра Имоджен девятнадцать лет проработала в операционных и называла своё присутствие здесь «вопросом графика».
+Лазерная клиника занимала старые конюшни, где когда-то лошадей в чём-то убеждали, а теперь убеждали людей. Медсестра Деб девятнадцать лет проработала в операционных и называла своё присутствие здесь «вопросом графика».
 
 — Мне нужно увидеть всё, — сказала она.
 
-Это заняло время. Волк за левым плечом. Слово поперёк плеч, другое — поперёк груди. Буквы на запястье, на обоих предплечьях и на руке, когда-то самой толстой в районе.
+Это заняло время. Волк за левым плечом. Слово поперёк плеч, другое — поперёк груди. Буквы на шее, на обоих предплечьях и на руке, которая когда-то выигрывала армрестлинг по всему району.
 
-Она начала с волка, у которого было всего одно слово: ВОЛК. В похожа на латинскую B, а читается «в» — из-за этого в алфавите случилось больше неприятностей, чем из-за любой другой буквы. Л — это L под маленькой крышей. «Волк».
+Она начала с волка, у которого было всего одно слово: ВОЛК. В похожа на латинскую B, а читается «в». Л — это L. «Волк».
 
-— Этой татуировке семнадцать лет, — сказал Костя. — Я думал, что я такой.
+— Мне было семнадцать, — сказал Костя. — Я думал, что я волк.
+
+Деб записала это в графу «Анамнез», где это была, подозреваю, единственная правдивая запись.
 
 *Не всякий волк — волк.*
 
 ### Card 4
 
 **EN**
-Before treatment Imogen read aloud the consent form. Laser removal, it said, was "a process, not an event", a phrase which here means *you will be returning, with money*. The laser, having neither opinions nor a conscience, would take the letters in whatever order it found them least loyal.
+Before treatment Deb read aloud the consent form. Laser removal, it said, was "a process, not an event", a phrase which here means *you will be returning, with money*. The laser, having neither opinions nor a conscience, would take the letters in whatever order it found them least loyal.
 
-"How are you feeling?" said Imogen.
+"How are you feeling?" said Deb.
 
 He had many answers, of the kind that English, in a man his size, declines to produce.
 
-"Нормально," said Kostya. *Nar-MAL-na*: normal, which is Russian for *fine*, and which, like its English cousin, can carry a whole house on its back. Near its end sits a small silent sign, the soft one, whom we shall meet properly in due course.
+"Нормально," said Kostya. *Nar-MAL-na*: normal, which is Russian for *fine*, and which, like its English cousin, can carry a whole house on its back. Near its end sits a small silent sign, the soft one, which will matter later.
 
 *It was the shortest answer he owned to the longest question.*
 
 **RU**
-Перед процедурой Имоджен зачитала форму согласия. Лазерное удаление, говорилось в ней, — «процесс, а не событие»: фраза, которая здесь означает «вы вернётесь, и с деньгами». Лазер, не имеющий ни мнений, ни совести, возьмёт буквы в том порядке, в каком сочтёт их наименее верными.
+Перед процедурой Деб зачитала форму согласия. Лазерное удаление, говорилось в ней, — «процесс, а не событие»: фраза, которая здесь означает «вы вернётесь, и с деньгами». Лазер, не имеющий ни мнений, ни совести, возьмёт буквы в том порядке, в каком сочтёт их наименее верными.
 
-— Как вы себя чувствуете? — спросила Имоджен.
+— Как вы себя чувствуете? — спросила Деб.
 
 Ответов у него было много — из тех, которые английский язык в человеке такой комплекции производить отказывается.
 
-— Нормально, — сказал Костя. «Нормально»: слово, которое значит «в порядке» и которое, как и его английский родич, способно утащить на спине целый дом. Ближе к концу в нём сидит маленький безмолвный знак, мягкий, — с ним мы познакомимся как следует в своё время.
+— Нормально, — сказал Костя. «Нормально»: слово, которое значит «в порядке» и которое, как и его английский родич, способно утащить на спине целый дом. Ближе к концу в нём сидит маленький безмолвный знак, мягкий, — он ещё сыграет свою роль.
 
 <i>Это был самый короткий его ответ на самый длинный вопрос.</i>
 
@@ -134,22 +138,22 @@ He stood on the verandah, watching mist lift off the paddock. The Russian for *m
 ### Card 2
 
 **EN**
-The first treatment was at seven. The Russian for *laser* is лазер: Л, the little roof; А; З, a 3 that says *z*; Е; Р. *LAH-zyer.* Imogen set it to "a suggestion", and Kostya braced himself, a thing he had always done well.
+The first treatment was at seven. The Russian for *laser* is лазер: Л; А; З, which says *z*; Е; Р. *LAH-zyer.* Deb set it to "a suggestion", and Kostya braced himself, a thing he had always done well.
 
-"Rubber band," said Imogen. "Flicked by someone with a grudge."
+"Rubber band," said Deb. "Flicked by someone with a grudge."
 
-It was rather like being asked a question, very sharply, by an aunt. The wolf did not struggle. Pigment, like regret, does not leave in one piece. It breaks into smaller grievances and goes off in all directions.
+It was rather like being asked a question, very sharply, by an aunt. The wolf did not struggle. Pigment, like regret, does not leave in one piece. It breaks into smaller grievances and goes off in all directions. Some ends up in the lymph nodes, where the body files what it cannot read.
 
-When Imogen lifted the handpiece away, the wolf looked slightly the worse for it. Its last letter had gone faint, then fainter, and then, as they watched, was gone.
+When Deb lifted the handpiece away, the wolf looked slightly the worse for it. Its last letter had gone faint, then fainter, and then, as they watched, was gone.
 
 **RU**
-Первый сеанс назначили на семь. По-русски «лазер» пишется ЛАЗЕР: Л — маленькая крыша; А; З — тройка, которая читается «з»; Е; Р. «Ла-зер». Имоджен выставила его на то, что называла «предложением», и Костя собрался, а это он всегда делал хорошо.
+Первый сеанс назначили на семь. По-русски «лазер» пишется ЛАЗЕР: Л; А; З, которая читается «з»; Е; Р. «Ла-зер». Деб выставила его на то, что называла «предложением», и Костя собрался, а это он всегда делал хорошо.
 
-— Резинка, — сказала Имоджен. — Которую щёлкнул человек с обидой.
+— Резинка, — сказала Деб. — Которую щёлкнул человек с обидой.
 
-Это было похоже на резкий вопрос, заданный тётей. Волк не сопротивлялся. Пигмент, как и сожаление, не уходит целиком: он распадается на мелкие обиды и разбегается во все стороны.
+Это было похоже на резкий вопрос, заданный тётей. Волк не сопротивлялся. Пигмент, как и сожаление, не уходит целиком: он распадается на мелкие обиды и разбегается во все стороны. Часть оседает в лимфоузлах — туда тело подшивает то, чего не может прочесть.
 
-Когда Имоджен убрала наконечник, волк выглядел несколько хуже. Последняя его буква побледнела, потом ещё сильнее, а потом, пока они смотрели, исчезла совсем.
+Когда Деб убрала наконечник, волк выглядел несколько хуже. Последняя его буква побледнела, потом ещё сильнее, а потом, пока они смотрели, исчезла совсем.
 
 *Лазер не спрашивает, какая буква любимая.*
 
@@ -160,7 +164,7 @@ What remained was ВОЛ.
 
 *Vol.* An ox. Not a wolf, but the slower, broader, more patient animal, which pulls the plough until told to stop, and is told later than it would like. The Russians say *to work like an ox*, работать как вол, where the English, with customary snobbery, say *like a dog*. The Russians chose a bigger animal and a longer shift.
 
-"Oh," said Imogen, with the delicacy of a woman who had watched things go wrong in the dark. "I'm so sorry. We can—"
+"Oh," said Deb, with the delicacy of a woman who had watched things go wrong in the dark. "I'm so sorry. We can—"
 
 "No," said Kostya, looking at the ox. "It's accurate."
 
@@ -171,7 +175,7 @@ On the door he had never been the wolf. He had been the animal that carries othe
 
 «Вол». Не волк, а животное помедленнее, пошире и терпеливее, которое тянет плуг, пока ему не скажут остановиться, и которому говорят об этом позже, чем ему бы хотелось. Русские говорят «работать как вол», тогда как англичане по обыкновению свысока говорят «как собака». Русские выбрали зверя покрупнее и смену подольше.
 
-— О, — сказала Имоджен с деликатностью женщины, видевшей, как в темноте всё идёт не так. — Мне очень жаль. Мы можем…
+— О, — сказала Деб с деликатностью женщины, видевшей, как в темноте всё идёт не так. — Мне очень жаль. Мы можем…
 
 — Не надо, — сказал Костя, глядя на вола. — Это точно.
 
@@ -214,18 +218,18 @@ The letter that had left was К, the same K he had written on the form. On its o
 ### Card 1
 
 **EN**
-Before the Ridge, before the stables, there had been the channel. It was called *Kostya Iron*, and it had three thousand, one hundred and fourteen subscribers, of whom, I estimate, two thousand were his sister, who had been thorough.
+Before the Ridge, before the stables, there had been the channel. It was called *Kostya Iron*, and it had three thousand, one hundred and fourteen subscribers, of whom, I estimate, two thousand were his sister, Marina, who had been thorough.
 
 For nine years he had filmed himself in a rented garage, lifting enormous weights and explaining, in the voice of a man reading a ransom note, the benefits of sleep. He sold sachets of powdered greens, the colour of a swamp and tasting of the idea of one.
 
-Lifters call weights железо: *iron*. Ж is a beetle fallen on its back, and says *zh*, as in *measure*. Then Е, Л, Е, З, О. The beetle was the only letter that looked as tired as he did.
+Lifters call weights железо: *iron*. Ж says *zh*, and is built like a man under a barbell: arms up, legs braced, going nowhere. Then Е, Л, Е, З, О. It was the only letter that looked as tired as he did.
 
 **RU**
-До «Хребта», до конюшен был канал. Он назывался «Костя Железо», и подписчиков у него было три тысячи сто четырнадцать, из которых, по моей оценке, две тысячи были его сестрой — женщиной основательной.
+До «Хребта», до конюшен был канал. Он назывался «Костя Железо», и подписчиков у него было три тысячи сто четырнадцать, из которых, по моей оценке, две тысячи были его сестрой Мариной — женщиной основательной.
 
 Девять лет он снимал себя в тусклом свете арендованного гаража: поднимал огромные веса и голосом человека, читающего записку с требованием выкупа, объяснял пользу сна. Он продавал пакетики порошковой зелени — цвета болота и на вкус как мысль о болоте.
 
-Штангисты зовут вес «железом». Ж — жук, упавший на спину; английскому для него придётся позаимствовать звук из середины слова *measure*. Дальше Е, Л, снова Е, З, О. Жук был единственной буквой, которая выглядела такой же усталой, как он.
+Штангисты зовут вес «железом». Ж читается «ж» и устроена как человек под штангой: руки вверх, ноги в упор, и ни с места. Дальше Е, Л, снова Е, З, О. Это была единственная буква, которая выглядела такой же усталой, как он.
 
 *Железо не лжёт. Оно просто тяжёлое.*
 
@@ -236,7 +240,7 @@ Across his back, shoulder to shoulder, in an arc that had cost a hundred and six
 
 ПОБЕДА. *Pa-BYE-da.* Victory.
 
-Study it as one studies a bridge before crossing. П is a doorway, and says P: the Greeks' *pi*, and nothing to do with pie. Then О. Then Б, a 6 that believes it is a B, and says *b*. Then Е, Д the little house, and А.
+Study it as one studies a bridge before crossing. П says P, and will be the first to leave. Then О, which will go with it. Then Б, which says *b*. Then Е, Д and А, which will stay, and you will see why.
 
 The tattooist had asked whether he wanted to wait until he had actually won.
 
@@ -247,7 +251,7 @@ The tattooist had asked whether he wanted to wait until he had actually won.
 
 ПОБЕДА. «По-бе-да». Победа.
 
-Изучим её, как изучают мост перед переправой. П — дверной проём, читается «п»: та самая греческая «пи», и к пирогу отношения не имеет. Потом О. Потом Б — шестёрка, считающая себя буквой B, читается «б». Потом Е, потом Д — домик, и А.
+Изучим её, как изучают мост перед переправой. П читается «п» и уйдёт первой. Потом О, которая уйдёт вместе с ней. Потом Б, которая читается «б». Потом Е, Д и А, которые останутся, — и вы увидите почему.
 
 Мастер спросил, не хочет ли он подождать, пока действительно победит.
 
@@ -264,7 +268,7 @@ It did not take them politely, or together. The П went first, falling out of th
 
 *Bee-DA.* Trouble. The sort of thing that arrives uninvited and stays for dinner. Etymologists, who are seldom contradicted because seldom understood, suggest that *victory* is merely *trouble* with a prefix. The prefix is ПО-, a small word that does a surprising number of things, and which had stood in front of the trouble for nine years, looking like triumph.
 
-Imogen glanced at the screen, then at Kostya's back, and was kind enough to say nothing.
+Deb glanced at the screen, then at Kostya's back, and was kind enough to say nothing.
 
 **RU**
 На третье утро программы лазер забрал ПО.
@@ -273,14 +277,14 @@ Imogen glanced at the screen, then at Kostya's back, and was kind enough to say 
 
 «Бе-да». Несчастье. Неприятность, которая приходит без приглашения и остаётся на ужин. Этимологи, которым редко возражают, потому что редко понимают, полагают, что «победа» — это всего-навсего «беда» с приставкой. Приставка ПО- — слово небольшое, но умеет многое, и девять лет она стояла перед бедой, выдавая её за торжество.
 
-Имоджен взглянула на экран, потом на спину Кости и по доброте душевной промолчала.
+Деб взглянула на экран, потом на спину Кости и по доброте душевной промолчала.
 
 *Ни одна победа не обходится без беды.*
 
 ### Card 4
 
 **EN**
-"Does it hurt?" said Imogen, who had been trained to ask.
+"Does it hurt?" said Deb, who had been trained to ask.
 
 "Не беда," said Kostya.
 
@@ -291,7 +295,7 @@ He lay with his chin on his folded hands and did not ask what the letters said n
 *He had won, at last, by losing the first two letters.*
 
 **RU**
-— Больно? — спросила Имоджен, которую учили спрашивать.
+— Больно? — спросила Деб, которую учили спрашивать.
 
 — Не беда, — сказал Костя.
 
@@ -336,7 +340,7 @@ Jasper from Accounts, a guest, took it, and wept. The wail rose; the tree ferns 
 **EN**
 *Nye plach.* Don't cry.
 
-Look at the middle. Ч is a 4 that has been to finishing school, and says *ch*, always softly, as if poured. At the end sits Ь, the soft sign, who makes no sound here at all, since Ч has nothing left to soften, and who has stayed out of loyalty. I admire this in a letter.
+Look at the middle. Ч is a 4 that has been to finishing school, and says *ch*, always softly, as if poured. At the end sits the soft sign, silent here, since Ч has nothing left to soften. It has stayed out of loyalty, and I admire this in a letter.
 
 His grandmother, Nina, had said it to him at seven, when he had walked through the glass of a bus shelter and come away with three stitches. She had said it like a cloth laid over a wound. It had not asked him to stop. It had declined to be frightened.
 
@@ -345,7 +349,7 @@ Jasper from Accounts stopped weeping. There was no room left for it in the sente
 **RU**
 «Не плачь».
 
-Посмотрите на середину. Ч — это четвёрка, прошедшая школу хороших манер, читается «ч», и всегда мягко, будто налита. В конце стоит Ь, мягкий знак, который здесь не произносит вообще ничего: Ч смягчать уже нечего, и он остался из верности. Я уважаю это в букве.
+Посмотрите на середину. Ч — это четвёрка, прошедшая школу хороших манер, читается «ч», и всегда мягко, будто налита. В конце стоит мягкий знак, здесь безмолвный: Ч смягчать уже нечего. Он остался из верности, и я уважаю это в букве.
 
 Бабушка Нина говорила ему это в семь лет, когда он прошёл сквозь стекло автобусной остановки и отделался тремя швами. Она произносила это, как кладут ткань на рану. Это не просило его перестать. Это просто отказывалось пугаться.
 
@@ -360,7 +364,7 @@ His grandmother had three things she said, and he, a man of some three thousand 
 
 *Не плачь.* Don't cry.
 
-*Мой хороший.* "My good one." *Moy khar-ROSH-iy.* It is what you say to a boy who has been brave, or foolish, or both, with the same face. Й is the letter И with a small hat on, as worn by a gentleman, and says *y*. Х is a cross, and says *kh*, as when one clears the throat gently in church.
+*Мой хороший.* "My good one." *Moy khar-ROSH-iy.* It is what you say to a boy who has been brave, or foolish, or both, with the same face. Й is a short *y*. Х looks like an X and says *kh*, as when one clears the throat gently in church.
 
 *Береги себя.* Look after yourself. We shall come to that.
 
@@ -375,7 +379,7 @@ His grandmother had three things she said, and he, a man of some three thousand 
 
 «Не плачь».
 
-«Мой хороший». Так говорят мальчику, который был смел или глуп, или и то и другое с одним и тем же лицом. Й — это И в шляпке, как у джентльмена; она даёт звук «й». Х — крест, и читается «х»: так деликатно прочищают горло в церкви.
+«Мой хороший». Так говорят мальчику, который был смел или глуп, или и то и другое с одним и тем же лицом. Й — краткое «й». Х похожа на латинскую X, а читается «х»: так деликатно прочищают горло в церкви.
 
 «Береги себя». К этому мы вернёмся.
 
@@ -392,7 +396,7 @@ His grandmother had three things she said, and he, a man of some three thousand 
 **EN**
 A second tattoo, on his chest, was done at twenty-four above a kebab shop, the night three friends had the same word put in the same place. БРАТ. Brother.
 
-Б is the 6 who believes it is a B. Р looks like a P, and says *r*, for reasons of its own. *Brat.* The English use the word for a certain kind of child, and are not entirely wrong.
+Б you have met on his back. Р looks like a P, and says *r*, for reasons of its own. *Brat.* The English use the word for a certain kind of child, and are not entirely wrong.
 
 On the fifth day the Т went, leaving БРА, a wall lamp: the sort that keeps a light on in a corridor, and is never thanked.
 
@@ -405,7 +409,7 @@ That night he rang Dima, in Perth, and got the machine.
 **RU**
 Была и вторая, на груди, набитая в двадцать четыре года над кебабной, в ту ночь, когда трое друзей набили то же слово на то же место. БРАТ. Брат.
 
-Б — шестёрка, считающая себя буквой B. Р похожа на латинскую P, а читается «р» — по каким-то своим причинам. А и Т вы знаете. «Брат». Английский называет этим словом определённый тип ребёнка и, как обычно, не совсем неправ.
+Б вы уже видели у него на спине. Р похожа на латинскую P, а читается «р» — по каким-то своим причинам. А и Т вы знаете. «Брат». Английский называет этим словом определённый тип ребёнка и, как обычно, не совсем неправ.
 
 На пятый день ушла Т, и осталось БРА — настенный светильник: тот, что оставляют гореть в коридоре и которому никто не говорит спасибо.
 
@@ -421,29 +425,29 @@ That night he rang Dima, in Perth, and got the machine.
 
 ## 5. THE SOUL, WITH A SOFT SIGN
 
-[Illustration: purple-grey, a rainy afternoon. A bamboo-walled outdoor shower with a rain-head hung over a tree fern; a huge man stands under it, face lifted, eyes closed, one bare wrist raised. Steam rising into the grey. No text or lettering.]
+[Illustration: purple-grey, a rainy afternoon. A bamboo-walled outdoor shower with a rain-head hung over a tree fern; a huge man stands under it, face lifted, eyes closed, his head tilted so that the side of his neck is turned to the rain. Steam rising into the grey. No text or lettering.]
 
 ### Card 1
 
 **EN**
-On the inside of his left wrist, exactly where a watch might have gone, was a word of four letters. The watch had been a casualty of a year he did not discuss.
+On the side of his neck, just below the ear, where a collar might have hidden it and never did, was a word of four letters. He had given up collars in a year he did not discuss.
 
 ДУША. *Doo-SHA.* Soul.
 
-It is a larger word in Russian than anywhere else. The Russians hold that a soul may be wide, or open, or crushed, and is the proper subject of any conversation on a train. У is that Y who says *oo*. Ш is a small rake, and says *sh*. Д, you remember, is the house; А you could write blind.
+It is a larger word in Russian than anywhere else. The Russians hold that a soul may be wide, or open, or crushed, and is the proper subject of any conversation on a train. У is that Y who says *oo*. Ш says *sh*. Д you remember from *да*; А you could write blind.
 
 He had had it done at thirty, in a bar. He could not recall deciding. It is possible, with the soul, that one is never present for the decision.
 
 **RU**
-С внутренней стороны левого запястья, ровно там, где могли бы быть часы, стояло слово из четырёх букв. Часы стали жертвой года, о котором он не говорил.
+Сбоку на шее, чуть ниже уха, там, где его мог бы скрыть воротник, но так и не скрыл, стояло слово из четырёх букв. От воротников он отказался в год, о котором не говорил.
 
 ДУША. «Ду-ша». Душа.
 
-В русском это слово больше, чем где бы то ни было. Русские считают, что душа бывает широкой, открытой и истерзанной и что она — подобающий предмет любого разговора в поезде. У — это тот самый Y, который читается «у». Ш — маленькие грабли, она даёт «ш». Д, вы помните, — домик; А можно писать вслепую.
+В русском это слово больше, чем где бы то ни было. Русские считают, что душа бывает широкой, открытой и истерзанной и что она — подобающий предмет любого разговора в поезде. У — это тот самый Y, который читается «у». Ш читается «ш». Д вы помните по «да»; А можно писать вслепую.
 
 Он набил её в тридцать, в баре. Решения он не помнил. С душой, возможно, так и бывает: при решении не присутствуешь.
 
-*Широкая душа поместится и на запястье.*
+*Широкая душа поместится и на шее.*
 
 ### Card 2
 
@@ -452,7 +456,7 @@ The Ridge had a great deal to say about the soul, most of it priced.
 
 Soul Retrieval took place in the Meadow Yurt, where Jasper the Bowl called your name into a copper basin. If the soul came, it was $340. If it did not, it was still $340, having been given every opportunity. I once lost a dollar to a trolley at the top of a hill, in a town I will not name, and nobody called it back from a bowl.
 
-"I have it on my wrist," said Kostya.
+"I have it on my neck," said Kostya.
 
 "That's *beautiful*," said Jasper the Bowl, "and not covered."
 
@@ -461,9 +465,9 @@ The Russians say от души, *from the soul*: wholeheartedly, as in спас�
 **RU**
 У «Хребта», разумеется, было что сказать о душе, и почти всё имело цену.
 
-«Возвращение души» проходило в Луговой юрте, где Джаспер-Чаша звал вашу душу по имени в медный таз. Если душа приходила, это стоило 340 долларов. Если не приходила — всё равно 340, ведь ей предоставили все возможности. Однажды я потерял доллар из-за вагонетки на вершине холма, в городе, названия которого не назову, и никто не предложил вызвать его обратно из чаши.
+«Возвращение души» проходило в Луговой юрте, где Джаспер-Чаша звал вашу душу по имени в медный таз. Если душа приходила, это стоило 340 долларов. Если не приходила — всё равно 340, ведь ей предоставили все возможности. Однажды я потерял доллар из-за тележки на вершине холма, в городе, названия которого не назову, и никто не предложил вызвать его обратно из чаши.
 
-— У меня она на запястье, — сказал Костя.
+— У меня она на шее, — сказал Костя.
 
 — Это *прекрасно*, — сказал Джаспер-Чаша, — и не покрывается.
 
@@ -476,11 +480,11 @@ The Russians say от души, *from the soul*: wholeheartedly, as in спас�
 **EN**
 On the sixth day the А went.
 
-It went as a last guest goes, with a kind of apology, and what stood on the wrist was ДУШ.
+It went as a last guest goes, with a kind of apology, and what stood on his neck was ДУШ.
 
 *Doosh.* A shower.
 
-Imogen, with the tact learnt only in operating theatres, said that she could try to correct it, and that she had once seen a man's *Carpe Diem* reduced to *Carp*.
+Deb, with the tact learnt only in operating theatres, said that she could try to correct it, and that she had once seen a man's *Carpe Diem* reduced to *Carp*.
 
 The Ridge, which noticed everything of commercial interest, had a Rainfall Renewal Shower in the grounds, at sixty dollars. In Russian, it seemed, the soul and the shower differ by one letter. At the Ridge they differed by two hundred and eighty dollars.
 
@@ -489,11 +493,11 @@ Kostya laughed, for the first time in a long while: unlovely, helpless, like a w
 **RU**
 На шестой день ушла А.
 
-Ушла так, как уходит последний гость, с каким-то извинением, и на запястье осталось ДУШ.
+Ушла так, как уходит последний гость, с каким-то извинением, и на шее осталось ДУШ.
 
 «Душ». Тот, под которым моются.
 
-Имоджен с тактом, которому учат только в операционных, сказала, что может попробовать исправить и что однажды она видела, как у мужчины «Carpe Diem» превратилось в «Carp».
+Деб с тактом, которому учат только в операционных, сказала, что может попробовать исправить и что однажды она видела, как у мужчины «Carpe Diem» превратилось в «Carp».
 
 В «Хребте», замечавшем всё коммерчески любопытное, на территории имелся Дождевой Душ Обновления за шестьдесят долларов. По-русски, как выяснилось, душа и душ отличаются одной буквой. В «Хребте» — двумястами восьмьюдесятью долларами.
 
@@ -504,13 +508,13 @@ Kostya laughed, for the first time in a long while: unlovely, helpless, like a w
 ### Card 4
 
 **EN**
-That afternoon Imogen turned to the right forearm, where he had the word СТАЛЬ. Steel. It ends with the loveliest of letters: Ь, the soft sign, which makes no sound of its own and alters the sound of the letter before it, like a good nurse in a loud ward.
+That afternoon Deb turned to the right forearm, where he had the word СТАЛЬ. Steel. It ends with Ь, the soft sign, which, as you will remember from *не плачь*, makes no sound of its own. The Ridge, which had a word for everything, called this stage of treatment *Integration*, and charged for it separately.
 
 The laser took the Ь. It was the quietest part, and the most easily mistaken for decoration.
 
 What remained was СТАЛ. *Stal.* Not steel, but a verb: he became, he stood, he began.
 
-"Became what?" said Imogen.
+"Became what?" said Deb.
 
 "It doesn't say."
 
@@ -519,13 +523,13 @@ It is the finest sentence in the language, and the loneliest: a person who has b
 *Steel had only to lose a silent letter to become a verb.*
 
 **RU**
-В тот же день Имоджен перешла к правому предплечью, где у него было слово СТАЛЬ. Оно оканчивается прекраснейшей из букв: Ь, мягким знаком, который сам не звучит, но меняет звук предыдущей буквы — как хорошая медсестра в шумной палате.
+В тот же день Деб перешла к правому предплечью, где у него было слово СТАЛЬ. Оно оканчивается на Ь, мягкий знак, который, как вы помните по «не плачь», сам не звучит. «Хребет», у которого на всё было своё слово, называл этот этап лечения «Интеграцией» и брал за него отдельно.
 
 Лазер взял Ь. Это была самая тихая часть, и её легче всего было принять за украшение.
 
 Осталось СТАЛ. «Стал». Уже не сталь, а глагол: он стал, он встал, он начал.
 
-— Стал кем? — спросила Имоджен.
+— Стал кем? — спросила Деб.
 
 — Не написано.
 
@@ -566,7 +570,7 @@ It was the most precise thing the machine had ever said. Etymologists say that t
 ### Card 2
 
 **EN**
-"There's one more," said Imogen, and turned his left forearm into the light. "We haven't touched this one. Do you want us to?"
+"There's one more," said Deb, and turned his left forearm into the light. "We haven't touched this one. Do you want us to?"
 
 He had always kept it covered. The writing was small and slanted, blue-black, in the hand of an old woman who had left school at fourteen. It had been traced from a scrap he had carried for sixteen years, and taken to a shop the week after her funeral: the back of a tram ticket, on which she had written a word and run out of ticket.
 
@@ -575,9 +579,9 @@ He had always kept it covered. The writing was small and slanted, blue-black, in
 Handwriting is a second alphabet, hiding inside the first like a tenant. There, a т is written like an *m*, and an и like a *u*. The и at the end of береги crouches, just so.
 
 **RU**
-— Остался ещё один, — сказала Имоджен и повернула его левое предплечье к свету. — Мы его не трогали. Хотите?
+— Остался ещё один, — сказала Деб и повернула его левое предплечье к свету. — Мы его не трогали. Хотите?
 
-Он всегда держал его закрытым. Надпись была мелкая, с наклоном, сине-чёрная, написанная рукой старой женщины, ушедшей из школы в четырнадцать лет. Её нарисовал не мастер: он перевёл её с клочка бумаги, шестнадцать лет пролежавшего у Кости в бумажнике и отнесённого в салон через неделю после похорон, — с обратной стороны трамвайного билета, на котором она написала слово, и билет кончился.
+Он всегда держал его закрытым. Надпись была мелкая, с наклоном, сине-чёрная, написанная рукой старой женщины, ушедшей из школы в четырнадцать лет. Мастер ничего не сочинял: он перевёл надпись с клочка бумаги, шестнадцать лет пролежавшего у Кости в бумажнике и отнесённого в салон через неделю после похорон, — с обратной стороны трамвайного билета, на котором она написала слово, и билет кончился.
 
 береги
 
@@ -588,20 +592,20 @@ Handwriting is a second alphabet, hiding inside the first like a tenant. There, 
 ### Card 3
 
 **EN**
-"Do you want it done?" said Imogen. "Two sessions."
+"Do you want it done?" said Deb. "Two sessions."
 
 "Нет."
 
-She nodded. *Береги*: look after. It is the imperative of a verb meaning to guard, to keep, to spare, and it is unfinished. The rest was *себя*, "yourself": С, Е, Б, and Я, the backwards R, who has been with us since the first card. She had said the rest aloud, as one does when the stationery is inadequate.
+She nodded. *Береги*: look after. It is the imperative of a verb meaning to guard, to keep, to spare, and it is unfinished. The rest was *себя*, "yourself": С, Е, Б, and Я, who has been with us since the first card. She had said the rest aloud, as one does when the stationery is inadequate.
 
 It comes in two keys. To someone you love, or a dog, you say *ты*, and *береги*. To a stranger or a minister, *вы*, and *берегите*. Ы, which ends both pronouns, is the one letter English throats refuse: *ih*, as said by a person politely struck in the stomach.
 
 **RU**
-— Хотите удалить? — спросила Имоджен. — Это два сеанса.
+— Хотите удалить? — спросила Деб. — Это два сеанса.
 
 — Нет.
 
-Она кивнула. «Береги»: повелительное наклонение глагола, означающего охранять, хранить, щадить, — и оно не закончено. Остальное — «себя»: С, Е, Б и Я, развёрнутая R, которая с нами с первой карточки. Остальное она договорила вслух, как поступают, когда бумаги не хватает.
+Она кивнула. «Береги»: повелительное наклонение глагола, означающего охранять, хранить, щадить, — и оно не закончено. Остальное — «себя»: С, Е, Б и Я, которая с нами с первой карточки. Остальное она договорила вслух, как поступают, когда бумаги не хватает.
 
 Говорят это в двух регистрах. Тому, кого любят, или собаке — на «ты»: «береги». Незнакомцу или министру — на «вы»: «берегите». Ы, стоящая в конце обоих местоимений, — единственная буква, которой отказывается подчиняться английское горло: «ы», как говорит человек, которого только что вежливо ударили в живот.
 
@@ -659,7 +663,7 @@ One ending had changed, from *мой хороший* to *моя хорошая*,
 
 *— Береги себя.*
 
-<i>He would meet Lev in the new year, at the gym where Lev's flatmate had paid for twelve sessions. He would be wearing a name badge. Lev would be holding the towel.</i>
+*He would meet Lev in the new year, at the gym where Lev's flatmate had paid for twelve sessions. He would be wearing a name badge. Lev would be holding the towel.*
 
 <i>Со Львом он познакомится в новом году, в зале, где сосед Льва оплатил двенадцать занятий. На нём будет бейдж. Лев будет держать полотенце.</i>
 
@@ -671,24 +675,24 @@ One ending had changed, from *мой хороший* to *моя хорошая*,
 - **К** — K. «Костя», «волк». On its own, «к» means *toward*.
 - **О, Т** — O, T. Letters that behave.
 - **С** — looks like C, says S. «Костя», «себя».
-- **Я** — *ya*, a backwards R; on its own, *I*. «Костя», «себя».
+- **Я** — *ya*. «Костя», «себя».
 - **Н** — N, not H. «нет», «нормально».
 - **Е** — *ye*. «нет», «беда».
-- **Д** — D, a small house. «да», «беда», «душа».
+- **Д** — D. «да», «беда», «душа».
 - **А** — A.
 - **В** — V, not B. «волк».
-- **Л** — L, a small roof. «волк», «вол», «лазер».
+- **Л** — L. «волк», «вол», «лазер».
 - **У** — *oo*, not Y. «утро», «душа».
 - **Р** — R, not P. «утро», «брат».
-- **З** — Z, a 3. «лазер», «железо».
-- **Ж** — *zh*, as in *measure*. «железо».
-- **П** — P, a doorway. «победа».
-- **Б** — B, a 6 that thinks it is a B. «победа», «беда», «брат».
+- **З** — Z. «лазер», «железо».
+- **Ж** — *zh*: built like a man under a barbell. «железо».
+- **П** — P, the first to leave. «победа».
+- **Б** — B. «победа», «беда», «брат».
 - **Ч** — *ch*, a 4 with manners. «не плачь», «часть».
-- **Ь** — the soft sign: silent, and softens the letter before it. «не плачь», «сталь», «нормально».
-- **Й** — short *y*, an И in a hat. «мой», «хороший».
+- **Ь** — the soft sign, met in passing: silent. «не плачь», «сталь», «нормально».
+- **Й** — short *y*. «мой».
 - **Х** — *kh*, as in *loch*. «хороший».
-- **Ш** — *sh*, a small rake. «душа», «хороший».
+- **Ш** — *sh*. «душа», «хороший».
 - **сч** — a long soft *sh*. «счастье».
 - **Ы** — the *ih* that English throats refuse. «ты», «вы».
 

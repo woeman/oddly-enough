@@ -42,12 +42,12 @@ It is, I think, the only tattoo a cruise line can honestly endorse: permanent fo
 ### Card 3
 
 **EN**
-The tin was the difficulty. Round and red, bought in 1983 in a Sverdlovsk shop where the queue had lasted two hours and the tea a year, it bore on its lid, in flaking gold, the word ЧАЙ. The first letter, Ч, is a number four with ambitions. It says "ch", as in chair, and begins "chai".
+The tin was the difficulty. Round and red, bought in 1983 in a Sverdlovsk shop where the queue had lasted two hours and the tea a year, it bore on its lid, in flaking gold, the word ЧАЙ. The first letter, Ч, says "ch", as in chair, and begins "chai".
 
 The cruise line required cremated remains to be declared at embarkation, in triplicate, with a fee. Dmitri had not declared her. He had been married forty-six years and could not describe his wife as cargo. At the machine a security officer with the patience of a lighthouse watched a grey cloud drift through the tin, and regarded it as people regard clouds, pleasantly and without comprehension. "Tea?" she said. "Tea," said Dmitri.
 
 **RU**
-Трудностью была банка. Круглая, красная, купленная в 1983 году в свердловском магазине, где очередь тянулась два часа, а чай — год, она несла на крышке облупившимся золотом слово ЧАЙ. Первая буква, Ч, — это цифра четыре с амбициями. Она читается «ч» и открывает слово «чай».
+Трудностью была банка. Круглая, красная, купленная в 1983 году в свердловском магазине, где очередь тянулась два часа, а чай — год, она несла на крышке облупившимся золотом слово ЧАЙ. Первая буква, Ч, читается «ч» и открывает слово «чай».
 
 Компания требовала заявлять прах при посадке — в трёх экземплярах и за плату. Дмитрий её не заявил. Он прожил в браке сорок шесть лет и не мог назвать жену грузом. У аппарата досмотра сотрудница с терпением маяка следила, как сквозь банку проплывает маленькое серое облако, и смотрела на него так, как смотрят на облака: приветливо и ничего не понимая.
 
@@ -71,7 +71,7 @@ Nadia had always said she would sooner be scattered over the sea than taken to s
 **RU**
 В каюте 7132 стояли две узкие кровати, сдвинутые оптимистом, и телевизор, приветствовавший Дмитрия по имени с такой теплотой, что тому на миг показалось, будто его обокрали. На вторую подушку он поставил банку — как гостью, пришедшую раньше времени и не желающую никого стеснять.
 
-Надя всегда говорила, что скорее позволит развеять себя над морем, чем отправится в море на круиз,. Дмитрий решил, что в круиз её всё-таки возьмут, с тем условием, что обратно она не вернётся.
+Надя всегда говорила, что скорее позволит развеять себя над морем, чем отправится в море на круиз. Дмитрий решил, что в круиз её всё-таки возьмут, с тем условием, что обратно она не вернётся.
 
 — Спокойной ночи, — сказал он подушке. Буквально: «тихой ночи» — пожелание, которое ни одна каюта не может обещать.
 
@@ -112,26 +112,26 @@ The Lido Cornucopia was open twenty hours a day, and closed the other four to be
 **EN**
 The buffet was a continent of chafing dishes. There were nine kinds of potato. A man in a tall hat carved a joint into slices so thin they were less a meal than a rumour. A laminated sign said: Take as much as you like, but like as much as you take, which I regard as the wisest sentence ever laminated.
 
-Dmitri took one bread roll. The carver offered beef on a fork, and Dmitri said "спасибо" (spa-SEE-ba), thank you. It is a contraction of the old wish "спаси Бог": God save you. In Russian one cannot be thanked for a potato without being offered a small salvation. The carver said "spasibo" back, which he had not been trained to say, and cut a second slice.
+Dmitri took one bread roll. The carver offered beef on a fork, and Dmitri said "спасибо, достаточно" (spa-SEE-ba, da-STA-tach-na): thank you, that is enough. The second word begins with Д, the small house, and is the only word in any language for which a buffet keeps no tongs. The carver, who had not been trained to hear it, cut a second slice.
 
 **RU**
 Шведский стол оказался материком из мармитов. Здесь было девять сортов картофеля. Человек в высоком колпаке нарезал мясо ломтями до того тонкими, что это было скорее слухом, чем ужином. На ламинированной табличке значилось: «Берите сколько хотите, но хотите столько, сколько берёте», — по-моему, мудрейшая фраза из всех, что когда-либо ламинировали.
 
-Дмитрий взял одну булочку. Повар протянул на вилке говядину, и Дмитрий сказал: «Спасибо». Это сокращение старого пожелания «спаси Бог». По-русски нельзя поблагодарить человека за картошку, не предложив ему маленького спасения. Повар ответил: «Spasibo» — чему его не учили, — и отрезал вторую порцию.
+Дмитрий взял одну булочку. Повар протянул на вилке говядину, и Дмитрий сказал: «Спасибо, достаточно». Второе слово начинается с Д, маленького дома, и это единственное слово на любом языке, для которого на шведском столе не держат щипцов. Повар, которого не учили его слышать, отрезал вторую порцию.
 
-*Спаси Бог.*
+*Спасибо, достаточно.*
 
 ### Card 3
 
 **EN**
-Dmitri did a sum. He had been married to Nadia for forty-six years and two months, which is sixteen thousand, eight hundred and fifty-one mornings. She had made the tea on perhaps nine thousand of them, burnt the toast on six hundred, and been right on more occasions than he had ever dared to count, since some quantities are better left as variables.
+Dmitri did a sum. He had been married to Nadia for forty-six years and two months, which is sixteen thousand, eight hundred and sixty-odd mornings. She had made the tea on perhaps nine thousand of them, burnt the toast on six hundred, and been right on more occasions than he had ever dared to count, since some quantities are better left as variables.
 
 In all that time they had never spent more than twelve nights apart, and that in a hospital.
 
 "We were not two halves," he told Mikhail, which is what is printed on cards. "We were один и один (a-DEEN ee a-DEEN). One and one. A marriage is not an addition. It is a conjunction. It joins; it does not total."
 
 **RU**
-Дмитрий производил подсчёт. С Надей он прожил сорок шесть лет и два месяца — шестнадцать тысяч восемьсот пятьдесят одно утро. Чай она заваривала, пожалуй, в девяти тысячах из них, тосты подпалила в шестистах и была права чаще, чем он когда-либо решался сосчитать: некоторые величины лучше оставить переменными.
+Дмитрий производил подсчёт. С Надей он прожил сорок шесть лет и два месяца — шестнадцать тысяч восемьсот шестьдесят с лишним утр. Чай она заваривала, пожалуй, в девяти тысячах из них, тосты подпалила в шестистах и была права чаще, чем он когда-либо решался сосчитать: некоторые величины лучше оставить переменными.
 
 За всё это время они ни разу не разлучались больше чем на двенадцать ночей, да и то в больнице.
 
@@ -144,14 +144,14 @@ In all that time they had never spent more than twelve nights apart, and that in
 **EN**
 Mikhail went back for dessert four times. It was the first honest enthusiasm he had shown since Sydney, and his mother, who had read an article about it, said nothing with great deliberation. Beside the chocolate fountain a woman asked, "Is there more?" and an attendant replied, "There's always more," which is the creed of the entire industry.
 
-The Russian for "more" is ещё (yi-SHCHO), and it also means "still": she is still here, it is still raining, he is still waiting. Its middle letter, Щ, says "shch", as in fresh cheese said by a man in a hurry. Dmitri had nearly said ещё himself several times that evening, always in the second sense.
+The Russian for "more" is ещё (yi-SHCHO), and it also means "still": she is still here, it is still raining, he is still waiting. Its Щ I leave to braver teachers; its Ё we shall meet later, folded out of a towel. Dmitri had nearly said ещё himself several times that evening, always in the second sense.
 
 *There was always more. That was the cruelty of it, and the business model.*
 
 **RU**
 Миша ходил за десертом четыре раза. Это был первый искренний энтузиазм со времён Сиднея, и его мама, прочитавшая об этом статью, молчала с величайшим тщанием. У шоколадного фонтана женщина спросила: «Ещё есть?» — и официант ответил: «Всегда есть ещё», — что является символом веры всей индустрии.
 
-Слово «ещё» значит «больше», но и «всё ещё»: она всё ещё здесь, всё ещё идёт дождь, он всё ещё ждёт. Средняя его буква, Щ, — «shch» из «fresh cheese», сказанного человеком, который торопится. Дмитрий за тот вечер несколько раз чуть не сказал «ещё» сам — и всегда во втором значении.
+Слово «ещё» значит «больше», но и «всё ещё»: она всё ещё здесь, всё ещё идёт дождь, он всё ещё ждёт. Его Щ я оставлю учителям посмелее; с его Ё мы встретимся позже — её сложат из полотенца. Дмитрий за тот вечер несколько раз чуть не сказал «ещё» сам — и всегда во втором значении.
 
 <i>Всегда было ещё. В этом была жестокость — и бизнес-модель.</i>
 
@@ -182,7 +182,7 @@ On Deck 9, between the duty-free jeweller and a machine selling miniatures of th
 **EN**
 Dmitri went to see it, in the way that one goes to look at the tide. The studio was narrow and bright, like an operating theatre designed by a dentist's nephew. Behind the counter sat Brandon, thirty, of great forearms and greater gentleness, who wore on his neck the company's logo, a small blue wave, since twice rebranded.
 
-"Sir," said Brandon, "it's just ink. But it's ink that means something." Then, in the soft tone of a man giving a eulogy for a package: "Memory is a gift. Today it's also a promotion." The Russian for the noise of a person being quiet is Ш, a letter of three legs, which says "sh". The studio said "shhh", and charged four hundred and eighty dollars for it.
+"Sir," said Brandon, "it's just ink. But it's ink that means something." Then, in the soft tone of a man giving a eulogy for a package: "Memory is a gift. Today it's also a promotion." The Russian for "hush" is тише (TEE-sheh), which also means "quieter", as though silence came only by degrees. The studio said it in English, and charged four hundred and eighty dollars for it.
 
 **RU**
 Дмитрий пошёл посмотреть — так ходят смотреть на прилив. Студия была узкой и яркой, как операционная, спроектированная племянником дантиста. За стойкой сидел Брэндон — тридцати лет, с большими предплечьями и ещё большей мягкостью, — который носил на шее логотип компании — маленькую синюю волну, которую компания с тех пор дважды сменила.
@@ -193,9 +193,9 @@ Dmitri went to see it, in the way that one goes to look at the tide. The studio 
 
 — Память — это дар. А сегодня ещё и акция.
 
-По-русски звук, которым просят тишины, обозначается буквой Ш — с тремя ножками. Студия сказала «шшш» — и взяла за это четыреста восемьдесят долларов.
+По-русски, чтобы попросить тишины, говорят «тише» — то есть «потише», будто тишина бывает только по степеням. Студия сказала это по-английски — и взяла за это четыреста восемьдесят долларов.
 
-*Ш — это тишина.*
+*Тише.*
 
 ### Card 3
 
@@ -214,14 +214,14 @@ It was a letter, Н, no larger than a lentil, on the inside of her left wrist. I
 ### Card 4
 
 **EN**
-Brandon asked for her name, and Dmitri gave it: Надежда, which is Hope. "There is a Ж in it," he said. Ж looks like a beetle on its back, and begins жук, a beetle, so it has the sense to resemble its own word. It says "zh", as in "measure". Hope, then, has a beetle in the middle of it, and two Д's.
+Brandon asked for her name, and Dmitri gave it: Надежда, which is Hope. "There are two Д's in it," he said, "two small houses, and between them a Ж, which says 'zh' and makes a great deal of noise." Hope, then, is two houses with a commotion in the middle, which is as good a description of a marriage as any.
 
 "I can do that at twenty per cent off," said Brandon, "with the Platinum Elixir package." Dmitri thanked him. He already had the original, he explained, on a wrist he could no longer reach, and a copy is not a remembrance, an idea which does not fit on a leaflet.
 
 *He declined the discount, and kept his grief at full price.*
 
 **RU**
-Брэндон спросил её имя, и Дмитрий назвал: Надежда. «В нём есть Ж», — сказал он. Ж похожа на жука, лежащего на спине, — и это первая буква слова «жук», так что у неё хватило здравого смысла быть похожей на собственное слово. Англичанам её звук объясняют как «zh» из «measure». Значит, у Надежды посередине жук, а ещё два Д.
+Брэндон спросил её имя, и Дмитрий назвал: Надежда. «В нём две Д, — сказал он, — два маленьких дома, а между ними Ж: она читается „ж“ и очень шумит». Значит, надежда — это два дома и суматоха посередине; для описания брака не хуже любого другого.
 
 — Могу сделать со скидкой двадцать процентов, — сказал Брэндон. — С пакетом «Платиновый эликсир».
 
@@ -229,7 +229,7 @@ Brandon asked for her name, and Dmitri gave it: Надежда, which is Hope. "
 
 <i>Он отказался от скидки и оставил своё горе по полной цене.</i>
 
-*Жук посередине надежды.*
+*Два дома и шум посередине.*
 
 ---
 
@@ -256,7 +256,7 @@ Every towel animal is given eyes, and the eyes are the point. One Russian letter
 **EN**
 The artist was Rommel, the cabin steward, thirty-eight, from Cebu, who had made, he told Dmitri, eleven thousand towel animals in nine years. He had a wife in Cebu, and a daughter of seven whom he had held for five weeks of her life, and a phone card that ran out before the conversations did.
 
-He greeted Dmitri in fourteen languages, and for the fourteenth Dmitri corrected him. "Привет," he said (pree-VYET), "is the one for friends." On the back of a menu he drew its first letter, П, a doorway, cousin of the Greek pi. "Pi is a number that never ends," he said. "П is the door you go through to say hello to it." Rommel practised all the way down the corridor.
+He greeted Dmitri in fourteen languages, and for the fourteenth Dmitri corrected him. "Привет," he said (pree-VYET), "is the one for friends." On the back of a menu he wrote it out and underlined the И in the middle. "On its own it means 'and'," he said. "A friendship is mostly 'and'." Rommel practised all the way down the corridor, and then, being thorough, all the way back.
 
 **RU**
 Художником был Роммель, каютный стюард, тридцати восьми лет, родом с Себу, который, как он сказал Дмитрию, за девять лет сделал одиннадцать тысяч полотенечных зверей. У него была жена на Себу, дочь семи лет, которую он держал на руках пять недель её жизни, и телефонная карта, которая кончалась раньше разговоров.
@@ -265,11 +265,11 @@ He greeted Dmitri in fourteen languages, and for the fourteenth Dmitri corrected
 
 — «Привет», — сказал он. — Это для друзей.
 
-На обороте меню он нарисовал первую букву — П: это дверной проём и родная кузина греческого «пи».
+На обороте меню он написал это слово и подчеркнул И посередине.
 
-— Пи — число, которое не кончается, — сказал он. — А П — дверь, в которую входишь, чтобы с ним поздороваться.
+— Сама по себе она значит «и», — сказал он. — Дружба в основном и состоит из «и».
 
-Роммель репетировал всю дорогу по коридору.
+Роммель репетировал всю дорогу по коридору, а потом, будучи человеком основательным, всю дорогу обратно.
 
 *Привет — для друзей.*
 
@@ -283,7 +283,7 @@ Rommel turned the phrase over as a man turns a coin he suspects is worth more th
 **RU**
 Роммель спросил, как прощаться.
 
-— Есть два способа, — сказал Дмитрий, который довольно долго ждал, что его спросят о чём-то важном. — Первый — «прощай»: так прощается человек, который не вернётся. Это значит примерно «прости и будь здорова», и так говорят в стихах, на вокзалах и люди, которые уже решили. Второй — «до свидания»: «до» — это «пока», пока мы не увидим друг друга. Это обещание в форме прощания.
+— Есть два способа, — сказал Дмитрий, который довольно долго ждал, что его спросят о чём-то важном. — Первый — «прощай»: так прощается человек, который не вернётся. Это значит примерно «прости и прощай», и так говорят в стихах, на вокзалах и люди, которые уже решили. Второй — «до свидания»: «до» — это «пока», пока мы не увидим друг друга. Это обещание в форме прощания.
 
 Роммель повертел фразу в руках, как человек вертит монету, которая, по его подозрению, стоит больше, чем кажется.
 
@@ -296,18 +296,18 @@ Rommel turned the phrase over as a man turns a coin he suspects is worth more th
 **EN**
 On the fourth night there were two swans, white and folded, their necks curved to make a heart between them, which is a thing swans do chiefly in towelling. Between them, on the second pillow, someone had set the small red tin, as one places a chess piece one does not intend to lose. Rommel had simply put it where it belonged.
 
-The Russian for swan is лебедь (LYEH-bed'), and it ends in Ь, a letter with no sound at all, the soft sign, whose only duty is to make the letter before it gentler. It is the quietest letter in the alphabet and, like Rommel, does not ask to be thanked.
+The Russian for swan is лебедь (LYEH-bed'), and it ends in the soft sign, which makes the letter before it gentler, says nothing itself and, like Rommel, does not ask to be thanked.
 
 *Some kindness is made of towel, asks for nothing, and is not on the programme.*
 
 **RU**
 На четвёртую ночь появились два лебедя — белых, сложенных, с шеями, изогнутыми так, что между ними получилось сердце, — а это единственное, что лебеди делают в основном из махровой ткани. Между ними, на второй подушке, кто-то поставил маленькую красную банку — с осторожностью человека, ставящего на доску фигуру, которую не собирается терять. Роммель просто положил её туда, где ей следовало быть.
 
-Слово «лебедь» заканчивается на Ь — букву без звука, которую называют мягким знаком: её единственная обязанность — сделать предыдущую букву чуточку мягче. Это самая тихая буква алфавита, и, как Роммель, она не ждёт благодарности.
+Swan по-русски — «лебедь», и слово заканчивается мягким знаком: он смягчает предыдущую букву, сам молчит и, как Роммель, не ждёт благодарности.
 
 <i>Иная доброта сделана из полотенца, ничего не просит и в программе не значится.</i>
 
-*Мягкий знак.*
+*Лебедь.*
 
 ---
 
@@ -320,12 +320,12 @@ The Russian for swan is лебедь (LYEH-bed'), and it ends in Ь, a letter wi
 **EN**
 By Wednesday the ship had settled into what diplomats call armed neutrality and passengers called the deck-chair wars. At 5.40 each morning forty persons crept up to the deck, laid a towel on a lounger and went back to bed. The towel claimed the chair as a flag claims a moon. By eight there was no unclaimed seat on the ship, and by noon nobody sitting in the claimed ones.
 
-I once lost a dollar to a trolley at the top of a hill, in a town I will not name, and have never since trusted an object to hold a place. Dmitri drew an Х in the spilt sunscreen for Mikhail ("kh") and beneath it хорошо (khara-SHO): good, fine. "What you say when it isn't," he said.
+I once lost a dollar to a trolley at the top of a hill, in a town I will not name, and have never since trusted an object to hold a place. Dmitri wrote хорошо in the spilt sunscreen for Mikhail (khara-SHO): good, fine. "What you say when it isn't," he said.
 
 **RU**
 К среде судно перешло в состояние, которое дипломаты называют вооружённым нейтралитетом, а пассажиры — войной за шезлонги. В 5.40 утра человек сорок пробирались на палубу, клали на лежак полотенце и возвращались в постель. Полотенце занимало кресло, как флаг занимает луну. К восьми на судне не оставалось ни одного свободного места, а к полудню — ни одного занятого.
 
-Однажды я отдал доллар тележке на вершине холма в городе, название которого называть не буду, и с тех пор не доверяю ни одному предмету держать место. Дмитрий нарисовал для Миши в пролитом креме от загара букву Х («х»), а под ней — слово «хорошо».
+Однажды я отдал доллар тележке на вершине холма в городе, название которого называть не буду, и с тех пор не доверяю ни одному предмету держать место. Дмитрий написал для Миши в пролитом креме от загара слово «хорошо».
 
 — Так говорят, когда нехорошо, — объяснил он.
 
@@ -416,16 +416,18 @@ Mikhail, who was watching, asked what "we" was in Russian. "Мы," said Dmitri (
 **EN**
 On the last night the ship turned for Sydney, and the sea, which had been scenery, became a place again. A ship's position is given in latitude and longitude, a kind of address, but only the ship has one. The water has none: no postcode, no letterbox, no rates. Nadia, who had moved house nine times, had always said that at the end she would like to be somewhere nobody could post her a letter.
 
-Mikhail found his grandfather at the stern at three. He had come unasked, which in a boy of fifteen is a form of speech. "What's the sea?" "Море," said Dmitri (MOR-yeh). "You know three of those letters. The last, Е, says 'ye'. It is exactly as wide as the word."
+Mikhail found his grandfather at the stern at three. He had come unasked, which in a boy of fifteen amounts to an oration. "What's the sea?" "Море," said Dmitri (MOR-yeh). "You know three of those letters. The last, Е, says 'ye'." Four letters for the largest thing he would ever say.
 
 **RU**
 В последнюю ночь судно развернулось к Сиднею в темноте, и море, до сих пор бывшее лишь пейзажем, вновь стало местом. Положение судна задаётся широтой и долготой — своего рода адресом, но адрес есть только у судна. У воды его нет: ни индекса, ни почтового ящика, ни муниципалитета, ни налогов. Надя, переезжавшая девять раз, всегда говорила, что в конце хотела бы оказаться там, куда никто не пришлёт ей письма.
 
-В три часа ночи Миша нашёл деда на корме. Он пришёл не по зову — а в пятнадцать лет это такая же форма речи.
+В три часа ночи Миша нашёл деда на корме. Он пришёл не по зову — а в пятнадцать лет это равносильно речи.
 
-— Что такое «море»?
+— А море как будет?
 
-— Море, — сказал Дмитрий. — Три из этих букв ты уже знаешь. Последняя, Е, читается «йэ». Оно ровно такое широкое, как это слово.
+— Море, — сказал Дмитрий. — Три из этих букв ты уже знаешь. Последняя, Е, читается «йэ».
+
+Четыре буквы — для самого большого, что ему доведётся сказать.
 
 *Море — без адреса.*
 
@@ -434,7 +436,7 @@ Mikhail found his grandfather at the stern at three. He had come unasked, which 
 **EN**
 He had expected to give a speech, and found that he had none. The ashes were lighter than he had imagined and heavier than they should have been, and they went out from the tin in a pale curve that for a moment looked like something said. Then there was only the wake, and the water, which received her without paperwork, without a drinks package and without once saying that she would be missed. He kept back one pinch.
 
-"Вода," he said (va-DA): water. The В looks like a B and says "v". He had meant to say "прощай", and could not. "До свидания, Надя," he said instead. "It is not a proof," he told the boy. "It is a hope." In his family this was a form of address.
+"Вода," he said (va-DA): water. The В looks like a B and says "v". He had meant to say "прощай", and could not. "До свидания, Надя," he said instead. "It is not a proof," he told the boy. "It is a hope."
 
 **RU**
 Он думал, что произнесёт речь, и обнаружил, что её нет. Прах оказался легче, чем он воображал, и тяжелее, чем ему полагалось быть; он вышел из банки бледной дугой, на мгновение похожей на что-то сказанное. А потом остался только след — и вода, принявшая её без бумаг, без пакета напитков и ни разу не сказав, что по ней будут скучать. Одну щепоть он оставил.
@@ -444,8 +446,6 @@ He had expected to give a speech, and found that he had none. The ashes were lig
 — До свидания, Надя, — сказал он вместо этого.
 
 — Это не доказательство, — сказал он мальчику. — Это надежда.
-
-В их семье это было формой обращения.
 
 *Вода принимает без бумаг.*
 
@@ -490,6 +490,7 @@ Katya cut her father's herself. Beneath the plastic, where a watch would go, was
 *Дом.*
 
 *Dmitri would meet Lev in March. Lev would be holding a trolley, and a statistic.*
+
 <i>Дмитрий встретит Льва в марте. Лев будет держать тележку и статистику.</i>
 
 ---
@@ -499,21 +500,17 @@ Katya cut her father's herself. Beneath the plastic, where a watch would go, was
 
 **Letters / Буквы**
 
-- **Д д** — "d". A little house on stilts. Дмитрий, дом. / «д»: домик на сваях.
+- **Д д** — "d". A little house on stilts. Дмитрий, достаточно, дом. / «д»: домик на сваях.
 - **И и** — "ee"; also the word "and". Без «и» нет пары. / «и» — и буква, и союз.
-- **Ч ч** — "ch". A four with ambitions. чай, "tea". / «ч»: четвёрка с амбициями.
+- **Ч ч** — "ch", in passing. чай, "tea". / «ч».
 - **Р р** — "r", though it looks like a P. ресторан, "restaurant". / «р», похожая на латинскую P.
 - **С с** — "s", though it looks like a C. ресторан. / «с», похожая на латинскую C.
-- **Щ щ** — "shch", as in fresh cheese said in a hurry. ещё, "more; still". / «щ»: гребешок с хвостиком.
-- **Ш ш** — "sh". Three legs and the sound of quiet. / «ш»: три ножки и тишина.
 - **М м** — "m". мемориал, "memorial". / «м»: просто М.
 - **Н н** — "n", though it looks like an H. Надя, Nadia. / «н», похожая на латинскую H.
-- **Ж ж** — "zh", as in "measure". A beetle on its back: жук. / «ж»: жук на спине.
+- **Ж ж** — "zh", in passing: the commotion between the two houses of Надежда. / «ж»: шум между двумя домами.
 - **Ё ё** — "yo". An Е with eyes; ёж, "hedgehog". / «ё»: «е» с глазами.
-- **П п** — "p". A doorway; cousin of the Greek pi. привет. / «п»: дверной проём.
-- **Ь** — the soft sign: no sound, makes the letter before it gentler. лебедь, "swan". / мягкий знак.
-- **Х х** — "kh". хорошо, "good". / «х».
-- **Я я** — "ya", the word for "I", and the last letter of the alphabet. / «я»: последняя буква, первое лицо.
+- **Ь** — the soft sign, in passing: says nothing itself. лебедь, "swan". / мягкий знак.
+- **Я я** — "ya", the word for "I", and the last letter of the alphabet: the most courteous arrangement in the world. / «я»: последняя буква, первое лицо.
 - **Ы ы** — a hard "i"; cannot, as a rule, begin a word. мы, "we". / «ы»: буква, которая не начинает слово.
 - **Е е** — "ye". море, "sea". / «е»: «йэ».
 - **В в** — "v", though it looks like a B. вода, "water". / «в», похожая на латинскую B.
@@ -521,9 +518,10 @@ Katya cut her father's herself. Beneath the plastic, where a watch would go, was
 **Words and phrases / Слова и фразы**
 
 - **Спокойной ночи** (spa-KOY-noy NO-chee) — "good night"; literally "a quiet night".
-- **Спасибо** (spa-SEE-ba) — "thank you", from "спаси Бог", God save you.
+- **Спасибо, достаточно** (spa-SEE-ba, da-STA-tach-na) — "thank you, that is enough"; the word a buffet has no tongs for.
 - **Один и один** (a-DEEN ee a-DEEN) — "one and one"; a marriage is a conjunction, not a sum.
-- **Ещё** (yi-SHCHO) — "more" and "still".
+- **Ещё** (yi-SHCHO) — "more" and "still"; it ends in Ё.
+- **Тише** (TEE-sheh) — "hush"; also "quieter".
 - **Надежда** (na-DYEZH-da) — "hope"; Nadia's full name.
 - **Привет** (pree-VYET) — "hello", for friends.
 - **Прощай** (pra-SHCHAI) — "farewell"; the goodbye of someone who is not coming back.

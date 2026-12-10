@@ -1,4 +1,4 @@
-ODDLY ENOUGH / THE GOLD COAST / 14.XII.2026
+ODDLY ENOUGH / THE GOLD COAST / 15.XII.2026
 
 # D O O M E R
 
@@ -14,16 +14,16 @@ ODDLY ENOUGH / THE GOLD COAST / 14.XII.2026
 ### Card 1
 
 **EN**
-There are words that mean one thing in the dictionary and another in a convent, and *rest* is the first of them. In the Convent of the Protection, in the hills behind a coast I decline to name, it meant labour of another kind, slower and with a better view of God.
+There are words that mean one thing in the dictionary and another in a convent, and *rest* is the first of them. In the Convent of the Protection, in the hills behind a coast I will name only once, it meant labour of another kind, slower and with a better view of God.
 
-Sister Agafya, about sixty, had rested in this manner for forty years. Her Abbess, Mother Evpraksia, a woman who could end an argument by lowering her eyelids, had grown anxious and sent her to a theme park on a donated pass. "Rest," she said: *отдохни*. The noun is *отдых*, which contains the letter Ы, a sound the English tongue cannot make, being roughly an *i* spoken by a man who has been struck gently from behind.
+Sister Agafya, about sixty, had rested in this manner for forty years. Her Abbess, Mother Evpraksia, a woman who could end an argument by lowering her eyelids, had grown anxious and sent her to a theme park on a donated pass. "Rest," she said: *отдохни*, *otdokhni*, in the imperative, the mood in which an Abbess conducts nearly all of her business, including the sending of nuns on holiday.
 
 **RU**
-Есть слова, которые в словаре значат одно, а в монастыре другое, и первое из них — «отдых». В Покровском монастыре, в холмах за побережьем, название которого я не стану называть, это был труд иного рода: медленнее и с лучшим видом на Бога.
+Есть слова, которые в словаре значат одно, а в монастыре другое, и первое из них — «отдых». В Покровском монастыре, в холмах за побережьем, которое я назову лишь однажды, это был труд иного рода: медленнее и с лучшим видом на Бога.
 
-Сестре Агафье было около шестидесяти, и отдыхала она так сорок лет. Игумения, матушка Евпраксия, умевшая заканчивать споры одним опусканием век, встревожилась и отправила её в парк развлечений по подаренному билету. «Отдохни», — сказала она. В слове «отдых» есть буква Ы — звук, которого английский язык не выговаривает, как его ни уговаривай: нечто вроде «и» в устах человека, которого мягко стукнули сзади.
+Сестре Агафье было около шестидесяти, и отдыхала она так сорок лет. Игумения, матушка Евпраксия, умевшая заканчивать споры одним опусканием век, встревожилась и отправила её в парк развлечений по подаренному билету. «Отдохни», — сказала она: повелительное наклонение, в котором игуменья ведёт почти все свои дела, включая отправку монахинь в отпуск.
 
-*Отдых.*
+*Отдохни.*
 
 ### Card 2
 
@@ -42,12 +42,12 @@ Agafya stopped before it. The Russian letter П is a gateway, two posts and a li
 ### Card 3
 
 **EN**
-The attendant at the gate was seventeen and called Brayden, as his name tag insisted, in case he forgot. He held out the wristband in his left hand, and on the back of that hand, a little crooked, as such things are when done in a friend's kitchen with a needle and a sense of occasion, was a small round face: two dots for eyes, a curve for a mouth and a ring of rays about its head.
+The attendant at the gate was seventeen and called Kai, as his name tag insisted, in case he forgot. He held out the wristband in his left hand, and on the back of that hand, a little crooked, as such things are when done in a friend's kitchen with a needle and a sense of occasion, was a small round face: two dots for eyes, a curve for a mouth and a ring of rays about its head.
 
 Agafya studied it. She had spent four decades before faces painted on wood, and she knew a nimbus when she was shown one. It lacked the beard, the book and any gravity whatever, but the economy of line was positively Novgorodian. She inclined her head to it, fractionally, and said, "*Спасибо*."
 
 **RU**
-Дежурным у входа был семнадцатилетний Брейден, о чём настоятельно сообщала его бирка — на случай, если он забудет. Браслет он протянул левой рукой, и на тыльной стороне этой руки, чуть криво, как всё, что делается на чужой кухне иглой и с чувством момента, красовалось маленькое круглое лицо: две точки вместо глаз, дуга вместо рта и венец лучей вокруг головы.
+Дежурным у входа был семнадцатилетний Кай, о чём настоятельно сообщала его бирка — на случай, если он забудет. Браслет он протянул левой рукой, и на тыльной стороне этой руки, чуть криво, как всё, что делается на чужой кухне иглой и с чувством момента, красовалось маленькое круглое лицо: две точки вместо глаз, дуга вместо рта и венец лучей вокруг головы.
 
 Агафья рассмотрела его. Сорок лет она провела перед ликами, писанными на дереве, и нимб узнавала сразу. Не хватало бороды, книги и какой бы то ни было строгости, но экономия линии была решительно новгородской. Она слегка склонила перед ним голову и сказала: «Спасибо».
 
@@ -56,20 +56,20 @@ Agafya studied it. She had spent four decades before faces painted on wood, and 
 ### Card 4
 
 **EN**
-*Спасибо*, I should say, began as *спаси Бог*, "God save you", and Russians now offer it to anyone who hands them anything, including, in her case, a plastic wristband entitling her to seventy-two hours of Unlimited Joy. Brayden fastened it with the care of a man closing a small and very expensive door.
+*Спасибо*, I should say, began as *спаси Бог*, "God save you", and Russians now offer it to anyone who hands them anything, including, in her case, a plastic wristband entitling her to seventy-two hours of Unlimited Joy. Kai fastened it with the care of a man closing a small and very expensive door.
 
-"I'm Agafya," she told him: *Я — Агафья*. The letter Я looks like an R that has turned to confess something over its shoulder. It is the only letter in the alphabet that is also a pronoun, and the only pronoun that is also a confession.
+"I'm Agafya," she told him: *Я — Агафья*, *I — Agafya*, for Russian, being frugal in the present tense, leaves out the *am* altogether and lets a small dash keep its place, like a glove left on a theatre seat.
 
-"Cool," said Brayden. "Enjoy it, Sister."
+"Cool," said Kai. "Enjoy it, Sister."
 
 *It was the first time in forty years anyone had instructed her to enjoy something, and she took it as a rule.*
 
 **RU**
-«Спасибо» родилось из «спаси Бог», и русские теперь говорят его каждому, кто им что-либо вручает, — в её случае пластмассовый браслет, дающий право на семьдесят два часа Безграничной радости. Брейден застегнул его с осторожностью человека, закрывающего маленькую и очень дорогую дверь.
+«Спасибо» родилось из «спаси Бог», и русские теперь говорят его каждому, кто им что-либо вручает, — в её случае пластмассовый браслет, дающий право на семьдесят два часа Безграничной радости. Кай застегнул его с осторожностью человека, закрывающего маленькую и очень дорогую дверь.
 
-— Я — Агафья, — сказала она ему. Буква Я похожа на букву R, которая обернулась, чтобы в чём-то признаться через плечо. Это единственная буква алфавита, которая одновременно местоимение, и единственное местоимение, которое одновременно признание.
+— Я — Агафья, — сказала она ему. Русский язык, бережливый в настоящем времени, вовсе опускает «есть» и оставляет на его месте маленькое тире — как перчатку, оставленную на кресле в театре.
 
-— Круто, — сказал Брейден. — Наслаждайтесь, сестра.
+— Круто, — сказал Кай. — Наслаждайтесь, сестра.
 
 <i>За сорок лет ей впервые велели наслаждаться, и она восприняла это как устав.</i>
 
@@ -86,12 +86,12 @@ Agafya studied it. She had spent four decades before faces painted on wood, and 
 **EN**
 Agafya was Orthodox, and the Orthodox do not believe in purgatory, which belongs to another denomination and was never ours. It was therefore with some alarm that she discovered it had been built, in galvanised steel, beside the rollercoaster called the Tempest, and that a sign at its mouth estimated the wait at one hundred and five minutes.
 
-The Russian word for a queue is *очередь*, and it begins with Ч, which is *ch*, and which resembles a chair in which no one has ever been comfortable. A Russian can say *очередь* in the manner that other nations say *weather*: as a fact so large and ancient that complaint has been replaced by liturgy.
+The Russian word for a queue is *очередь*, *ochered'*, and is learnt shortly after *мама* and shortly before *нет*. A Russian can say *очередь* in the manner that other nations say *weather*: as a fact so large and ancient that complaint has been replaced by liturgy.
 
 **RU**
 Агафья была православной, а православные не верят в чистилище, которое принадлежит другому исповеданию и никогда не было нашим. Тем тревожнее было обнаружить, что его построили — из оцинкованной стали, рядом с американскими горками под названием «Буря», — и что табличка при входе оценивала ожидание в сто пять минут.
 
-Русское слово «очередь» начинается с Ч — это «ч», буква, напоминающая стул, на котором никому и никогда не было удобно. Русский произносит «очередь» так, как другие народы говорят «погода»: как факт столь огромный и древний, что жалобу в нём давно заменила литургия.
+Слово «очередь» выучивают вскоре после «мамы» и незадолго до «нет». Русский произносит «очередь» так, как другие народы говорят «погода»: как факт столь огромный и древний, что жалобу в нём давно заменила литургия.
 
 *Очередь.*
 
@@ -112,18 +112,18 @@ She stayed where she was. The Russian for patience is *терпение*, whose 
 ### Card 3
 
 **EN**
-The line advanced in the manner of a glacier with a grievance. Agafya shuffled forward among the thongs, the sunburn and the infants at their work of despair, and nobody pushed her, which she attributed to the habit. For ninety minutes she said nothing. She had forty years' practice at standing in a place without being told when it would end.
+The line advanced in the manner of a glacier with a grievance. Agafya shuffled forward among the thongs, the sunburn and the infants at their work of despair, and nobody pushed her, which she attributed to the habit. For ninety minutes she said nothing. She had forty years' practice at standing still without being told when it would end.
 
-Then a board above the barriers flickered. WAIT: 100 MINUTES. A groan went up from the souls in the queue, who understood arithmetic. Agafya, however, lifted her eyes and said with real fervour, "*Слава Богу*."
+Then a board flickered. WAIT: 100 MINUTES. A groan went up from the souls in the queue, who understood arithmetic. Agafya, however, lifted her eyes and said with real fervour, "*Слава Богу*."
 
-*Слава* is "glory", *Богу* is "to God", and both contain В, which looks like a B and is a V. Russians say *слава Богу* about everything, including a five-minute reduction in a queue.
+*Слава* is "glory", *Богу* is "to God". *Слава* has a В, which looks like a B and is a V; *Богу* has the real B, Б. Russians say *слава Богу* about everything, including a five-minute reduction in a queue.
 
 **RU**
 Очередь продвигалась, как ледник, затаивший обиду. Агафья шаркала вперёд среди шлёпанцев, ожогов и младенцев, занятых трудом отчаяния, и никто её не толкал, что она приписывала облачению. Полтора часа она не говорила ни слова. За сорок лет она научилась стоять на месте, не требуя, чтобы ей сообщили, когда это кончится.
 
-Потом табло над ограждениями мигнуло: «Ожидание: 100 минут». Среди душ в очереди, знавших арифметику, прокатился стон. Но Агафья подняла глаза и с искренним жаром сказала: «Слава Богу».
+Потом мигнуло табло: «Ожидание: 100 минут». Среди душ в очереди, знавших арифметику, прокатился стон. Но Агафья подняла глаза и с искренним жаром сказала: «Слава Богу».
 
-В обоих словах есть В — она похожа на латинскую B, а читается как V. Русские говорят «слава Богу» обо всём, в том числе о сокращении очереди на пять минут.
+В «слава» есть В: она похожа на латинскую B, а читается как V; в «Богу» стоит настоящая B — Б. Русские говорят «слава Богу» обо всём, в том числе о сокращении очереди на пять минут.
 
 *Слава Богу.*
 
@@ -132,14 +132,14 @@ Then a board above the barriers flickered. WAIT: 100 MINUTES. A groan went up fr
 **EN**
 I once stood at the top of a hill in a town I will not name and put a dollar into a trolley, which accepted it, and then left with it for the bottom. I have not trusted a queue, a coin or a gradient since. I mention it so that the reader will understand my admiration for anyone who can wait calmly for a machine designed to frighten her.
 
-When a colleague of Brayden's finally waved Agafya through, she paused and pronounced the whole experience *хорошо*, "good", *kha-ra-SHO*, a word whose first letter I shall introduce shortly, and whose fifth, Ш, I introduce now: the picket fence, the trident, *sh*.
+When a colleague of Kai's finally waved Agafya through, she paused and pronounced the whole experience *хорошо*, "good", *kha-ra-SHO*, a word whose first letter I shall introduce shortly.
 
 *The queue, it transpired, was the ride; the rest was only the part that shook.*
 
 **RU**
 Однажды я стоял на вершине холма в городе, который не назову, и опустил доллар в тележку; она приняла его и укатила с ним к подножию. С тех пор я не доверяю ни очередям, ни монетам, ни уклонам. Упоминаю об этом, чтобы читатель понял моё восхищение тем, кто способен спокойно ждать аппарата, созданного её пугать.
 
-Когда помощник Брейдена наконец махнул ей рукой, Агафья задержалась и объявила весь опыт «хорошо». Первую букву этого слова я представлю позже, а пятую, Ш, представляю сейчас: частокол, трезубец, «ш».
+Когда помощник Кая наконец махнул ей рукой, Агафья задержалась и объявила весь опыт «хорошо». Первую букву этого слова я представлю позже.
 
 <i>Очередь, как выяснилось, и была аттракционом; всё остальное лишь трясло.</i>
 
@@ -170,12 +170,22 @@ The Russian word for photograph is *фото*, and it begins with Ф, which is *
 **EN**
 She was not alone before the screen. A hen party had come off the ride in a wave: eleven women in pink sashes, sunburnt to the shade of a boiled prawn, hoarse, and all in possession of the same small tattoo on the inside of the left ankle, a pineapple and two letters, done the night before with a bottle of prosecco and no sense of the future.
 
-The letters were X and O. Agafya, who read everything with Russian eyes, took them aloud as *ХО*, and since Х is *kh*, like a Scot clearing his throat on being introduced to a lord, she said with perfect gravity, "Kho." "Kho!" shrieked the bride, whose name was Kayla. "Kho!" said the others.
+The letters were X and O. Agafya, who read everything with Russian eyes, took them aloud as *ХО*, and since Х says *kh*, she said with perfect gravity, "Kho."
+
+"Kho!" shrieked the bride, whose name was Kayla.
+
+"Kho!" said the others.
 
 **RU**
 Перед экраном она была не одна. С аттракциона хлынул девичник: одиннадцать женщин в розовых лентах через плечо, обгоревших до цвета варёной креветки, охрипших и совершенно одинаково татуированных на внутренней стороне левой щиколотки — ананас и две буквы, набитые накануне вечером с бутылкой просекко и полным отсутствием чувства будущего.
 
-Буквы были X и O. Агафья, читавшая всё русскими глазами, прочла вслух «ХО», а поскольку Х — это «х», как у шотландца, откашливающегося при знакомстве с лордом, она с полной серьёзностью сказала: «Хо». — «Хо!» — взвизгнула невеста по имени Кейла. — «Хо!» — подхватили остальные.
+Буквы были X и O. Агафья, читавшая всё русскими глазами, прочла вслух «ХО», а поскольку Х читается «х», она с полной серьёзностью сказала:
+
+— Хо.
+
+— Хо! — взвизгнула невеста по имени Кейла.
+
+— Хо! — подхватили остальные.
 
 *Хо.*
 
@@ -208,14 +218,28 @@ It was Agafya's duty, as the only person present who knew, to inform them that t
 **EN**
 Now the matter of price. Agafya was shown a bundle at forty-five dollars, in which the park offered to keep the photograph of her terror, forever, in a cloud. She declined. She had made peace with her face some decades ago, and she had been taught that the one person qualified to hold a record of your worst moment keeps it for nothing.
 
-Kayla, who had cried twice since lunch, said, "Sorry, Sister. I've been awful." "Say *прости*," said Agafya: "forgive me." "*Прости*," said Kayla. "*Бог простит*," said Agafya: "God will forgive." The full word, *прощение*, contains Щ, the letter that sounds like the noise made to dismiss a cat, *shch*, and was plainly designed by a committee.
+Kayla, who had cried twice since lunch, said, "Sorry, Sister. I've been awful."
+
+"Say *прости*," said Agafya: "forgive me."
+
+"*Прости*," said Kayla.
+
+"*Бог простит*," said Agafya: "God will forgive." The full word, *прощение*, contains Щ, *shch*, the noise of a kettle deciding.
 
 *Forgiveness, unlike the photograph, does not come in bundles.*
 
 **RU**
 Теперь о цене. Агафье показали пакет за сорок пять долларов, в котором парк обещал хранить снимок её ужаса вечно, в облаке. Она отказалась. С собственным лицом она примирилась несколько десятилетий назад, а кроме того, ей объяснили, что единственный, кто вправе хранить запись твоей худшей минуты, делает это бесплатно.
 
-Кейла, плакавшая дважды с обеда, сказала: «Извините, сестра. Я вела себя ужасно». — Скажи «прости», — сказала Агафья. — «Прости», — сказала Кейла. — «Бог простит», — сказала Агафья. В полном слове «прощение» есть Щ — буква, которая звучит как звук, каким прогоняют кошку, «щ», и явно была придумана комиссией.
+Кейла, плакавшая дважды с обеда, сказала:
+
+— Извините, сестра. Я вела себя ужасно.
+
+— Скажи «прости», — сказала Агафья.
+
+— Прости, — сказала Кейла.
+
+— Бог простит, — сказала Агафья. В полном слове «прощение» есть Щ, «щ» — шум чайника, который принимает решение.
 
 <i>Прощение, в отличие от фотографии, не продаётся пакетами.</i>
 
@@ -232,12 +256,16 @@ Kayla, who had cried twice since lunch, said, "Sorry, Sister. I've been awful." 
 **EN**
 The food court was called the Taste Dome and offered, in the manner of all such places, forty varieties of one thing. It was the Nativity Fast, which Agafya observed, and the park had done her the unintended kindness of making everything vegetable by virtue of the oil. She ate hot chips on a plastic chair in the company of the hen party, who had adopted her.
 
-"What's that?" said Kayla, pointing a chip at the napkin on which Agafya had drawn, in biro, a small cross. The Russian for *cross* is *крест*, which begins with К, shaped like a man in the act of stepping off a kerb. "It's the alphabet," said Agafya. "I am going to tell you where it came from."
+"What's that?" said Kayla, pointing a chip at the napkin on which Agafya had drawn, in biro, a small cross. The Russian for *cross* is *крест*, *kryest*.
+
+"It's the alphabet," said Agafya. "I am going to tell you where it came from."
 
 **RU**
-Фудкорт назывался «Куполом вкусов» и предлагал, как все такие места, сорок вариантов одного и того же. Шёл Рождественский пост, который Агафья соблюдала, и парк сделал ей непреднамеренное одолжение, сделав всё постным по милости масла. Она ела картошку фри на пластиковом стуле в обществе девичника, который её усыновил.
+Фудкорт назывался «Куполом вкусов» и предлагал, как все такие места, сорок вариантов одного и того же. Шёл Рождественский пост, который Агафья соблюдала, и парк оказал ей невольную услугу, сделав всё постным по милости масла. Она ела картошку фри на пластиковом стуле в обществе девичника, который её усыновил.
 
-— А это что? — спросила Кейла, указав картошкой на салфетку, где Агафья нарисовала шариковой ручкой маленький крест. «Крест» начинается с К, похожей на человека, шагающего с бордюра. — Это алфавит, — сказала Агафья. — Я расскажу вам, откуда он взялся.
+— А это что? — спросила Кейла, указав картошкой на салфетку, где Агафья нарисовала шариковой ручкой маленький крест. По-русски это «крест».
+
+— Это алфавит, — сказала Агафья. — Я расскажу вам, откуда он взялся.
 
 *Крест.*
 
@@ -258,32 +286,42 @@ Once, in the ninth century, said Agafya, there lived in the city of Thessalonica
 ### Card 3
 
 **EN**
-"The first two letters," said Agafya, tapping the napkin, "are named *аз* and *буки*. *Аз* means *I*. *Буки* means *letters*. Put them together and you get *азбука*, which is our word for alphabet, and which therefore means, if one is feeling grand, *I, Letters*." The hen party considered this. It seemed to them very profound and also, quite honestly, a bit sad.
+"The first two letters," said Agafya, "are named *аз* and *буки*. *Аз* means *I*. *Буки* means *letters*. Put them together and you get *азбука*, which is our word for alphabet, and which therefore means, if one is feeling grand, *I, Letters*." The hen party considered this. It seemed to them very profound and also, quite honestly, a bit sad.
 
 "It is neither," said Agafya. "It is only a grammar of beginning. Before you can say anything to anybody, you have to put yourself first, and then you have to take up the letters. Most people do these in the wrong order."
 
-*It was, the hen party agreed, the first thing anyone had said at the Taste Dome that was not a price.*
+*The alphabet, I note, once began with I, аз, and now ends with it, я: the wrong way for a queue, and the right way for a soul.*
 
 **RU**
-— Первые две буквы, — сказала Агафья, постукивая по салфетке, — называются «аз» и «буки». «Аз» значит «я». «Буки» — «буквы». Сложите их, и получится «азбука» — наше слово для алфавита, которое, если взять торжественно, значит «Я, буквы». Девичник это обдумал. Показалось им очень глубоким и, если честно, немного грустным.
+— Первые две буквы, — сказала Агафья, — называются «аз» и «буки». «Аз» значит «я». «Буки» — «буквы». Сложите их, и получится «азбука» — наше слово для алфавита, которое, если взять торжественно, значит «Я, буквы». Девичник это обдумал. Показалось им очень глубоким и, если честно, немного грустным.
 
 — Ни то и ни другое, — сказала Агафья. — Это всего лишь грамматика начала. Прежде чем что-либо сказать кому-либо, нужно поставить себя на первое место, а потом взяться за буквы. Большинство делает это в обратном порядке.
 
-<i>Это было, согласились девушки, первое за всё время в «Куполе вкусов», что не оказалось ценой.</i>
+<i>Азбука, замечу, когда-то начиналась с «я» — с «аз», — а теперь им заканчивается: для очереди направление неправильное, для души — правильное.</i>
 
 *Аз и буки.*
 
 ### Card 4
 
 **EN**
-She wrote Kayla's name on the napkin in the alphabet of Cyril: *Кейла*. Kayla looked at it with the naked greed of a woman who has been shown her own face in a new mirror. "That's me," she said. "That's ME." Brayden, who had come to the food court on his break and been drawn into the circle by the smell of chips, said that he would absolutely get that done.
+She wrote Kayla's name on the napkin in the alphabet of Cyril: *Кейла*. Kayla looked at it with the naked greed of a woman who has been shown her own face in a new mirror.
 
-"No," said Agafya, kindly. "You should write the word for life first." And she drew a letter like a beetle that has fallen on its back and is waving all of its legs: Ж, *zh*, as in the French *je*, the first letter of *жизнь*, "life". "It is a very busy letter," she said. "Life is."
+"That's me," she said. "That's ME."
+
+Kai, who had come to the food court and been drawn into the circle by the smell of chips, said that he would absolutely get that done.
+
+"No," said Agafya, kindly. "You should write the word for life first." And she drew a letter like a beetle on its back, waving all its legs: Ж, *zh*, as in the French *je*, the first letter of *жизнь*, "life". "It is a very busy letter," she said. "Life is."
+
+*Life, it seems, begins with a beetle.*
 
 **RU**
-Она вывела имя Кейлы на салфетке алфавитом Кирилла: «Кейла». Кейла уставилась на него с откровенной жадностью женщины, увидевшей своё лицо в новом зеркале. — Это я, — сказала она. — Это же я!.. Брейден, пришедший на фудкорт в перерыв и втянутый в круг запахом картошки, заявил, что непременно сделает себе такое.
+Она вывела имя Кейлы на салфетке алфавитом Кирилла: «Кейла». Кейла уставилась на него с откровенной жадностью женщины, увидевшей своё лицо в новом зеркале.
 
-— Нет, — мягко сказала Агафья. — Сначала напишите слово «жизнь». — И нарисовала букву, похожую на жука, упавшего на спину и перебирающего всеми лапками: Ж, «ж», как в французском «je», первая буква слова «жизнь». — Очень занятая буква, — сказала она. — Как и сама жизнь.
+— Это я, — сказала она. — Это же я!..
+
+Кай, пришедший на фудкорт и втянутый в круг запахом картошки, заявил, что непременно сделает себе такое.
+
+— Нет, — мягко сказала Агафья. — Сначала напишите слово «жизнь». — И нарисовала букву, похожую на жука на спине, перебирающего всеми лапками: Ж, «ж», как в французском «je», первая буква слова «жизнь». — Очень занятая буква, — сказала она. — Как и сама жизнь.
 
 <i>Жизнь, как видно, начинается с жука.</i>
 
@@ -314,32 +352,42 @@ Agafya sat beside him. She had come to this part of the park because of the musi
 **EN**
 "Hayley," he said, pointing at the first name. "That's her. On the horse." He touched the second name with his thumb, which was a thumb that had touched it often. "Max."
 
-Agafya looked at the letters, which were Latin, and read them as she always read: with Russian eyes, aloud. "*МАХ*," she said. Then, to be fair to the letters: "Except that we would write it *Макс*, with a К and an С, because we are thorough. The М is like two small mountains, and is only an M."
+Agafya looked at the letters, which were Latin, and read them as she always read: with Russian eyes, aloud. "*МАХ*," she said. "In Russian that is a word too: *мах*, a swing, as of an arm." She swung hers, gently, towards the carousel. Then, to be fair to the letters: "But we would write your boy *Макс*, with a К and an С, because we are thorough."
 
-"Maxim," he said, surprised. "That's his proper name." "Of course it is," said Agafya. "It is a saint's."
+"Maxim," he said, surprised. "That's his proper name."
+
+"Of course it is," said Agafya. "It is a saint's."
 
 **RU**
-— Хейли, — сказал он, указывая на первое имя. — Это она. На лошадке. — Он коснулся второго имени большим пальцем, который касался его часто. — Макс.
+— Хейли, — сказал он, указывая на первое имя. — Это она. На лошадке.
 
-Агафья смотрела на буквы — латинские — и читала их, как читала всегда: русскими глазами, вслух. — МАХ, — сказала она. И, чтобы быть справедливой к буквам, добавила: — Только мы написали бы «Макс», с К и С, потому что мы дотошные. М — как две маленькие горы, и это просто М.
+Он коснулся второго имени большим пальцем, который касался его часто.
 
-— Максим, — удивился он. — Это его полное имя. — Конечно, — сказала Агафья. — Это имя святого.
+— Макс.
+
+Агафья смотрела на буквы — латинские — и читала их, как читала всегда: русскими глазами, вслух.
+
+— МАХ, — сказала она. — По-русски это тоже слово: «мах», взмах руки. — И она мягко махнула рукой в сторону карусели. А потом, чтобы быть справедливой к буквам, добавила: — Только вашего мальчика мы написали бы «Макс», с К и С, потому что мы дотошные.
+
+— Максим, — удивился он. — Это его полное имя.
+
+— Конечно, — сказала Агафья. — Это имя святого.
 
 *Максим.*
 
 ### Card 3
 
 **EN**
-Between the name and the lighthouse there were two dates, very close together, so close that the arithmetic took a moment, and the moment, in the man's long experience, was the part he could not do without. The carousel went round. The polka went on, slower.
+Between the name and the lighthouse there were two dates, very close together, so close that the arithmetic took a moment, and the moment was very short. The carousel went round. The polka went on, slower.
 
-"*Вечная память*," said Agafya, quietly. It is what the Church sings over the dead: *eternal memory*, *VYECH-na-ya PA-myat*. The Н in *вечная* is an N, though it looks like an H, a fence which looks as if it forbids and is only saying N, and the whole line is sung three times.
+"*Вечная память*," said Agafya, quietly. It is what the Church sings over the dead: *eternal memory*, *VYECH-na-ya PA-myat*. The whole line is sung three times, since once might be mistaken for an accident and twice for a habit.
 
 He did not say anything. After a while he asked her to say it again, and she said it again. It had never occurred to him that the sentence existed.
 
 **RU**
-Между именем и маяком стояли две даты — совсем рядом, так близко, что арифметика занимала мгновение, а это мгновение, по его долгому опыту, было тем, без чего он не мог обойтись. Карусель шла по кругу. Полька играла медленнее.
+Между именем и маяком стояли две даты — совсем рядом, так близко, что арифметика занимала мгновение, и мгновение это было очень коротким. Карусель шла по кругу. Полька играла медленнее.
 
-— «Вечная память», — тихо сказала Агафья. Это поёт Церковь над умершими. Н в слове «вечная» — «н», хотя похожа на латинскую H: забор, который выглядит запрещающим, а говорит всего лишь «н»; и вся строка поётся трижды.
+— «Вечная память», — тихо сказала Агафья. Это поёт Церковь над умершими. Вся строка поётся трижды: один раз можно принять за случайность, два — за привычку.
 
 Он ничего не сказал. Через некоторое время попросил её повторить, и она повторила. Ему никогда не приходило в голову, что такая фраза существует.
 
@@ -348,7 +396,9 @@ He did not say anything. After a while he asked her to say it again, and she sai
 ### Card 4
 
 **EN**
-"I put him on my arm," the man said at last, "so he'd be somewhere." The body, said Agafya, was lent, like a library book that cannot be renewed; one returned it a little worn, and it was proper to write in the margins, so long as one wrote what was true.
+"I put him on my arm," the man said at last, "so he'd be somewhere."
+
+The body, said Agafya, was lent, like a library book that cannot be renewed; one returned it a little worn, and it was proper to write in the margins, so long as one wrote what was true.
 
 "Is enjoying it a sin?" he said. "This, I mean." He meant the carousel and Hayley's laughter, going on without permission.
 
@@ -357,9 +407,13 @@ He did not say anything. After a while he asked her to say it again, and she sai
 *Gratitude, she added, is only enjoyment that has remembered whom to write to.*
 
 **RU**
-— Я набил его на руку, — сказал мужчина наконец, — чтобы он где-то был. Агафья кивнула. Тело, сказала она, дано и одновременно взято в долг, как библиотечная книга, которую нельзя продлить; её возвращают частями, немного потрёпанной, и писать на полях вполне прилично, если пишешь правду.
+— Я набил его на руку, — сказал мужчина наконец, — чтобы он где-то был.
 
-— А наслаждаться — разве не грех? — спросил он. — Вот этим, в смысле. — Он имел в виду карусель и смех Хейли, продолжающийся без разрешения.
+Тело, сказала Агафья, дано взаймы, как библиотечная книга, которую нельзя продлить; его возвращают немного потрёпанным, и писать на полях вполне прилично, если пишешь правду.
+
+— А наслаждаться — разве не грех? — спросил он. — Вот этим, в смысле.
+
+Он имел в виду карусель и смех Хейли, продолжающийся без разрешения.
 
 — Грех, — сказала Агафья, — отказываться от дара. Каждая отвергнутая чаша — маленькое оскорбление тому, кто её налил. — И произнесла «благодарю»: слово, которое в основе своей значит «я дарю благо», с буквой Ю — ключом на кольце, «ю».
 
@@ -378,12 +432,12 @@ He did not say anything. After a while he asked her to say it again, and she sai
 **EN**
 The tallest thing in Gloriana Sands was the Zenith, a drop tower of eighty metres, with a ring of seats that rose slowly to the top, paused, and then, in the manner of a theological argument, fell. Its pamphlet described the experience as "the Ascension", though anyone with a memory for Scripture would note that the original had been more upward in its conclusion.
 
-Agafya stood at its foot and looked up. The Russian word for Ascension, *Вознесение*, has in it a letter З, which is a Z and looks like a 3, so that the whole word seems to be carrying a number in its pocket. "I have always wondered," she said to Brayden, who was strapping her in, "what they saw."
+Agafya stood at its foot and looked up. The Russian word for Ascension, *Вознесение*, has in it a letter З, which is a Z and looks like a 3, so that the whole word seems to be carrying a number in its pocket. "I have always wondered," she said to Kai, who was strapping her in, "what they saw."
 
 **RU**
 Самым высоким сооружением в Глориана-Сэндс был «Зенит» — башня падения в восемьдесят метров, с кольцом кресел, которое медленно поднималось к вершине, замирало и затем, на манер богословского спора, падало. Буклет называл этот опыт «Вознесением», хотя любой, у кого есть память на Писание, заметил бы, что оригинал был более восходящим в своём заключении.
 
-Агафья стояла у подножия и смотрела вверх. В русском слове «Вознесение» есть буква З — это «з», она похожа на тройку, так что всё слово словно носит в кармане число. — Я всегда хотела знать, — сказала она Брейдену, пристёгивавшему её, — что они видели.
+Агафья стояла у подножия и смотрела вверх. В русском слове «Вознесение» есть буква З — это «з», она похожа на тройку, так что всё слово словно носит в кармане число. — Я всегда хотела знать, — сказала она Каю, пристёгивавшему её, — что они видели.
 
 *Вознесение.*
 
@@ -430,16 +484,20 @@ Laughing, and it was not a noise she remembered. It had been put away somewhere 
 ### Card 4
 
 **EN**
-She came off the Zenith with her veil rather to one side and her heart going like a bird in a paper bag. Brayden, unclipping her, asked whether she was all right, and Agafya, who had just been taken apart and reassembled by gravity, took his wrist in both of her hands and said, "*Христос воскресе*."
+She came off the Zenith with her veil askew and her heart going like a bird in a paper bag. Kai, unclipping her, asked whether she was all right, and Agafya, who had just been taken apart and reassembled by gravity, took his wrist in both hands and said, "*Христос воскресе*."
 
-She said it, I confess, eight months out of season, which is rather like pulling a Christmas cracker in Easter week. But it is the correct season for anything that has just happened to one. The reply is *Воистину воскресе*, "Truly He is risen", and it is traditionally written ХВ, two letters that shine, in red, on every Easter cake. Brayden said, "Yeah. Nah. I mean, yeah."
+She said it, I confess, eight months out of season, which is rather like pulling a Christmas cracker in Easter week. But it is the correct season for anything that has just happened to one. The reply is *Воистину воскресе*, "Truly He is risen", and it is traditionally written ХВ, two letters that shine, in red, on every Easter cake. Kai said, "Yeah. Nah. I mean, yeah."
+
+*Resurrection, she later explained, does not require a permit.*
 
 **RU**
-С «Зенита» она сошла с покосившимся набок покрывалом и сердцем, бьющимся, как птица в бумажном пакете. Брейден, отстёгивая её, спросил, всё ли в порядке, и Агафья, которую только что разобрала на части и вновь собрала гравитация, взяла его запястье обеими руками и сказала: «Христос воскресе».
+С «Зенита» она сошла с покосившимся набок покрывалом и сердцем, бьющимся, как птица в бумажном пакете. Кай, отстёгивая её, спросил, всё ли в порядке, и Агафья, которую только что разобрала на части и вновь собрала гравитация, взяла его запястье обеими руками и сказала: «Христос воскресе».
 
-Сказала она это — признаюсь — за восемь месяцев до срока, что примерно то же, что хлопать рождественской хлопушкой на Пасхальной неделе. Но для всего, что с тобой только что случилось, это правильный сезон. Ответ — «Воистину воскресе», а пишется это традиционно ХВ — две буквы, горящие красным на каждом пасхальном куличе. Брейден сказал: — Ага. Не. В смысле, ага.
+Сказала она это — признаюсь — за восемь месяцев до срока, что примерно то же, что хлопать рождественской хлопушкой на Пасхальной неделе. Но для всего, что с тобой только что случилось, это правильный сезон. Ответ — «Воистину воскресе», а пишется это традиционно ХВ — две буквы, горящие красным на каждом пасхальном куличе. Кай сказал:
 
-<i>Воскресение, объяснила она потом, не требует разрешения со стороны компетентного органа.</i>
+— Ага. Не. В смысле, ага.
+
+<i>Воскресение, объяснила она потом, не требует разрешения.</i>
 
 *ХВ.*
 
@@ -447,21 +505,21 @@ She said it, I confess, eight months out of season, which is rather like pulling
 
 ## 7. THE PEN
 
-[Illustration: purple-grey, dusk. A henna stall beside the park's exit, strings of fairy lights above it. A small nun in black sits on a stool and holds out her left wrist, which a teenager in a bright polo shirt is marking with a biro; the mark is too small to read. No text or lettering.]
+[Illustration: purple-grey, dusk. A henna stall beside the park's exit, strings of fairy lights above it. A small nun in black sits on a stool and holds out her left hand, back upward, which a teenager in a bright polo shirt is marking with a biro; the mark is too small to read. No text or lettering.]
 
 ### Card 1
 
 **EN**
 On the third evening, by the exit, beneath strings of lights that had been hung to make departure feel like arrival, there was a stall where a young woman named Dani did henna for a living. Her mother had taught her, and her mother's mother, and none of them had ever once been asked what the patterns meant, only what they cost.
 
-"It lasts two weeks," said Dani, indicating the swirling cones of paste. Agafya thought about this with real respect. Two weeks was a Lenten fast, no more, no less. It was, in the scheme of her life, a most serious proposition.
+"It lasts two weeks," said Dani, indicating the swirling cones of paste. Agafya thought about this with real respect. Two weeks was the Dormition Fast, exactly. It was, in the scheme of her life, a most serious proposition.
 
 "No," she said, with regret. "A vow of two weeks is a fast, and I'm on holiday."
 
 **RU**
 На третий вечер у выхода, под гирляндами, развешанными затем, чтобы отъезд казался прибытием, стояла лавка, где молодая женщина по имени Дэни зарабатывала хной. Её научила мать, а мать — её мать, и ни одну из них ни разу не спросили, что означают узоры, только сколько они стоят.
 
-— Держится две недели, — сказала Дэни, указывая на вихрящиеся конусы пасты. Агафья подумала об этом с искренним уважением. Две недели — это пост, не больше и не меньше. В масштабе её жизни это было очень серьёзное предложение.
+— Держится две недели, — сказала Дэни, указывая на вихрящиеся конусы пасты. Агафья подумала об этом с искренним уважением. Две недели — ровно Успенский пост. В масштабе её жизни это было очень серьёзное предложение.
 
 — Нет, — с сожалением сказала она. — Обет на две недели — это пост, а я в отпуске.
 
@@ -470,48 +528,74 @@ On the third evening, by the exit, beneath strings of lights that had been hung 
 ### Card 2
 
 **EN**
-She could not, being a woman of some learning, pass by without a word on the matter of Leviticus. *Ye shall not make any cuttings in your flesh for the dead, nor print any marks upon you.* She had thought a great deal about that verse, she told Brayden, who had come to see her off, and had always taken it to mean: *do not mistake the body for a notice-board*.
+She could not, being a woman of some learning, pass by without a word on the matter of Leviticus. *Ye shall not make any cuttings in your flesh for the dead, nor print any marks upon you.* She had thought a great deal about that verse, she told Kai, who had come to see her off, and had always taken it to mean: *do not mistake the body for a notice-board*.
 
-"But your hand," she added. "Is that a *лик*?" *Лик* is the word for a face in an icon, as distinct from the common *лицо*, and begins with Л, which looks like a small tent in a sensible wind. "It's a sun," said Brayden, going slightly pink. "I did it when I was fifteen. My mum cried."
+"But your hand," she added. "Is that a *лик*?" *Лик* is the word for a face in an icon, as distinct from the common *лицо*, which is what the rest of us make do with.
+
+"It's a sun," said Kai, going slightly pink. "I did it when I was fifteen. My mum cried."
 
 **RU**
-Будучи женщиной с некоторой образованностью, она не могла пройти мимо, не сказав слова о Левите. «Не делайте нарезов на теле вашем по умершему и не накалывайте на себе письмен». Она много думала об этом стихе, сказала она Брейдену, пришедшему проводить её, и всегда понимала его так: не принимай тело за доску объявлений.
+Будучи женщиной с некоторой образованностью, она не могла пройти мимо, не сказав слова о Левите. «Не делайте нарезов на теле вашем по умершему и не накалывайте на себе письмен». Она много думала об этом стихе, сказала она Каю, пришедшему проводить её, и всегда понимала его так: не принимай тело за доску объявлений.
 
-— Но ваша рука, — добавила она. — Это лик? — «Лик» — слово для лица на иконе, в отличие от обыкновенного «лицо», и начинается с Л, похожей на маленький шатёр при разумном ветре. — Это солнце, — сказал Брейден, слегка краснея. — Я набил его в пятнадцать. Мама плакала.
+— Но ваша рука, — добавила она. — Это лик?
+
+«Лик» — слово для лица на иконе, в отличие от обыкновенного «лица», которым обходимся все мы.
+
+— Это солнце, — сказал Кай, слегка краснея. — Я набил его в пятнадцать. Мама плакала.
 
 *Лик.*
 
 ### Card 3
 
 **EN**
-"I thought it was a saint," said Agafya. "Forgive me." "Nah," said Brayden. "But I'd take it." They looked together at the small round face, and for a moment it was in every respect a person. Tattoo and nun had reached an understanding, which is rarer than a ceasefire.
+"I thought it was a saint," said Agafya. "Forgive me."
+
+"Nah," said Kai. "But I'd take it."
+
+They looked together at the small round face, and for a moment it was in every respect a person. Tattoo and nun had reached an understanding, which is rarer than a ceasefire.
 
 "Do you have a pen?" she said.
 
-He did, a biro, in the pocket of his polo shirt. She held out her left wrist as a bishop holds out a hand to be kissed, and he drew on it a small, shaky cross, the width of a coin. It would wash off in three days. "*Аминь*," she said, and the soft sign at its end, Ь, is the only letter in the alphabet that makes no sound and changes everything.
+He did, a biro. "What should it mean?" he asked.
+
+"One gift a day, accepted without apology."
+
+She held out her left hand as a bishop holds out a hand to be kissed, and he drew on the back of it, to match his sun, a small, shaky cross. "*Аминь*," she said: amen, the one word that has crossed every border in Christendom without once being asked for its passport.
 
 **RU**
-— Я думала, это святой, — сказала Агафья. — Простите меня. — Не, — сказал Брейден. — Но я бы взял. Они вместе посмотрели на маленькое круглое лицо, и на мгновение оно было человеком во всех отношениях. Татуировка и монахиня пришли к взаимопониманию, а это реже, чем перемирие.
+— Я думала, это святой, — сказала Агафья. — Простите меня.
+
+— Не, — сказал Кай. — Но я бы взял.
+
+Они вместе посмотрели на маленькое круглое лицо, и на мгновение оно было человеком во всех отношениях. Татуировка и монахиня пришли к взаимопониманию, а это реже, чем перемирие.
 
 — У тебя есть ручка? — спросила она.
 
-Была — шариковая, в кармане поло. Она протянула левое запястье, как епископ протягивает руку для поцелуя, и он нарисовал на нём маленький, дрожащий крест размером с монету. Он смоется за три дня. — Аминь, — сказала она. Мягкий знак в конце этого слова, Ь, — единственная буква алфавита, которая не издаёт звука и меняет всё.
+Была — шариковая.
+
+— А что это должно значить? — спросил он.
+
+— Один дар в день, принятый без извинений.
+
+Она протянула левую руку, как епископ протягивает руку для поцелуя, и он нарисовал на её тыльной стороне, под стать своему солнцу, маленький дрожащий крест.
+
+— Аминь, — сказала она: единственное слово, которое пересекло все границы христианского мира, и ни разу никто не спросил у него паспорт.
 
 *Аминь.*
 
 ### Card 4
 
 **EN**
-She walked out of Gloriana Sands at dusk, a small figure in black among balloons that were still leaving, having vowed, on her wrist, for three days, to accept one gift a day without apology. It seemed to her the right length for a vow on holiday: long enough to mean something, short enough to be kept.
+She walked out of Gloriana Sands at dusk, a small figure in black among balloons that were still leaving, having vowed, on the back of her hand, for three days, to accept one gift a day without apology. It seemed to her the right length for a vow on holiday: long enough to mean something, short enough to be kept.
 
-At the gate she turned. Brayden raised his tattooed hand. "*До свидания*," she said, which means *until we see each other again* and not *goodbye*, since the Russian farewell has hope packed into it, as a good bag has a spare shirt.
+At the gate she turned. Kai raised his tattooed hand. "*До свидания*," she said, and he, who had never said a word of Russian in his life, said it back, very badly, which is how it is said best.
 
 *It would wash off in three days. She kept it, I am told, considerably longer.*
 
 **RU**
-Она вышла из Глориана-Сэндс в сумерках — маленькая фигурка в чёрном среди шаров, которые всё ещё улетали, — поклявшись на своём запястье три дня принимать по одному дару в день без извинений. Ей показалось, что это правильная длина для обета на отдыхе: достаточно долгий, чтобы что-то значить, и достаточно короткий, чтобы его выполнить.
+Она вышла из Глориана-Сэндс в сумерках — маленькая фигурка в чёрном среди шаров, которые всё ещё улетали, — поклявшись на тыльной стороне ладони три дня принимать по одному дару в день без извинений. Ей показалось, что это правильная длина для обета на отдыхе: достаточно долгий, чтобы что-то значить, и достаточно короткий, чтобы его выполнить.
 
-У ворот она обернулась. Брейден поднял татуированную руку. — До свидания, — сказала она: это значит «до новой встречи», а не «прощай»: в русском прощании упакована надежда, как запасная рубашка в хорошем рюкзаке.
+У ворот она обернулась. Кай поднял татуированную руку. — До свидания, — сказала она, и он, ни разу в жизни не сказавший ни слова по-русски, повторил — очень плохо, а именно так его лучше всего и говорят.
 
 <i>Он смоется через три дня. Она хранила его, как мне рассказывали, значительно дольше.</i>
 
@@ -519,40 +603,32 @@ At the gate she turned. Brayden raised his tattooed hand. "*До свидани�
 
 > *She would meet Lev some weeks later, at the trolley bay of a Woolies, where a trolley would ask him for a dollar and he would not have one.*
 >
-> *Льва она встретит через несколько недель — у стойки с тележками в «Вулвортсе», где тележка потребует у него доллар, а доллара у него не окажется.*
+> <i>Льва она встретит через несколько недель у тележек «Вулвортса», где тележка потребует у него доллар, а доллара не окажется.</i>
 
 ---
 
 ## Что мы выучили / What we learned
 
 **Letters**
-- Ы (*y*) — «отдых», rest: a sound English will not make.
 - П (*p*) — «помилуй», have mercy: a gateway, two posts and a lintel.
 - С (*s*), Б (*b*) — in «спасибо», thank you.
-- Я (*ya*) — "I": the only letter that is also a pronoun.
-- Ч (*ch*) — «очередь», a queue: a chair in which no one is comfortable.
 - Р (*r*) — «терпение», patience: it looks like a P and is an R.
-- В (*v*) — «слава», glory: it looks like a B and is a V.
-- Ш (*sh*) — «хорошо», good: a picket fence.
+- В (*v*) — «слава», glory: it looks like a B and is a V. The real B is Б, in «Богу».
 - Ф (*f*) — «фото», photograph: a halo on a pole.
 - Х (*kh*) — «Христос», Christ: the cross-shaped letter, from the Greek *chi*.
-- Щ (*shch*) — «прощение», forgiveness: the sound used to dismiss a cat.
-- К (*k*) — «крест», cross, and «Кирилл»: a man stepping off a kerb.
 - Ж (*zh*) — «жизнь», life: a beetle on its back.
-- М (*m*) — «Максим»: two small mountains.
-- Н (*n*) — «вечная»: it looks like H and is N.
 - Ю (*yu*) — «благодарю»: a key on a ring.
 - З (*z*) — «Вознесение»: it looks like a 3.
 - Э (*e*) — «это»: a backwards E.
-- Л (*l*) — «лик»: a small tent.
-- Ь (soft sign) — «аминь»: no sound, changes everything.
+- Аз, буки — the old names of the first two letters: *I*, *letters*. The alphabet once began with I; it now ends with it (я).
 
 **Phrases**
-- Отдохни (*otdokhni*) — "Rest."
+- Отдохни (*otdokhni*) — "Rest!" (the imperative).
 - Господи, помилуй (*GOS-po-di, po-MEE-looy*) — "Lord, have mercy."
 - Спасибо (*spa-SEE-ba*) — "Thank you", from *спаси Бог*, "God save you."
-- Я — Агафья (*ya a-GAF-ya*) — "I am Agafya."
+- Я — Агафья (*ya a-GAF-ya*) — "I am Agafya"; the dash stands in for *am*.
 - Очередь (*O-che-ret'*) — "A queue."
+- Мах (*makh*) — "a swing" (of the arm).
 - Терпение (*ter-PYE-ni-ye*) — "Patience."
 - Слава Богу (*SLA-va BO-gu*) — "Thank God", "glory to God."
 - Хорошо (*kha-ra-SHO*) — "Good."
