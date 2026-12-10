@@ -50,6 +50,41 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  // A retired scene still has a selectable jacket. Settings must survive a reload at both sizes.
+  route = "#today";
+  await page.goto(base + route);
+  const prefKey = "oddly-enough-background-v1";
+  await page.evaluate(key => localStorage.setItem(key, JSON.stringify({theme:"swirl", linked:true})), prefKey);
+  await page.reload();
+  const root = page.locator("html");
+  if (await root.getAttribute("data-theme") !== "slate" || await root.getAttribute("data-cover") !== "swirl")
+    problems.push(size + ": retired backdrop lost its jacket");
+  const toggle = page.locator(".mast-toggle");
+  const mast = page.locator("#mast-plate");
+  const compactHeight = (await mast.boundingBox()).height;
+  await toggle.click();
+  if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
+  await page.locator("[data-open-themes]").click();
+  const picker = page.locator("#theme-picker");
+  await picker.locator('input[name="backdrop"][value="olive"]').check();
+  await picker.getByText("Masthead", {exact:true}).click();
+  await picker.locator('[name="mastLight"]').fill("70");
+  await picker.locator('[name="fade"]').fill("35");
+  await picker.getByText("Text colours", {exact:true}).click();
+  await picker.locator('[name="scope"]').selectOption("today");
+  await picker.locator('[name="role"]').selectOption("heading");
+  await picker.locator('[name="ink"]').fill("#eabfa7");
+  await page.reload();
+  const ink = await page.locator(".today-head h1").evaluate(el => getComputedStyle(el).color);
+  if (ink !== "rgb(234, 191, 167)" || await toggle.getAttribute("aria-expanded") !== "true")
+    problems.push(size + ": reader preferences failed to restore");
+  const plate = await mast.evaluate(el => {
+    const art = getComputedStyle(el.parentElement, "::before");
+    return [art.filter, art.opacity];
+  });
+  if (plate[0] !== "brightness(0.7)" || plate[1] !== "0.65") problems.push(size + ": masthead light or fade lost");
+  await page.evaluate(key => localStorage.removeItem(key), prefKey);
+  await page.reload();
   // CSS sprite URLs resolve relative to the consuming stylesheet, including in the folio shadow root.
   for (let n = 1; n <= 6; n++) {
     route = `#news/cedent/no-4/${n}`;

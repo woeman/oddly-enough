@@ -1,17 +1,6 @@
 /* App shell refinements shared by every mode. Loaded last so it can settle the chrome
    that the older stylesheets each set for their own section. */
 @media screen {
-  /* Outside Comics and Today the masthead is a skinny band. The jacket picture keeps its full
-     width and scale and is cropped top and bottom around the lettering, so the logo stays big. */
-  body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print {
-    min-height: clamp(110px, 14vw, 210px); padding-block: 14px;
-  }
-  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print {
-    min-height: clamp(112px, 14vw, 210px); padding-block: 0;
-  }
-  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .observatory-mast::before {
-    background-position: center var(--slim-focus, var(--header-focus, 50%));
-  }
   /* Where each jacket's lettering sits, so the crop centres on it. */
   html[data-cover="paper"] { --slim-focus: 50%; }
   html[data-cover="magma"] { --slim-focus: 46%; }
@@ -22,11 +11,6 @@
   html[data-cover="foil"] { --slim-focus: 47%; }
   html[data-cover="spiral"] { --slim-focus: 47%; }
   html[data-cover="swirl"] { --slim-focus: 54%; }
-  /* Swirl's lettering is two lines, so its band is taller. */
-  html.has-jacket[data-cover="swirl"] body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print { min-height: clamp(150px, 19vw, 280px); }
-  @media (max-width: 700px) {
-    body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-subtitle { display: none; }
-  }
   html[data-cover="wave"] { --slim-focus: 42%; }
 
   /* Uplink: let the theme's backdrop show in the margins around the feed. */
@@ -81,3 +65,32 @@ html.show-art-slots [data-art-slot]::after {
 .feed-banner.has-art, .shelf-art.has-art { margin: 14px 0 4px; border: 1px solid #00000026; }
 .empty-art.has-art { width: min(100%, 360px); margin: 18px auto 0; }
 #newsView .desk-banner.has-art { margin: 0 0 12px; }
+
+@media screen {
+  /* Hairline borders and book typography carry the hierarchy on the shared editorial surfaces. */
+  html[data-theme] { --panel-rule:color-mix(in srgb,var(--ui-line) 52%,var(--ui-panel)); }
+  html[data-theme] #todayView :is(.today-head,.today-card),
+  html[data-theme] #main :is(.feed-heading,.post),
+  html[data-theme] .observatory #protoView .prototype-shelf,
+  html[data-theme] #newsView :is(.news-dashboard,.news-desk-head,.news-rail,.news-teaser,.news-tabs) {
+    border-color:var(--panel-rule); border-radius:5px; box-shadow:none;
+  }
+  #todayView .today-head { border-top:1px solid var(--ui-line); }
+  #todayView .today-plate img { border-radius:4px 4px 0 0; }
+  html[data-theme] #main :is(.chips button,#reshuffleFeed,.actions button),
+  html[data-theme] #todayView .today-more a,
+  html[data-theme] .mast-actions :is(a,button) { border-color:var(--panel-rule); border-radius:4px; box-shadow:none; }
+  html[data-theme] #todayView :is(.today-kicker,.today-more a),html[data-theme] #main :is(.edition-label,.stamp,.chip-label) {
+    font:600 12px/1.4 Georgia,serif; letter-spacing:.07em; text-transform:none;
+  }
+  #todayView .today-link, html[data-theme] #main :is(.chips button,#reshuffleFeed) {
+    font:600 14px/1.35 Georgia,serif; letter-spacing:.015em; text-transform:none;
+  }
+  html[data-theme] body.observatory .dock.modes { box-shadow:0 -1px var(--panel-rule); }
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) {
+    font-family:Georgia,serif; font-size:12px; letter-spacing:.035em; border-color:var(--panel-rule);
+  }
+  @media(max-width:700px) {
+    html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) { font-size:10px; letter-spacing:0; }
+  }
+}

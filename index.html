@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en-AU" data-theme="paper" data-cover="paper"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#e6d8bb"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
+<html lang="en-AU" data-theme="slate" data-cover="slate" data-mast-size="slim"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#292726"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
 <title>Oddly Enough · The Funny Pages</title>
 <link rel="manifest" href="./manifest.webmanifest?v=0877a895b6">
 <link rel="icon" type="image/png" sizes="48x48" href="./art/pressman/pressman-48.png"><link rel="apple-touch-icon" sizes="180x180" href="./art/pressman/pressman-180.png">
@@ -8,7 +8,7 @@
 <body class="observatory">
 <canvas id="theme-backdrop" aria-hidden="true" hidden></canvas>
 <header class="topbar observatory-mast">
-  <div class="mast-print">
+  <div id="mast-plate" class="mast-print">
     <a class="mast-signature" href="#today" aria-label="Oddly Enough: today">
       <img class="wordmark" src="./art/observatory/oddly-enough.webp" alt="Oddly Enough" width="1260" height="183" fetchpriority="high">
       <span class="mast-subtitle">The Peculiar Funny Pages</span>
@@ -18,7 +18,7 @@
       <button id="randomTop" type="button" class="surprise" title="Surprise me" aria-label="Surprise me"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z"/><path d="m18 5 1-2m-1.5 16 2 1"/></svg></button>
     </div>
   </div>
-</header>
+<button type="button" class="mast-toggle" aria-label="Enlarge masthead" aria-controls="mast-plate" aria-expanded="false" hidden><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></button></header>
 <main id="main"><div class="feed-banner" data-art-slot="comics-banner" data-art-size="1600x300" data-art-brief="Wide funny-pages banner: a cluttered cartoonist’s desk at night, ink pots and half-lettered strips" aria-hidden="true"></div><div class="feed-heading"><div><p class="edition-label">THE FUNNY PAGES, REMIXED</p><p class="feed-note">A fresh mix every visit.</p></div><button id="reshuffleFeed" type="button" aria-controls="feed"><span aria-hidden="true">⇄</span> Shuffle feed</button></div><span id="feedStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span><nav class="chips" id="categories" aria-label="Comic categories"></nav><section id="feed" class="feed" aria-label="Comics"><p class="loading">Opening the funny pages…</p></section><p class="fin">END OF SIDE · THE PECULIAR FUNNY PAGES</p></main>
 <main id="todayView" class="mode-view" hidden aria-label="Today"></main>
 <main id="protoView" class="mode-view" hidden aria-label="Prototypes"></main>
