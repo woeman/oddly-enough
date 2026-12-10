@@ -33,6 +33,8 @@ function spectrum(def) {
 }
 
 export const rayInk = index => `color-mix(in srgb, var(--chart-primary) ${100 - (index % 7) * 100 / 6}%, var(--chart-secondary))`;
+// Both the lens marker and the prism use the same two ink shapes, on a 24-unit grid.
+export const flameMark = '<path class="flame-shell" d="M12 22C7 22 4 19 4 15C4 11 7 9 8 6C8 9 9 10 10 11C13 8 14 5 13 2C17 4 19 8 18 12C20 11 20 9 20 8C23 16 21 22 12 22Z"/><path class="flame-heart" d="M12 21C9 21 8 19 8 17C8 15 10 14 11 12C11 14 12 15 13 15C15 13 15 11 15 10C19 16 17 21 12 21Z"/>';
 function prism(def, data) {
   const n = def.positions.length;
   const apex = [140, 40], base = [[80, 206], [200, 206]];
@@ -43,7 +45,7 @@ function prism(def, data) {
     const d = `M${exit[0]} ${exit[1]}L${x} ${y}`;
     return `<g class="fo-part${focus ? " is-focus" : ""}" data-point="${i}" role="presentation" style="--ray:${rayInk(i)};--i:${i}"><path d="${d}" class="fo-hit"/><path d="${d}" class="fo-ray" pathLength="100"/>${focus ? `<path d="${d}" class="fo-ray-flame" pathLength="100"/><path d="${d}" class="fo-ray-core" pathLength="100"/>` : ""}<circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
       <g transform="translate(${x + 9} ${y - 9}) scale(.75)" class="fo-emblem">${EMBLEMS[p.emblem] || ""}</g>
-      <text x="${x + 30}" y="${y + 5}" class="fo-ray-label">${esc(p.key)}</text>${focus ? `<g class="fo-flame" transform="translate(${x + 34 + p.key.length * 8.4} ${y - 9}) scale(.6)"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/></g>` : ""}</g>`;
+      <text x="${x + 30}" y="${y + 5}" class="fo-ray-label">${esc(p.key)}</text>${focus ? `<g class="fo-flame" transform="translate(${x + 34 + p.key.length * 8.4} ${y - 9}) scale(.6)">${flameMark}</g>` : ""}</g>`;
   }).join("");
   return `<svg class="fo-svg" viewBox="0 0 400 246" aria-hidden="true">
     <defs><linearGradient id="foGlass" x1="0" y1="0" x2="1" y2="1">

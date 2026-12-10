@@ -901,7 +901,6 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .fw-bar .fw-lenses a.fit-frosted:not([aria-current]) { opacity: .62; }
 #newsView .fit-icon { width: 17px; height: 17px; flex: none; stroke-linecap: round; stroke-linejoin: round; }
 #newsView .fit-blazing { fill:var(--fit-hot); stroke:currentColor; stroke-width:.8; }
-#newsView .fit-blazing .fit-core { fill:var(--ui-panel); stroke:none; }
 #newsView .fit-smouldering { fill:var(--fit-warm); stroke:currentColor; stroke-width:1; }
 #newsView .fit-smouldering .fit-core { fill:none; stroke:var(--ui-panel); stroke-width:1.6; }
 #newsView .fit-smouldering .fit-wisp { fill: none; stroke: #c9b8a6; stroke-width: 1.2; opacity: .8; }
@@ -996,10 +995,20 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .fw-bar .fw-lenses a > * { position: relative; z-index: 1; }
 #newsView .fw-lenses a.lens-blazing { border-color:var(--news-line); }
 #newsView .fw-lenses a.lens-blazing::after { content:none; }
-#newsView .fw-lenses a.lens-blazing .fit-icon, #newsView .lens-points .is-sharp .fit-icon, #newsView .lens-fit.fit-blazing .fit-icon, #newsView .fw-tldr .tldr-blazing .fit-icon {
-  transform-box: fill-box; transform-origin: 50% 100%; animation: fw-flicker 1.1s ease-in-out infinite;
+/* A steady base and two moving tips keep the flame legible at tab size. */
+#newsView :is(.fit-blazing,.fo-flame) .flame-shell { fill:#c07943; stroke:#69462f; stroke-width:1.1; stroke-linejoin:round; }
+#newsView :is(.fit-blazing,.fo-flame) .flame-heart { fill:#f2cf84; stroke:none; }
+@media (prefers-reduced-motion:no-preference) {
+  #newsView :is(.lens-blazing,.is-sharp,.fo-flame) .flame-shell { animation:fw-flame-bend 1.85s ease-in-out infinite; }
+  #newsView :is(.lens-blazing,.is-sharp,.fo-flame) .flame-heart {
+    transform-box:fill-box; transform-origin:50% 100%; animation:fw-flame-heart 1.27s ease-in-out infinite alternate;
+  }
+  @keyframes fw-flame-bend {
+    35% { d:path("M12 22C7 22 4 19 4 15C4 11 6 10 7 7C8 9 8 10 10 11C11 8 12 5 11 2C16 4 19 8 18 12C20 11 20 10 21 9C23 16 21 22 12 22Z"); }
+    72% { d:path("M12 22C7 22 4 19 4 15C4 11 7 9 9 5C9 8 9 10 10 11C14 8 16 5 15 1C18 5 19 9 18 12C20 11 21 9 20 7C23 16 21 22 12 22Z"); }
+  }
+  @keyframes fw-flame-heart { from { transform:scale(.96,.8) rotate(-4deg); } to { transform:scale(1,1.08) rotate(4deg); } }
 }
-#newsView .fw-lenses a.lens-blazing .fit-core { animation: fw-core .7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
 #newsView .fw-lenses a.lens-smouldering { border-color:var(--news-line); }
 #newsView .fw-lenses a.lens-smouldering .fit-wisp { animation: fw-wisp 2.6s ease-in-out infinite; transform-box: fill-box; }
 #newsView .fw-lenses a.lens-frosted { color:var(--news-paper); border-color:var(--news-line); }
@@ -1011,11 +1020,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .zzz i:nth-child(3) { animation-delay: 2s; font-size: 12px; }
 #newsView .fw-lenses a[aria-current] .zzz { display:none; }
 @keyframes fw-heat { from { opacity: .55; transform: scaleY(.85); } to { opacity: 1; transform: scaleY(1.12); } }
-@keyframes fw-flicker {
-  0%, 100% { transform: scale(1, 1) skewX(0); } 20% { transform: scale(.95, 1.07) skewX(-3deg); }
-  45% { transform: scale(1.04, .94) skewX(2deg); } 70% { transform: scale(.97, 1.05) skewX(-1.5deg); }
-}
-@keyframes fw-core { from { transform: scale(.85); opacity: .8; } to { transform: scale(1.1); opacity: 1; } }
+
 @keyframes fw-wisp { 0% { transform: translateY(1px); opacity: .2; } 50% { opacity: .9; } 100% { transform: translateY(-3px); opacity: 0; } }
 @keyframes fw-zzz { 0% { transform: translate(0, 4px); opacity: 0; } 20% { opacity: .95; } 100% { transform: translate(7px, -16px); opacity: 0; } }
 
@@ -1057,7 +1062,6 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .fo-ray-core { fill: none; stroke: #f2fdff; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 14 86; animation: fw-shimmer 1.4s linear infinite; }
 #newsView .fo-prism .is-focus .fo-ray-label { opacity: 1; font-weight: 700; fill: #bfeaff; }
 #newsView .fo-prism .is-focus .fo-ray-end { fill: #bfeaff; filter: drop-shadow(0 0 4px #49c2ff); }
-#newsView .fo-flame path { fill:var(--fit-hot); stroke:none; }
 #newsView .fo-sharpest b { color:var(--chart-labels); }
 #newsView .fo-beam { stroke-dasharray: 100; animation: fw-draw .55s ease-out both; }
 #newsView .fo-prism .fo-ray { stroke-dasharray: 100; animation: fw-draw .5s ease-out both; animation-delay: calc(.45s + var(--i) * .06s); }
@@ -1119,7 +1123,6 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .tldr-card li a:hover b { color: var(--news-amber); }
 #newsView .tldr-card li.tldr-blazing span { font-weight: 600; }
 #newsView .tldr-card .fit-icon { width: 15px; height: 15px; }
-#newsView .tldr-card .tldr-blazing .fit-icon { transform-box: fill-box; transform-origin: 50% 100%; animation: fw-flicker 1.1s ease-in-out infinite; }
 #newsView .tldr-asleep { position: relative; display: flex; gap: .45rem; align-items: baseline; margin: .3rem 0 0; padding: .45rem .35rem 0; border-top: 1px dashed color-mix(in srgb, var(--news-line) 70%, transparent); color:var(--news-muted); font:.86rem/1.4 Georgia,serif; }
 #newsView .tldr-asleep a { color:var(--fit-cold); font: 700 .7rem/1 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
 #newsView .tldr-asleep .zzz { position: relative; top: 0; right: 0; flex: none; height: 12px; }

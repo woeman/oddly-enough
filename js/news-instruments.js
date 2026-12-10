@@ -1,7 +1,7 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs, emblem, rayInk} from "./framework-objects.js?v=e97c5c1aed";
+import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=e97c5c1aed";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
@@ -228,7 +228,7 @@ const FIT = {
   frosted: ["Frosted", "A stretch for this story"],
 };
 const fitIcon = level => ({
-  blazing: '<svg class="fit-icon fit-blazing" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/><path class="fit-core" d="M12 21.5a2.4 2.4 0 0 1-2.4-2.5c0-1.4 1.1-2.4 2-3.4.4 1.3 1 1.8 1.8 2.2.6.4 1 .9 1 1.6a2.4 2.4 0 0 1-2.4 2.1Z"/></svg>',
+  blazing: `<svg class="fit-icon fit-blazing" viewBox="0 0 24 24" aria-hidden="true">${flameMark}</svg>`,
   smouldering: '<svg class="fit-icon fit-smouldering" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 18.5c1.3-3.6 4.2-5.6 7.5-5.6s6.2 2 7.5 5.6Z"/><path class="fit-core" d="M9.4 15.9c.9-.9 1.7-1.3 2.6-1.3s1.7.4 2.6 1.3"/><path class="fit-wisp" d="M10.5 11c-1.4-1.5.6-2.6-.4-4.4M14 10.6c-1-1.3.7-2.3-.1-3.8"/><path d="M3 20.5h18"/></svg>',
   frosted: '<svg class="fit-icon fit-frosted" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/><path d="M9.6 3.9 12 6.2l2.4-2.3M9.6 20.1l2.4-2.3 2.4 2.3M3.6 10.5l3.2-.9-.8-3.2M20.4 13.5l-3.2.9.8 3.2M6 17.6l.8-3.2-3.2-.9M18 6.4l-.8 3.2 3.2.9"/></svg>',
 }[level] || "");
