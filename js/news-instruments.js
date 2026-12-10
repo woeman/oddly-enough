@@ -306,7 +306,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
           return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
         }).join("")}</nav>
-        <p class="fw-legend">${fitIcon("blazing")}<b>Blazing</b> goes to the heart of the story <span aria-hidden="true">·</span> ${fitIcon("smouldering")}<b>Smouldering</b> useful but secondary <span aria-hidden="true">·</span> ${fitIcon("frosted")}<b>Frosted</b> a stretch</p>
+        <p class="fw-legend"><span>${fitIcon("blazing")}<b>Blazing</b> goes to the heart of the story</span> <span>${fitIcon("smouldering")}<b>Smouldering</b> useful but secondary</span> <span>${fitIcon("frosted")}<b>Frosted</b> a stretch</span></p>
       </div>
       ${story.tldr ? verdictStrip(story, def) : ""}
       <section class="lens-stage" data-shape="${def.id}" aria-labelledby="lensTitle">
