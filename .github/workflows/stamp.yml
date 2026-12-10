@@ -1,0 +1,28 @@
+# After each merge to main, write every ?v= cache stamp and the service-worker cache name from
+# file contents (tools/stamp.mjs). Pull requests leave stamps alone, so they no longer conflict.
+name: Stamp cache versions
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stamp-main
+  cancel-in-progress: false
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/stamp.mjs
+      - name: Commit stamps if they changed
+        run: |
+          if git diff --quiet; then echo "Stamps already current"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Stamp cache versions"
+          git push

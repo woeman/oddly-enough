@@ -82,12 +82,12 @@
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
     if (parts[0] === "doomer") {
-      const {showDoomer} = await import("./js/doomer.js?v=doomer4");
+      const {showDoomer} = await import("./js/doomer.js?v=d167413273");
       if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
     } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
-      const {showYohaku} = await import("./yohaku/reader.js?v=21");
+      const {showYohaku} = await import("./yohaku/reader.js?v=99ee0ad986");
       if (isCurrent()) await showYohaku(views.prototypes, parts[0] === "yohaku" ? parts.slice(1) : [], {navigation:prototypeNavigation("yohaku"), isCurrent});
     }
     if (isCurrent() && focusCollection) {
@@ -130,7 +130,7 @@
       submit.disabled = true;
       status.textContent = "Opening the private edition…";
       try {
-        vaultModule = await import("./js/novel-vault.js?v=20");
+        vaultModule = await import("./js/novel-vault.js?v=6b32eb9282");
         const edition = await vaultModule.unlockEdition(field.value);
         field.value = "";
         if (epoch !== unlockEpoch || !isCurrent() || !form.isConnected) {
@@ -331,7 +331,7 @@
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=fw5");
+    const {showNews: renderNews} = await import("./js/news.js?v=846d421a04");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
@@ -342,9 +342,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=18";
+      css.href = "./uplink/uplink.css?v=e3aa89c7d5";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=18").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=6674c75e18").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);

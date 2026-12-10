@@ -1,5 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v40-fw7-cols1-note1-doomer4-night3`;
+// Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
+const CACHE_NAME = `${CACHE_PREFIX}1fad39cf0f`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -7,11 +8,11 @@ const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral","magma","a
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=21",
-  "./observatory.css?v=21",
-  "./themes.css?v=32",
-  "./js/themes.js?v=33",
-  "./js/theme-motion.js?v=33",
+  "./style.css?v=aa0838cf3a",
+  "./observatory.css?v=f9f7f7ea03",
+  "./themes.css?v=403b4c6b4f",
+  "./js/themes.js?v=040c6a25b2",
+  "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",
   "./art/theme-headers/magma-small.webp",
@@ -39,46 +40,46 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=32-ads30",
-  "./modes.js?v=fw6-doomer4",
-  "./news.css?v=fw5",
-  "./js/news.js?v=fw5",
-  "./js/news-instruments.js?v=fw5",
-  "./js/framework-objects.js?v=fw4",
-  "./data/news/frameworks.json?v=29",
-  "./data/news/concepts.json?v=29",
-  "./data/news/desk.json?v=29",
-  "./data/news/interim.json?v=29",
-  "./prototypes.css?v=doomer1",
-  "./doomer.css?v=night3",
-  "./js/doomer.js?v=doomer4",
-  "./js/disclaimer.js?v=19",
-  "./js/feed-columns.js?v=cols1",
+  "./app.js?v=a234e569a7",
+  "./modes.js?v=6829a56751",
+  "./news.css?v=8a6cefa7f3",
+  "./js/news.js?v=846d421a04",
+  "./js/news-instruments.js?v=3b0ae2a75c",
+  "./js/framework-objects.js?v=2d01fa0863",
+  "./data/news/frameworks.json?v=71f7f9ba4d",
+  "./data/news/concepts.json?v=71f7f9ba4d",
+  "./data/news/desk.json?v=71f7f9ba4d",
+  "./data/news/interim.json?v=71f7f9ba4d",
+  "./prototypes.css?v=26b0b93359",
+  "./doomer.css?v=405d3c2a03",
+  "./js/doomer.js?v=d167413273",
+  "./js/disclaimer.js?v=f601cd0e19",
+  "./js/feed-columns.js?v=085ee1cbe7",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
-  "./js/cedent-folio.js?v=29",
-  "./cedent-folio.css?v=29",
-  "./data/cedent/press/no-3.css?v=29",
-  "./data/cedent/press/no-4.css?v=29",
-  "./data/cedent/press/no-3.json?v=29",
-  "./data/cedent/press/no-4.json?v=29",
-  "./manifest.webmanifest?v=30",
+  "./js/cedent-folio.js?v=8e81b54b9a",
+  "./cedent-folio.css?v=e60aed89ca",
+  "./data/cedent/press/no-3.css?v=71f7f9ba4d",
+  "./data/cedent/press/no-4.css?v=71f7f9ba4d",
+  "./data/cedent/press/no-3.json?v=71f7f9ba4d",
+  "./data/cedent/press/no-4.json?v=71f7f9ba4d",
+  "./manifest.webmanifest?v=0877a895b6",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
-  "./yohaku/reader.js?v=21",
-  "./yohaku/reader.css?v=21",
+  "./yohaku/reader.js?v=99ee0ad986",
+  "./yohaku/reader.css?v=3182b0ae06",
   "./yohaku/ja.txt",
   "./yohaku/en.txt",
-  "./js/novel-vault.js?v=20",
-  "./data/doomer/anthology.json?v=20261210-comic",
-  "./data/news/satire-2026-12-09.json?v=29",
-  "./data/news.json?v=29",
-  "./data/cedent/index.json?v=29",
-  "./data/cedent/no-1.json?v=29",
-  "./data/cedent/no-2.json?v=29",
-  "./data/cedent/no-3.json?v=29",
-  "./data/cedent/no-4.json?v=29",
+  "./js/novel-vault.js?v=6b32eb9282",
+  "./data/doomer/anthology.json?v=8a0503d4c5",
+  "./data/news/satire-2026-12-09.json?v=71f7f9ba4d",
+  "./data/news.json?v=71f7f9ba4d",
+  "./data/cedent/index.json?v=71f7f9ba4d",
+  "./data/cedent/no-1.json?v=71f7f9ba4d",
+  "./data/cedent/no-2.json?v=71f7f9ba4d",
+  "./data/cedent/no-3.json?v=71f7f9ba4d",
+  "./data/cedent/no-4.json?v=71f7f9ba4d",
 ].map(path => new URL(path, APP_URL).href);
 const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,
@@ -95,8 +96,15 @@ const SHELL_PATHS = new Set(SHELL_URLS.map(url => new URL(url).pathname));
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
-    await cache.addAll(SHELL_URLS);
-    // Activate only after the complete new shell has been cached.
+    // Cache each file on its own: one missing or failed file must not keep every visitor on the
+    // previous edition. Anything not cached now is fetched and cached when it is first used.
+    const results = await Promise.allSettled(SHELL_URLS.map(async url => {
+      const response = await fetch(url, {cache: "reload"});
+      if (!response.ok) throw new Error(`${response.status} ${url}`);
+      await cache.put(url, response);
+    }));
+    const failed = results.filter(result => result.status === "rejected");
+    if (failed.length) console.warn("[sw] not cached at install:", failed.map(result => result.reason?.message));
     await self.skipWaiting();
   })());
 });

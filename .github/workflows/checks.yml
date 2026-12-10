@@ -1,0 +1,29 @@
+# Content checks and a quick headless pass over every mode, on each pull request.
+name: Checks
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Every stamped file exists
+        run: node tools/stamp.mjs --refs
+      - name: DOOMER strips
+        run: node tests/doomer-check.mjs
+      - name: FRAMEWORKS readings
+        run: node tests/news-frameworks-check.mjs
+      - name: Install a headless browser
+        run: npm install --no-save --no-package-lock playwright@1 && npx playwright install --with-deps chromium
+      - name: Smoke test every mode on phone and desktop
+        run: node tests/smoke.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: tests/screenshots/
+          retention-days: 7
