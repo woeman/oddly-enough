@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v25`;
+const CACHE_NAME = `${CACHE_PREFIX}v26`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -11,10 +11,10 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=25",
-  "./modes.js?v=25",
-  "./news.css?v=25",
-  "./js/news.js?v=25",
+  "./app.js?v=26",
+  "./modes.js?v=26",
+  "./news.css?v=26",
+  "./js/news.js?v=26",
   "./anthology.css?v=19",
   "./js/anthology.js?v=19",
   "./js/disclaimer.js?v=19",
@@ -22,13 +22,13 @@ const SHELL_URLS = [
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
-  "./js/cedent-folio.js?v=25",
-  "./cedent-folio.css?v=25",
-  "./data/cedent/press/no-3.css?v=25",
-  "./data/cedent/press/no-4.css?v=25",
-  "./data/cedent/press/no-3.json?v=25",
-  "./data/cedent/press/no-4.json?v=25",
-  "./manifest.webmanifest?v=25",
+  "./js/cedent-folio.js?v=26",
+  "./cedent-folio.css?v=26",
+  "./data/cedent/press/no-3.css?v=26",
+  "./data/cedent/press/no-4.css?v=26",
+  "./data/cedent/press/no-3.json?v=26",
+  "./data/cedent/press/no-4.json?v=26",
+  "./manifest.webmanifest?v=26",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=20",
   "./yohaku/reader.css?v=20",
@@ -36,13 +36,13 @@ const SHELL_URLS = [
   "./yohaku/en.txt",
   "./js/novel-vault.js?v=20",
   "./data/anthology/stories.json",
-  "./data/news/satire-2026-12-09.json?v=25",
-  "./data/news.json?v=25",
-  "./data/cedent/index.json?v=25",
-  "./data/cedent/no-1.json?v=25",
-  "./data/cedent/no-2.json?v=25",
-  "./data/cedent/no-3.json?v=25",
-  "./data/cedent/no-4.json?v=25",
+  "./data/news/satire-2026-12-09.json?v=26",
+  "./data/news.json?v=26",
+  "./data/cedent/index.json?v=26",
+  "./data/cedent/no-1.json?v=26",
+  "./data/cedent/no-2.json?v=26",
+  "./data/cedent/no-3.json?v=26",
+  "./data/cedent/no-4.json?v=26",
 ].map(path => new URL(path, APP_URL).href);
 const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,
