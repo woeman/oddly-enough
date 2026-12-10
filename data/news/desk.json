@@ -3,14 +3,263 @@
   "leadArt": "art/cedent/bell.webp",
   "leadArtAlt": "A quarterly filing passes through the SEC window beneath a disabled alarm bell.",
   "metrics": [
-    {"label":"US federal funds target range","value":"4.00–4.25%","change":"Raised by 0.25 percentage points","asOf":"9 Dec 2026 · US decision","source":"Federal Reserve","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm","story":"fed"},
-    {"label":"Australian cash rate target","value":"4.85%","change":"Held steady","asOf":"8 Dec 2026 · Australian decision","source":"Reserve Bank of Australia","url":"https://www.rba.gov.au/media-releases/2026/mr-26-33.html","story":"fed"},
-    {"label":"Brent crude futures","value":"US$89.70","change":"Per barrel · down US$1.05 at settlement","asOf":"9 Dec 2026 · market close","source":"Reuters","url":"https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/","story":"hormuz"}
+    {"id":"fed","label":"US federal funds target range","short":"US Fed funds","tag":"Fed","value":"4.00–4.25%","change":"Raised by 0.25 percentage points","asOf":"9 Dec 2026 · US decision","source":"Federal Reserve","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm","story":"fed",
+      "series":{"kind":"step","unit":"%","note":"Top of the target range, from the day each decision took effect","points":[["2025-01-01",4.5],["2025-09-18",4.25],["2025-10-30",4.0],["2025-12-11",3.75],["2026-09-17",4.0],["2026-12-10",4.25]],"until":"2026-12-10"}},
+    {"id":"rba","label":"Australian cash rate target","short":"RBA cash rate","tag":"RBA","value":"4.85%","change":"Held steady · an 18-year high","asOf":"8 Dec 2026 · Australian decision","source":"Reserve Bank of Australia","url":"https://www.rba.gov.au/media-releases/2026/mr-26-33.html","story":"fed",
+      "series":{"kind":"step","unit":"%","note":"Cash rate target, from the day each decision took effect","source":"https://www.rba.gov.au/statistics/cash-rate/","points":[["2025-01-01",4.35],["2025-02-19",4.1],["2025-05-21",3.85],["2025-08-13",3.6],["2026-02-04",3.85],["2026-03-18",4.1],["2026-05-06",4.35],["2026-09-30",4.6],["2026-11-04",4.85]],"until":"2026-12-10"}},
+    {"id":"brent","label":"Brent crude futures","short":"Brent crude","value":"US$89.70","change":"Per barrel · down US$1.05 at settlement","asOf":"9 Dec 2026 · market close","source":"Reuters","url":"https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/","story":"hormuz",
+      "gauge":{"unit":"US$","min":60,"max":130,"value":89.7,"previous":90.75,"marks":[{"value":125,"label":"Wartime peak · above $125","note":"Earlier in the conflict (Insurance Journal, via Bloomberg)"}]}}
+  ],
+  "charts": [
+    {"id":"rates","title":"Policy rates, January 2025 to December 2026","unit":"%","series":["fed","rba"],"caption":"The RBA has raised five times in 2026 and the Fed twice since September. The gap between them is now 0.60 percentage points.","story":"fed"}
   ],
   "stories": [
-    {"id":"nvidia","brief":0,"readings":{}},
-    {"id":"fed","brief":1,"readings":{}},
-    {"id":"hormuz","brief":2,"readings":{}}
+    {"id":"nvidia","brief":0,"frameworks":{
+      "spectrum":{
+        "summary":"Every position agrees the controls failed. They split on who should pay for it, and on whether Washington’s closeness to the company is the scandal or the solution.",
+        "positions":{
+          "Far left":["The confession is that the board ran the company for itself. Employee hotline reports went unescalated and disclosures the Code of Conduct required were never made. Meanwhile four executives receive retention stock worth about $15m each. From this position, the material weakness is in ownership, not in internal controls."],
+          "Centre-left":["The cost of weak controls lands on pension funds, ordinary shareholders and, through directors’ and officers’ cover, every company that buys insurance. This position would push for stronger whistleblower protection and faster SEC enforcement, so that investors are not left owning the uncertainty."],
+          "Centre":["The numbers held and nothing was restated, so the market’s calm has a basis. The open question is whether remediation is tested before the next filing. A centrist reading wants the controls rebuilt and audited, and no new legislation until the investigations report."],
+          "Centre-right":["Self-reporting the Taiwan deliveries and cutting the founder’s salary to $1 show governance working, if late. This position warns against regulatory overreach that would punish shareholders a second time, and prefers that the board and auditors fix what they found."],
+          "Far right":["A national-sovereignty argument would frame the export-control inquiry as the real story: America’s most valuable chipmaker may have let controlled products leak abroad. From this position the remedy is tighter state direction of strategic firms, whatever the board’s preferences."]
+        }
+      },
+      "prism":{
+        "summary":"North’s institutions do the most work here: the formal rules held, and the informal ones (tone at the top) failed.",
+        "focus":"North",
+        "positions":{
+          "Smith":["Smith doubted that joint-stock directors, managing other people’s money rather than their own, would watch over it with the same “anxious vigilance”. A board that did not escalate its own hotline fits his warning closely."],
+          "Marx":["Insurers mostly paid the earlier $290m settlement, so the losses are spread across policyholders while the surplus stays with the firm. A Marxist reading sees the retention grants as capital paying itself to stay."],
+          "Keynes":["Keynes would watch confidence rather than the accounts. Investment in AI capacity runs on animal spirits, and a governance scare at the sector’s anchor firm could chill spending well beyond Nvidia."],
+          "Hayek":["The share price rose 2.28% on the filing. For Hayek, prices pool dispersed knowledge, and here they judged the sums sound and the controls fixable. The risk is that the price cannot see what the hotline never escalated."],
+          "Friedman":["Friedman held that a firm’s duty is to make profit within the rules. The filing shows profit without question ($65.29bn net income) and the rules in question. On his own terms, compliance is part of the job."],
+          "North":["North separated formal rules from the informal norms that make them work. The formal rules held: the filing was timely within its extension and nothing was restated. The informal ones failed, from tone at the top to the escalation of complaints. Institutions fail at the informal layer first."],
+          "Buchanan":["Public choice asks what the regulators want. Several agencies and states are investigating at once, and each gains from a visible result. Expect overlapping demands and a settlement shaped by agency incentives as much as by harm."]
+        }
+      },
+      "ethos":{
+        "summary":"Mostly a question of duty: the obligation to disclose holds even when the numbers are fine.",
+        "weights":{"Duties":0.55,"Consequences":0.2,"Virtues":0.25},
+        "positions":{
+          "Duties":["A duty to disclose does not depend on whether disclosure changes the numbers. Code of Conduct disclosures were required and not made. In deontological terms the breach was complete when they were withheld, whatever the market made of it."],
+          "Consequences":["So far the harm is small: no restatement, and a rising share price. The expected harm is larger. A future misstatement “would not be prevented or detected in time”, and possible fines “could be material”. A consequentialist prices the risk, not the day."],
+          "Virtues":["Taking a $1 salary and forfeiting about $189m in unvested equity is a gesture of contrition. Virtue ethics asks whether the gesture reflects lasting character or only damage control, and that will show in how the hotline is run next year."]
+        }
+      },
+      "signal":{
+        "summary":"The shock travels through liability, not earnings: from the filing to D&O premiums and shareholder suits.",
+        "nodes":{"Event":"10-Q says controls “not effective”","Transmission":"Lawsuits and D&O insurance pricing","Exposure":"Shareholders, D&O insurers, directors"},
+        "positions":{
+          "Event":["The delayed 10-Q was filed at 4:41pm Eastern on 9 December, 8:41am in Sydney. Every figure matched the 17 November release. The new fact was Item 4, which says disclosure controls were not effective as of 25 October."],
+          "Transmission":["A control failure is the usual opening of a securities lawsuit. Class actions and derivative suits followed in November and December, and D&O underwriters reprice the gap until the new controls have been tested."],
+          "Exposure":["Shareholders own the uncertainty and any fine. D&O insurers carry defence costs and settlements, and they spread that cost through premiums for every listed company. Directors carry the personal risk in derivative claims."]
+        }
+      },
+      "macro":{
+        "summary":"Little macro effect on its own. The channel to watch is AI investment demand if confidence in the sector cracks.",
+        "shifts":{"Demand":-0.15,"Supply":0,"Policy response":0},
+        "positions":{
+          "Demand":["Nvidia’s investments of $99bn, plus $25bn committed (as reported earlier this month), help fund the labs that buy its chips. A governance scare that slowed this cycle would show up as weaker business investment, a demand effect. No such slowdown has been reported yet."],
+          "Supply":["The supply side is only affected if export-control findings restrict shipments. Until the investigations report, productive capacity is unchanged."],
+          "Policy response":["The policy response is regulatory, not monetary: SEC, Justice and Commerce inquiries, and possibly new export-control enforcement. No central bank would react to one firm’s filing."]
+        }
+      },
+      "geopol":{
+        "summary":"The export-control inquiry ties a governance story to US–China technology rivalry.",
+        "bearings":{"Actors":"Nvidia’s board, the SEC, Justice and Commerce, Washington","Interests":"Market access in Asia against US control of advanced chips","Constraints":"Export rules, investigations, investor confidence"},
+        "positions":{
+          "Actors":["Nvidia’s board and management, the SEC, the Justice and Commerce departments and several states. In the background is Washington’s wider interest in where advanced chips go."],
+          "Interests":["Nvidia wants to keep selling across Asia. Washington wants to keep its most advanced chips out of rival hands. The review of “certain Taiwan deliveries of controlled products involving one customer” sits where those interests meet."],
+          "Constraints":["The firm says it will self-report any violation, which narrows its room to manoeuvre. Washington is constrained in turn by how much the American economy relies on Nvidia’s market value."]
+        }
+      },
+      "game":{
+        "summary":"A disclosure game. Coming clean early is the stable outcome only if regulators reward cooperation.",
+        "players":[{"name":"Nvidia","cooperate":"Disclose fully","defect":"Minimise"},{"name":"Regulators","cooperate":"Credit cooperation","defect":"Maximum penalty"}],
+        "payoffs":{"Both cooperate":[3,3],"A acts alone":[4,1],"B acts alone":[1,4],"Both defect":[2,2]},
+        "positions":{
+          "Both cooperate":["Nvidia self-reports and regulators credit the cooperation. Fines are lower and the case closes sooner. The company’s promise to self-report any violation suggests it is aiming for this cell."],
+          "A acts alone":["Nvidia minimises what it discloses while regulators stay lenient. This is the best outcome for the firm, and the one a hotline that “was not escalated” could have bought, until it was found."],
+          "B acts alone":["Nvidia discloses everything and regulators impose the maximum penalty anyway. That is the worst outcome for the firm, and it is why companies hesitate to self-report."],
+          "Both defect":["Nvidia minimises and regulators pursue the maximum penalty: long litigation and a lasting discount on the shares. Under these stylised payoffs it is the stable outcome, which is why enforcement policy rewards cooperation."]
+        }
+      },
+      "behav":{
+        "summary":"“Every number stands” is a powerful anchor. It invites readers to discount a control failure that has no price on it yet.",
+        "strength":{"Anchoring":0.8,"Loss aversion":0.45,"Herding":0.55,"Availability":0.35},
+        "positions":{
+          "Anchoring":["The unchanged revenue figure of $115.84bn anchors the story. With the numbers fine, the confession about controls feels small, even though controls govern what future numbers will show."],
+          "Loss aversion":["Investors had seen more than $855bn of paper value disappear in November. The relief of not losing again may explain part of the 2.28% rise."],
+          "Herding":["Nvidia is a core holding in index funds and AI portfolios. Selling it means leaving the herd, so buying on the filing is the easy choice."],
+          "Availability":["There is no vivid recent example of a control failure leading to a restatement at a firm this size, so the risk feels remote. That makes it easy to underweight."]
+        }
+      }
+    }},
+    {"id":"fed","brief":1,"frameworks":{
+      "spectrum":{
+        "summary":"Left and right both distrust the Fed for opposite reasons. The centre defends its independence.",
+        "positions":{
+          "Far left":["Higher rates fight inflation by slowing hiring, so workers pay first. A hike on a strong economy protects the value of creditors’ assets. From this position, “independence” means independence from wage-earners."],
+          "Centre-left":["Inflation hurts lower-income households most, so the hike can be defended. This position would want fiscal support to cushion borrowers, and it notes that Australian mortgage holders, already at an 18-year-high cash rate, now face a weaker dollar too."],
+          "Centre":["A 12–0 vote with inflation “too high” is a central bank doing its job. The centre’s concern is the President’s aide emailing governors. Independence is worth more than any single rate decision."],
+          "Centre-right":["Price stability is the foundation of enterprise, so sticking to the mandate despite political pressure is right. This position would add that fiscal restraint, such as a credible MYEFO in Australia, should share the load with monetary policy."],
+          "Far right":["A sovereignty-first argument treats the Fed as an unelected body overruling the elected President. The President called the decision an attempt to “kill” the economy. This position would want the central bank brought under political control."]
+        }
+      },
+      "prism":{
+        "summary":"Friedman’s monetarism explains the hike; Keynes explains why the bond market doubts it will last.",
+        "focus":"Friedman",
+        "positions":{
+          "Smith":["Smith offers little on central banking, but much on credit. Dear money disciplines speculative lending, and at 4.25% marginal projects stop getting funded."],
+          "Marx":["Interest is a claim on surplus. Raising it moves income from borrowers who produce toward lenders who hold. A Marxist reading sees a rate rise as a quiet transfer to finance."],
+          "Keynes":["Long yields fell nine basis points after a short-rate hike. Keynes would read that as the market expecting slower demand. The Fed tightens, and the bond market prices the slowdown it will cause."],
+          "Hayek":["Hayek would welcome a positive real rate. Cheap money misdirects investment, and the boom must be corrected. He would also distrust a committee choosing the price of money at all."],
+          "Friedman":["“Inflation is always and everywhere a monetary phenomenon.” A unanimous hike with more to come in 2027 is Friedman’s textbook: tighten until expectations come back to target, and say so plainly."],
+          "North":["What protects the decision is the institution, a convention of independence that no statute fully guarantees. An aide’s email to governors tests that informal rule."],
+          "Buchanan":["Public choice predicts that politicians want cheap money before elections. A President attacking the Fed is the incentive Buchanan described, and independence is the constitutional rule meant to contain it."]
+        }
+      },
+      "ethos":{
+        "summary":"Mainly consequences: who gains and who loses from dearer money, with a duty of independence at stake.",
+        "weights":{"Duties":0.3,"Consequences":0.55,"Virtues":0.15},
+        "positions":{
+          "Duties":["The Fed’s statutory duty is maximum employment and stable prices, not presidential approval. Ignoring political pressure is what it is obliged to do."],
+          "Consequences":["The benefit is lower inflation for everyone later. The cost is higher repayments and weaker hiring for some, now. In Australia the cost is a softer dollar, imported inflation, and an RBA already at 4.85%."],
+          "Virtues":["The chair said he learned of the email from colleagues and did not respond to it. Restraint and candour are the virtues of a central banker, and so far both are on display."]
+        }
+      },
+      "signal":{
+        "summary":"The impulse crosses the Pacific through the exchange rate.",
+        "nodes":{"Event":"Fed hikes to 4.00–4.25%, 12–0","Transmission":"US yields, the dollar, the AUD","Exposure":"Importers, borrowers, the RBA"},
+        "positions":{
+          "Event":["At 2pm Eastern on 9 December the FOMC raised its range by a quarter-point to 4.00–4.25%, its second rise in three months. Projections point to at least two more in 2027."],
+          "Transmission":["A wider US rate path strengthens the US dollar. The Aussie fell 0.7% to near US65.5c, then recovered to about US65.9c. Long US yields eased, a sign that markets expect slower growth."],
+          "Exposure":["Australian importers pay more for goods priced in US dollars, which feeds inflation that is already 4.9% on the monthly measure. Borrowers face an RBA under less pressure to cut, and MYEFO lands into that."]
+        }
+      },
+      "macro":{
+        "summary":"A textbook contraction in demand, aimed at inflation, with a long lag.",
+        "shifts":{"Demand":-0.6,"Supply":0,"Policy response":0.6},
+        "positions":{
+          "Demand":["Dearer credit cuts interest-sensitive spending, such as housing, durable goods and business investment. The demand curve moves left, which lowers prices over time at the cost of output."],
+          "Supply":["The hike does nothing to supply directly. If inflation partly comes from costlier oil and shipping, higher rates treat the symptom and leave the cause alone."],
+          "Policy response":["This is the policy response. Monetary policy works with a lag of about a year or more. The projected 4.6% at the end of 2027 is the Fed signalling it will keep going until the lag pays off."]
+        }
+      },
+      "geopol":{
+        "summary":"US monetary policy is set for America and felt everywhere. Canberra has no seat at the table.",
+        "bearings":{"Actors":"The FOMC, the White House, the RBA, currency markets","Interests":"US inflation control against Australian stability","Constraints":"Fed independence, the RBA’s own inflation, MYEFO"},
+        "positions":{
+          "Actors":["The FOMC decides, and the White House objects. The RBA and Canberra live with the result. Currency traders carry it across."],
+          "Interests":["Washington’s Fed wants US inflation down. Australia wants its own inflation down without a crash. A strong US dollar helps the first and complicates the second."],
+          "Constraints":["The RBA cannot ignore the US path, because a falling Aussie imports inflation. The Fed is constrained at home by the political cost of defying the President."]
+        }
+      },
+      "game":{
+        "summary":"A chicken game between the Fed and the White House, in which neither wants to blink first.",
+        "players":[{"name":"Fed","cooperate":"Pause","defect":"Hike"},{"name":"White House","cooperate":"Respect independence","defect":"Lean on the Fed"}],
+        "payoffs":{"Both cooperate":[3,3],"A acts alone":[4,2],"B acts alone":[2,4],"Both defect":[1,1]},
+        "positions":{
+          "Both cooperate":["The Fed pauses and the White House stays quiet. Calm, but it leaves inflation “too high”. The Fed judged that this cell no longer matched its mandate."],
+          "A acts alone":["The Fed hikes and the White House accepts it. This is the Fed’s preferred outcome: credibility with no institutional crisis."],
+          "B acts alone":["The Fed pauses under pressure. This is the White House’s preferred outcome in the short run, and the one that costs the Fed its credibility."],
+          "Both defect":["The Fed hikes and the White House escalates. That is roughly where things stand after the President’s post. In a game of chicken this is the worst cell for both, which is why each hopes the other blinks."]
+        }
+      },
+      "behav":{
+        "summary":"Herding dominates. The hike was priced for weeks, yet the S&P still swung 1.4% intraday.",
+        "strength":{"Anchoring":0.5,"Loss aversion":0.55,"Herding":0.75,"Availability":0.4},
+        "positions":{
+          "Anchoring":["The consensus expected one hike in 2027. The projections showed at least two. Markets anchored on the survey and had to adjust within the session."],
+          "Loss aversion":["Mortgage holders feel each rise far more than the matching fall. Bullock’s warning that 2027 “is still going to be a difficult year” lands on households already counting losses."],
+          "Herding":["The S&P 500 fell 1.4% and then recovered to close up 0.01%. Traders followed each other down and back up on a decision that had been fully expected."],
+          "Availability":["The inflation shock of 2022 to 2023 is fresh in the memory, so officials and voters may overweight the risk of letting prices run."]
+        }
+      }
+    }},
+    {"id":"hormuz","brief":2,"frameworks":{
+      "spectrum":{
+        "summary":"The left asks who profits from the risk premium, the right asks who protects the shipping lanes, and the centre watches the price.",
+        "positions":{
+          "Far left":["Crews face attacks near-daily while traders profit from volatility and war-risk underwriters re-rate every voyage. This position asks why the people at risk are sailors and the people paid are in London."],
+          "Centre-left":["Fuel prices hit lower-income households hardest. This position would support targeted relief if prices rise again, and diplomacy over escalation to keep the strait open."],
+          "Centre":["The physical market is oversupplied, US stocks rose 2.4m barrels, and Gulf exports held at 88% of the 2025 average. The centre reads the price as evidence that supply is adapting, and wants that to continue without escalation."],
+          "Centre-right":["Free navigation underpins trade. This position supports naval protection for shipping, and the US-convened London talks on bolstering exports, as a defence of open markets."],
+          "Far right":["A sovereignty argument focuses on energy independence. America’s rising crude stocks are the reason the price fell. From this position the lesson is to produce more at home and depend less on the Gulf."]
+        }
+      },
+      "prism":{
+        "summary":"Hayek’s price signal explains the paradox: dispersed information about supply outweighs dramatic headlines.",
+        "focus":"Hayek",
+        "positions":{
+          "Smith":["Trade finds a way. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman. When a route is closed, competition among traders opens another."],
+          "Marx":["Insurance turns the risk to crews into a commodity priced per voyage. The capital in hull and cargo is covered; the labour on deck is covered last."],
+          "Keynes":["Uncertainty pushes up the price of insurance but has not reduced spending on oil. Keynes would watch whether the risk premium spreads into business confidence."],
+          "Hayek":["A price brings together information no single person holds. Readers see burning tankers, but the price reflects millions of barrels still moving and inventories rising. A two-week low on Brent is that knowledge at work."],
+          "Friedman":["Friedman would separate the relative price of oil from general inflation. A falling oil price takes pressure off central banks, unless it rises again."],
+          "North":["Marine insurance is centuries-old institutional machinery that keeps trade moving in a war zone. It prices the risk rather than refusing it."],
+          "Buchanan":["Every government here claims victory over the same strait. Officials gain from rhetoric, and the bill falls on shippers and motorists."]
+        }
+      },
+      "ethos":{
+        "summary":"Consequences and duty are evenly matched: a duty to protect crews against the economic case for keeping oil flowing.",
+        "weights":{"Duties":0.4,"Consequences":0.45,"Virtues":0.15},
+        "positions":{
+          "Duties":["Owners and states have a duty of care to crews, whatever the freight rate. Sending ships into a zone the JMIC rates as a substantial threat requires consent and protection."],
+          "Consequences":["Keeping oil flowing protects household budgets worldwide. That benefit is weighed against risk to a few thousand seafarers. A consequentialist asks whether rerouting changes that balance."],
+          "Virtues":["Two governments claim total victory over the same strait. Prudence and honesty are in short supply."]
+        }
+      },
+      "signal":{
+        "summary":"The shock goes into insurance and freight rather than the oil price.",
+        "nodes":{"Event":"Six vessels attacked in two weeks","Transmission":"War-risk premiums and rerouting","Exposure":"Shipowners, insurers, eventually motorists"},
+        "positions":{
+          "Event":["The JMIC says six vessels were attacked in the Gulf of Oman over two weeks, and raised the threat level to substantial. The anchorage near Fujairah fell by more than 40 ships."],
+          "Transmission":["Hull, cargo and crew war cover are re-rated voyage by voyage. Higher premiums and rerouting raise the cost of each barrel delivered, even while the futures price falls."],
+          "Exposure":["Shipowners and war-risk insurers feel it first. Refiners and, in the end, motorists pay it at the pump, slowly and in small amounts, unless the strait closes."]
+        }
+      },
+      "macro":{
+        "summary":"A supply risk that has not yet shown up in supply. Inventories are building.",
+        "shifts":{"Demand":0,"Supply":0.2,"Policy response":0},
+        "positions":{
+          "Demand":["Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin."],
+          "Supply":["The threat to supply is real, but supply has grown: US crude stocks are up 2.4m barrels and Gulf exports are running at 88% of last year. Supply moves slightly right despite the headlines."],
+          "Policy response":["Washington is convening traders, producers and shippers in London to bolster exports. That is a supply-side policy response through diplomacy, not rates."]
+        }
+      },
+      "geopol":{
+        "summary":"A chokepoint contest in which Iran’s leverage is weakening as the market adapts.",
+        "bearings":{"Actors":"Iran’s IRGC, the US, Gulf producers, shipowners","Interests":"Control of the strait against freedom of navigation","Constraints":"Inventories, rerouting, naval presence"},
+        "positions":{
+          "Actors":["Iran’s IRGC, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred."],
+          "Interests":["Iran claims it will control Hormuz “permanently”. Washington says Iran can no longer export oil. Each side needs the other’s claim to look false."],
+          "Constraints":["Iran’s leverage depends on scarcity, and inventories are rising. US options are limited by the risk of a wider war. Rerouting through India reduces both sides’ leverage."]
+        }
+      },
+      "game":{
+        "summary":"Deterrence: each side gains from threats, and both lose if threats become a closure.",
+        "players":[{"name":"Iran","cooperate":"Restrain attacks","defect":"Escalate"},{"name":"US","cooperate":"De-escalate","defect":"Strike back"}],
+        "payoffs":{"Both cooperate":[3,3],"A acts alone":[4,2],"B acts alone":[2,4],"Both defect":[1,1]},
+        "positions":{
+          "Both cooperate":["Restraint on both sides: shipping normalises and premiums fall. Each side must believe the other will hold."],
+          "A acts alone":["Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight."],
+          "B acts alone":["The US strikes and Iran holds back. Washington restores deterrence and Tehran loses face."],
+          "Both defect":["Both escalate and the strait closes. Brent passed $125 earlier in the conflict. Both sides lose, which is what keeps them away from this cell."]
+        }
+      },
+      "behav":{
+        "summary":"Availability is the trap: vivid tanker fires versus dull inventory data, and the dull data is winning.",
+        "strength":{"Anchoring":0.6,"Loss aversion":0.35,"Herding":0.4,"Availability":0.85},
+        "positions":{
+          "Anchoring":["The $125 peak anchors expectations. At $89.70 oil feels cheap, even though it is well above where it traded before the conflict."],
+          "Loss aversion":["Shipowners turn away from the region despite high freight rates. Losing a hull outweighs gaining a cargo."],
+          "Herding":["Ships leaving Fujairah together, more than 40 in three days, look like herding as much as independent risk assessment."],
+          "Availability":["Burning tankers are memorable and inventory tables are not. Readers expect a price spike that the barrel data does not support."]
+        }
+      }
+    }}
   ],
   "peevedEditions": []
 }

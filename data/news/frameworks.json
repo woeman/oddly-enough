@@ -1,0 +1,85 @@
+{
+  "about": "The eight lenses of the FRAMEWORKS tab. The spec is in editorial/frameworks.md. The page and tests/news-frameworks-check.mjs both read this file, so a position renamed here must also be renamed in every story in data/news/desk.json.",
+  "frameworks": [
+    {
+      "id": "spectrum", "name": "Spectrum", "subtitle": "Political positions",
+      "blurb": "How the same facts are argued from five points on the political spectrum.",
+      "positions": [
+        {"key": "Far left", "question": "Who owns or controls the resources at stake?"},
+        {"key": "Centre-left", "question": "Who bears the cost, and could public policy share it differently?"},
+        {"key": "Centre", "question": "Which compromise could the evidence support?"},
+        {"key": "Centre-right", "question": "How would the proposal affect enterprise, institutions and incentives?"},
+        {"key": "Far right", "question": "How might an argument framed around national sovereignty interpret this event?"}
+      ]
+    },
+    {
+      "id": "prism", "name": "Prism", "subtitle": "Economic thinkers",
+      "blurb": "One story split into seven schools of economic thought.",
+      "positions": [
+        {"key": "Smith", "question": "How do specialisation and competition shape the outcome?"},
+        {"key": "Marx", "question": "Who owns the productive assets and who receives the surplus?"},
+        {"key": "Keynes", "question": "Could weak demand or uncertainty change spending?"},
+        {"key": "Hayek", "question": "What local information do prices convey or obscure?"},
+        {"key": "Friedman", "question": "How might monetary policy change expectations?"},
+        {"key": "North", "question": "Which formal rules or informal institutions shape the decision?"},
+        {"key": "Buchanan", "question": "What incentives face officials and organised interests?"}
+      ]
+    },
+    {
+      "id": "ethos", "name": "Ethos", "subtitle": "Ethical arguments",
+      "blurb": "Duties, consequences and character: where the moral weight of the story sits.",
+      "positions": [
+        {"key": "Duties", "question": "What obligation applies even if meeting it is costly?"},
+        {"key": "Consequences", "question": "How are benefits and harms distributed?"},
+        {"key": "Virtues", "question": "What would good judgement require of the decision-maker?"}
+      ]
+    },
+    {
+      "id": "signal", "name": "Signal", "subtitle": "Market transmission",
+      "blurb": "How a shock travels from the event to somebody's balance sheet.",
+      "positions": [
+        {"key": "Event", "question": "What changed first, and when did it become public?"},
+        {"key": "Transmission", "question": "Through which price, contract or decision could the effect travel?"},
+        {"key": "Exposure", "question": "Which balance sheets or household budgets would feel the effect?"}
+      ]
+    },
+    {
+      "id": "macro", "name": "Macro", "subtitle": "The economy",
+      "blurb": "What the story does to demand, supply and the policy response.",
+      "positions": [
+        {"key": "Demand", "question": "Would consumption, investment, government spending or exports change?"},
+        {"key": "Supply", "question": "Does the event alter productive capacity or the cost of supply?"},
+        {"key": "Policy response", "question": "What could policymakers change, and with what delay?"}
+      ]
+    },
+    {
+      "id": "geopol", "name": "Geopol", "subtitle": "Geopolitics",
+      "blurb": "Who holds the cards, what they want, and what stops them.",
+      "positions": [
+        {"key": "Actors", "question": "Who controls the relevant decision, territory or resource?"},
+        {"key": "Interests", "question": "What outcome would each actor prefer?"},
+        {"key": "Constraints", "question": "Which alliances, dependencies or domestic pressures limit their choices?"}
+      ]
+    },
+    {
+      "id": "game", "name": "Game", "subtitle": "Strategic choices",
+      "blurb": "Two players, two moves each, and the outcome nobody chose.",
+      "positions": [
+        {"key": "Both cooperate", "question": "What makes cooperation attractive to both parties?"},
+        {"key": "A acts alone", "question": "What does A gain from acting while B cooperates?"},
+        {"key": "B acts alone", "question": "What does B gain from acting while A cooperates?"},
+        {"key": "Both defect", "question": "What would each side lose if both declined to cooperate?"}
+      ]
+    },
+    {
+      "id": "behav", "name": "Behav", "subtitle": "Behavioural biases",
+      "blurb": "Which mental shortcuts the story invites, and how strongly.",
+      "positions": [
+        {"key": "Anchoring", "question": "What starting figure might anchor the reader’s judgement?"},
+        {"key": "Loss aversion", "question": "Would people react differently to the same change framed as a loss?"},
+        {"key": "Herding", "question": "Are participants responding to evidence or following one another?"},
+        {"key": "Availability", "question": "Is a vivid recent example carrying too much weight?"}
+      ]
+    }
+  ]
+}

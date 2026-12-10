@@ -1,0 +1,78 @@
+#!/usr/bin/env node
+// Checks that every story on the news desk has a complete reading for every framework.
+//   node tests/news-frameworks-check.mjs               checks data/news/desk.json
+//   node tests/news-frameworks-check.mjs path/to.json   checks a draft (a whole desk file, or one story object)
+// The rules are in editorial/frameworks.md. Errors mean the FRAMEWORKS page will show gaps.
+import {readFileSync} from "node:fs";
+import {dirname, join, resolve} from "node:path";
+import {fileURLToPath} from "node:url";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const errors = [], warnings = [];
+const load = path => JSON.parse(readFileSync(path, "utf8"));
+const defs = load(join(ROOT, "data/news/frameworks.json")).frameworks;
+const file = process.argv[2] ? resolve(process.argv[2]) : join(ROOT, "data/news/desk.json");
+const input = load(file);
+const stories = Array.isArray(input.stories) ? input.stories : [input];
+const unit = v => typeof v === "number" && v >= 0 && v <= 1;
+const words = paras => paras.join(" ").split(/\s+/).filter(Boolean).length;
+
+function checkObject(id, entry, where, def) {
+  const keys = def.positions.map(p => p.key);
+  if (id === "prism" && !keys.includes(entry.focus)) errors.push(`${where}: "focus" must name one of ${keys.join(", ")}`);
+  if (id === "ethos") {
+    const w = keys.map(k => entry.weights?.[k]);
+    if (!w.every(unit)) errors.push(`${where}: "weights" needs a 0–1 number for each of ${keys.join(", ")}`);
+    else if (Math.abs(w.reduce((a, b) => a + b, 0) - 1) > .02) warnings.push(`${where}: weights add to ${w.reduce((a, b) => a + b, 0).toFixed(2)}, not 1`);
+  }
+  if (id === "signal" || id === "geopol") {
+    const field = id === "signal" ? "nodes" : "bearings";
+    for (const k of keys) if (typeof entry[field]?.[k] !== "string" || !entry[field][k].trim()) errors.push(`${where}: "${field}.${k}" needs a short label`);
+      else if (entry[field][k].length > 70) warnings.push(`${where}: "${field}.${k}" is long for the diagram (${entry[field][k].length} characters; aim for under 60)`);
+  }
+  if (id === "macro") for (const k of keys) {
+    const v = entry.shifts?.[k];
+    if (typeof v !== "number" || v < -1 || v > 1) errors.push(`${where}: "shifts.${k}" needs a number from -1 to 1`);
+  }
+  if (id === "game") {
+    if (!Array.isArray(entry.players) || entry.players.length !== 2 || !entry.players.every(p => p?.name && p.cooperate && p.defect))
+      errors.push(`${where}: "players" needs two entries, each with name, cooperate and defect`);
+    for (const k of keys) {
+      const pay = entry.payoffs?.[k];
+      if (!Array.isArray(pay) || pay.length !== 2 || !pay.every(n => Number.isInteger(n) && n >= 1 && n <= 4)) errors.push(`${where}: "payoffs.${k}" needs two whole numbers from 1 to 4`);
+    }
+  }
+  if (id === "behav") for (const k of keys) if (!unit(entry.strength?.[k])) errors.push(`${where}: "strength.${k}" needs a number from 0 to 1`);
+}
+
+for (const story of stories) {
+  const sid = story.id || "(story without id)";
+  if (story.readings && Object.keys(story.readings).length) warnings.push(`${sid}: "readings" is the old format; move it under "frameworks"`);
+  for (const def of defs) {
+    const where = `${sid} › ${def.id}`;
+    const entry = story.frameworks?.[def.id];
+    if (!entry) { errors.push(`${where}: missing`); continue; }
+    if (typeof entry.summary !== "string" || !entry.summary.trim()) errors.push(`${where}: "summary" is missing`);
+    else if (entry.summary.length > 220) warnings.push(`${where}: summary runs to ${entry.summary.length} characters; aim for one sentence`);
+    for (const {key} of def.positions) {
+      const paras = entry.positions?.[key];
+      if (!Array.isArray(paras) || !paras.length || !paras.every(p => typeof p === "string" && p.trim())) errors.push(`${where} › ${key}: no reading`);
+      else if (words(paras) > 140) warnings.push(`${where} › ${key}: ${words(paras)} words; aim for 30–100`);
+    }
+    for (const key of Object.keys(entry.positions || {})) if (!def.positions.some(p => p.key === key)) errors.push(`${where}: unknown position "${key}" (check spelling against data/news/frameworks.json)`);
+    checkObject(def.id, entry, where, def);
+  }
+}
+
+if (input.metrics) for (const m of input.metrics) {
+  if (m.series) {
+    const dates = m.series.points?.map(p => p[0]) || [];
+    if (dates.some((d, i) => !/^\d{4}-\d{2}-\d{2}$/.test(d) || (i && d <= dates[i - 1]))) errors.push(`metric ${m.id}: series dates must be YYYY-MM-DD and ascending`);
+  }
+  if (!/^https?:\/\//.test(m.url || "")) errors.push(`metric ${m.id || m.label}: needs a source URL`);
+}
+
+for (const w of warnings) console.log("warning  " + w);
+for (const e of errors) console.log("ERROR    " + e);
+console.log(errors.length ? `\n${errors.length} error(s) in ${file}` : `OK: ${stories.length} stories × ${defs.length} frameworks complete (${warnings.length} warnings)`);
+process.exit(errors.length ? 1 : 0);

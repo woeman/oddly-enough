@@ -2,7 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=29";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim} from "./news-instruments.js?v=desk1";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs} from "./news-instruments.js?v=fw1";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -143,7 +143,7 @@ function briefings(records, latest, stories) {
       const page = Math.max(1, Math.min(latest.pages.length, Number(pick.page) || 1));
       const analysis = stories.find(story => story.brief === index);
       const anchor = /^block-\d+$/.test(pick.anchor || "") ? `/${pick.anchor}` : "";
-      return `<details class="news-brief" data-brief="${esc(id)}"${state.openBriefs.has(id) ? " open" : ""}><summary><span class="news-brief-kicker">${esc(dateLabel(archiveDate(latest)))} · Cedent / satire</span><h3 class="news-brief-title">${esc(pick.title)}</h3><span class="news-brief-summary">${esc(pick.summary)}</span><span class="news-brief-toggle">Why it matters</span></summary><div class="news-brief-body"><p class="news-brief-reason"><strong>Why it matters</strong> ${esc(pick.reason)}</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}/${page}${anchor}">Read the section <span aria-hidden="true">↗</span></a>${analysis ? ` <a class="news-link" href="#news/frameworks/${encodeURIComponent(analysis.id)}">Explore this story</a>` : ""}</div></details>`;
+      return `<details class="news-brief" data-brief="${esc(id)}"${state.openBriefs.has(id) ? " open" : ""}><summary><span class="news-brief-kicker">${esc(dateLabel(archiveDate(latest)))} · Cedent / satire</span><h3 class="news-brief-title">${esc(pick.title)}</h3><span class="news-brief-summary">${esc(pick.summary)}</span><span class="news-brief-toggle">Why it matters</span></summary><div class="news-brief-body"><p class="news-brief-reason"><strong>Why it matters</strong> ${esc(pick.reason)}</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}/${page}${anchor}">Read the section <span aria-hidden="true">↗</span></a>${analysis ? ` <a class="news-link" href="#news/frameworks/${encodeURIComponent(analysis.id)}">See it through the frameworks</a>` : ""}</div></details>`;
     }).join("")}</section>`;
   }
   const picks = [
@@ -169,12 +169,6 @@ function showDashboard(view, news, ced, satire, desk) {
   view.innerHTML = `<div class="news-desk">
     <header class="desk-dateline"><h1>News desk</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
     ${current && desk.metrics?.length ? "<edition-figures></edition-figures>" : ""}
-    <nav class="desk-contents" aria-label="News desk contents">
-      ${latest ? `<a href="#news/cedent/${encodeURIComponent(latest.id)}"><strong>Cedent</strong><span>Specialist satire</span></a>` : ""}
-      <a href="#news/peeved"><strong>PEEVED</strong><span>Football &amp; punditry</span></a>
-      <a href="#news/frameworks"><strong>Explore a story</strong><span>Spectrum &amp; other frameworks</span></a>
-      <a href="#news/interim"><strong>Interim</strong><span>Intraday updates</span></a>
-    </nav>
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
       ${latest ? `<article class="news-latest">${current && desk.leadArt ? `<a class="edition-engraving" href="#news/cedent/${encodeURIComponent(latest.id)}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"}</p><h2>${esc(latest.lead)}</h2><p class="news-latest-meta">${esc(latest.date)} · ${latest.pages.length} sections · Satire</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read Cedent ↗</a></article>` : ""}
       ${briefings(records, latest, stories)}
@@ -187,7 +181,8 @@ function showDashboard(view, news, ced, satire, desk) {
     </form><p class="news-results-count" role="status" aria-live="polite" aria-atomic="true"></p><div class="news-archive"></div></section>
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
-  view.querySelector("edition-figures")?.setup(desk.metrics, stories);
+  view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
+  addTabs(view, "desk");
   const form = view.querySelector(".news-filters");
   for (const detail of view.querySelectorAll("details[data-brief]")) detail.addEventListener("toggle", () => {
     if (!view.contains(detail)) return;
@@ -319,6 +314,8 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
   try {
     const ced = await getJSON("./data/cedent/index.json");
     if (!active()) return;
+    // The Cedent tab opens the newest edition.
+    if (rest[0] === "cedent" && !volume) volume = [...ced.editions].sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)))[0]?.id || "";
     if (volume) {
       const metadata = ced.editions.find(ed => ed.id === volume);
       if (!metadata) {
@@ -329,8 +326,10 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       }
       const illustrated = metadata.format === "illustrated";
       const edition = await getJSON(`./data/cedent/${illustrated ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
-      if (illustrated) { if (active()) renderFolio(view, ced, edition, page, anchor); return; }
-      if (active()) readerHTML(view, ced, edition, page, anchor);
+      if (!active()) return;
+      if (illustrated) renderFolio(view, ced, edition, page, anchor);
+      else readerHTML(view, ced, edition, page, anchor);
+      addTabs(view, "cedent");
       return;
     }
     if (rest[0] === "interim") {
@@ -345,7 +344,9 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
     if (rest[0] === "peeved") { showPeeved(view, desk.peevedEditions || [], rest[1]); return; }
     if (rest[0] === "frameworks") {
       const edition = ced.editions.find(ed => ed.id === desk.edition);
-      showFrameworks(view, resolveStories(desk, edition), edition, rest[1], rest[2]);
+      const defs = await getJSON("./data/news/frameworks.json").then(f => f.frameworks || []).catch(() => []);
+      if (!active()) return;
+      showFrameworks(view, resolveStories(desk, edition), edition, defs, rest[1], rest[2]);
       return;
     }
     const [news, satire] = await Promise.all([getJSON("./data/news.json"), getJSON("./data/news/satire-2026-12-09.json")]);

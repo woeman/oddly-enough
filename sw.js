@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v32-doomer2-cols1`;
+const CACHE_NAME = `${CACHE_PREFIX}v33-fw2-cols1`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -40,10 +40,12 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=32-ads30",
-  "./modes.js?v=doomer2",
-  "./news.css?v=desk1",
-  "./js/news.js?v=desk1",
-  "./js/news-instruments.js?v=desk1",
+  "./modes.js?v=fw2",
+  "./news.css?v=fw1",
+  "./js/news.js?v=fw1",
+  "./js/news-instruments.js?v=fw1",
+  "./js/framework-objects.js?v=fw1",
+  "./data/news/frameworks.json?v=29",
   "./data/news/desk.json?v=29",
   "./data/news/interim.json?v=29",
   "./prototypes.css?v=doomer1",
