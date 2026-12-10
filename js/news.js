@@ -2,7 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=29";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs} from "./news-instruments.js?v=fw1";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=fw2";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -156,7 +156,7 @@ function briefings(records, latest, stories) {
 }
 
 function showDashboard(view, news, ced, satire, desk) {
-  document.title = "News desk · Oddly Enough";
+  document.title = "News dashboard · Oddly Enough";
   view.dataset.newsView = "dashboard";
   const records = recordsFor(news, ced, satire);
   const editions = [...ced.editions].sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)));
@@ -167,11 +167,11 @@ function showDashboard(view, news, ced, satire, desk) {
   // Drop a stale filter if a later publication update removed its date entirely.
   if (state.date !== "all" && !dates.includes(state.date)) state.date = "all";
   view.innerHTML = `<div class="news-desk">
-    <header class="desk-dateline"><h1>News desk</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
-    ${current && desk.metrics?.length ? "<edition-figures></edition-figures>" : ""}
+    <header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
       ${latest ? `<article class="news-latest">${current && desk.leadArt ? `<a class="edition-engraving" href="#news/cedent/${encodeURIComponent(latest.id)}" aria-label="Open Cedent ${esc(latest.no)}"><img src="${esc(desk.leadArt)}" alt="${esc(desk.leadArtAlt)}" width="1250" height="833"></a>` : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"}</p><h2>${esc(latest.lead)}</h2><p class="news-latest-meta">${esc(latest.date)} · ${latest.pages.length} sections · Satire</p><a class="news-link" href="#news/cedent/${encodeURIComponent(latest.id)}">Read Cedent ↗</a></article>` : ""}
       ${briefings(records, latest, stories)}
+      ${current && desk.metrics?.length ? '<aside class="desk-figures" aria-label="Key figures"><edition-figures></edition-figures></aside>' : ""}
     </section>
     <section aria-labelledby="newsArchiveTitle"><h2 id="newsArchiveTitle">Browse the archive</h2><form class="news-filters" aria-label="Filter the news archive">
       <label class="news-filter" for="newsPublication"><span>Publication</span><select id="newsPublication" name="publication">${optionList(publications, state.publication)}</select></label>
@@ -182,7 +182,7 @@ function showDashboard(view, news, ced, satire, desk) {
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
-  addTabs(view, "desk");
+  addTabs(view, "dashboard");
   const form = view.querySelector(".news-filters");
   for (const detail of view.querySelectorAll("details[data-brief]")) detail.addEventListener("toggle", () => {
     if (!view.contains(detail)) return;
@@ -304,6 +304,7 @@ function readerHTML(view, ced, edition, requestedPage, requestedAnchor = "") {
 }
 
 export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
+  ensureNewsCSS();
   const request = (requests.get(view) || 0) + 1;
   requests.set(view, request);
   const active = () => requests.get(view) === request && isCurrent();

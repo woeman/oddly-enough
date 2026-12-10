@@ -1,4 +1,4 @@
-/* News desk, edition 22. The observatory jacket remains behind this reading surface. */
+/* News desk, edition 23 (fw2). The observatory jacket remains behind this reading surface. */
 #newsView {
   --news-paper: var(--ui-ink, #f3e8d2);
   --news-muted: var(--ui-muted, #c0d1ca);
@@ -540,7 +540,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .figure-change { margin: .3rem 0; color: #e0ece0; font-size: 1rem; }
 #newsView .figure-source { margin: .4rem 0 0; color: #c4d1cb; font: .75rem/1.5 ui-monospace,monospace; }
 #newsView .figure-board a { color: #f8dec0; text-underline-offset: .19em; }
-#newsView .desk-front {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(1rem,3vw,2rem)}
+#newsView .desk-front {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1rem,2.4vw,1.8rem)}
 #newsView .desk-front .news-latest {border:0;padding:0;align-self:start}
 #newsView .edition-engraving {display:block; margin-bottom:.9rem;}
 #newsView .edition-engraving img {display:block;width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;object-position:center 48%;border:1px solid var(--news-line)}
@@ -553,9 +553,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .desk-work h1 {font:700 clamp(1.8rem,4vw,2.8rem)/1.08 Georgia,serif;margin:.5rem 0}
 #newsView .desk-work summary {cursor:pointer;padding:.55rem 0}
 #newsView .peeved-shelf header {border-bottom:3px double var(--news-line);margin:1.2rem 0}
-@media(max-width:720px) {
-  #newsView .desk-front {grid-template-columns:1fr}
-}
+
 #newsView .interim-page > header {margin:1.3rem 0;padding-bottom:.7rem;border-bottom:3px double var(--news-line)}
 #newsView .wire-item {padding-block:1.1rem;border-bottom:1px solid var(--news-line);max-width:72ch}
 #newsView .wire-item time,#newsView .wire-sources {font:.8rem/1.5 ui-monospace,monospace;color:var(--news-muted)}
@@ -595,7 +593,9 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .news-tabs a[aria-current] strong { color: var(--news-amber); }
 @media (max-width: 720px) {
   #newsView .news-tabs { margin-inline: -2px; }
-  #newsView .news-tabs a { flex: 0 0 auto; min-height: 46px; padding: .55rem .9rem; }
+  #newsView .news-tabs a { flex: 1 0 auto; min-height: 46px; padding: .55rem .55rem; align-items: center; }
+  #newsView .news-tabs strong { font-size: .72rem; letter-spacing: .08em; }
+  #newsView .news-tabs a::after { left: .5rem; right: .5rem; }
   #newsView .news-tabs span { display: none; }
 }
 #newsView[data-news-view="folio"] .news-tabs { margin: 0; }
@@ -827,4 +827,40 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 @media (prefers-reduced-motion: reduce) {
   #newsView .fo-wire i { animation: none; display: none; }
   #newsView .fo-needle { transition: none; }
+}
+
+/* ---------- Dashboard: headlines and figures side by side ---------- */
+#newsView[data-news-view="dashboard"] { max-width: 1340px; }
+#newsView .desk-figures { grid-column: 1 / -1; min-width: 0; }
+#newsView .desk-figures .figure-board { border: 1px solid #5e7878; border-radius: 6px; }
+#newsView edition-figures { container-type: inline-size; }
+@media (min-width: 1100px) {
+  #newsView .desk-front { grid-template-columns: minmax(0, 1.3fr) minmax(0, .95fr) minmax(330px, 1.05fr); align-items: start; }
+  #newsView .desk-figures { grid-column: auto; position: sticky; top: 74px; }
+  #newsView .desk-front .edition-engraving img { aspect-ratio: 1.75; }
+}
+@media (max-width: 720px) {
+  #newsView .desk-front { grid-template-columns: 1fr; }
+}
+@container (max-width: 460px) {
+  #newsView .figure-board { padding: .9rem .95rem 1rem; }
+  #newsView .fig-chart figcaption { flex-direction: column; }
+  #newsView .fig-chart-title { font-size: 1rem; }
+  #newsView .fig-chart-caption { font-size: .85rem; }
+  #newsView .fig-tiles { grid-template-columns: 1fr; gap: 8px; margin-top: .8rem; }
+  #newsView .fig-tile { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: .8rem; padding: .7rem .8rem; }
+  #newsView .fig-tile > * { grid-column: 1; }
+  #newsView .fig-tile .figure-label { font-size: .82rem; }
+  #newsView .fig-tile .figure-value { font-size: 1.65rem; }
+  #newsView .fig-tile .figure-change { font-size: .76rem; margin-bottom: 0; }
+  #newsView .fig-tile :is(.fig-spark, .fig-gauge) { grid-column: 2; grid-row: 1 / span 3; align-self: center; margin: 0; }
+  #newsView .fig-tile .fig-gauge-note { grid-column: 2; font-size: .72rem; }
+  #newsView .fig-tile .figure-source { grid-column: 1 / -1; padding-top: .4rem; }
+  #newsView .fig-tile .fig-story { grid-column: 1 / -1; min-height: 28px; }
+}
+@media (min-width: 721px) {
+  #newsView .desk-front .news-latest { display: flex; flex-direction: column; }
+  #newsView .desk-front .news-latest .edition-engraving { order: 3; margin: .9rem 0 .8rem; }
+  #newsView .desk-front .news-latest > .news-link { order: 4; align-self: flex-start; }
+  #newsView .desk-front .news-latest h2 { margin-top: .2rem; }
 }
