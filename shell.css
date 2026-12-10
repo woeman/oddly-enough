@@ -1,17 +1,7 @@
 /* App shell refinements shared by every mode. Loaded last so it can settle the chrome
    that the older stylesheets each set for their own section. */
 @media screen {
-  /* Where each jacket's lettering sits, so the crop centres on it. */
-  html[data-cover="paper"] { --slim-focus: 50%; }
-  html[data-cover="magma"] { --slim-focus: 46%; }
-  html[data-cover="fire"] { --slim-focus: 60%; }
-  html[data-cover="slate"] { --slim-focus: 50%; }
-  html[data-cover="aurora"] { --slim-focus: 46%; }
-  html[data-cover="dusk"] { --slim-focus: 36%; }
-  html[data-cover="foil"] { --slim-focus: 47%; }
-  html[data-cover="spiral"] { --slim-focus: 47%; }
-  html[data-cover="swirl"] { --slim-focus: 54%; }
-  html[data-cover="wave"] { --slim-focus: 42%; }
+  html[data-cover="fire"] { --slim-focus:60%; }
 
   /* Uplink: let the theme's backdrop show in the margins around the feed. */
   html[data-theme] #uplinkView.uplink-scope { background: transparent; }

@@ -50,118 +50,93 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
-  // A retired scene still has a selectable jacket. Settings must survive a reload at both sizes.
   route = "#today";
   await page.goto(base + route);
   const prefKey = "oddly-enough-background-v1";
-  await page.evaluate(key => localStorage.setItem(key, JSON.stringify({theme:"swirl", linked:true})), prefKey);
-  await page.reload();
   const root = page.locator("html");
-  if (await root.getAttribute("data-theme") !== "slate" || await root.getAttribute("data-cover") !== "swirl")
-    problems.push(size + ": retired backdrop lost its jacket");
+  const picker = page.locator("#theme-picker");
   const toggle = page.locator(".mast-toggle");
   const mast = page.locator("#mast-plate");
+  async function expectAppearance(cover, backdrop) {
+    const state = await root.evaluate(el => [el.dataset.theme, el.dataset.cover, el.dataset.backdrop]);
+    if (state.join("/") !== ["cedent",cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
+  }
+  await expectAppearance("cedent","paper");
+  for (const [old,cover,backdrop] of [
+    [{theme:"cedent-inverse",colourComics:true}, "cedent","paper"],
+    [{theme:"matchbox",linked:true}, "fire","paper"],
+    [{theme:"magma",cover:"fire",linked:false}, "fire","magma"]
+  ]) {
+    await page.evaluate(([key,value]) => localStorage.setItem(key,JSON.stringify(value)), [prefKey,old]);
+    await page.reload();
+    await expectAppearance(cover,backdrop);
+  }
   const compactHeight = (await mast.boundingBox()).height;
   await toggle.click();
   if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
   await page.locator("[data-open-themes]").click();
-  const picker = page.locator("#theme-picker");
-  await picker.getByText("Backdrop", {exact:true}).click();
-  await picker.locator('input[name="backdrop"][value="olive"]').check();
   await picker.getByText("Masthead", {exact:true}).click();
+  const backdropSelect = picker.locator('[name="backdrop"]');
+  const coverSelect = picker.locator('[name="cover"]');
+  if ((await coverSelect.locator("option").allTextContents()).join("/") !== "Cedent Blue/Matchbox" ||
+      (await backdropSelect.locator("option").allTextContents()).join("/") !== "Soft paper/Rolling Magma")
+    problems.push(size + ": wrong masthead or backdrop choices");
+  await coverSelect.selectOption("cedent");
+  await expectAppearance("cedent","magma");
+  await backdropSelect.selectOption("paper");
+  await expectAppearance("cedent","paper");
+  await coverSelect.selectOption("fire");
+  await expectAppearance("fire","paper");
+  await backdropSelect.selectOption("magma");
   await picker.locator('[name="mastLight"]').fill("70");
   await picker.locator('[name="fade"]').fill("35");
   await picker.getByText("Text colours", {exact:true}).click();
   await picker.locator('[name="scope"]').selectOption("today");
   await picker.locator('[name="role"]').selectOption("heading");
-  await picker.locator('[name="ink"]').fill("#eabfa7");
+  await picker.locator('[name="ink"]').fill("#58352a");
   await page.reload();
-  const ink = await page.locator(".today-head h1").evaluate(el => getComputedStyle(el).color);
-  if (ink !== "rgb(234, 191, 167)" || await toggle.getAttribute("aria-expanded") !== "true")
-    problems.push(size + ": reader preferences failed to restore");
+  await expectAppearance("fire","magma");
   const plate = await mast.evaluate(el => {
-    const art = getComputedStyle(el.parentElement, "::before");
+    const art = getComputedStyle(el.parentElement,"::before");
     return [art.filter, art.opacity];
   });
-  if (plate[0] !== "brightness(0.7)" || plate[1] !== "0.65") problems.push(size + ": masthead light or fade lost");
-  await page.evaluate(key => localStorage.removeItem(key), prefKey);
-  await page.reload();
-  // The chart, legend and edition plots use the same live preferences on both screen sizes.
-  await page.goto(base + "?theme=matchbox#news");
+  if (plate[0] !== "brightness(0.7)" || plate[1] !== "0.65" || await toggle.getAttribute("aria-expanded") !== "true")
+    problems.push(size + ": masthead controls lost on reload");
+  if (await page.locator(".today-head h1").evaluate(el => getComputedStyle(el).color) !== "rgb(88, 53, 42)")
+    problems.push(size + ": custom heading ink lost");
+  if (await page.locator(".today-comic-art img").evaluate(el => getComputedStyle(el).filter) !== "none")
+    problems.push(size + ": full-colour comic filtered");
+  await page.goto(base + "?theme=cedent-inverse#news");
+  await expectAppearance("cedent","paper");
   const line = page.locator(".fig-line").first();
   await line.waitFor();
-  if (await root.getAttribute("data-cover") !== "fire") problems.push(size + ": Matchbox jacket mismatch");
   await page.getByRole("button", {name:"Chart colours", exact:true}).click();
-  await picker.locator('[data-chart="primary"]').fill("#a7c6ce");
+  await picker.locator('[data-chart="primary"]').fill("#4e5b6a");
   await picker.getByRole("button", {name:"Done"}).click();
-  await page.reload(); await line.waitFor();
-  if (await line.evaluate(el => getComputedStyle(el).stroke) !== "rgb(167, 198, 206)")
-    problems.push(size + ": chart ink failed to restore");
-  await page.locator("[data-open-themes]").click();
-  await picker.locator('[data-preset="magma"]').click();
-  if (await root.getAttribute("data-theme") !== "magma" || await root.getAttribute("data-cover") !== "magma")
-    problems.push(size + ": Magma backdrop and jacket mismatch");
-  await picker.locator('[data-preset="cedent-inverse"]').click();
-  await picker.getByRole("button", {name:"Done"}).click();
-  if (await line.evaluate(el => getComputedStyle(el).stroke) === "rgb(167, 198, 206)")
-    problems.push(size + ": chart override leaked into another theme");
-  await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await page.reload();
-  if (await root.getAttribute("data-theme") !== "cedent") problems.push(size + ": fresh visitor default should be Cedent");
-  // Both glossaries should look like the same edition, including when a preset changes in place.
-  for (const [route, boxSelector, titleSelector] of [
-    ["#news", ".news-glossary", ".desk-dateline h1"],
-    ["#news/cedent/no-4/6", "cedent-folio .glossary", "cedent-folio .desk-heading h1"]
-  ]) {
-    await page.goto(base + route);
-    const box = page.locator(boxSelector);
-    await box.waitFor({state:"visible"});
-    const titleColours = new Set();
-    for (const [id, background] of [
-      ["cedent","rgb(23, 38, 64)"], ["cedent-inverse","rgb(247, 240, 223)"],
-      ["matchbox","rgb(231, 211, 175)"], ["olive","rgb(66, 68, 63)"]
-    ]) {
-      await page.locator("[data-open-themes]").click();
-      await picker.locator('[data-preset="' + id + '"]').click();
-      await picker.getByRole("button", {name:"Done"}).click();
-      if (await box.evaluate(el => getComputedStyle(el).backgroundColor) !== background)
-        problems.push(size + " " + route + ": wrong glossary paper in " + id);
-      titleColours.add(await page.locator(titleSelector).evaluate(el => getComputedStyle(el).color));
-    }
-    if (titleColours.size !== 4) problems.push(size + " " + route + ": title colours did not follow the editions");
-    await page.reload();
-    await box.waitFor({state:"visible"});
-    if (await box.evaluate(el => getComputedStyle(el).backgroundColor) !== "rgb(66, 68, 63)")
-      problems.push(size + " " + route + ": faded olive glossary failed to restore");
-  }
-  // Folio filters also resolve inside the shadow root. Compare the rendered drawing to its original.
-  await page.goto(base + "?theme=cedent-inverse#news/cedent/no-4/1");
+  if (await line.evaluate(el => getComputedStyle(el).stroke) !== "rgb(78, 91, 106)") problems.push(size + ": chart override lost");
+  if (await page.locator(".news-glossary").evaluate(el => getComputedStyle(el).backgroundColor) !== "rgb(48, 73, 101)")
+    problems.push(size + ": incorrect glossary ink on News");
+  await page.goto(base + "#news/cedent/no-4/1");
   const edition = page.locator("cedent-folio");
-  const engraving = edition.locator(".archive-frieze .art-c img");
-  await engraving.scrollIntoViewIfNeeded();
-  await engraving.evaluate(image => image.decode());
+  await edition.locator(".titlelock a").waitFor();
   await page.waitForFunction(() => [...document.querySelector("cedent-folio").shadowRoot.querySelectorAll("link")].every(link => link.sheet));
-  const themedPlate = await engraving.screenshot();
-  if (await edition.locator(".titlelock a").evaluate(el => getComputedStyle(el).color) !== "rgb(196, 209, 223)")
-    problems.push(size + ": Cedent title lost its inverse ink");
-  await page.locator("[data-open-themes]").click();
-  await picker.locator(".edition-art-settings summary").click();
-  await picker.getByLabel("Match artwork to theme").uncheck();
-  await picker.getByRole("button", {name:"Done"}).click();
-  if (themedPlate.equals(await engraving.screenshot())) problems.push(size + ": folio engraving did not change on screen");
-  await page.reload();
-  await engraving.waitFor({state:"attached"});
-  if (await root.getAttribute("data-artwork") !== "original") problems.push(size + ": original art preference lost on reload");
-  await page.goto(base + "#today");
-  const comic = page.locator(".today-comic-art img");
-  await comic.waitFor();
-  if (await comic.evaluate(el => getComputedStyle(el).filter) !== "none") problems.push(size + ": full-colour comic lost original");
-  await page.locator("[data-open-themes]").click();
-  await picker.locator(".edition-art-settings summary").click();
-  await picker.getByLabel("Match artwork to theme").check();
-  await picker.getByLabel("Include full-colour comics").check();
-  await picker.getByRole("button", {name:"Done"}).click();
-  if (!await comic.evaluate(el => getComputedStyle(el).filter.includes("edition-duotone"))) problems.push(size + ": comic ink option failed");
+  const mastErrors = await edition.evaluate(host => {
+    const root = host.shadowRoot;
+    const title = root.querySelector(".titlelock a"), date = root.querySelector(".dateline time");
+    const centre = el => { const r = el.getBoundingClientRect(); return r.left + r.width/2; };
+    const errors = [];
+    if (Math.abs(centre(title) - centre(date)) > 2) errors.push("date off centre");
+    if (date.dateTime !== "2026-12-10" || !date.textContent.includes("Thursday")) errors.push("wrong issue date");
+    if (!getComputedStyle(title).textDecorationLine.includes("underline")) errors.push("missing title underline");
+    if (root.querySelector(".dateline").textContent.toLowerCase().includes("satirical")) errors.push("old strapline");
+    if (getComputedStyle(root.querySelector(".folio")).backgroundColor !== "rgb(227, 217, 199)") errors.push("wrong paper");
+    if (getComputedStyle(root.querySelector(".utility")).backgroundColor !== "rgb(48, 73, 101)") errors.push("wrong edition bar");
+    const plate = root.querySelector(".archive-frieze .art-c img");
+    if (getComputedStyle(plate).filter !== "none") errors.push("engraving filtered");
+    return errors;
+  });
+  problems.push(...mastErrors.map(error => size + ": " + error));
   await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await page.reload();
   // CSS sprite URLs resolve relative to the consuming stylesheet, including in the folio shadow root.
