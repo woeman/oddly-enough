@@ -1412,3 +1412,12 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
   #newsView .news-cedent-cta:hover { color:var(--art-ink); box-shadow:none; transform:none; }
   #newsView .news-cedent-cta:hover .news-cedent-cta-label { text-decoration:underline; }
 }
+
+@media screen {
+  #newsView .cedent-reader .paper-masthead.ced { text-align:center; }
+  #newsView .cedent-reader .paper-masthead.ced h2 u { text-decoration-thickness:.035em; text-underline-offset:.1em; }
+  #newsView .cedent-reader .paper-masthead.ced p { color:var(--ui-muted); }
+  #newsView .cedent-controls { background:var(--edition-blue); }
+  #newsView .cedent-controls label { color:#eee5d4; }
+  #newsView .cedent-controls select { background:#344d69; color:#eee5d4; border-color:#91a1b0; color-scheme:dark; }
+}

@@ -353,7 +353,7 @@ function readerHTML(view, ced, edition, requestedPage, requestedAnchor = "") {
   view.dataset.newsView = "reader";
   view.innerHTML = `<div class="cedent-reader">
     <nav class="cedent-reader-nav" aria-label="News navigation"><a class="news-link" href="#news">← Back to the news desk</a><span class="news-type">Satirical newspaper</span></nav>
-    <header class="paper-masthead ced compact"><p class="stamp">${esc(edition.ribbon)}</p><h2>Cedent · ${esc(edition.no)}</h2><p class="ced-tag">${esc(edition.tagline)}</p><p>${esc(edition.datebar)}</p><p class="ced-stand">${esc(edition.standfirst)}</p></header>
+    <header class="paper-masthead ced compact"><p class="stamp">${esc(edition.ribbon)}</p><h2><u>Cedent</u> · ${esc(edition.no)}</h2><p class="ced-tag">${esc(edition.tagline)}</p><p>${esc(edition.datebar)}</p><p class="ced-stand">${esc(edition.standfirst)}</p></header>
     <div class="cedent-controls"><label class="news-filter" for="cedentSelect"><span>Cedent edition</span><select id="cedentSelect">${optionList(editions.map(ed => [ed.id, `Cedent ${ed.no} · ${ed.date}`]), edition.id)}</select></label><label class="news-filter" for="cedentSection"><span>Section</span><select id="cedentSection">${optionList(pages.map(pg => [String(pg.n), `${pg.n} · ${pg.title}`]), String(page.n))}</select></label></div>
     <details class="cedent-contents"><summary>Contents · ${pages.length} sections</summary><nav aria-label="Cedent sections">${pages.map(pg => `<a class="cedent-page-link" href="${route(pg.n)}"${pg.n === page.n ? ' aria-current="page"' : ""}>${pg.n} · ${esc(pg.title)}</a>`).join("")}</nav></details>
     <article class="post cedent-section" id="cedent-page-${page.n}" aria-labelledby="cedentSectionTitle"><header class="cedent-section-heading"><p class="news-eyebrow">Cedent ${esc(edition.no)} · Section ${pageIndex + 1} of ${pages.length}</p><h1 id="cedentSectionTitle" tabindex="-1">${esc(page.title)}</h1>${page.blurb ? `<p class="standfirst">${esc(page.blurb)}</p>` : ""}</header><div class="ced-body">${blocksHTML(page.blocks)}</div></article>
@@ -412,7 +412,7 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       const illustrated = metadata.format === "illustrated";
       const edition = await getJSON(`./data/cedent/${illustrated ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
       if (!active()) return;
-      if (illustrated) renderFolio(view, ced, edition, page, anchor);
+      if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
       else readerHTML(view, ced, edition, page, anchor);
       addTabs(view, "cedent");
       return;

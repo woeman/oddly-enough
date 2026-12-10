@@ -1,27 +1,16 @@
 <!doctype html>
-<html lang="en-AU" data-theme="cedent" data-cover="paper" data-stock="plain" data-mast-size="slim"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7f0df"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
+<html lang="en-AU" data-theme="cedent" data-cover="cedent" data-backdrop="paper" data-stock="plain" data-mast-size="slim"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e3d9c7"><meta name="description" content="A fresh mix of peculiar funny pages in a dusty, after-hours comic reader.">
 <title>Oddly Enough · The Funny Pages</title>
 <link rel="manifest" href="./manifest.webmanifest?v=825be3c7ff">
 <link rel="icon" type="image/png" sizes="48x48" href="./art/pressman/pressman-48.png"><link rel="apple-touch-icon" sizes="180x180" href="./art/pressman/pressman-180.png">
 <link rel="stylesheet" href="./style.css?v=aa0838cf3a"><link rel="stylesheet" href="./prototypes.css?v=26b0b93359"><link rel="stylesheet" href="./yohaku/reader.css?v=3182b0ae06"><link rel="stylesheet" href="./observatory.css?v=ae9e14a9fc"><link rel="stylesheet" href="./news.css?v=6e14c5ad95"><script src="./app.js?v=8f01c8a024" defer></script><script src="./modes.js?v=40b918f40e" defer></script><script src="./js/disclaimer.js?v=04a6dbbad4" defer></script><script src="./js/feed-columns.js?v=085ee1cbe7" defer></script><link rel="stylesheet" href="./themes.css?v=13fde0a52c"><link rel="stylesheet" href="./doomer.css?v=b0595ac5ee"><link rel="stylesheet" href="./today.css?v=2a277c448a"><script src="./js/art-slots.js?v=0a3d1cd48b" defer></script><link rel="stylesheet" href="./shell.css?v=fc0b6e1b8a"><script src="./js/themes.js?v=ff22f2993b"></script></head>
 <body class="observatory">
-<!-- Map the original drawing's luminance to two theme inks, retaining grain and transparency. -->
-<svg id="edition-ink-definitions" width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <defs><filter id="edition-duotone" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
-    <feColorMatrix in="SourceGraphic" type="luminanceToAlpha" result="light"/>
-    <feFlood flood-color="var(--art-paper)" result="paper"/>
-    <feComposite in="paper" in2="light" operator="in" result="paper-tones"/>
-    <feFlood flood-color="var(--art-ink)" result="ink"/>
-    <feComposite in="paper-tones" in2="ink" operator="over"/>
-    <feComposite in2="SourceGraphic" operator="in"/>
-  </filter></defs>
-</svg>
 <canvas id="theme-backdrop" aria-hidden="true" hidden></canvas>
 <header class="topbar observatory-mast">
   <div id="mast-plate" class="mast-print">
     <a class="mast-signature" href="#today" aria-label="Oddly Enough: today">
-      <img class="wordmark" src="./art/observatory/oddly-enough.webp" alt="Oddly Enough" width="1260" height="183" fetchpriority="high">
+      <span class="cedent-wordmark">Oddly Enough</span>
       <span class="mast-subtitle">The Peculiar Funny Pages</span>
     </a>
     <div class="mast-actions">
