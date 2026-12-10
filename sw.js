@@ -55,6 +55,7 @@ const SHELL_URLS = [
   "./doomer.css?v=b0595ac5ee",
   "./js/doomer.js?v=f0f899463f",
   "./shell.css?v=ecee65cedd",
+  "./mobile.css?v=0",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=93e90b50bc",
   "./proprietors-note.html",
