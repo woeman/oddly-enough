@@ -62,7 +62,7 @@
     },
     {
      "t": "p",
-     "x": "Hear ye, and try to keep up. Nvidia filed its Form 10-Q for the quarter to 25 October at <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4:41pm Eastern</b> on Wednesday, StockNewsroom reports from the EDGAR acceptance time (CNBC stamped it 4:42), which is 8:41am this morning in Sydney and 49 minutes before the 5:30pm cutoff on the five-day extension it claimed on 4 December. Filed within the extension, it counts as timely. Nasdaq’s deficiency letter goes back in the drawer. It was Nvidia’s first late filing since September 2006, CNBC reports (via the Analyst’s pack); a month-old “Huang resigns” headline then briefly whipsawed the shares after hours, which the Crown attributes to the market’s reading age. The Crown, which has never needed an extension for anything, including the Renaissance, is unmoved."
+     "x": "Hear ye, and try to keep up. Nvidia filed its Form 10-Q for the quarter to 25 October at <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4:41pm Eastern</b> on Wednesday, StockNewsroom reports from the EDGAR acceptance time (CNBC stamped it 4:42), which is 8:41am this morning in Sydney and 49 minutes before the 5:30pm cutoff on the five-day extension it claimed on 4 December. Filed within the extension, it counts as timely. Nasdaq’s deficiency letter goes back in the drawer. It was Nvidia’s first late filing since September 2006, CNBC reports (via the Analyst’s pack). The Crown, which has never needed an extension for anything, including the Renaissance, is unmoved."
     },
     {
      "t": "p",
@@ -82,7 +82,7 @@
     },
     {
      "t": "p",
-     "x": "Next: Mr Huang goes before the House Intelligence Committee in a closed, classified hearing at <span title=\"Real figure, sourced\" class=\"real\">●</span>2pm ET Thursday, 6am Friday in Sydney. Each member gets five minutes, ABC News (US) reports, and the committee plans no transcript and no readout. His earlier closed-door testimony produced “I don’t know” or “I don’t recall” 260 times by ABC’s count, or “I do not recall” 138 times by the House Foreign Affairs Committee’s; the two counts disagree, which is fitting. Chairman Rick Crawford says the American people “deserve transparency”. There will be no transcript. The Crown recalls everything. It is exhausting."
+     "x": "Next: Mr Huang goes before the House Intelligence Committee in a closed, classified hearing at <span title=\"Real figure, sourced\" class=\"real\">●</span><a href=\"https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632\" target=\"_blank\" rel=\"noopener noreferrer\">2pm Washington time on Thursday 10 December</a>, 6am Friday 11 December in Sydney. Each member gets five minutes, ABC News (US) reports, and the committee plans no transcript and no readout. At his earlier interview, the <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\" target=\"_blank\" rel=\"noopener noreferrer\">House committees</a> counted 138 instances of “I do not recall” and 122 of “I don’t know”. That makes 260 in all. Chairman Rick Crawford says the American people “deserve transparency”. There will be no transcript. The Crown recalls everything. It is exhausting."
     },
     {
      "t": "note",
@@ -483,7 +483,7 @@
     },
     {
      "t": "p",
-     "x": "The Crown does not watch football. The Crown watches the cash flow of football, which is more honest. On Wednesday night at the Emirates, Real Madrid won <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4–2</b> with Kylian Mbappé scoring after 2 and 19 minutes, ESPN reports, all six goals coming before half-time, and Madrid keep a perfect record, 18 points from 18. Arsenal, per Sky Sports (via the Analyst’s pack), became the first side in major European competition to concede four first-half goals at home, and sit ninth, outside the automatic places. At Anfield, Liverpool led through Florian Wirtz and lost <span title=\"Real figure, sourced\" class=\"real\">●</span>1–2 to two late Porto goals, Porto’s first win in England after 26 attempts without one, Reuters and the Guardian report (via the Analyst’s pack). Dortmund beat Inter <span title=\"Real figure, sourced\" class=\"real\">●</span>2–1 with a goal in the 95th minute. Lens put four past Bodø/Glimt."
+     "x": "The Crown does not watch football. The Crown watches the cash flow of football, which is more honest. On Wednesday night at the Emirates, Real Madrid won <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4–2</b> with Kylian Mbappé scoring after 2 and 19 minutes, ESPN reports, all six goals coming before half-time, and Madrid keep a perfect record, 18 points from 18. Arsenal, according to <a href=\"https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson\" target=\"_blank\" rel=\"noopener noreferrer\">Sky Sports</a>, became the first English side in major European competition to concede four first-half goals at home, and sit ninth, outside the automatic places. At Anfield, Liverpool led through Florian Wirtz and lost <span title=\"Real figure, sourced\" class=\"real\">●</span>1–2 to two late Porto goals, their first win in England on their 26th visit, <a href=\"https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report\" target=\"_blank\" rel=\"noopener noreferrer\">the Guardian reports</a>. Dortmund beat Inter <span title=\"Real figure, sourced\" class=\"real\">●</span>2–1 with a goal in the 95th minute. Lens put four past Bodø/Glimt."
     },
     {
      "t": "p",
@@ -2002,7 +2002,7 @@
        "Nvidia’s filing",
        "Congressional oversight",
        "It is bipartisan, and the general counsel’s account diverges from the chief executive’s.",
-       "The headline metric is a count of “I don’t recall”, and the counts disagree: 138 or 260. There will be no transcript. There is no public finding of wrongdoing."
+       "Of 260 such answers at the earlier interview, 138 were “I do not recall” and 122 were “I don’t know”. There will be no transcript. There is no public finding of wrongdoing."
       ],
       [
        "RBA holds at 4.85%",
@@ -2873,7 +2873,7 @@
     },
     {
      "t": "li",
-     "x": "<b>Conflicts, both shown:</b> 10-Q time 4:41pm (EDGAR, StockNewsroom) or 4:42pm (CNBC, Reuters); Huang’s resignation 11 Nov (8-K) or 12 Nov (Reuters, ABC); “I don’t recall” 138 (House committee) or 260 (ABC); S&amp;P close flat (AP, Market Index) or −0.48% (a Reuters/ABC early reading); Russell 2000 +0.35% or +0.68%; gold 3,764 to 3,832 depending on the hour."
+     "x": "<b>Conflicts, both shown:</b> 10-Q time 4:41pm (EDGAR, StockNewsroom) or 4:42pm (CNBC, Reuters); Huang’s resignation 11 Nov (8-K) or 12 Nov (Reuters, ABC); S&amp;P close flat (AP, Market Index) or −0.48% (a Reuters/ABC early reading); Russell 2000 +0.35% or +0.68%; gold 3,764 to 3,832 depending on the hour."
     },
     {
      "t": "li",
