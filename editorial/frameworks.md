@@ -9,6 +9,7 @@ The FRAMEWORKS tab (`#news/frameworks/<story>/<framework>`) reads each desk stor
 | The eight frameworks, their positions and guiding questions | `data/news/frameworks.json` |
 | Today's stories and their readings | `data/news/desk.json` → `stories[].frameworks` |
 | Key figures and the policy-rate chart | `data/news/desk.json` → `metrics`, `charts` |
+| Concept glossary for ◆ marked terms | `data/news/concepts.json` |
 | Drawing code for each framework's object | `js/framework-objects.js` |
 | Validator | `node tests/news-frameworks-check.mjs` |
 
@@ -19,7 +20,7 @@ Run the validator before every commit that touches the desk. It fails if any sto
 1. **Choose the story.** `desk.edition` must match the newest Cedent edition. Each story's `brief` is the zero-based index of a briefing in that edition's `data/cedent/index.json` entry. That briefing supplies the title, summary and link.
 2. **Write all eight frameworks.** A story is complete only when every framework has a `summary`, a reading for every position, and that framework's diagram data (below). Don't skip a lens because it seems a poor fit. Say plainly that the effect is small, as the Nvidia Macro reading does.
 3. **Stick to the edition's facts.** Every figure, date and quotation in a reading must appear in the Cedent edition or a linked source. Mark inference as inference ("a reading from this position would…"). Allegations stay allegations.
-4. **Argue each position fairly.** Write each Spectrum position as its strongest honest advocate would put it, not as a caricature. The same goes for every school in Prism.
+4. **Argue each position in its own voice.** The three middle Spectrum positions, and every Prism school, are written as their strongest honest advocate would put them. The Far left and Far right are written derisively, in a composite voice (never a real person's quote), because Will wants to learn to spot an extreme stance by how it sneers. Each far-end deep read ends with a short paragraph that names the tell: the words and targets of the derision.
 5. **Validate, then look.** Run the validator, then open `#news/frameworks/<id>` and step through all eight tabs.
 
 ## The shape of one story
@@ -73,8 +74,21 @@ Each metric takes `id`, `label`, `short`, `tag` (a one-word name for narrow scre
 
 ## Interim updates
 
+## Depth fields (every lens, every story)
+
+Each lens entry also carries:
+
+- `fit`: `{"level": "blazing" | "smouldering" | "frosted", "reason": "one sentence"}`. Blazing means the lens explains the story; Smouldering means it adds something secondary; Frosted means it barely applies. The page opens on the best-fitting lens and dims Frosted ones.
+- `takeaway`: two or three sentences that settle what the lens shows. Shown at the end of the deep read.
+- `deep`: `{"<position>": ["para", …]}` with two to four paragraphs for every position. This is the cracking-read layer: real ideas, origins and the story's facts together.
+- `sources` (optional): `[{"label": "…", "url": "https://…", "note": "…"}]`. The Cedent story link is added automatically.
+
+Inside any reading, `{{concept-id}}` or `{{concept-id|shown text}}` marks a concept. The id must exist in `data/news/concepts.json` with `name`, `gist`, `who`, `work` and `year`; the validator rejects unknown ids. Add a concept only when its origin can be named accurately.
+
+Prism and Ethos position metadata (school, emblem, key idea, and for Ethos a sourced quote) lives in `frameworks.json`, as do each framework's `how` and `use` notes for the small info toggle.
+
 Interim items (`data/news/interim.json`) keep their single `frameworks: [{name, reading}]` list. `editorial/interim-grok.md` covers the morning desk handoff.
 
 ## Prompt for drafting a story's frameworks (Grok or Claude)
 
-> You are drafting the FRAMEWORKS readings for one Oddly Enough desk story. I will attach the Cedent edition text for the story, `data/news/frameworks.json` and `editorial/frameworks.md`. Return one JSON object in the "shape of one story" above, covering all eight frameworks and every position. Use only facts in the attached text or its linked sources, and quote nothing that is not quoted there. Write each Spectrum position as its strongest fair advocate would. Keep readings to 30–100 words, plain text, Australian spelling. Choose diagram numbers with the calibration rules, and make sure the Game readings agree with the equilibria your payoffs imply. Return only the JSON.
+> You are drafting the FRAMEWORKS readings for one Oddly Enough desk story. I will attach the Cedent edition text for the story, `data/news/frameworks.json` and `editorial/frameworks.md`. Return one JSON object in the "shape of one story" above, covering all eight frameworks and every position. Use only facts in the attached text or its linked sources, and quote nothing that is not quoted there. Write the middle Spectrum positions as their strongest fair advocate would, and the Far left and Far right in a derisive composite voice. Keep short readings to 30–100 words, plain text, Australian spelling. Add `fit`, `takeaway` and `deep` for every lens as described under Depth fields, marking concepts with `{{concept-id}}` from `concepts.json`. Choose diagram numbers with the calibration rules, and make sure the Game readings agree with the equilibria your payoffs imply. Return only the JSON.
