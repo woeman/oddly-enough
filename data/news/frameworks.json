@@ -2,84 +2,275 @@
   "about": "The eight lenses of the FRAMEWORKS tab. The spec is in editorial/frameworks.md. The page and tests/news-frameworks-check.mjs both read this file, so a position renamed here must also be renamed in every story in data/news/desk.json.",
   "frameworks": [
     {
-      "id": "spectrum", "name": "Spectrum", "subtitle": "Political positions",
+      "id": "spectrum",
+      "name": "Spectrum",
+      "subtitle": "Political positions",
       "blurb": "How the same facts are argued from five points on the political spectrum.",
       "positions": [
-        {"key": "Far left", "question": "Who owns or controls the resources at stake?"},
-        {"key": "Centre-left", "question": "Who bears the cost, and could public policy share it differently?"},
-        {"key": "Centre", "question": "Which compromise could the evidence support?"},
-        {"key": "Centre-right", "question": "How would the proposal affect enterprise, institutions and incentives?"},
-        {"key": "Far right", "question": "How might an argument framed around national sovereignty interpret this event?"}
-      ]
+        {
+          "key": "Far left",
+          "question": "Who owns or controls the resources at stake?"
+        },
+        {
+          "key": "Centre-left",
+          "question": "Who bears the cost, and could public policy share it differently?"
+        },
+        {
+          "key": "Centre",
+          "question": "Which compromise could the evidence support?"
+        },
+        {
+          "key": "Centre-right",
+          "question": "How would the proposal affect enterprise, institutions and incentives?"
+        },
+        {
+          "key": "Far right",
+          "question": "How might an argument framed around national sovereignty interpret this event?"
+        }
+      ],
+      "how": "The same facts are argued from five points between far left and far right. The two ends are written in their own derisive voice, because contempt for a target is often the quickest tell of where an argument stands.",
+      "use": "Practise spotting a stance from its tone, and see which parts of a story every side accepts as fact."
     },
     {
-      "id": "prism", "name": "Prism", "subtitle": "Economic thinkers",
+      "id": "prism",
+      "name": "Prism",
+      "subtitle": "Economic thinkers",
       "blurb": "One story split into seven schools of economic thought.",
       "positions": [
-        {"key": "Smith", "question": "How do specialisation and competition shape the outcome?"},
-        {"key": "Marx", "question": "Who owns the productive assets and who receives the surplus?"},
-        {"key": "Keynes", "question": "Could weak demand or uncertainty change spending?"},
-        {"key": "Hayek", "question": "What local information do prices convey or obscure?"},
-        {"key": "Friedman", "question": "How might monetary policy change expectations?"},
-        {"key": "North", "question": "Which formal rules or informal institutions shape the decision?"},
-        {"key": "Buchanan", "question": "What incentives face officials and organised interests?"}
-      ]
+        {
+          "key": "Smith",
+          "question": "How do specialisation and competition shape the outcome?",
+          "full": "Adam Smith",
+          "life": "1723–1790",
+          "school": "Classical political economy",
+          "tag": "Classical · the pin factory",
+          "emblem": "pin",
+          "idea": "Division of labour and the invisible hand: self-interest, disciplined by competition, ends up serving the public."
+        },
+        {
+          "key": "Marx",
+          "question": "Who owns the productive assets and who receives the surplus?",
+          "full": "Karl Marx",
+          "life": "1818–1883",
+          "school": "Marxian political economy",
+          "tag": "Marxian · surplus value",
+          "emblem": "cog",
+          "idea": "Surplus value: profit is unpaid labour, and capital grows by extracting it, which breeds crisis and conflict."
+        },
+        {
+          "key": "Keynes",
+          "question": "Could weak demand or uncertainty change spending?",
+          "full": "John Maynard Keynes",
+          "life": "1883–1946",
+          "school": "Keynesian economics",
+          "tag": "Keynesian · animal spirits",
+          "emblem": "pump",
+          "idea": "Aggregate demand and animal spirits: an economy can stall below full employment, and governments can prime the pump."
+        },
+        {
+          "key": "Hayek",
+          "question": "What local information do prices convey or obscure?",
+          "full": "Friedrich Hayek",
+          "life": "1899–1992",
+          "school": "Austrian School",
+          "tag": "Austrian · the knowledge problem",
+          "emblem": "tag",
+          "idea": "The knowledge problem: prices gather information scattered across millions of people that no planner could ever hold."
+        },
+        {
+          "key": "Friedman",
+          "question": "How might monetary policy change expectations?",
+          "full": "Milton Friedman",
+          "life": "1912–2006",
+          "school": "Chicago School monetarism",
+          "tag": "Monetarist · money matters",
+          "emblem": "helicopter",
+          "idea": "Inflation is always and everywhere a monetary phenomenon, and policy acts with long and variable lags."
+        },
+        {
+          "key": "North",
+          "question": "Which formal rules or informal institutions shape the decision?",
+          "full": "Douglass North",
+          "life": "1920–2015",
+          "school": "New institutional economics",
+          "tag": "Institutionalist · rules of the game",
+          "emblem": "pawn",
+          "idea": "Institutions are the rules of the game, formal and informal, and they decide which economies grow."
+        },
+        {
+          "key": "Buchanan",
+          "question": "What incentives face officials and organised interests?",
+          "full": "James M. Buchanan",
+          "life": "1919–2013",
+          "school": "Public choice (Virginia School)",
+          "tag": "Public choice · politics without romance",
+          "emblem": "ballot",
+          "idea": "Politics without romance: officials and voters respond to incentives like everyone else."
+        }
+      ],
+      "how": "Seven economists, each from a different school, each with one big idea. Every ray asks what that idea predicts about the story.",
+      "use": "Economic stories rarely have one cause. Splitting a story into schools shows which mechanism you're assuming when you explain it."
     },
     {
-      "id": "ethos", "name": "Ethos", "subtitle": "Ethical arguments",
+      "id": "ethos",
+      "name": "Ethos",
+      "subtitle": "Ethical arguments",
       "blurb": "Duties, consequences and character: where the moral weight of the story sits.",
       "positions": [
-        {"key": "Duties", "question": "What obligation applies even if meeting it is costly?"},
-        {"key": "Consequences", "question": "How are benefits and harms distributed?"},
-        {"key": "Virtues", "question": "What would good judgement require of the decision-maker?"}
-      ]
+        {
+          "key": "Duties",
+          "question": "What obligation applies even if meeting it is costly?",
+          "full": "Immanuel Kant",
+          "life": "1724–1804",
+          "school": "Deontology",
+          "emblem": "tablet",
+          "idea": "The categorical imperative: some acts are right or wrong in themselves, whatever they lead to.",
+          "quote": "Act only according to that maxim whereby you can at the same time will that it should become a universal law.",
+          "quoteSource": "Groundwork of the Metaphysics of Morals (1785), trans. James W. Ellington"
+        },
+        {
+          "key": "Consequences",
+          "question": "How are benefits and harms distributed?",
+          "full": "Jeremy Bentham",
+          "life": "1748–1832",
+          "school": "Utilitarianism",
+          "emblem": "scales",
+          "idea": "The principle of utility: judge an act by the pleasure and pain it produces for everyone affected.",
+          "quote": "It is the greatest happiness of the greatest number that is the measure of right and wrong.",
+          "quoteSource": "A Fragment on Government (1776), preface"
+        },
+        {
+          "key": "Virtues",
+          "question": "What would good judgement require of the decision-maker?",
+          "full": "Aristotle",
+          "life": "384–322 BC",
+          "school": "Virtue ethics",
+          "emblem": "laurel",
+          "idea": "The golden mean: good character is a settled habit of choosing well, between excess and deficiency.",
+          "quote": "Virtue, then, is a state of character concerned with choice, lying in a mean, i.e. the mean relative to us.",
+          "quoteSource": "Nicomachean Ethics, Book II.6, trans. W. D. Ross"
+        }
+      ],
+      "how": "Three classic ethical theories: duty (Kant), consequences (Bentham) and character (Aristotle). The dot in the triangle shows where the story's moral weight sits.",
+      "use": "Shows why reasonable people judge the same decision differently: they're often answering different moral questions."
     },
     {
-      "id": "signal", "name": "Signal", "subtitle": "Market transmission",
+      "id": "signal",
+      "name": "Signal",
+      "subtitle": "Market transmission",
       "blurb": "How a shock travels from the event to somebody's balance sheet.",
       "positions": [
-        {"key": "Event", "question": "What changed first, and when did it become public?"},
-        {"key": "Transmission", "question": "Through which price, contract or decision could the effect travel?"},
-        {"key": "Exposure", "question": "Which balance sheets or household budgets would feel the effect?"}
-      ]
+        {
+          "key": "Event",
+          "question": "What changed first, and when did it become public?"
+        },
+        {
+          "key": "Transmission",
+          "question": "Through which price, contract or decision could the effect travel?"
+        },
+        {
+          "key": "Exposure",
+          "question": "Which balance sheets or household budgets would feel the effect?"
+        }
+      ],
+      "how": "Follows a shock in three steps: the event, the channel it travels through (a price, contract or decision), and whose balance sheet feels it.",
+      "use": "Turns 'markets reacted' into a chain you can check, so you can tell who is actually exposed."
     },
     {
-      "id": "macro", "name": "Macro", "subtitle": "The economy",
+      "id": "macro",
+      "name": "Macro",
+      "subtitle": "The economy",
       "blurb": "What the story does to demand, supply and the policy response.",
       "positions": [
-        {"key": "Demand", "question": "Would consumption, investment, government spending or exports change?"},
-        {"key": "Supply", "question": "Does the event alter productive capacity or the cost of supply?"},
-        {"key": "Policy response", "question": "What could policymakers change, and with what delay?"}
-      ]
+        {
+          "key": "Demand",
+          "question": "Would consumption, investment, government spending or exports change?"
+        },
+        {
+          "key": "Supply",
+          "question": "Does the event alter productive capacity or the cost of supply?"
+        },
+        {
+          "key": "Policy response",
+          "question": "What could policymakers change, and with what delay?"
+        }
+      ],
+      "how": "A small aggregate demand and supply diagram. The story shifts a curve, and the lever shows the policy stance.",
+      "use": "Separates demand shocks from supply shocks. That matters because the right policy response is different for each."
     },
     {
-      "id": "geopol", "name": "Geopol", "subtitle": "Geopolitics",
+      "id": "geopol",
+      "name": "Geopol",
+      "subtitle": "Geopolitics",
       "blurb": "Who holds the cards, what they want, and what stops them.",
       "positions": [
-        {"key": "Actors", "question": "Who controls the relevant decision, territory or resource?"},
-        {"key": "Interests", "question": "What outcome would each actor prefer?"},
-        {"key": "Constraints", "question": "Which alliances, dependencies or domestic pressures limit their choices?"}
-      ]
+        {
+          "key": "Actors",
+          "question": "Who controls the relevant decision, territory or resource?"
+        },
+        {
+          "key": "Interests",
+          "question": "What outcome would each actor prefer?"
+        },
+        {
+          "key": "Constraints",
+          "question": "Which alliances, dependencies or domestic pressures limit their choices?"
+        }
+      ],
+      "how": "A compass of actors, interests and constraints: who decides, what they want, and what stops them getting it.",
+      "use": "Cuts through rhetoric to the leverage each side really has."
     },
     {
-      "id": "game", "name": "Game", "subtitle": "Strategic choices",
+      "id": "game",
+      "name": "Game",
+      "subtitle": "Strategic choices",
       "blurb": "Two players, two moves each, and the outcome nobody chose.",
       "positions": [
-        {"key": "Both cooperate", "question": "What makes cooperation attractive to both parties?"},
-        {"key": "A acts alone", "question": "What does A gain from acting while B cooperates?"},
-        {"key": "B acts alone", "question": "What does B gain from acting while A cooperates?"},
-        {"key": "Both defect", "question": "What would each side lose if both declined to cooperate?"}
-      ]
+        {
+          "key": "Both cooperate",
+          "question": "What makes cooperation attractive to both parties?"
+        },
+        {
+          "key": "A acts alone",
+          "question": "What does A gain from acting while B cooperates?"
+        },
+        {
+          "key": "B acts alone",
+          "question": "What does B gain from acting while A cooperates?"
+        },
+        {
+          "key": "Both defect",
+          "question": "What would each side lose if both declined to cooperate?"
+        }
+      ],
+      "how": "Two players, two moves each, payoffs ranked 4 (best) to 1 (worst). Ringed cells are equilibria, where neither side gains by switching alone.",
+      "use": "Explains why sensible actors can land on an outcome neither wanted, and what would change their incentives."
     },
     {
-      "id": "behav", "name": "Behav", "subtitle": "Behavioural biases",
+      "id": "behav",
+      "name": "Behav",
+      "subtitle": "Behavioural biases",
       "blurb": "Which mental shortcuts the story invites, and how strongly.",
       "positions": [
-        {"key": "Anchoring", "question": "What starting figure might anchor the reader’s judgement?"},
-        {"key": "Loss aversion", "question": "Would people react differently to the same change framed as a loss?"},
-        {"key": "Herding", "question": "Are participants responding to evidence or following one another?"},
-        {"key": "Availability", "question": "Is a vivid recent example carrying too much weight?"}
-      ]
+        {
+          "key": "Anchoring",
+          "question": "What starting figure might anchor the reader’s judgement?"
+        },
+        {
+          "key": "Loss aversion",
+          "question": "Would people react differently to the same change framed as a loss?"
+        },
+        {
+          "key": "Herding",
+          "question": "Are participants responding to evidence or following one another?"
+        },
+        {
+          "key": "Availability",
+          "question": "Is a vivid recent example carrying too much weight?"
+        }
+      ],
+      "how": "Four well-documented mental shortcuts, each metered for how strongly the story invites it.",
+      "use": "Helps you notice when your own reaction to a headline is a bias rather than the evidence."
     }
   ]
 }

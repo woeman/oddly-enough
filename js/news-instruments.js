@@ -1,11 +1,11 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs} from "./framework-objects.js?v=fw2";
+import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=fw3";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=fw2";
+const NEWS_CSS = "./news.css?v=fw3";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
@@ -216,71 +216,161 @@ class EditionFigures extends HTMLElement {
 if (!customElements.get("edition-figures")) customElements.define("edition-figures", EditionFigures);
 
 // ---------- FRAMEWORKS ----------
+// Lens and story changes re-render in place (no hash navigation), so the reader
+// keeps their place on the page. The address is kept current with replaceState.
 const lensState = {position: {}};
-export function showFrameworks(view, stories, edition, defs, storyId, lensId) {
+const FIT = {
+  blazing: ["Blazing", "Goes straight to the heart of this story"],
+  smouldering: ["Smouldering", "Useful, but secondary here"],
+  frosted: ["Frosted", "A stretch for this story"],
+};
+const fitIcon = level => ({
+  blazing: '<svg class="fit-icon fit-blazing" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/><path class="fit-core" d="M12 21.5a2.4 2.4 0 0 1-2.4-2.5c0-1.4 1.1-2.4 2-3.4.4 1.3 1 1.8 1.8 2.2.6.4 1 .9 1 1.6a2.4 2.4 0 0 1-2.4 2.1Z"/></svg>',
+  smouldering: '<svg class="fit-icon fit-smouldering" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 18.5c1.3-3.6 4.2-5.6 7.5-5.6s6.2 2 7.5 5.6Z"/><path class="fit-core" d="M9.4 15.9c.9-.9 1.7-1.3 2.6-1.3s1.7.4 2.6 1.3"/><path class="fit-wisp" d="M10.5 11c-1.4-1.5.6-2.6-.4-4.4M14 10.6c-1-1.3.7-2.3-.1-3.8"/><path d="M3 20.5h18"/></svg>',
+  frosted: '<svg class="fit-icon fit-frosted" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/><path d="M9.6 3.9 12 6.2l2.4-2.3M9.6 20.1l2.4-2.3 2.4 2.3M3.6 10.5l3.2-.9-.8-3.2M20.4 13.5l-3.2.9.8 3.2M6 17.6l.8-3.2-3.2-.9M18 6.4l-.8 3.2 3.2.9"/></svg>',
+}[level] || "");
+const fitRank = {blazing: 0, smouldering: 1, frosted: 2};
+
+// Turns {{concept-id|shown text}} or {{concept-id}} into a marked, tappable concept.
+function withConcepts(text, concepts, used) {
+  return escape(text).replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, (match, id, shown) => {
+    const c = concepts[id];
+    if (!c) return shown || id;
+    used.add(id);
+    return `<span role="button" tabindex="0" class="concept" data-concept="${id}" aria-expanded="false">${shown || escape(c.name)}<sup aria-hidden="true">◆</sup></span>`;
+  });
+}
+const conceptOrigin = c => [c.who, c.work ? `<i>${escape(c.work)}</i>` : "", c.year].filter(Boolean).map(v => typeof v === "string" && v.startsWith("<i>") ? v : escape(v)).join(", ");
+
+export function showFrameworks(view, stories, edition, defs, storyId, lensId, concepts = {}) {
   view.dataset.newsView = "frameworks";
   if (!stories.length || !defs.length) {
     view.innerHTML = '<section class="desk-work"><p class="news-eyebrow">Frameworks</p><h1>Explore a story</h1><p>Framework readings will appear here when stories are selected for the desk.</p></section>';
     addTabs(view, "frameworks");
     return;
   }
-  const story = stories.find(s => s.id === storyId) || stories[0];
-  const def = defs.find(d => d.id === lensId) || defs[0];
-  const entry = readingFor(story, def.id);
-  const base = route(story.id);
-  document.title = def.name + " · " + story.title + " · Oddly Enough";
-  const missing = defs.filter(d => coverage(story, d).written < d.positions.length);
-  if (missing.length) console.warn(`[frameworks] "${story.id}" is missing readings for: ${missing.map(d => d.id).join(", ")}. See editorial/frameworks.md.`);
-  const memoryKey = story.id + "/" + def.id;
-  const focusIndex = def.positions.findIndex(p => p.key === entry?.focus);
-  const start = lensState.position[memoryKey] ?? Math.max(0, focusIndex);
-  view.innerHTML = `<section class="desk-work frameworks-page">
-    <header class="fw-head"><p class="news-eyebrow">Frameworks · Cedent ${escape(edition.no)} · ${escape(edition.date)}</p><h1>Read one story through eight lenses</h1></header>
-    <nav class="fw-stories" aria-label="Stories">${stories.map((s, i) => `<a href="${route(s.id)}/${def.id}"${s.id === story.id ? ' aria-current="page"' : ""}><span class="fw-story-no">${String(i + 1).padStart(2, "0")}</span><strong>${escape(s.title)}</strong><span>${escape(s.summary)}</span></a>`).join("")}</nav>
-    <nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
-      const c = coverage(story, d);
-      return `<a href="${base}/${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong><span>${escape(d.subtitle)}</span>${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
-    }).join("")}</nav>
-    <section class="lens-stage" data-shape="${def.id}" aria-labelledby="lensTitle">
-      <div class="lens-object">${objectHTML(def, entry)}</div>
-      <div class="lens-copy">
-        <p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>
-        <h2 id="lensTitle">${escape(entry?.summary || def.blurb)}</h2>
-        ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
-        <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}">${escape(p.key)}</button>`).join("")}</div>
-        <div class="lens-reading" aria-live="polite"></div>
-        <p class="fw-source"><a href="${story.href}">Read the source story in Cedent ↗</a></p>
+  const bestLens = story => [...defs].sort((a, b) =>
+    (fitRank[readingFor(story, a.id)?.fit?.level] ?? 1) - (fitRank[readingFor(story, b.id)?.fit?.level] ?? 1))[0];
+  let story = stories.find(s => s.id === storyId) || stories[0];
+  let def = defs.find(d => d.id === lensId) || bestLens(story);
+
+  const draw = () => {
+    const entry = readingFor(story, def.id);
+    document.title = def.name + " · " + story.title + " · Oddly Enough";
+    history.replaceState(history.state, "", route(story.id) + "/" + def.id);
+    const missing = defs.filter(d => coverage(story, d).written < d.positions.length);
+    if (missing.length) console.warn(`[frameworks] "${story.id}" is missing readings for: ${missing.map(d => d.id).join(", ")}. See editorial/frameworks.md.`);
+    const memoryKey = story.id + "/" + def.id;
+    const focusIndex = def.positions.findIndex(p => p.key === entry?.focus);
+    const start = lensState.position[memoryKey] ?? Math.max(0, focusIndex);
+    const fit = entry?.fit;
+    view.innerHTML = `<section class="desk-work frameworks-page">
+      <div class="fw-bar">
+        <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}>${escape(s.title)}</a>`).join("")}</nav>
+        <nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
+          const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
+          return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="fit-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
+        }).join("")}</nav>
       </div>
-    </section></section>`;
-  addTabs(view, "frameworks");
-  const stage = view.querySelector(".lens-stage");
-  const select = index => {
-    const position = def.positions[index];
-    lensState.position[memoryKey] = index;
-    stage.querySelectorAll(".lens-points [data-point]").forEach(el => el.setAttribute("aria-pressed", String(Number(el.dataset.point) === index)));
-    stage.querySelectorAll(".fo-part").forEach(el => el.classList.toggle("is-on", Number(el.dataset.point) === index));
-    const turn = stage.querySelector(`.fo-part[data-point="${index}"][data-turn]`);
-    if (turn) stage.style.setProperty("--turn", turn.dataset.turn + "deg");
-    const readout = stage.querySelector("[data-readout]");
-    if (readout) readout.textContent = position.key;
-    const copy = entry?.positions?.[position.key];
-    stage.querySelector(".lens-reading").innerHTML = copy?.length ?
-      `<h3>${escape(position.key)}</h3>${copy.map(p => `<p>${escape(p)}</p>`).join("")}` :
-      `<h3>${escape(position.key)}</h3><p class="fw-question">${escape(position.question)}</p><p class="fw-missing">No reading written for this position yet.</p>`;
+      <section class="lens-stage" data-shape="${def.id}" aria-labelledby="lensTitle">
+        <div class="lens-left">
+          <div class="lens-object">${objectHTML(def, entry)}</div>
+          <p class="lens-summary">${escape(entry?.summary || def.blurb)}</p>
+          ${fit ? `<p class="lens-fit fit-${escape(fit.level)}">${fitIcon(fit.level)}<span><b>${escape(FIT[fit.level]?.[0] || fit.level)}</b> · ${escape(fit.reason)}</span></p>` : ""}
+        </div>
+        <div class="lens-copy">
+          <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
+          <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}</h2>
+          ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
+          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}">${escape(p.key)}</button>`).join("")}</div>
+          <div class="lens-reading" aria-live="polite"></div>
+        </div>
+      </section>
+      <section class="fw-deep" aria-label="Deep read"></section>
+    </section>`;
+    addTabs(view, "frameworks");
+    const stage = view.querySelector(".lens-stage"), deep = view.querySelector(".fw-deep");
+    const select = index => {
+      const position = def.positions[index];
+      lensState.position[memoryKey] = index;
+      stage.querySelectorAll(".lens-points [data-point]").forEach(el => el.setAttribute("aria-pressed", String(Number(el.dataset.point) === index)));
+      stage.querySelectorAll(".fo-part").forEach(el => el.classList.toggle("is-on", Number(el.dataset.point) === index));
+      const turn = stage.querySelector(`.fo-part[data-point="${index}"][data-turn]`);
+      if (turn) stage.style.setProperty("--turn", turn.dataset.turn + "deg");
+      const readout = stage.querySelector("[data-readout]");
+      if (readout) readout.textContent = position.key;
+      const used = new Set();
+      const take = entry?.positions?.[position.key];
+      const card = position.school ? `<div class="thinker-card" style="--ray:${["#e2483f","#ef8a32","#e9c440","#5fb35a","#3ea5c9","#5b6fd6","#a160c8"][index % 7]}">${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
+      stage.querySelector(".lens-reading").innerHTML = card + (take?.length ?
+        `<h3>${escape(position.key)}</h3>${take.map(p => `<p>${withConcepts(p, concepts, used)}</p>`).join("")}` :
+        `<h3>${escape(position.key)}</h3><p class="fw-question">${escape(position.question)}</p><p class="fw-missing">No reading written for this position yet.</p>`);
+      const long = entry?.deep?.[position.key];
+      const sources = entry?.sources || [];
+      deep.innerHTML = long?.length ? `<header><p class="news-eyebrow">Deep read · ${escape(def.name)}</p><h2>${escape(position.key)}</h2><p class="fw-deep-q">${escape(position.question)}</p></header>
+        <div class="fw-deep-body">${long.map(p => `<p>${withConcepts(p, concepts, used)}</p>`).join("")}</div>` :
+        `<header><p class="news-eyebrow">Deep read · ${escape(def.name)}</p><h2>${escape(position.key)}</h2><p class="fw-deep-q">${escape(position.question)}</p></header><p class="fw-deep-soon">The long read for this position is still being written.</p>`;
+      if (entry?.takeaway) deep.insertAdjacentHTML("beforeend", `<div class="fw-takeaway"><p class="news-eyebrow">The takeaway · ${escape(def.name)}</p><p>${withConcepts(entry.takeaway, concepts, used)}</p></div>`);
+      if (used.size) deep.insertAdjacentHTML("beforeend", `<aside class="fw-concepts" aria-label="Concepts in this reading"><h3>Concepts in this reading</h3><dl>${[...used].map(id => {
+        const c = concepts[id];
+        return `<div id="concept-${id}"><dt>${escape(c.name)}</dt><dd>${escape(c.gist)}<span class="fw-origin">From ${conceptOrigin(c)}${safeSource(c.url) ? ` · <a href="${safeSource(c.url)}" target="_blank" rel="noopener noreferrer">Read ↗</a>` : ""}</span></dd></div>`;
+      }).join("")}</dl></aside>`);
+      deep.insertAdjacentHTML("beforeend", `<aside class="fw-sources"><h3>Sources &amp; further reading</h3><ul><li><a href="${story.href}">Cedent ${escape(edition.no)}: ${escape(story.title)}</a> <span>· the story as published</span></li>${sources.map(s => `<li>${safeSource(s.url) ? `<a href="${safeSource(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>` : escape(s.label)}${s.note ? ` <span>· ${escape(s.note)}</span>` : ""}</li>`).join("")}</ul></aside>`);
+    };
+    stage.querySelector(".lens-points").addEventListener("keydown", event => {
+      if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+      const buttons = [...stage.querySelectorAll(".lens-points button")];
+      const i = buttons.indexOf(document.activeElement);
+      if (i < 0) return;
+      const next = (i + (event.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length;
+      buttons[next].focus(); select(next);
+    });
+    currentSelect = select;
+    select(start);
   };
-  stage.addEventListener("click", event => {
-    const part = event.target.closest("[data-point]");
-    if (part && stage.contains(part)) select(Number(part.dataset.point));
-  });
-  stage.querySelector(".lens-points").addEventListener("keydown", event => {
-    if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
-    const buttons = [...stage.querySelectorAll(".lens-points button")];
-    const i = buttons.indexOf(document.activeElement);
-    if (i < 0) return;
-    const next = (i + (event.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length;
-    buttons[next].focus(); select(next);
-  });
-  select(start);
+
+  let popover, currentSelect;
+  const closePopover = () => { popover?.remove(); popover = null; view.querySelectorAll(".concept[aria-expanded=true]").forEach(b => b.setAttribute("aria-expanded", "false")); };
+  view.onclick = event => {
+    const lensLink = event.target.closest("[data-lens]"), storyLink = event.target.closest("[data-story]");
+    if (lensLink || storyLink) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button) return;
+      event.preventDefault();
+      const y = scrollY;
+      if (lensLink) def = defs.find(d => d.id === lensLink.dataset.lens) || def;
+      if (storyLink) { story = stories.find(s => s.id === storyLink.dataset.story) || story; }
+      closePopover(); draw();
+      scrollTo({top: y, behavior: "auto"});
+      view.querySelector(lensLink ? `[data-lens="${def.id}"]` : `[data-story="${story.id}"]`)?.focus({preventScroll: true});
+      return;
+    }
+    const concept = event.target.closest(".concept");
+    if (concept) {
+      const open = concept.getAttribute("aria-expanded") === "true";
+      closePopover();
+      if (open) return;
+      const c = concepts[concept.dataset.concept];
+      concept.setAttribute("aria-expanded", "true");
+      popover = document.createElement("div");
+      popover.className = "concept-card"; popover.setAttribute("role", "note");
+      popover.innerHTML = `<b>${escape(c.name)}</b><p>${escape(c.gist)}</p><span class="fw-origin">From ${conceptOrigin(c)}</span>`;
+      const host = view.querySelector(".frameworks-page"), hr = host.getBoundingClientRect(), br = concept.getBoundingClientRect();
+      host.append(popover);
+      const width = Math.min(340, hr.width - 24);
+      popover.style.width = width + "px";
+      popover.style.left = Math.max(12, Math.min(br.left - hr.left, hr.width - width - 12)) + "px";
+      popover.style.top = (br.bottom - hr.top + 8) + "px";
+      return;
+    }
+    const part = event.target.closest(".lens-stage [data-point]");
+    if (part) { currentSelect?.(Number(part.dataset.point)); return; }
+    if (!event.target.closest(".concept-card")) closePopover();
+  };
+  view.onkeydown = event => {
+    if (event.key === "Escape") closePopover();
+    else if ((event.key === "Enter" || event.key === " ") && event.target.matches?.(".concept")) { event.preventDefault(); event.target.click(); }
+  };
+  draw();
 }
 
 export function showPeeved(view, issues, id) {
