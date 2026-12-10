@@ -1,5 +1,5 @@
 // Animate the print itself. The canvas has a CSS poster underneath while a texture loads.
-const plates = ['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral', 'magma', 'aurora', 'foil'];
+const plates = ['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral', 'magma', 'aurora', 'foil', 'tram', 'organ', 'moth', 'lunar'];
 const vertex = `
 attribute vec2 position;
 varying vec2 screen;
@@ -23,11 +23,31 @@ vec2 curl(vec2 p, vec2 pivot, float radius, float angle) {
   vec2 d = p - pivot;
   return turn(d, angle * exp(-dot(d,d)/(radius*radius))) - d;
 }
+// All anchors are in the original illustration's coordinates, independent of the screen crop.
+float pool(vec2 uv, vec2 center, vec2 radius) {
+  vec2 d = (uv-center)/radius;
+  return exp(-dot(d,d));
+}
+float grain(vec2 cell) { return fract(sin(dot(cell, vec2(12.99,78.23)))*4375.54); }
+float drift(vec2 uv, vec2 density, vec2 speed) {
+  vec2 p = uv*density-time*speed;
+  vec2 cell = floor(p);
+  vec2 center = .2+.6*vec2(grain(cell),grain(cell+5.1));
+  vec2 d = (fract(p)-center)*vec2(.78,1.6);
+  return (1.-smoothstep(.012,.043,length(d)))*smoothstep(.48,.94,grain(cell+9.2));
+}
 void main() {
   vec2 size = viewport / picture;
   vec2 scale = size / max(size.x, size.y);
   vec2 uv = (screen - .5) * scale * .95 + .5;
+  if (mode >= 9) {
+    float focus = mode == 9 ? .47 : mode == 10 ? .81 : mode == 11 ? .57 : .55;
+    uv.x += (focus-.5)*(1.-scale.x);
+  }
+  bool portrait = picture.y > picture.x;
   vec2 q = uv;
+  vec3 glow = vec3(0.);
+  vec2 grooveTravel = vec2(0.);
   float light = 0.;
   if (mode == 0) {
     // A very slow shift through the warm and violet inks of the sky.
@@ -73,6 +93,46 @@ void main() {
     q.x += curtain*(.016*sin(uv.x*8.+time*.23)+.007*cos(uv.y*11.-time*.32));
     q.y += curtain*.012*sin(uv.x*17.+time*.30);
     light = curtain*.045*sin(uv.x*11.-time*.25);
+  } else if (mode == 9) {
+    // The seadragon lifts its antler above a steady tram. Plankton crosses the lamp cone.
+    float antler = pool(uv,vec2(.51,.23),vec2(.48,.18));
+    q.y += .008*antler*sin(time*.59);
+    q.x += .004*antler*sin(time*.38+uv.y*6.);
+    float ahead = uv.x-.501;
+    float beamAxis = (uv.y-.657)/(.014+.17*max(0.,ahead));
+    float beam = smoothstep(-.008,.014,ahead)*exp(-beamAxis*beamAxis-4.8*max(ahead,0.));
+    float motes = drift(uv,vec2(34.,27.),vec2(-.36,-.08));
+    glow = vec3(.93,.66,.30)*(beam*(.018+.016*sin(time*.81)+.70*motes));
+    glow += vec3(.25,.46,.40)*.18*drift(uv,vec2(16.,12.),vec2(-.13,.08));
+  } else if (mode == 10) {
+    // Brass stays rigid. Only the plume above each pipe and the reflected sky bend.
+    float mouths = .77-.64*uv.x;
+    float sky = 1.-smoothstep(mouths-.11,mouths-.02,uv.y);
+    q.x += sky*.013*sin(uv.y*15.+time*.46+uv.x*5.);
+    q.y += sky*.006*sin(uv.x*14.-time*.38);
+    float lake = smoothstep(.77,.86,uv.y);
+    q.x += lake*(.005*sin(uv.y*89.-time*.93)+.003*sin(uv.y*61.+time*.65));
+    float rain = pool(uv,vec2(.672,.287),vec2(.042,.112));
+    vec2 drops = vec2(uv.x*420.+uv.y*6.,uv.y*19.-time*1.12);
+    float streak = pow(max(0.,cos(drops.x*6.283)),9.)*pow(max(0.,cos(drops.y*6.283+floor(drops.x)*2.3)),3.);
+    glow = vec3(.75,.67,.61)*.30*rain*streak;
+  } else if (mode == 11) {
+    vec2 hinge = portrait ? vec2(.37,.51) : vec2(.59,.36);
+    vec2 reach = portrait ? vec2(.66,.29) : vec2(.54,.29);
+    float wings = pool(uv,hinge,reach);
+    float distanceToBody = clamp(abs(uv.x-hinge.x)*2.8,0.,1.);
+    q.y += wings*distanceToBody*.020*sin(time*1.26+.32*sin(time*.71));
+    q.x += (uv.x-hinge.x)*wings*.018*cos(time*1.26);
+  } else if (mode == 12) {
+    vec2 tip = portrait ? vec2(.508,.529) : vec2(.604,.556);
+    vec2 lamp = portrait ? vec2(.423,.55) : vec2(.415,.493);
+    float bed = smoothstep(tip.y+.012,tip.y+.19,uv.y);
+    // Following the grooves' tangent keeps the inspection car and cartridge anchored.
+    grooveTravel = bed*vec2(.048,.011*sin(uv.x*3.2-.9));
+    q -= grooveTravel*fract(time*.16);
+    float dust = drift(uv,vec2(33.,28.),vec2(-.33,-.18));
+    glow = vec3(.83,.40,.32)*pool(uv,tip,vec2(.055,.032))*(.045+.035*sin(time*1.75)+dust*.68);
+    glow += vec3(.90,.55,.21)*pool(uv,lamp,vec2(.020,.031))*(.055+.038*cos(time*1.4));
   }
   vec3 ink = texture2D(plate, clamp(q,.001,.999)).rgb;
   if (mode == 0) ink += vec3(light,light*.22,-light*.73);
@@ -93,7 +153,20 @@ void main() {
     vec3 patina = mix(vec3(.27,.63,.66),vec3(.94,.67,.34),smoothstep(-.19,.19,offset));
     ink += sheen*relief*.32*patina;
   }
-  gl_FragColor = vec4(ink,1.);
+  if (mode == 12) {
+    // Crossfade two offset samples so the vinyl travels continuously through the contact point.
+    float phase = fract(time*.16);
+    vec2 other = uv-grooveTravel*fract(phase+.5);
+    ink = mix(ink,texture2D(plate,clamp(other,.001,.999)).rgb,abs(phase*2.-1.));
+  }
+  if (mode == 11) {
+    // Carry a CRT sweep into the green scales already painted on the wing.
+    float phosphor = smoothstep(-.025,.06,ink.g-ink.r)*smoothstep(.13,.46,ink.g);
+    float pass = .5+.5*cos(6.283*(uv.y*1.43-time*.24));
+    float raster = .5+.5*cos(uv.y*picture.y*2.2-time*2.);
+    glow += vec3(.38,.80,.48)*phosphor*(.20*pow(pass,9.)+.035*raster);
+  }
+  gl_FragColor = vec4(ink+glow,1.);
 }`;
 
 function webglPainter(canvas, gl) {
@@ -134,6 +207,74 @@ function webglPainter(canvas, gl) {
   };
 }
 
+// Draw the same landmarks in image space when only Canvas 2D is available.
+function drawIllustration(c, image, scene, t, w, h) {
+  const iw = image.width, ih = image.height, portrait = iw < ih;
+  const fit = Math.max(w/iw,h/ih)/.95;
+  const width = w/fit, height = h/fit;
+  const focus = {tram:.47, organ:.81, moth:.57, lunar:.55}[scene];
+  const x0 = (iw-width)*focus, y0 = (ih-height)*.5;
+  for (let y=0; y<h; y+=4) {
+    const v = (y0+y/fit)/ih;
+    let dx=0, dy=0;
+    if (scene === 'tram') {
+      dy = .005*Math.exp(-Math.pow((v-.23)/.19,2))*Math.sin(t*.59);
+    } else if (scene === 'organ') {
+      const sky = Math.max(0,1-v/.35);
+      dx=.012*sky*Math.sin(v*15+t*.46);
+      if (v>.8) dx+=.004*Math.sin(v*89-t*.93);
+    } else if (scene === 'moth') {
+      const wing = Math.exp(-Math.pow((v-(portrait ? .51 : .36))/.18,2));
+      dx=.005*wing*Math.sin(t*1.26+v*4);
+    } else {
+      const bed = Math.min(1,Math.max(0,(v-.56)*5));
+      dx=.011*bed*Math.sin(t*.43+v*4);
+      dy=.003*bed*Math.sin(v*14-t*.68);
+    }
+    const strip = Math.min(4,h-y);
+    c.drawImage(image,x0+iw*dx,y0+y/fit+ih*dy,width,strip/fit,0,y,w,strip);
+  }
+  c.save();
+  c.setTransform(iw*fit,0,0,ih*fit,-x0*fit,-y0*fit);
+  c.globalCompositeOperation='screen';
+  if (scene === 'tram') {
+    for (let i=0; i<52; i++) {
+      const phase=(i*.618+t*(.035+(i%5)*.007))%1;
+      const x=.50+.34*(1-phase);
+      const y=.657+Math.sin(i*17.3+phase*2.8)*(.012+.115*(x-.50));
+      c.globalAlpha=.65*Math.sin(Math.PI*phase);
+      c.fillStyle=i%3?'#d6a669':'#f0d7a3';
+      c.beginPath(); c.ellipse(x,y,.0008+(i%3)*.0004,.0015,0,0,2*Math.PI); c.fill();
+    }
+  } else if (scene === 'organ') {
+    c.strokeStyle='#e3cfbf'; c.lineWidth=.0008;
+    for (let i=0; i<48; i++) {
+      const phase=(i*.423+t*(.68+i%3*.15))%1;
+      const x=.640+.073*((i*.618)%1);
+      const y=.203+phase*.155;
+      c.globalAlpha=.36*Math.sin(phase*Math.PI);
+      c.beginPath(); c.moveTo(x,y); c.lineTo(x-.0005,y+.012); c.stroke();
+    }
+  } else if (scene === 'moth') {
+    c.beginPath();
+    const contour=portrait ? [[0,.45],[.35,.46],[.92,.28],[.98,.48],[.35,.53],[0,.53]] :
+      [[.55,.34],[.91,.24],[1,.32],[1,1],[.55,1],[.65,.72],[.77,.57]];
+    contour.forEach(([x,y],i)=>{ if(i===0) c.moveTo(x,y); else c.lineTo(x,y); });
+    c.closePath(); c.clip();
+    const y=(t*.14)%1.24-.12;
+    const scan=c.createLinearGradient(0,y-.043,0,y+.043);
+    scan.addColorStop(0,'transparent'); scan.addColorStop(.5,'rgba(127,190,141,.32)'); scan.addColorStop(1,'transparent');
+    c.fillStyle=scan; c.fillRect(0,y-.043,1,.086);
+  } else {
+    const x=portrait ? .508 : .604, y=portrait ? .529 : .556;
+    const glint=c.createRadialGradient(x,y,0,x,y,.043);
+    glint.addColorStop(0,'#ed9680'); glint.addColorStop(1,'transparent');
+    c.globalAlpha=.28+.15*Math.sin(t*1.75);
+    c.fillStyle=glint; c.fillRect(x-.05,y-.05,.1,.1);
+  }
+  c.restore();
+}
+
 // Canvas 2D also moves the original prints on devices without a GPU context.
 function flatPainter(canvas) {
   const c = canvas.getContext('2d');
@@ -145,6 +286,10 @@ function flatPainter(canvas) {
     draw(index, t) {
       const w = canvas.width, h = canvas.height;
       const iw = image.width, ih = image.height;
+      if (index >= plates.indexOf('tram')) {
+        drawIllustration(c,image,plates[index],t,w,h);
+        return;
+      }
       if (plates[index] === 'spiral') {
         const side = Math.hypot(w,h)/.97;
         c.save(); c.translate(w/2,h/2); c.rotate(-t*.085);
