@@ -1,17 +1,6 @@
 /* App shell refinements shared by every mode. Loaded last so it can settle the chrome
    that the older stylesheets each set for their own section. */
 @media screen {
-  /* Outside Comics and Today the masthead becomes a slim bar, so the page starts with its content. */
-  body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print {
-    display: flex; min-height: 64px; padding: 8px 18px;
-  }
-  body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-subtitle { display: none; }
-  body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .wordmark { width: clamp(130px, 23vw, 245px); }
-  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .observatory-mast::before {
-    background-position: right center; background-size: auto 100%; background-repeat: no-repeat;
-  }
-  html.has-jacket body.observatory:is([data-mode="prototypes"],[data-mode="news"],[data-mode="uplink"]) .mast-print { min-height: 64px; }
-
   /* On wide screens the dock is a full-width bar on the bottom edge, not a panel over the reading column. */
   @media (min-width: 901px) {
     body.observatory .dock.modes {
