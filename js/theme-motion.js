@@ -1,114 +1,202 @@
-// Low-resolution, continuously scaled ink fields. A paused theme retains its last frame.
-const TAU = Math.PI * 2;
-const waveInks = ['#16253e','#244e68','#347c91','#4fa498','#c8a773','#bb695e','#98648b','#615d99'];
-const swirlInks = ['#60284e','#bb5964','#d99677','#e7bd84','#92556b','#57335d','#965673','#be6e77'];
+// Animate the print itself. The canvas has a CSS poster underneath while a texture loads.
+const plates = ['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral'];
+const vertex = `
+attribute vec2 position;
+varying vec2 screen;
+void main() {
+  screen = vec2(position.x, -position.y) * 0.5 + 0.5;
+  gl_Position = vec4(position, 0., 1.);
+}`;
+const fragment = `
+precision highp float;
+varying vec2 screen;
+uniform sampler2D plate;
+uniform vec2 viewport, picture;
+uniform float time;
+uniform int mode;
 
-function afterglow(c,w,h,t) {
-  const phase=t/31, hue=307+39*Math.sin(phase);
-  const sky=c.createLinearGradient(0,0,w*.45,h);
-  sky.addColorStop(0,'hsl('+hue+' 25% 22%)');
-  sky.addColorStop(.48,'hsl('+(hue+27)+' 38% 41%)');
-  sky.addColorStop(1,'hsl('+(hue+62)+' 51% 62%)');
-  c.fillStyle=sky; c.fillRect(0,0,w,h);
-  const x=w*(.68+.18*Math.sin(phase*.64)), y=h*(.55+.16*Math.cos(phase*.7));
-  const glow=c.createRadialGradient(x,y,0,x,y,Math.max(w,h)*.66);
-  glow.addColorStop(0,'rgba(255,197,142,.53)'); glow.addColorStop(1,'rgba(255,197,142,0)');
-  c.fillStyle=glow;c.fillRect(0,0,w,h);
+vec2 turn(vec2 p, float a) {
+  float c = cos(a), s = sin(a);
+  return mat2(c,s,-s,c) * p;
 }
-function tidepool(c,w,h,t) {
-  const wash=c.createLinearGradient(0,0,w,h);
-  wash.addColorStop(0,'#092e3f');wash.addColorStop(.53,'#17565b');wash.addColorStop(1,'#478782');
-  c.fillStyle=wash;c.fillRect(0,0,w,h);
-  for(const [cx,cy,offset] of [[.12,.33,0],[.86,.70,12]]) {
-    c.save();c.translate(cx*w,cy*h);c.rotate(-.16);c.scale(1,.54);
-    const reach=Math.hypot(w,h)*2.15, step=Math.max(24,w*.038);
-    for(let i=0;i<reach/step;i++) {
-      const radius=(i*step+(t*4+offset)%step);
-      const fade=Math.min(1,radius/step);
-      c.beginPath();c.ellipse(0,0,radius,radius*.94,0,0,TAU);
-      c.lineWidth=2.0;c.strokeStyle='rgba(175,219,191,'+(.24*fade)+')';c.stroke();
-      c.beginPath();c.ellipse(0,0,radius+4,radius*.94+4,0,0,TAU);
-      c.lineWidth=1;c.strokeStyle='rgba(6,34,56,'+(.30*fade)+')';c.stroke();
+vec2 curl(vec2 p, vec2 pivot, float radius, float angle) {
+  vec2 d = p - pivot;
+  return turn(d, angle * exp(-dot(d,d)/(radius*radius))) - d;
+}
+void main() {
+  vec2 size = viewport / picture;
+  vec2 scale = size / max(size.x, size.y);
+  vec2 uv = (screen - .5) * scale * .95 + .5;
+  vec2 q = uv;
+  float light = 0.;
+  if (mode == 0) {
+    // A very slow shift through the warm and violet inks of the sky.
+    float sky = 1. - smoothstep(.25, .77, uv.y);
+    q.x += sky * .006 * sin(time*.08 + uv.y*12.);
+    light = sky*(sin(time*.12+uv.x*3.)*.028);
+  } else if (mode == 1) {
+    // Shallow and deep water refract at different rates. Keep the rock shelf steady.
+    vec3 stone = texture2D(plate, uv).rgb;
+    float water = smoothstep(-.04,.19,stone.g - stone.r*.88);
+    float a = uv.x*38. + uv.y*57. + time*1.15 + 2.7*sin(uv.x*17.-time*.43);
+    float b = uv.x*55. - uv.y*34. - time*.88 + 1.8*cos(uv.y*23.+time*.32);
+    vec2 ripple = vec2(sin(a) + .53*cos(b), cos(a*.83) + .62*sin(b));
+    q += water * ripple * vec2(.0036,.0048);
+    float crest = pow(max(0., .5*cos(a)+.5*sin(b)), 6.);
+    light = water*(crest*.13 - .018);
+  } else if (mode == 2) {
+    // Local vortices pull the combed veins around one another like liquid lacquer.
+    q += curl(uv,vec2(.21,.57),.36,.28*sin(time*.19));
+    q += curl(uv,vec2(.78,.38),.34,-.32*sin(time*.16+.7));
+    q += .014*vec2(sin(q.y*13.+time*.23),cos(q.x*10.-time*.21));
+  } else if (mode == 3) {
+    q.y += .024*sin(uv.x*8.-time*.48)+.011*sin(uv.x*18.+uv.y*3.+time*.31);
+    q.x += .010*sin(uv.y*13.+time*.34);
+  } else if (mode == 4) {
+    // The cut lines bend together at their tips. The firebed stays anchored.
+    float rise = .26 + .74*(1.-uv.y);
+    float plume = sin(uv.y*13.+time*1.22+sin(uv.x*22.-time*.35));
+    q.x += rise*(.018*plume + .006*sin(uv.y*29.+time*1.65+uv.x*24.));
+    q.y += rise*.012*sin(uv.x*27.-time*.95+uv.y*7.);
+    light = .028*cos(uv.y*15.+time*1.1+2.*sin(uv.x*18.));
+  } else {
+    // Rotate in physical screen space so the spiral stays circular at any aspect ratio.
+    q = .5 + turn((screen-.5)*viewport/length(viewport),time*.085)*.97;
+  }
+  vec3 ink = texture2D(plate, clamp(q,.001,.999)).rgb;
+  if (mode == 0) ink += vec3(light,light*.22,-light*.73);
+  if (mode == 1) ink += vec3(.70,.91,.75)*light;
+  if (mode == 3) {
+    float travel = .5+.5*sin(uv.x*11.-uv.y*8.-time*.74);
+    ink.r = mix(ink.r,texture2D(plate,q+vec2(.0018*travel,0.)).r,.45);
+    ink *= 1.+.16*pow(travel,4.);
+  }
+  if (mode == 4) ink += light * vec3(ink.r,ink.g*.71,0.);
+  gl_FragColor = vec4(ink,1.);
+}`;
+
+function webglPainter(canvas, gl) {
+  function shader(kind, source) {
+    const shader = gl.createShader(kind);
+    gl.shaderSource(shader,source); gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader));
+    return shader;
+  }
+  const program = gl.createProgram();
+  gl.attachShader(program,shader(gl.VERTEX_SHADER,vertex));
+  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fragment));
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(program));
+  gl.useProgram(program);
+  const points = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,points);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1, 3,-1, -1,3]),gl.STATIC_DRAW);
+  const position = gl.getAttribLocation(program,'position');
+  gl.enableVertexAttribArray(position); gl.vertexAttribPointer(position,2,gl.FLOAT,false,0,0);
+  const texture = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D,texture);
+  for (const wrap of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D,wrap,gl.CLAMP_TO_EDGE);
+  for (const filter of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D,filter,gl.LINEAR);
+  const uniform = Object.fromEntries(['viewport','picture','time','mode'].map(key=>[key,gl.getUniformLocation(program,key)]));
+  return {
+    load(image) {
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);
+      gl.uniform2f(uniform.picture,image.naturalWidth,image.naturalHeight);
+    },
+    draw(index, t) {
+      gl.viewport(0,0,canvas.width,canvas.height);
+      gl.uniform2f(uniform.viewport,canvas.width,canvas.height);
+      gl.uniform1f(uniform.time,t); gl.uniform1i(uniform.mode,index);
+      gl.drawArrays(gl.TRIANGLES,0,3);
+    },
+    clear() { gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); }
+  };
+}
+
+// Canvas 2D also moves the original prints on devices without a GPU context.
+function flatPainter(canvas) {
+  const c = canvas.getContext('2d');
+  if (!c) return null;
+  let image;
+  return {
+    load(next) { image = next; },
+    clear() { c.clearRect(0,0,canvas.width,canvas.height); },
+    draw(index, t) {
+      const w = canvas.width, h = canvas.height;
+      const iw = image.naturalWidth, ih = image.naturalHeight;
+      if (plates[index] === 'spiral') {
+        const side = Math.hypot(w,h)/.97;
+        c.save(); c.translate(w/2,h/2); c.rotate(-t*.085);
+        c.drawImage(image,-side/2,-side/2,side,side); c.restore();
+        return;
+      }
+      const fit = Math.max(w/iw,h/ih)/.94;
+      const viewW = w/fit, viewH = h/fit;
+      const x0 = (iw-viewW)/2, y0 = (ih-viewH)/2;
+      const speed = [.10,.9,.31,.48,1.1][index], amp = [.004,.005,.015,.017,.019][index];
+      for (let y=0; y<h; y+=4) {
+        const p = y/h, phase = p*(index===1?43:12) + t*speed;
+        const dx = (Math.sin(phase)+.36*Math.sin(phase*1.66+p*5))*amp*viewW*(index===4?1-p:.85);
+        const dy = Math.cos(phase*.76)*amp*viewH*.34;
+        const strip = Math.min(4,h-y);
+        c.drawImage(image,x0+dx,y0+y/fit+dy,viewW,strip/fit,0,y,w,strip);
+      }
     }
-    c.restore();
-  }
+  };
 }
-function marbling(c,w,h,t) {
-  c.fillStyle='#38283e';c.fillRect(0,0,w,h);
-  const radius=Math.hypot(w,h)*1.26, cx=w*(.40+.12*Math.sin(t/40)), cy=h*(.51+.12*Math.cos(t/38));
-  const bands=24, points=60;
-  function point(angle,j) {
-    const f=j/points;
-    const a=angle+t/44+f*5.8+.23*Math.sin(f*9+angle*2+t/15);
-    c.lineTo(cx+radius*f*Math.cos(a),cy+radius*f*Math.sin(a)*.93);
-  }
-  for(let i=0;i<bands;i++){
-    const angle=i*TAU/bands;
-    c.fillStyle=swirlInks[i%swirlInks.length];c.beginPath();c.moveTo(cx,cy);
-    for(let j=1;j<=points;j++)point(angle,j);
-    for(let j=points;j>=0;j--)point(angle+TAU/bands+.002,j);
-    c.closePath();c.fill();
-  }
-}
-function chromascope(c,w,h,t) {
-  c.fillStyle='#18253c';c.fillRect(0,0,w,h);
-  const depth=Math.max(29,h*.062);
-  for(let i=-6;i<Math.ceil(h/depth)+8;i++){
-    const y=i*depth;
-    c.beginPath();
-    for(let x=-12;x<=w+12;x+=8){
-      const f=x/w, yy=y+h*.14*Math.sin(f*6.5+t/13+i*.14)+h*.055*Math.sin(f*12-t/18+i*.24);
-      if(x===-12)c.moveTo(x,yy);else c.lineTo(x,yy);
-    }
-    c.strokeStyle=waveInks[((i%8)+8)%8];c.lineWidth=depth*.96;c.stroke();
-  }
-}
-function matchbox(c,w,h,t){
-  const glow=c.createLinearGradient(0,0,0,h);
-  glow.addColorStop(0,'#201925');glow.addColorStop(.52,'#49232a');glow.addColorStop(1,'#ac5034');
-  c.fillStyle=glow;c.fillRect(0,0,w,h);
-  const inks=['#702e30','#a33d2e','#d65e32','#e98e47','#efaf61'];
-  for(let layer=0;layer<inks.length;layer++){
-    const gap=w/(8+layer*2);
-    const height=h*(.8-layer*.126);
-    c.fillStyle=inks[layer];
-    for(let i=-1;i<=w/gap+1;i++){
-      const base=i*gap+Math.cos(layer*2.4)*gap*.26, a=t*.29+i*1.87+layer*.58;
-      const tip=base+gap*(.54+.44*Math.sin(a));
-      const top=h-height*(.72+.24*Math.sin(a*.81+i));
-      const rise=h-top;
-      c.beginPath();c.moveTo(base-gap*.42,h+3);
-      c.bezierCurveTo(base-gap*.58,h-rise*.4,tip+gap*.44,top+rise*.41,tip,top);
-      c.bezierCurveTo(tip+gap*.9,top+rise*.29,base+gap*.32,h-rise*.26,base+gap*1.05,h+3);
-      c.closePath();c.fill();
-    }
-  }
-}
-const draw = {dusk:afterglow,ripple:tidepool,swirl:marbling,wave:chromascope,fire:matchbox};
+
 export function createBackdrop(canvas) {
-  const context=canvas.getContext('2d',{alpha:false});
-  let theme, active=false, frame=0, previous=0, time=0;
-  function paint(){if(context && draw[theme])draw[theme](context,canvas.width,canvas.height,time);}
-  function resize(){
-    if(!draw[theme])return;
-    const box=canvas.getBoundingClientRect();
-    if(!box.width||!box.height)return;
-    const scale=Math.min(1,960/Math.max(box.width,box.height));
-    canvas.width=Math.max(1,Math.round(box.width*scale));
-    canvas.height=Math.max(1,Math.round(box.height*scale));paint();
+  let painter, gl;
+  try { gl = canvas.getContext('webgl',{alpha:true,antialias:false,depth:false,stencil:false,powerPreference:'low-power'}); } catch { /* Try Canvas 2D. */ }
+  function setup() {
+    try { painter = gl ? webglPainter(canvas,gl) : flatPainter(canvas); } catch { painter = null; }
   }
-  function tick(now){
-    if(!active)return;
-    if(!previous||now-previous>=60){time+=previous?Math.min(.15,(now-previous)/1000):0;previous=now;paint();}
+  setup();
+  let theme, index=-1, image, wanted=false, frame=0, last=0, elapsed=0, ticket=0, asset='';
+  const narrow = matchMedia('(max-width: 720px)');
+  function paint() { if (image && painter) painter.draw(index,elapsed); }
+  function size() {
+    const rect = canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const scale = Math.min(devicePixelRatio || 1,(gl ? 1600 : 850)/Math.max(rect.width,rect.height));
+    const w = Math.max(1,Math.round(rect.width*scale)), h = Math.max(1,Math.round(rect.height*scale));
+    if (w !== canvas.width || h !== canvas.height) { canvas.width=w; canvas.height=h; paint(); }
+  }
+  function tick(now) {
+    if (last === 0 || now-last >= 1000/(gl?25:18)) {
+      if (last) elapsed += Math.min(.16,(now-last)/1000);
+      last=now; paint();
+    }
     frame=requestAnimationFrame(tick);
   }
-  window.addEventListener('resize',resize);
-  return {set(next,play){
-    const changed=theme!==next;
-    if(changed){theme=next;time=0;resize();}
-    const start=Boolean(context && draw[theme] && play);
-    if(active===start)return;
-    active=start;previous=0;cancelAnimationFrame(frame);
-    if(active)frame=requestAnimationFrame(tick);
-  }};
+  function schedule() {
+    cancelAnimationFrame(frame); last=0;
+    if (wanted && image && painter) frame=requestAnimationFrame(tick);
+  }
+  function select(next,play) {
+    const changed = theme!==next;
+    theme=next; index=plates.indexOf(theme); wanted=play;
+    const path = index<0 ? '' : 'art/theme-backdrops/'+theme+(narrow.matches?'-mobile':'')+'.webp';
+    if (changed) elapsed=0;
+    if (path!==asset) {
+      asset=path; image=null; const request=++ticket;
+      painter?.clear();
+      if (path && painter) {
+        const pending = new Image();
+        pending.onload = () => {
+          if (request!==ticket || !painter) return;
+          painter.load(pending); image=pending; size(); paint(); schedule();
+        };
+        pending.src=path;
+      }
+    }
+    size(); schedule();
+  }
+  canvas.addEventListener('webglcontextlost',event=>{
+    event.preventDefault(); painter=null; cancelAnimationFrame(frame);
+  });
+  canvas.addEventListener('webglcontextrestored',()=>{ setup(); asset=''; select(theme,wanted); });
+  window.addEventListener('resize',size);
+  narrow.addEventListener('change',()=>select(theme,wanted));
+  return {set:select};
 }

@@ -1,106 +1,119 @@
-// Set the saved palette before the first paint. Only moving backgrounds load the renderer.
+// Read the saved edition before the first paint, including preferences from the original picker.
 (() => {
   'use strict';
   const themes = {
-    paper: ['Newsprint', 'Warm paper', '#e9e5dc'],
+    paper: ['Newsprint', 'Aged ivory stock', '#e6d8bb'],
     slate: ['Carbon', 'Soft charcoal', '#222429'],
     observatory: ['Observatory', 'Vintage sci-fi', '#0b212b'],
-    dusk: ['Afterglow', 'Slow colour drift', '#543850'],
-    ripple: ['Tidepool', 'Water ripples', '#11434c'],
-    swirl: ['Marbled Vinyl', 'Psychedelic swirls', '#46213f'],
-    wave: ['Chromascope', 'Chromatic waves', '#192b50'],
-    fire: ['Matchbox', 'Slow flames', '#321922']
+    dusk: ['Afterglow', 'Desert colour drift', '#493447'],
+    ripple: ['Tidepool', 'Coastal rock pool', '#153b39'],
+    swirl: ['Marbled Vinyl', 'Liquid light show', '#3b1935'],
+    wave: ['Chromascope', 'Spectral ribbons', '#1b2144'],
+    fire: ['Matchbox', 'Woodcut flames', '#341a13'],
+    spiral: ['Hypnotic Spiral', 'Turning optical print', '#281c25']
   };
-  const moving = new Set(['dusk', 'ripple', 'swirl', 'wave', 'fire']);
-  const preferenceKey = 'oddly-enough-background-v1';
+  const moving = new Set(['dusk', 'ripple', 'swirl', 'wave', 'fire', 'spiral']);
+  const key = 'oddly-enough-background-v1';
   const root = document.documentElement;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const valid = value => typeof value === 'string' && Object.hasOwn(themes, value);
   function read() {
-    try { return JSON.parse(localStorage.getItem(preferenceKey)) || {}; }
-    catch { return {}; }
+    let saved;
+    try { saved = JSON.parse(localStorage.getItem(key)); } catch { /* Private browsing. */ }
+    const theme = valid(saved?.theme) ? saved.theme : 'paper';
+    return {theme, cover:valid(saved?.cover) ? saved.cover : theme,
+      linked:saved?.linked !== false, motion:saved?.motion !== false};
   }
-  function choose(value) {
-    return Object.hasOwn(themes, value) ? value : 'paper';
-  }
-  let preferences = read();
-  let theme = choose(preferences.theme);
-  let motion = preferences.motion !== false;
-  let canvas, dialog, toggle, status, opener, effects;
-  let loading;
-  function palette() {
+  let prefs = read();
+  let canvas, dialog, opener, effects, loading;
+  function apply() {
+    const {theme, linked, motion} = prefs;
+    const cover = linked ? theme : prefs.cover;
     root.dataset.theme = theme;
-    root.classList.toggle('has-jacket', theme !== 'observatory');
-    root.classList.toggle('has-lettering', theme !== 'observatory' && theme !== 'ripple');
+    root.dataset.cover = cover;
+    root.classList.toggle('has-jacket', cover !== 'observatory');
+    root.classList.toggle('has-lettering', cover !== 'observatory' && cover !== 'ripple');
     document.querySelector('meta[name="theme-color"]').content = themes[theme][2];
-  }
-  palette();
-  function save() {
-    try { localStorage.setItem(preferenceKey, JSON.stringify({theme, motion})); }
-    catch { /* Retain this session's choice when storage is unavailable. */ }
-  }
-  function sync() {
-    palette();
     if (!canvas) return;
     const animated = moving.has(theme);
     const play = animated && motion && !reducedMotion.matches && !document.hidden;
     canvas.hidden = !animated;
     if (effects) effects.set(theme, play);
-    else if (animated && !loading) {
-      loading = import('./theme-motion.js?v=29').then(module => {
+    else if (play && !loading) {
+      loading = import('./theme-motion.js?v=30').then(module => {
         effects = module.createBackdrop(canvas);
-        sync();
+        apply();
       }).catch(() => { loading = undefined; });
     }
     if (dialog) {
-      dialog.querySelector('input[value="'+theme+'"]').checked = true;
-      toggle.checked = animated && motion && !reducedMotion.matches;
-      toggle.disabled = !animated || reducedMotion.matches;
-      status.textContent = !animated ? 'Still background' : reducedMotion.matches ? 'Reduced motion is on' : '';
+      const controls = dialog.querySelector('form').elements;
+      controls.backdrop.value = theme;
+      controls.linked.checked = linked;
+      controls.cover.value = cover;
+      controls.cover.disabled = linked;
+      controls.cover.closest('label').hidden = linked;
+      controls.motion.checked = animated && motion && !reducedMotion.matches;
+      controls.motion.disabled = !animated || reducedMotion.matches;
+      dialog.querySelector('.motion-status').textContent = !animated ? 'Still background' : reducedMotion.matches ? 'Reduced motion is on' : '';
     }
   }
+  function save() {
+    try { localStorage.setItem(key, JSON.stringify(prefs)); } catch { /* Keep the in-memory choice. */ }
+    apply();
+  }
+  apply();
   function buildPicker() {
     dialog = document.createElement('dialog');
     dialog.id = 'theme-picker';
     dialog.setAttribute('aria-labelledby', 'theme-heading');
-    const options = Object.entries(themes).map(([id, [name, description]]) => {
-      const thumb = id === 'observatory' ? 'art/observatory/ring-sea-small.webp' : 'art/theme-headers/'+id+'-small.webp';
-      return '<label class="theme-option"><input type="radio" name="oe-theme" value="'+id+'"><img src="'+thumb+'" alt="" width="144" height="44"><span class="option-caption"><strong>'+name+'</strong><small>'+description+'</small></span></label>';
+    const entries = Object.entries(themes);
+    const options = entries.map(([id, [name, description]]) => {
+      const thumb = moving.has(id) ? 'art/theme-backdrops/'+id+'-preview.webp' :
+        id === 'observatory' ? 'art/observatory/ring-sea-small.webp' : 'art/theme-headers/'+id+'-small.webp';
+      return '<label class="theme-option"><input type="radio" name="backdrop" value="'+id+'"><img src="'+thumb+'" alt="" width="144" height="44"><span class="option-caption"><strong>'+name+'</strong><small>'+description+'</small></span></label>';
     }).join('');
-    dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="theme-done" autofocus>Done</button></div><fieldset><legend class="sr-only">Background and header</legend><div class="theme-options">'+options+'</div></fieldset><footer><label><input type="checkbox"> Animate background</label><small></small></footer>';
+    const covers = entries.map(([id, [name]]) => '<option value="'+id+'">'+name+'</option>').join('');
+    dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="theme-done" autofocus>Done</button></div>'+
+      '<form>'+
+      '<div class="masthead-settings"><label><input type="checkbox" name="linked"> Match masthead to backdrop</label>'+
+      '<label class="cover-choice">Masthead<select name="cover">'+covers+'</select></label></div>'+
+      '<fieldset><legend>Backdrop</legend><div class="theme-options">'+options+'</div></fieldset>'+
+      '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer></form>';
     document.body.append(dialog);
-    toggle = dialog.querySelector('footer input');
-    status = dialog.querySelector('footer small');
-    dialog.querySelector('fieldset').addEventListener('change', event => {
-      theme = choose(event.target.value);
-      save(); sync();
-    });
-    toggle.addEventListener('change', () => { motion = toggle.checked; save(); sync(); });
+    dialog.querySelector('form').onchange = event => {
+      const input = event.target;
+      if (input.name === 'backdrop') prefs.theme = input.value;
+      if (input.name === 'cover') prefs.cover = input.value;
+      if (input.name === 'linked') {
+        if (!input.checked) prefs.cover = prefs.theme;
+        prefs.linked = input.checked;
+      }
+      if (input.name === 'motion') prefs.motion = input.checked;
+      save();
+    };
     dialog.querySelector('.theme-done').onclick = () => dialog.close();
     dialog.addEventListener('click', event => {
       if (event.target !== dialog) return;
       const b = dialog.getBoundingClientRect();
       if (event.clientX < b.left || event.clientX > b.right || event.clientY < b.top || event.clientY > b.bottom) dialog.close();
     });
-    dialog.addEventListener('close', () => { opener?.focus({preventScroll:true}); });
+    dialog.addEventListener('close', () => opener?.focus({preventScroll:true}));
   }
-  function init() {
+  document.addEventListener('DOMContentLoaded', () => {
     canvas = document.getElementById('theme-backdrop');
     for (const button of document.querySelectorAll('[data-open-themes]')) {
       button.hidden = false;
       button.addEventListener('click', () => {
         opener = button;
         if (!dialog) buildPicker();
-        sync(); dialog.showModal();
+        apply(); dialog.showModal();
       });
     }
-    sync();
-    reducedMotion.addEventListener('change', sync);
-    document.addEventListener('visibilitychange', sync);
+    apply();
+    reducedMotion.addEventListener('change', apply);
+    document.addEventListener('visibilitychange', apply);
     window.addEventListener('storage', event => {
-      if (event.key !== preferenceKey && event.key !== null) return;
-      preferences = read(); theme = choose(preferences.theme); motion = preferences.motion !== false;
-      sync();
+      if (event.key === key || event.key === null) { prefs = read(); apply(); }
     });
-  }
-  document.addEventListener('DOMContentLoaded', init, {once:true});
+  }, {once:true});
 })();

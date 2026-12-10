@@ -1,14 +1,66 @@
-/* The journal, comics and prototype readers keep their own paper and ink. */
-html[data-theme] { --jacket:url("./art/theme-headers/paper.webp"); --ground:#e9e5dc; --jacket-base:#f3e0b8; --header-focus:60%; --edge:#90513b; }
-html[data-theme="slate"] { --jacket:url("./art/theme-headers/slate.webp"); --ground:#222429; --jacket-base:#212226; --edge:#c9c9bb; }
-html[data-theme="observatory"] { --ground:#0b212b; --edge:#d39367; }
-html[data-theme="dusk"] { --jacket:url("./art/theme-headers/dusk.webp"); --ground:#543850; --jacket-base:#975569; --edge:#efb27e; }
-html[data-theme="ripple"] { --jacket:url("./art/theme-headers/ripple.webp"); --ground:#11434c; --jacket-base:#45876f; --edge:#d6c889; }
-html[data-theme="swirl"] { --jacket:url("./art/theme-headers/swirl.webp"); --ground:#46213f; --jacket-base:#edc98f; --edge:#de8467; }
-html[data-theme="wave"] { --jacket:url("./art/theme-headers/wave.webp"); --ground:#192b50; --jacket-base:#181e3e; --edge:#8dbdca; }
-html[data-theme="fire"] { --jacket:url("./art/theme-headers/fire.webp"); --ground:#321922; --jacket-base:#261813; --edge:#ec9a55; }
+/* The backdrop sets the interface inks. The masthead has an independent plate. */
+html[data-theme="paper"] {
+  --ground:#e6d8bb; --ui-panel:#f1e6d1; --ui-raised:#e9dcc3; --ui-ink:#302a28;
+  --ui-muted:#625549; --ui-accent:#83442d; --ui-on-accent:#fff3da; --ui-line:#a69778;
+}
+html[data-theme="slate"] {
+  --ground:#222429; --ui-panel:#292b2e; --ui-raised:#36383a; --ui-ink:#eee9df;
+  --ui-muted:#c5c4be; --ui-accent:#d9bc8d; --ui-on-accent:#25231f; --ui-line:#747571;
+}
+html[data-theme="observatory"] {
+  --ground:#0b212b; --ui-panel:#102832; --ui-raised:#1c3841; --ui-ink:#f4e8d0;
+  --ui-muted:#c6d6ce; --ui-accent:#e8bf91; --ui-on-accent:#192b2f; --ui-line:#6f8584;
+}
+html[data-theme="dusk"] {
+  --ground:#493447; --ui-panel:#392d40; --ui-raised:#512f45; --ui-ink:#ffe9cd;
+  --ui-muted:#e4c4c7; --ui-accent:#ffba87; --ui-on-accent:#352130; --ui-line:#92717f;
+  --poster:url("./art/theme-backdrops/dusk.webp");
+}
+html[data-theme="ripple"] {
+  --ground:#153b39; --ui-panel:#102f2f; --ui-raised:#204541; --ui-ink:#ecf4dd;
+  --ui-muted:#b5d9cb; --ui-accent:#a5e1ba; --ui-on-accent:#11362d; --ui-line:#68978a;
+  --poster:url("./art/theme-backdrops/ripple.webp");
+}
+html[data-theme="swirl"] {
+  --ground:#3b1935; --ui-panel:#341c33; --ui-raised:#51273d; --ui-ink:#ffe5d0;
+  --ui-muted:#e8c2d1; --ui-accent:#ffac90; --ui-on-accent:#3b2130; --ui-line:#9d697d;
+  --poster:url("./art/theme-backdrops/swirl.webp");
+}
+html[data-theme="wave"] {
+  --ground:#1b2144; --ui-panel:#181e3a; --ui-raised:#242e50; --ui-ink:#ebecff;
+  --ui-muted:#c1cdf2; --ui-accent:#9ee8ef; --ui-on-accent:#16263d; --ui-line:#6a7eaa;
+  --poster:url("./art/theme-backdrops/wave.webp");
+}
+html[data-theme="fire"] {
+  --ground:#341a13; --ui-panel:#2c1b18; --ui-raised:#4b291e; --ui-ink:#ffebc6;
+  --ui-muted:#ecc9a8; --ui-accent:#ffb35d; --ui-on-accent:#362013; --ui-line:#a1714f;
+  --poster:url("./art/theme-backdrops/fire.webp");
+}
+html[data-theme="spiral"] {
+  --ground:#281c25; --ui-panel:#33232e; --ui-raised:#4e3038; --ui-ink:#f9e7c5;
+  --ui-muted:#e5c9b8; --ui-accent:#ffab89; --ui-on-accent:#38232b; --ui-line:#9c776e;
+  --poster:url("./art/theme-backdrops/spiral.webp");
+}
+html[data-cover="paper"] { --jacket:url("./art/theme-headers/paper.webp"); --jacket-base:#f3e0b8; }
+html[data-cover="slate"] { --jacket:url("./art/theme-headers/slate.webp"); --jacket-base:#212226; }
+html[data-cover="dusk"] { --jacket:url("./art/theme-headers/dusk.webp"); --jacket-base:#975569; }
+html[data-cover="ripple"] { --jacket:url("./art/theme-headers/ripple.webp"); --jacket-base:#45876f; }
+html[data-cover="swirl"] { --jacket:url("./art/theme-headers/swirl.webp"); --jacket-base:#edc98f; }
+html[data-cover="wave"] { --jacket:url("./art/theme-headers/wave.webp"); --jacket-base:#181e3e; }
+html[data-cover="fire"] { --jacket:url("./art/theme-headers/fire.webp"); --jacket-base:#261813; }
+html[data-cover="spiral"] { --jacket:url("./art/theme-headers/spiral.webp"); --jacket-base:#39212b; }
+html[data-theme] { --edge:var(--ui-accent); --header-focus:50%; --ui-scheme:dark; }
+html[data-theme="paper"] { --ui-scheme:light; }
+@media (max-width:720px) {
+  html[data-theme="dusk"] { --poster:url("./art/theme-backdrops/dusk-mobile.webp"); }
+  html[data-theme="ripple"] { --poster:url("./art/theme-backdrops/ripple-mobile.webp"); }
+  html[data-theme="swirl"] { --poster:url("./art/theme-backdrops/swirl-mobile.webp"); }
+  html[data-theme="wave"] { --poster:url("./art/theme-backdrops/wave-mobile.webp"); }
+  html[data-theme="fire"] { --poster:url("./art/theme-backdrops/fire-mobile.webp"); }
+  html[data-theme="spiral"] { --poster:url("./art/theme-backdrops/spiral-mobile.webp"); }
+}
 
-#theme-backdrop { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:-1; }
+#theme-backdrop { background:var(--poster,none) center / cover no-repeat; position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:-1; }
 #theme-backdrop[hidden], [data-open-themes][hidden] { display:none !important; }
 @media screen {
   html[data-theme]:not([data-theme="observatory"]),
@@ -39,8 +91,8 @@ html[data-theme="fire"] { --jacket:url("./art/theme-headers/fire.webp"); --groun
   html.has-jacket .mast-signature .mast-subtitle { margin:0; color:#f7ead2; background:#252a30ed; }
   html.has-lettering .mast-signature .wordmark { display:none; }
   html.has-lettering body.observatory .mast-actions { left:max(14px,env(safe-area-inset-left)); right:auto; top:max(10px,env(safe-area-inset-top)); }
-  html[data-theme="ripple"] .mast-signature { justify-content:center; }
-  html[data-theme="ripple"] .mast-subtitle { margin-top:6px; }
+  html[data-cover="ripple"] .mast-signature { justify-content:center; }
+  html[data-cover="ripple"] .mast-subtitle { margin-top:6px; }
   body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast { display:block; }
   body.observatory[data-mode="news"]:has(cedent-folio) .mast-print,
   body.observatory.note-page .mast-print,
@@ -57,18 +109,7 @@ html[data-theme="fire"] { --jacket:url("./art/theme-headers/fire.webp"); --groun
   }
   html.has-jacket body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-actions,
   body.observatory[data-mode="news"]:has(cedent-folio) .mast-actions { position:absolute; }
-  /* The neutral newsprint option carries through to the feed furniture. */
-  html[data-theme="paper"] #main .feed-heading, html[data-theme="paper"] #main .post {
-    color:#27323a; background:#f8f5ed; border:1px solid #bdb6a8; box-shadow:0 2px 6px #443b3420;
-  }
-  html[data-theme="paper"] #main .edition-label, html[data-theme="paper"] #main .stamp { color:#723c32; }
-  html[data-theme="paper"] #main .post h2 { color:#26303c; }
-  html[data-theme="paper"] #main :is(.number,.feed-note,.fin,.loading,.post-actions .source) { color:#534f4c; }
-  html[data-theme="paper"] #main :is(.transcript,.art-figure figcaption) { color:#e6e9df; background:#243138; }
-  html[data-theme="paper"] #newsView #newsArchiveTitle { color:#26303c; }
-  html.has-jacket:not([data-theme="paper"]) #newsArchiveTitle {
-    width:fit-content; max-width:100%; padding:4px 10px; color:#f8edd7; background:#192a31;
-  }
+
 }
 body.observatory .dock.modes .theme-trigger,
 .note-page .theme-trigger {
@@ -107,13 +148,14 @@ body.observatory .dock.modes .theme-trigger:hover,.note-page .theme-trigger:hove
 #theme-picker footer label { display:flex; align-items:center; min-height:40px; gap:8px; color:#26303c; font-weight:600; font-size:13px; }
 #theme-picker footer input { accent-color:#68413c; width:16px; height:16px; }
 @media (max-width:720px) {
-  html[data-theme="fire"] { --jacket:url("./art/theme-headers/fire-small.webp"); }
-  html[data-theme="wave"] { --jacket:url("./art/theme-headers/wave-small.webp"); }
-  html[data-theme="swirl"] { --jacket:url("./art/theme-headers/swirl-small.webp"); }
-  html[data-theme="ripple"] { --jacket:url("./art/theme-headers/ripple-small.webp"); }
-  html[data-theme="dusk"] { --jacket:url("./art/theme-headers/dusk-small.webp"); }
-  html[data-theme="slate"] { --jacket:url("./art/theme-headers/slate-small.webp"); }
-  html[data-theme="paper"] { --jacket:url("./art/theme-headers/paper-small.webp"); }
+  html[data-cover="spiral"] { --jacket:url("./art/theme-headers/spiral-small.webp"); }
+  html[data-cover="fire"] { --jacket:url("./art/theme-headers/fire-small.webp"); }
+  html[data-cover="wave"] { --jacket:url("./art/theme-headers/wave-small.webp"); }
+  html[data-cover="swirl"] { --jacket:url("./art/theme-headers/swirl-small.webp"); }
+  html[data-cover="ripple"] { --jacket:url("./art/theme-headers/ripple-small.webp"); }
+  html[data-cover="dusk"] { --jacket:url("./art/theme-headers/dusk-small.webp"); }
+  html[data-cover="slate"] { --jacket:url("./art/theme-headers/slate-small.webp"); }
+  html[data-cover="paper"] { --jacket:url("./art/theme-headers/paper-small.webp"); }
   body.observatory .dock.modes .theme-trigger { flex:1 1 0; min-width:0; padding:6px 2px; flex-direction:column; gap:3px; font-size:9px; letter-spacing:.03em; }
   .theme-trigger svg { width:18px; height:18px; }
   html.has-jacket body.observatory .mast-print { min-height:clamp(126px,35vw,214px); }
@@ -125,3 +167,116 @@ body.observatory .dock.modes .theme-trigger:hover,.note-page .theme-trigger:hove
   #theme-picker { padding:14px; }
 }
 @media print { #theme-picker, #theme-backdrop, .theme-trigger, body.observatory .observatory-mast { display:none !important; } }
+
+@media screen {
+  html[data-theme] body.observatory {
+    --ink:var(--ui-ink); --ivory:var(--ui-ink); --parchment:var(--ui-ink);
+    --muted:var(--ui-muted); --mist:var(--ui-muted); --gold:var(--ui-accent);
+    --brass:var(--ui-accent); --rule:var(--ui-line); --line:var(--ui-line);
+    --surface:var(--ui-panel); --surface-deep:var(--ui-raised);
+  }
+  html[data-theme="paper"] body.observatory::before,
+  html[data-theme="paper"] body.observatory[data-mode="prototypes"]:has(#protoView)::before {
+    display:block !important; opacity:1;
+    background:radial-gradient(ellipse at 48% 25%,#fff3d72e,transparent 68%),
+      linear-gradient(95deg,#87642d12,transparent 20% 78%,#8a592a12),
+      url("./art/theme-backdrops/newsprint.webp") 0 0 / 292px 292px repeat;
+  }
+  html[data-theme] body.observatory .dock.modes {
+    color:var(--ui-ink); background:var(--ui-panel); border-color:var(--ui-line);
+    box-shadow:inset 0 0 0 1px var(--ui-raised),0 3px 0 var(--ground),0 5px 20px #15101565;
+  }
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger),
+  html[data-theme] .note-page .theme-trigger, html[data-theme] .mast-actions :is(a,button) {
+    background:var(--ui-panel); color:var(--ui-ink); border-color:var(--ui-line);
+  }
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger):hover,
+  html[data-theme] .mast-actions :is(a,button):hover { background:var(--ui-raised); color:var(--ui-accent); }
+  html[data-theme] body.observatory .dock.modes a[data-mode].dock-on {
+    color:var(--ui-accent); background:var(--ui-raised); box-shadow:inset 0 -3px var(--ui-accent);
+  }
+  html[data-theme] #main :is(.feed-heading,.post), html[data-theme] .observatory #protoView .prototype-shelf {
+    color:var(--ui-ink); background:var(--ui-panel); border-color:var(--ui-line);
+    box-shadow:0 2px 0 var(--ui-line),0 5px 12px #19121c28;
+  }
+  html[data-theme] #main .feed-heading { border-inline-start-color:var(--ui-accent); }
+  html[data-theme] #main .post h2 { color:var(--ui-ink); }
+  html[data-theme] #main :is(.stamp,.edition-label,#reshuffleFeed span,.transcript summary,.transcript a) { color:var(--ui-accent); }
+  html[data-theme] #main :is(.feed-note,.post .number,.post-actions .source,.source a) { color:var(--ui-muted); }
+  html[data-theme] #main :is(.chips button,#reshuffleFeed,.actions button,.transcript,.art-figure figcaption),
+  html[data-theme] .observatory #protoView .prototype-shelf select,
+  html[data-theme] .reader-toolbar button {
+    color:var(--ui-ink); background:var(--ui-raised); border-color:var(--ui-line); color-scheme:var(--ui-scheme);
+  }
+  html[data-theme] #main :is(.chips button.active,.actions button.saved),
+  html[data-theme] #main :is(.chips button,#reshuffleFeed,.actions button):hover {
+    color:var(--ui-on-accent); background:var(--ui-accent); border-color:var(--ui-accent);
+  }
+  html[data-theme] #main :is(.fin,.loading), html[data-theme] #newsView #newsArchiveTitle {
+    width:fit-content; max-width:100%; padding:6px 12px; background:var(--ui-panel); color:var(--ui-ink);
+  }
+  html[data-theme] #main .fin { margin:20px auto; }
+  html[data-theme] .observatory #protoView .prototype-shelf :is(span,label) { color:var(--ui-muted); }
+  html[data-theme] #uplinkView.uplink-scope {
+    --bg:var(--ground); --surface:var(--ui-panel); --surface2:var(--ui-raised);
+    --ink:var(--ui-ink); --muted:var(--ui-muted); --line:var(--ui-line);
+    --accent:var(--ui-accent); --accent2:var(--ui-accent);
+  }
+  html[data-theme] :is(.dock,.mast-actions,#main,#theme-picker,.prototype-shelf) :focus-visible {
+    outline-color:var(--ui-accent);
+  }
+}
+
+/* The chosen inks also preview the edition inside the picker. */
+#theme-picker {
+  --inset:18px; width:min(580px,calc(100vw - 20px)); padding:0 var(--inset) 12px;
+  color:var(--ui-ink); background:var(--ui-panel); color-scheme:var(--ui-scheme); border-color:var(--ui-line);
+}
+#theme-picker .theme-title {
+  position:sticky; top:0; z-index:2; margin:0 0 12px; padding:12px 0 10px;
+  background:var(--ui-panel); border-color:var(--ui-line);
+}
+#theme-picker h2,#theme-picker .option-caption strong,#theme-picker footer label { color:var(--ui-ink); }
+#theme-picker .theme-done { color:var(--ui-on-accent); background:var(--ui-accent); border-color:var(--ui-accent); }
+#theme-picker legend,.cover-choice { color:var(--ui-muted); font:650 12px/1.5 system-ui,sans-serif; }
+#theme-picker legend { padding:0 0 6px; }
+#theme-picker .theme-options { grid-template-columns:repeat(3,minmax(0,1fr)); }
+#theme-picker .theme-option { background:var(--ui-raised); border-color:var(--ui-line); }
+#theme-picker .theme-option img { height:42px; }
+#theme-picker .theme-option input { top:47px; }
+#theme-picker input { accent-color:var(--ui-accent); }
+#theme-picker .theme-option:has(input:checked) { border-color:var(--ui-accent); box-shadow:inset 0 0 0 1px var(--ui-accent); }
+#theme-picker .theme-option:has(input:focus-visible) { outline-color:var(--ui-accent); }
+#theme-picker .option-caption small,#theme-picker footer small { color:var(--ui-muted); }
+#theme-picker .masthead-settings { margin:0 0 12px; padding-bottom:8px; border-bottom:1px solid var(--ui-line); }
+#theme-picker .masthead-settings label { display:flex; gap:8px; align-items:center; min-height:40px; font:600 13px/1.4 system-ui,sans-serif; }
+#theme-picker .masthead-settings label[hidden] { display:none; }
+#theme-picker .masthead-settings input { width:16px; height:16px; }
+#theme-picker .cover-choice { justify-content:space-between; }
+#theme-picker select { max-width:76%; min-height:40px; padding:5px 9px; font:inherit; border:1px solid var(--ui-line); border-radius:3px; color:var(--ui-ink); background:var(--ui-raised); }
+#theme-picker footer { border-color:var(--ui-line); }
+@media (max-width:520px) {
+  #theme-picker { --inset:12px; }
+  #theme-picker .theme-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+@media screen {
+  html[data-theme] .proprietor-dialog, html[data-theme] .note-page .proprietor-note {
+    background:var(--ui-panel); color:var(--ui-ink); border-color:var(--ui-line);
+  }
+  html[data-theme] .proprietor-note h1 { color:var(--ui-ink); }
+  html[data-theme] .proprietor-note .note-label { color:var(--ui-accent); }
+  html[data-theme] .proprietor-note .note-accept {
+    color:var(--ui-on-accent); background:var(--ui-accent); border-color:var(--ui-accent); box-shadow:none;
+  }
+  html[data-theme] #newsView .news-desk .news-brief-title { color:var(--ui-ink); }
+  html[data-theme] #newsView .news-desk .news-brief summary:hover .news-brief-title { color:var(--ui-accent); }
+  html[data-theme] #main #reshuffleFeed:hover span { color:inherit; }
+  html[data-theme] #newsView .news-dropdown-body .sources a { color:var(--ui-accent); }
+  html[data-theme] #newsView :is(.cedent-controls,.cedent-reader-nav) {
+    color:var(--ui-ink); background:var(--ui-panel); border-color:var(--ui-line);
+  }
+  html[data-theme] #newsView .cedent-reader-nav :is(a,.news-link,.news-link:hover) {
+    color:var(--ui-accent); background:var(--ui-panel); border-color:var(--ui-line);
+  }
+}

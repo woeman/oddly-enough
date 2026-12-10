@@ -6,8 +6,8 @@
   "start_url": "./?edition=24",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#e9e5dc",
-  "theme_color": "#e9e5dc",
+  "background_color": "#e6d8bb",
+  "theme_color": "#e6d8bb",
   "icons": [
     {
       "src": "art/pressman/pressman-192.png",

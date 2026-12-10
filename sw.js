@@ -1,16 +1,21 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v29`;
+const CACHE_NAME = `${CACHE_PREFIX}v30`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
+const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral"];
 const SHELL_URLS = [
   "./",
   "./index.html",
   "./style.css?v=19",
   "./observatory.css?v=21",
-  "./themes.css?v=29",
-  "./js/themes.js?v=29",
-  "./js/theme-motion.js?v=29",
+  "./themes.css?v=30",
+  "./js/themes.js?v=30",
+  "./js/theme-motion.js?v=30",
+  "./art/theme-backdrops/newsprint.webp",
+  "./art/theme-headers/spiral.webp",
+  "./art/theme-headers/spiral-small.webp",
+  ...MOVING_PLATES.map(name => "./art/theme-backdrops/" + name + "-preview.webp"),
   "./art/theme-headers/paper.webp",
   "./art/theme-headers/paper-small.webp",
   "./art/theme-headers/slate.webp",
@@ -28,9 +33,9 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
-  "./app.js?v=29",
+  "./app.js?v=30",
   "./modes.js?v=29",
-  "./news.css?v=29",
+  "./news.css?v=30",
   "./js/news.js?v=29",
   "./anthology.css?v=19",
   "./js/anthology.js?v=19",
@@ -45,7 +50,7 @@ const SHELL_URLS = [
   "./data/cedent/press/no-4.css?v=29",
   "./data/cedent/press/no-3.json?v=29",
   "./data/cedent/press/no-4.json?v=29",
-  "./manifest.webmanifest?v=29",
+  "./manifest.webmanifest?v=30",
   // Small reading data for PROTOTYPES and NEWS. Uplink's larger data is cached only once opened.
   "./yohaku/reader.js?v=20",
   "./yohaku/reader.css?v=20",
@@ -65,6 +70,12 @@ const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,
   new URL("art/observatory/" + name + "-small.webp", APP_URL).href,
 ]));
+for (const name of MOVING_PLATES) {
+  for (const suffix of ["", "-mobile"]) {
+    OFFLINE_ART.set(new URL("art/theme-backdrops/" + name + suffix + ".webp", APP_URL).href,
+      new URL("art/theme-backdrops/" + name + "-preview.webp", APP_URL).href);
+  }
+}
 const SHELL_PATHS = new Set(SHELL_URLS.map(url => new URL(url).pathname));
 
 self.addEventListener("install", event => {
