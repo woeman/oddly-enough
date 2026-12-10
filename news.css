@@ -1316,7 +1316,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
   #newsView .desk-front .news-glossary-note { font: italic .85rem/1.4 Georgia, serif; letter-spacing: 0; margin-bottom: .7rem; }
   #newsView .desk-front .news-glossary-grid { display: flex; gap: .7rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 1rem; padding: 0 1rem .5rem; scrollbar-width: none; }
   #newsView .desk-front .news-glossary-grid::-webkit-scrollbar { display: none; }
-  #newsView .desk-front .news-glossary-pair { flex: 0 0 min(78%, 290px); scroll-snap-align: start; padding: .7rem .8rem .8rem; border: 1px solid var(--news-sedent-rule); border-radius: 8px; background: #ffffff08; }
+  #newsView .desk-front .news-glossary-pair { flex: 0 0 min(78%, 290px); scroll-snap-align: start; padding: .7rem .8rem .8rem; border: 0; border-inline-start: 1px solid var(--news-sedent-rule); border-radius: 0; background: transparent; }
   #newsView .desk-front .news-glossary h2::after { content: "  swipe →"; font: 600 .62rem/1 ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: #c9d0dd; font-style: normal; vertical-align: middle; }
   #newsView .news-glossary-from { font-size: 9.5px; }
   #newsView .desk-front .news-quote { margin-top: 1rem; padding: .8rem .4rem; }
@@ -1399,12 +1399,14 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 }
 
 @media screen {
-  html:not([data-theme="cedent"]) #newsView .news-glossary {
-    --news-sedent:var(--ui-panel); --news-sedent-paper:var(--ui-ink);
-    --news-sedent-rule:var(--panel-rule); --news-sedent-accent:var(--ui-accent);
+  #newsView .news-glossary {
+    --news-sedent:var(--glossary-paper); --news-sedent-paper:var(--glossary-ink);
+    --news-sedent-rule:var(--glossary-rule); --news-sedent-accent:var(--glossary-accent);
+    border:0; border-block:1px solid var(--glossary-rule);
   }
-  html:not([data-theme="cedent"]) #newsView .news-glossary .news-glossary-note, html:not([data-theme="cedent"]) #newsView .desk-front .news-glossary h2::after { color:var(--ui-muted); }
-  html:not([data-theme="cedent"]) #newsView .news-glossary-from:hover { color:var(--ui-ink); }
+  #newsView .desk-front .news-glossary { border-radius:0; }
+  #newsView .news-glossary-note, #newsView .desk-front .news-glossary h2::after { color:var(--glossary-note); }
+  #newsView .news-glossary-from:hover { color:var(--glossary-ink); }
   #newsView .news-cedent-cta { color:var(--art-ink); background:var(--art-paper); box-shadow:none; border:0;
     border-block:1px solid var(--panel-rule); border-radius:0; }
   #newsView .news-cedent-cta:hover { color:var(--art-ink); box-shadow:none; transform:none; }

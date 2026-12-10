@@ -108,6 +108,32 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await page.reload();
   if (await root.getAttribute("data-theme") !== "cedent") problems.push(size + ": fresh visitor default should be Cedent");
+  // Both glossaries should look like the same edition, including when a preset changes in place.
+  for (const [route, boxSelector, titleSelector] of [
+    ["#news", ".news-glossary", ".desk-dateline h1"],
+    ["#news/cedent/no-4/6", "cedent-folio .glossary", "cedent-folio .desk-heading h1"]
+  ]) {
+    await page.goto(base + route);
+    const box = page.locator(boxSelector);
+    await box.waitFor({state:"visible"});
+    const titleColours = new Set();
+    for (const [id, background] of [
+      ["cedent","rgb(23, 38, 64)"], ["cedent-inverse","rgb(247, 240, 223)"],
+      ["matchbox","rgb(231, 211, 175)"], ["olive","rgb(66, 68, 63)"]
+    ]) {
+      await page.locator("[data-open-themes]").click();
+      await picker.locator('[data-preset="' + id + '"]').click();
+      await picker.getByRole("button", {name:"Done"}).click();
+      if (await box.evaluate(el => getComputedStyle(el).backgroundColor) !== background)
+        problems.push(size + " " + route + ": wrong glossary paper in " + id);
+      titleColours.add(await page.locator(titleSelector).evaluate(el => getComputedStyle(el).color));
+    }
+    if (titleColours.size !== 4) problems.push(size + " " + route + ": title colours did not follow the editions");
+    await page.reload();
+    await box.waitFor({state:"visible"});
+    if (await box.evaluate(el => getComputedStyle(el).backgroundColor) !== "rgb(66, 68, 63)")
+      problems.push(size + " " + route + ": faded olive glossary failed to restore");
+  }
   // Folio filters also resolve inside the shadow root. Compare the rendered drawing to its original.
   await page.goto(base + "?theme=cedent-inverse#news/cedent/no-4/1");
   const edition = page.locator("cedent-folio");

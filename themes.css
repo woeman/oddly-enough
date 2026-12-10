@@ -27,8 +27,8 @@ html[data-theme="midnight"] {
   --ui-muted:#c2c6c5; --ui-accent:#dcaa84; --ui-on-accent:#242b30; --ui-line:#5a686f;
 }
 html[data-theme="olive"] {
-  --ground:#2c3026; --ui-panel:#383d30; --ui-raised:#444936; --ui-ink:#eee5cd;
-  --ui-muted:#c8c6ac; --ui-accent:#d6bd8a; --ui-on-accent:#2e3024; --ui-line:#626651;
+  --ground:#343532; --ui-panel:#3c3e39; --ui-raised:#454740; --ui-ink:#e4e1d6;
+  --ui-muted:#c0c0b4; --ui-accent:#c3c3aa; --ui-on-accent:#30312e; --ui-line:#686b61;
 }
 html[data-theme="observatory"] {
   --ground:#0b212b; --ui-panel:#102832; --ui-raised:#1c3841; --ui-ink:#f4e8d0;
@@ -71,7 +71,7 @@ html[data-cover="spiral"] { --jacket:url("./art/theme-headers/spiral.webp"); --j
 }
 html[data-theme="paper"] { --chart-primary:#8c5c42; --chart-secondary:#4f7268; }
 html[data-theme="midnight"] { --chart-primary:#a3b7c4; --chart-secondary:#d0a283; }
-html[data-theme="olive"] { --chart-primary:#c3bc91; --chart-secondary:#bda3a2; }
+html[data-theme="olive"] { --chart-primary:#b8c0ab; --chart-secondary:#c1aaa1; }
 html[data-theme="magma"] { --chart-primary:#d3997e; --chart-secondary:#afadbb; }
 html[data-theme="aurora"] { --chart-primary:#a6c7be; --chart-secondary:#c1abc8; }
 html[data-theme="ripple"] { --chart-primary:#a2c6b9; --chart-secondary:#d0b493; }
@@ -399,3 +399,34 @@ html[data-artwork="original"] { --cartouche-stock:var(--art-paper); }
 }
 #theme-picker .edition-art-settings label { display:flex; gap:9px; align-items:center; min-height:40px; }
 #theme-picker .edition-art-settings label:has(input:disabled) { opacity:.6; }
+
+/* One set of glossary inks for the News desk and the typeset editions. */
+@media screen {
+  html[data-theme] {
+    --title-ink:color-mix(in srgb,var(--ui-ink) 50%,var(--ui-accent));
+    --title-on-dark:color-mix(in srgb,var(--title-ink) 52%,#f3ede2);
+    --title-on-light:color-mix(in srgb,var(--title-ink) 32%,#302e2a);
+    --glossary-paper:var(--art-paper); --glossary-ink:var(--art-ink); --glossary-accent:var(--folio-accent);
+    --glossary-note:color-mix(in srgb,var(--glossary-ink) 77%,var(--glossary-paper));
+    --glossary-rule:color-mix(in srgb,var(--glossary-ink) 24%,var(--glossary-paper));
+  }
+  html[data-theme="cedent"] {
+    --title-ink:#172640; --glossary-paper:#172640; --glossary-ink:#f7f0df; --glossary-accent:#e8c98a;
+  }
+  html[data-theme="cedent-inverse"] {
+    --title-ink:#c4d1df; --glossary-paper:#f7f0df; --glossary-ink:#172640; --glossary-accent:#445674;
+  }
+  html[data-theme="olive"] {
+    --art-ink:#d1d2c1; --title-ink:var(--art-ink); --glossary-paper:#42443f;
+  }
+  html[data-theme="olive"][data-cover="moth"] body.observatory .observatory-mast::before,
+  html[data-theme="olive"][data-cover="moth"] #theme-picker .mast-sample::before { filter:saturate(.6) brightness(var(--mast-light,100%)); }
+  html[data-theme] #todayView :is(h1,.today-card h2),
+  html[data-theme] #main :is(.feed-heading .edition-label,.post h2),
+  html[data-theme] #newsView :is(.desk-dateline h1,.desk-work h1,.fw-story-title,.news-empty h1),
+  html[data-theme] .proprietor-note h1, html[data-theme] #uplinkView .up-brand b { color:var(--title-ink); }
+  html[data-theme] #uplinkView .up-brand b { text-shadow:none; }
+  html[data-theme] #protoView :is(.dm-cover h1,.dm-title h1,.dm-opening-title h1,.dm-edition h3,.yh-cover h1),
+  html[data-theme] #newsView .cedent-section-heading h1, html[data-theme] #lightbox #readerTitle { color:var(--title-on-dark); }
+  html[data-theme] #protoView :is(.yh-title h1,.novel-name,.novel-volume-title,.novel-chapter-title,.novel-lock-box h2) { color:var(--title-on-light); }
+}
