@@ -6,9 +6,10 @@ const DATA_ROOT = "./data/doomer/";
 const LANGS = ["en", "ru"];
 const LANG_KEY = "oddly-doomer-language";
 const SIZE_KEY = "oddly-doomer-size";
+const LAST_KEY = "oddly-doomer-last";
 const UI = {
-  en: {contents: "Contents", start: "Begin, if you must", back: "Contents", prev: "Previous", next: "Next", facts: "Behind the sketches", sources: "Sources", source: "Read the source", larger: "Larger type", end: "The end, for now", imprint: "Oddly Enough · Prototypes", sketch: "Sketch", aside: "A word from the narrator", language: "Reading language"},
-  ru: {contents: "Содержание", start: "Начать, если угодно", back: "Содержание", prev: "Назад", next: "Далее", facts: "Как было на самом деле", sources: "Источники", source: "Источник", larger: "Крупнее", end: "Конец — до поры", imprint: "Oddly Enough · Прототипы", sketch: "Набросок", aside: "Слово рассказчика", language: "Язык чтения"}
+  en: {contents: "Contents", start: "Begin, if you must", resume: "Carry on reading", enlarge: "Enlarge picture", close: "Close", keys: "Use the arrow keys to turn the page.", back: "Contents", prev: "Previous", next: "Next", facts: "Behind the sketches", sources: "Sources", source: "Read the source", larger: "Larger type", end: "The end, for now", imprint: "Oddly Enough · Prototypes", sketch: "Sketch", aside: "A word from the narrator", language: "Reading language"},
+  ru: {contents: "Содержание", start: "Начать, если угодно", resume: "Читать дальше", enlarge: "Увеличить рисунок", close: "Закрыть", keys: "Страницы можно листать стрелками на клавиатуре.", back: "Содержание", prev: "Назад", next: "Далее", facts: "Как было на самом деле", sources: "Источники", source: "Источник", larger: "Крупнее", end: "Конец — до поры", imprint: "Oddly Enough · Прототипы", sketch: "Набросок", aside: "Слово рассказчика", language: "Язык чтения"}
 };
 const MONTHS = {
   en: ["January","February","March","April","May","June","July","August","September","October","November","December"],
@@ -57,9 +58,10 @@ function folio(page, lang) {
   return Number.isInteger(n) && n > 0 ? `${UI[lang].sketch} ${two(n)}` : dateLabel(page.strip.date, lang);
 }
 
-function figure(card, alt, eager) {
+// Each picture is also a button that opens it full screen (see openPicture).
+function figure(card, alt, eager, lang) {
   const size = card.width && card.height ? ` width="${card.width}" height="${card.height}"` : "";
-  return `<figure class="dm-figure"><img src="${esc(card.picture)}" alt="${esc(alt)}"${size} decoding="async" loading="${eager ? "eager" : "lazy"}"></figure>`;
+  return `<figure class="dm-figure"><button type="button" class="dm-zoom" data-picture="${esc(card.picture)}" aria-label="${esc(UI[lang].enlarge)}"><img src="${esc(card.picture)}" alt="${esc(alt)}"${size} decoding="async" loading="${eager ? "eager" : "lazy"}"></button></figure>`;
 }
 
 function cardHTML(card, index, section, lang) {
@@ -68,8 +70,8 @@ function cardHTML(card, index, section, lang) {
   if (card.kind === "aside") {
     return `<aside class="dm-card dm-aside" aria-label="${esc(UI[lang].aside)}"><span class="dm-label">${label}</span>${paragraphs}</aside>`;
   }
-  const art = card.picture ? figure(card, pick(card.alt, lang) || card.scene || "", index === 0) : "";
-  return `<section class="dm-card" aria-label="${label}">${art}<span class="dm-label">${label}</span><div class="dm-prose">${paragraphs}</div></section>`;
+  const art = card.picture ? figure(card, pick(card.alt, lang) || card.scene || "", index < 2, lang) : "";
+  return `<section class="dm-card${art ? "" : " dm-card-text"}" aria-label="${label}">${art}<span class="dm-label">${label}</span><div class="dm-prose">${paragraphs}</div></section>`;
 }
 
 function factsHTML(strip, lang) {
@@ -81,6 +83,66 @@ function factsHTML(strip, lang) {
   }).join("");
   const sources = (strip.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${s.publisher ? `, ${esc(s.publisher)}` : ""}</li>`).join("");
   return `<div class="dm-facts">${strip.facts.intro ? `<p class="dm-facts-intro">${rich(pick(strip.facts.intro, lang))}</p>` : ""}${items}${sources ? `<h2>${esc(t.sources)}</h2><ul class="dm-sources" lang="en">${sources}</ul>` : ""}</div>`;
+}
+
+function lastRead(pages) {
+  let saved = "";
+  try { saved = localStorage.getItem(LAST_KEY) || ""; } catch {}
+  return pages.find(p => p.strip.id + "/" + p.id === saved) || null;
+}
+
+// Warm the browser cache with the next page's pictures so turning the page feels instant.
+function prefetch(page) {
+  for (const card of page.section?.cards || []) if (card.picture) { const img = new Image(); img.decoding = "async"; img.src = card.picture; }
+}
+
+// The picture viewer: a native dialog, so Escape, focus return and the backdrop come for free.
+function openPicture(view, button, lang) {
+  const img = button.querySelector("img");
+  let dialog = view.querySelector(".dm-viewer");
+  if (!dialog) {
+    dialog = document.createElement("dialog");
+    dialog.className = "dm-viewer";
+    dialog.innerHTML = `<form method="dialog"><button class="dm-viewer-close" aria-label="${esc(UI[lang].close)}">×</button></form><img alt=""><p></p>`;
+    dialog.addEventListener("click", event => { if (event.target === dialog || event.target.tagName === "IMG") dialog.close(); });
+    dialog.addEventListener("close", () => { document.body.classList.remove("dm-viewer-open"); dialog.returnTo?.focus({preventScroll: true}); });
+    view.querySelector(".dm-book").append(dialog);
+  }
+  const big = dialog.querySelector("img");
+  big.src = img.currentSrc || img.src;
+  big.alt = img.alt;
+  dialog.querySelector("p").textContent = img.alt;
+  dialog.returnTo = button;
+  document.body.classList.add("dm-viewer-open");
+  dialog.showModal();
+}
+
+// One set of page-level listeners for the whole session; they act only while DOOMER is showing.
+let reader = null;
+const showing = () => reader && reader.view.isConnected && !reader.view.hidden && reader.view.dataset.prototype === "doomer";
+function updateProgress() {
+  if (!showing()) return;
+  const bar = reader.view.querySelector(".dm-progress span");
+  if (!bar) return;
+  const article = reader.view.querySelector(".dm-story");
+  const rect = article.getBoundingClientRect();
+  const total = Math.max(1, rect.height - innerHeight * 0.6);
+  bar.style.transform = `scaleX(${Math.min(1, Math.max(0, -rect.top / total))})`;
+}
+let listening = false;
+function listen() {
+  if (listening) return;
+  listening = true;
+  addEventListener("scroll", () => requestAnimationFrame(updateProgress), {passive: true});
+  addEventListener("resize", updateProgress, {passive: true});
+  document.addEventListener("keydown", event => {
+    if (!showing() || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.target.closest?.("input, textarea, select, [contenteditable], dialog[open]") || document.querySelector(".dm-viewer[open]")) return;
+    const target = event.key === "ArrowLeft" ? reader.prev : event.key === "ArrowRight" ? reader.next : null;
+    if (!target) return;
+    event.preventDefault();
+    location.hash = target;
+  });
 }
 
 export async function showDoomer(view, parts, {navigation, isCurrent}) {
@@ -95,6 +157,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
   try { view.dataset.typeSize = localStorage.getItem(SIZE_KEY) === "large" ? "large" : "normal"; } catch { view.dataset.typeSize = "normal"; }
 
   function render() {
+    document.body.classList.remove("dm-viewer-open");
     const t = UI[lang], other = lang === "en" ? "ru" : "en";
     const page = at >= 0 ? pages[at] : null;
     const title = pick(book.title, lang);
@@ -109,6 +172,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
         return `<section class="dm-issue"><h3><span>${esc(dateLabel(strip.date, lang))}</span>${esc(pick(strip.title, lang))}</h3>${strip.dek ? `<p class="dm-dek">${rich(pick(strip.dek, lang))}</p>` : ""}<ol>${entries}</ol></section>`;
       }).join("");
       const first = pages[0];
+      const resume = lastRead(pages);
       html = `<header class="dm-cover">
         <div class="dm-cover-art"><img src="${esc(book.cover.picture)}" alt="${esc(pick(book.cover.alt, lang))}" width="${book.cover.width}" height="${book.cover.height}" fetchpriority="high" decoding="async"></div>
         <div class="dm-cover-type">
@@ -116,7 +180,7 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
           <span class="dm-subtitle">${esc(pick(book.subtitle, lang))}</span>
           <span class="dm-other" lang="${other}">${esc(pick(book.title, other))} · ${esc(pick(book.subtitle, other))}</span>
           <div class="dm-overview">${(book.overview[lang] || []).map(p => `<p>${rich(p)}</p>`).join("")}</div>
-          ${first ? `<a class="dm-start" href="${route(lang, first.strip.id, first.id)}">${esc(t.start)} <span aria-hidden="true">→</span></a>` : ""}
+          <div class="dm-starts">${first ? `<a class="dm-start" href="${route(lang, first.strip.id, first.id)}">${esc(t.start)} <span aria-hidden="true">→</span></a>` : ""}${resume && resume !== first ? `<a class="dm-start dm-resume" href="${route(lang, resume.strip.id, resume.id)}">${esc(t.resume)} · ${esc(pageTitle(resume, lang))} <span aria-hidden="true">→</span></a>` : ""}</div>
         </div>
       </header>
       <nav class="dm-index" aria-labelledby="dmContents"><h2 id="dmContents">${esc(t.contents)}</h2>${contents}</nav>`;
@@ -130,11 +194,18 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
       html = `<article class="dm-story${page.facts ? " dm-story-facts" : ""}">
         <header class="dm-title"><span class="dm-folio">${esc(folio(page, lang))}</span><h1 tabindex="-1">${esc(pageTitle(page, lang))}</h1><span lang="${other}">${esc(pageTitle(page, other))}</span>${setting}</header>
         <div class="dm-text-tools"><button type="button" class="dm-size" aria-pressed="${view.dataset.typeSize === "large"}">${esc(t.larger)}</button></div>
-        <div class="dm-cards">${body}</div>
-        <nav class="dm-turn" aria-label="${esc(t.contents)}">${prev}${next}</nav>
+        <div class="dm-cards${page.facts ? "" : " dm-cards-sketch"}">${body}</div>
+        <nav class="dm-turn" aria-label="${esc(t.contents)}" aria-describedby="dmKeys">${prev}${next}</nav>
+        <p class="dm-keys" id="dmKeys">${esc(t.keys)}</p>
       </article>`;
     }
-    view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${tools}${html}</div>`;
+    const progress = page ? `<div class="dm-progress" aria-hidden="true"><span></span></div>` : "";
+    view.innerHTML = `${navigation}<div class="dm-book" lang="${lang === "ru" ? "ru" : "en-AU"}">${progress}${tools}${html}</div>`;
+    reader = {view, prev: page ? (pages[at - 1] ? route(lang, pages[at - 1].strip.id, pages[at - 1].id) : route(lang)) : null, next: page && pages[at + 1] ? route(lang, pages[at + 1].strip.id, pages[at + 1].id) : null, lang};
+    if (page) { try { localStorage.setItem(LAST_KEY, page.strip.id + "/" + page.id); } catch {} }
+    if (page && pages[at + 1]) prefetch(pages[at + 1]);
+    for (const button of view.querySelectorAll(".dm-zoom")) button.addEventListener("click", () => openPicture(view, button, lang));
+    updateProgress();
     for (const button of view.querySelectorAll("[data-lang]")) button.addEventListener("click", () => {
       if (lang === button.dataset.lang) return;
       lang = button.dataset.lang;
@@ -151,5 +222,6 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
     });
   }
   remember(lang);
+  listen();
   render();
 }

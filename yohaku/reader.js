@@ -60,6 +60,22 @@ const imageURL = (n, small = false) => new URL("art/" + plates[n][0] + (small ? 
 const number = n => String(n).padStart(2,"0");
 function paragraph(text, i) { return '<p data-paragraph="' + i + '">' + escapeText(text) + '</p>'; }
 
+// Left and right arrow keys turn the page while a story is open.
+let turning = null, listening = false;
+function listen() {
+  if (listening) return;
+  listening = true;
+  document.addEventListener("keydown", event => {
+    const view = turning?.view;
+    if (!view?.isConnected || view.hidden || view.dataset.prototype !== "yohaku" || event.defaultPrevented) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest?.("input, textarea, select, [contenteditable], dialog[open]")) return;
+    const target = event.key === "ArrowLeft" ? turning.prev : event.key === "ArrowRight" ? turning.next : null;
+    if (!target) return;
+    event.preventDefault();
+    location.hash = target;
+  });
+}
+
 export async function showYohaku(view, parts, {navigation, isCurrent}) {
   const books = await getBooks();
   if (!isCurrent()) return;
@@ -95,6 +111,7 @@ export async function showYohaku(view, parts, {navigation, isCurrent}) {
       const next = n < 25 ? '<a href="'+storyHref(n+1)+'">'+(jp?"次の話":"Next")+' →<strong>'+escapeText(book.stories[n].title)+'</strong></a>' : '<a href="'+coverLink+'">'+contentsLabel+' ↗</a>';
       html = '<article class="yh-story"><header class="yh-title"><span class="yh-folio">'+number(n)+' / 25</span><h1 tabindex="-1">'+escapeText(story.title)+'</h1><span lang="'+other+'">'+escapeText(books[other].stories[n-1].title)+'</span></header><figure>'+image+'</figure><div class="yh-text-tools"><button type="button" class="yh-size" aria-pressed="'+(view.dataset.typeSize==="large")+'">'+(jp?"文字を大きく":"Larger type")+'</button></div><div class="yh-prose">'+story.body.map(paragraph).join("")+'</div><nav class="yh-turn" aria-label="'+(jp?"話を移動":"Story navigation")+'">'+prev+next+'</nav></article>';
     }
+    turning = {view, prev: n > 1 ? route(lang, n-1) : n ? coverLink : null, next: n && n < 25 ? route(lang, n+1) : null};
     view.innerHTML = navigation+'<div class="yh-book" lang="'+(jp?"ja":"en-AU")+'">'+picker+html+'</div>';
     for (const btn of view.querySelectorAll("[data-lang]")) btn.addEventListener("click", () => {
       if (lang === btn.dataset.lang) return;
@@ -112,5 +129,6 @@ export async function showYohaku(view, parts, {navigation, isCurrent}) {
     });
   }
   remember(lang);
+  listen();
   render();
 }
