@@ -90,7 +90,8 @@
         if (hex(value)) (charts[id] ||= {})[role] = value;
       }
     }
-    return {theme, cover, charts, linked:saved?.linked !== false && !retired && !legacyCarbon, motion:saved?.motion !== false,
+    return {theme, cover, charts, artwork:saved?.artwork !== false, colourComics:saved?.colourComics === true,
+      linked:saved?.linked !== false && !retired && !legacyCarbon, motion:saved?.motion !== false,
       brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight ?? (theme === 'cedent' ? presets.cedent.mastLight : 100)),
       fade:level('fade',saved?.fade ?? (theme === 'cedent' ? presets.cedent.fade : 0)), expanded:saved?.expanded === true,
       inks:readInks(saved?.inks)};
@@ -158,6 +159,8 @@
     const {theme, linked, motion, expanded} = prefs;
     const cover = currentCover();
     root.dataset.theme = theme;
+    root.dataset.artwork = prefs.artwork ? 'theme' : 'original';
+    root.dataset.colourComics = String(prefs.artwork && prefs.colourComics);
     root.dataset.cover = cover;
     root.dataset.stock = moving.has(theme) || theme === 'observatory' ? 'illustrated' : 'plain';
     root.dataset.mastSize = expanded ? 'full' : 'slim';
@@ -191,6 +194,9 @@
           prefs.mastLight === preset.mastLight && prefs.fade === preset.fade;
         button.setAttribute('aria-pressed', String(selected));
       }
+      form.artwork.checked = prefs.artwork;
+      form.colourComics.checked = prefs.colourComics;
+      form.colourComics.disabled = !prefs.artwork;
       form.backdrop.value = theme;
       form.linked.checked = linked;
       form.cover.value = cover;
@@ -254,6 +260,9 @@
     ).join('');
     dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
       '<form><fieldset class="preset-list"><legend>House themes</legend><div>'+editions+'</div></fieldset>'+
+      '<details class="appearance-group edition-art-settings"><summary>Artwork</summary>'+
+      '<label><input type="checkbox" name="artwork"> Match artwork to theme</label>'+
+      '<label><input type="checkbox" name="colourComics"> Include full-colour comics</label></details>'+
       '<details class="appearance-group"><summary>Backdrop</summary><fieldset aria-label="Backdrop"><div class="theme-options">'+swatches+'</div></fieldset>'+
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
       rangeControl('brightness')+'</details>'+
@@ -299,6 +308,8 @@
     form.onchange = ({target}) => {
       switch (target.name) {
         case 'scope': case 'role': applyInks(); return;
+        case 'artwork': prefs.artwork = target.checked; break;
+        case 'colourComics': prefs.colourComics = target.checked; break;
         case 'backdrop': prefs.theme = target.value; break;
         case 'cover': prefs.cover = target.value; prefs.linked = false; break;
         case 'linked': prefs.cover = currentCover(); prefs.linked = target.checked; break;

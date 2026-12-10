@@ -94,3 +94,29 @@ h1[tabindex="-1"]:focus{outline:none}:focus-visible{outline:3px solid #ae6740;ou
   .newsprint .chart .tk:not(.tagt):not(.rt) { fill:var(--chart-labels,#172640); }
   .newsprint .chart .ghost { stroke:var(--chart-secondary,#925760); }
 }
+
+@media screen {
+  :host {
+    color-scheme:var(--ui-scheme); --ink:var(--art-ink); --paper:var(--art-paper);
+    --ink-2:color-mix(in srgb,var(--ink) 79%,var(--paper)); --rust:var(--folio-accent);
+    --paper-2:color-mix(in srgb,var(--paper) 93%,var(--ink));
+    --rule:color-mix(in srgb,var(--ink) 68%,var(--paper)); --hair:color-mix(in srgb,var(--ink) 28%,var(--paper));
+    --green:var(--ink-2);
+  }
+  .folio, .folio-mast, .strip-panels > div { background:var(--paper); }
+  .folio { box-shadow:none; }
+  .folio-mast { border-bottom:1px solid var(--rule); }
+  .titlelock a, .grand .nameplate { color:var(--ink); }
+  .wing-art { mix-blend-mode:normal; }
+  .wing-art, .newsprint img, .newsprint :is(.mast-logo,.rm-logo) { filter:var(--etching-filter,none); }
+  .newsprint :is(.strip-panels img,.strip span) { filter:var(--comic-filter,none); }
+  .newsprint .cartouche { background:var(--cartouche-stock,transparent); }
+  .ledger-plate figcaption, .strip-work > figcaption { color:var(--ink-2); }
+  .ledger-plate img { border-color:var(--hair); }
+  .utility, .utility select { background:var(--paper-2); color:var(--ink); border-color:var(--hair); }
+  .newsprint :is(.glossary,#p6 .glossary) dt { color:var(--paper); }
+  .newsprint :is(.chart,#p6 .chart) .fr2 { stroke:none; }
+  .newsprint :is(.chart,#p6 .chart) .fr1 { stroke-opacity:.35; stroke-width:.6; }
+  .newsprint :is(.chart,#p6 .chart) .gmin { stroke-opacity:.15; }
+  .newsprint :is(.chart,#p6 .chart) .gmaj { stroke-opacity:.35; }
+}
