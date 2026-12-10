@@ -331,7 +331,7 @@
 
   // ---------- TODAY: one card from each section ----------
   async function showToday() {
-    const {showToday: renderToday} = await import("./js/today.js?v=4dcd39fa85");
+    const {showToday: renderToday} = await import("./js/today.js?v=bf6bea917f");
     if (current === "today") await renderToday(views.today, {sketches: SKETCHES, openComic});
   }
 
@@ -339,7 +339,7 @@
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=7971360b24");
+    const {showNews: renderNews} = await import("./js/news.js?v=691bb166e0");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
