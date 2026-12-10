@@ -389,47 +389,114 @@ html.doomer-edition {
   .doomer-edition .bar {flex-wrap: wrap; gap: 0 8px; padding-block: 4px}
 }
 
-/* Keep each illustration with its passage in the Friday reader. */
-.dm-yohaku .dm-illustrated-beat {
-  margin-block: 1.4em 2em;
-}
-.dm-yohaku .dm-illustrated-beat > .dm-figure {
-  position: static;
-  grid-area: auto;
-  margin: 0 0 1em;
-  max-width: none;
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid var(--dm-rule);
-  background: var(--dm-night);
-}
-.dm-yohaku .dm-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: none;
-}
 .dm-issue li a:has(.dm-index-plate) {
   grid-template-columns: 28px minmax(0, 1fr) clamp(58px, 8vw, 86px);
 }
 .dm-issue > .dm-figure {margin: 1rem 0; border: 1px solid var(--dm-rule)}
 .dm-issue > .dm-figure img {max-height: none}
 .dm-index-plate {display: block; width: 100%; height: auto}
-@media (min-width: 1100px) {
-  #protoView[data-prototype="doomer"]:has(.dm-illustrated-beat) {max-width: 1320px}
-  #protoView .dm-yohaku .yh-prose:has(.dm-illustrated-beat) {
-    max-width: none;
+
+/* The facing edition shares Thursday's night paper, ink and plate margins. */
+@media screen {
+  #protoView:not([hidden]):has(.dm-facing)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: rgb(16 21 28 / 46%);
   }
-  .dm-yohaku .dm-illustrated-beat {
+}
+.dm-book:has(.dm-facing) {
+  padding-inline: 0;
+  background: var(--dm-night);
+}
+.dm-book:has(.dm-facing) > .dm-progress {margin-inline: 0}
+.dm-book:has(.dm-facing) > .dm-tools {
+  padding: 4px var(--dm-gutter);
+  border-bottom: 1px solid var(--dm-rule);
+}
+.dm-book:has(.dm-facing) .dm-size {margin-inline-start: auto}
+.dm-facing {
+  padding: clamp(22px, 3vw, 40px) var(--dm-gutter) 0;
+  color: var(--dm-ink);
+  background: var(--dm-paper);
+}
+.dm-facing > * {
+  max-width: 39rem;
+  margin-inline: auto;
+}
+.dm-opening-title {margin-block: 0 clamp(18px, 2vw, 26px)}
+.dm-opening-title .dm-folio {color: var(--dm-brass)}
+.dm-opening-title h1 {
+  margin: .16em 0 .08em;
+  color: var(--dm-pale);
+  font: italic 400 clamp(36px, 4.6vw, 60px)/1.06 Georgia, serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.dm-opening-title p {
+  margin: 0;
+  color: var(--dm-plum);
+  font: italic 400 clamp(17px, 1.7vw, 21px)/1.4 Georgia, serif;
+}
+.dm-facing .dm-illustrated-beat + .dm-illustrated-beat {
+  margin-top: clamp(26px, 4vw, 48px);
+  padding-top: clamp(22px, 3vw, 38px);
+  border-top: 1px solid color-mix(in srgb, var(--dm-rule) 64%, transparent);
+}
+.dm-facing .dm-figure {
+  margin: 0 0 18px;
+  border: 1px solid var(--dm-rule);
+  background: var(--dm-night);
+}
+.dm-facing .dm-figure img {width: 100%; height: auto; max-height: none}
+.dm-facing .dm-prose {min-width: 0; color: var(--dm-ink)}
+.dm-facing .dm-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7em;
+  margin: 1.25em 0 0;
+  color: var(--dm-plum);
+  font: italic 400 1em/1.4 Georgia, serif;
+  text-align: center;
+}
+.dm-ornament::before, .dm-ornament::after {
+  content: "";
+  flex: 0 1 1.5em;
+  border-top: 1px solid var(--dm-rule);
+}
+.dm-facing .dm-aside {
+  margin-block: clamp(24px, 4vw, 44px);
+  border-inline-start: 2px solid var(--dm-plum);
+  font-style: italic;
+  box-shadow: none;
+}
+.dm-facing .dm-turn {
+  max-width: none;
+  margin-inline: calc(-1 * var(--dm-gutter));
+  padding-inline: var(--dm-gutter);
+  background: var(--dm-night);
+}
+.dm-facing-facts .dm-opening-title, .dm-facing-facts .dm-facts {max-width: 44rem}
+.dm-facing-facts .dm-facts {margin-inline: auto}
+.dm-facing-facts .dm-facts a {color: var(--dm-plum); text-decoration: underline; text-underline-offset: .17em}
+@media (min-width: 1100px) {
+  .dm-facing > .dm-illustrated-beat {
+    max-width: none;
     display: grid;
     grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
-    gap: clamp(24px, 3vw, 48px);
+    grid-template-areas: "plate copy";
+    gap: 0 clamp(36px, 4vw, 64px);
     align-items: start;
-    margin-block: 2em;
   }
-  .dm-yohaku .dm-illustrated-beat > .dm-figure {margin: 0}
-  .dm-yohaku .yh-prose:has(.dm-illustrated-beat) > blockquote {
-    max-width: 39rem;
-    margin-inline: auto;
+  .dm-facing > .dm-illustrated-beat:has(.dm-opening-title) {
+    grid-template-areas: "plate heading" "plate copy";
+    grid-template-rows: auto 1fr;
   }
+  .dm-illustrated-beat > .dm-opening-title {grid-area: heading}
+  .dm-illustrated-beat > .dm-figure {grid-area: plate; margin-bottom: 0}
+  .dm-illustrated-beat > .dm-prose {grid-area: copy; align-self: start; max-width: 36rem}
 }
