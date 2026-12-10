@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v37-fw5-cols1-note1`;
+const CACHE_NAME = `${CACHE_PREFIX}v38-fw5-cols1-note1-doomer3`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -40,7 +40,7 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=32-ads30",
-  "./modes.js?v=fw4",
+  "./modes.js?v=fw4-doomer3",
   "./news.css?v=fw3",
   "./js/news.js?v=fw3",
   "./js/news-instruments.js?v=fw3",
@@ -50,8 +50,8 @@ const SHELL_URLS = [
   "./data/news/desk.json?v=29",
   "./data/news/interim.json?v=29",
   "./prototypes.css?v=doomer1",
-  "./doomer.css?v=doomer2",
-  "./js/doomer.js?v=doomer2",
+  "./doomer.css?v=doomer3",
+  "./js/doomer.js?v=doomer3",
   "./js/disclaimer.js?v=19",
   "./js/feed-columns.js?v=cols1",
   "./proprietors-note.html",
@@ -148,6 +148,9 @@ async function networkFirst(request) {
     if (cached) return cached;
 
     // Installed and shared URLs may have edition or other query parameters.
+    if (request.mode === "navigate" && new URL(request.url).pathname.startsWith(APP_URL.pathname + "editions/doomer/")) {
+      return (await cache.match(request, { ignoreSearch: true })) || Response.error();
+    }
     if (request.mode === "navigate") {
       return (await cache.match(INDEX_URL)) || Response.error();
     }

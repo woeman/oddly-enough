@@ -8,8 +8,8 @@ const LANG_KEY = "oddly-doomer-language";
 const SIZE_KEY = "oddly-doomer-size";
 const LAST_KEY = "oddly-doomer-last";
 const UI = {
-  en: {contents: "Contents", start: "Begin, if you must", resume: "Carry on reading", enlarge: "Enlarge picture", close: "Close", keys: "Use the arrow keys to turn the page.", back: "Contents", prev: "Previous", next: "Next", facts: "Behind the sketches", sources: "Sources", source: "Read the source", larger: "Larger type", end: "The end, for now", imprint: "Oddly Enough · Prototypes", sketch: "Sketch", aside: "A word from the narrator", language: "Reading language"},
-  ru: {contents: "Содержание", start: "Начать, если угодно", resume: "Читать дальше", enlarge: "Увеличить рисунок", close: "Закрыть", keys: "Страницы можно листать стрелками на клавиатуре.", back: "Содержание", prev: "Назад", next: "Далее", facts: "Как было на самом деле", sources: "Источники", source: "Источник", larger: "Крупнее", end: "Конец — до поры", imprint: "Oddly Enough · Прототипы", sketch: "Набросок", aside: "Слово рассказчика", language: "Язык чтения"}
+  en: {archive: "Archive", open: "Read the comic", pdf: "Phone PDF", introduction: "Read the full introduction", chapters: "Jump to a sketch", contents: "Contents", start: "Begin, if you must", resume: "Carry on reading", enlarge: "Enlarge picture", close: "Close", keys: "Use the arrow keys to turn the page.", back: "Contents", prev: "Previous", next: "Next", facts: "Behind the sketches", sources: "Sources", source: "Read the source", larger: "Larger type", end: "The end, for now", imprint: "Oddly Enough · Prototypes", sketch: "Sketch", aside: "A word from the narrator", language: "Reading language"},
+  ru: {archive: "Архив", open: "Читать комикс", pdf: "PDF для телефона", introduction: "Вступление целиком", chapters: "Перейти к зарисовке", contents: "Содержание", start: "Начать, если угодно", resume: "Читать дальше", enlarge: "Увеличить рисунок", close: "Закрыть", keys: "Страницы можно листать стрелками на клавиатуре.", back: "Содержание", prev: "Назад", next: "Далее", facts: "Как было на самом деле", sources: "Источники", source: "Источник", larger: "Крупнее", end: "Конец — до поры", imprint: "Oddly Enough · Прототипы", sketch: "Набросок", aside: "Слово рассказчика", language: "Язык чтения"}
 };
 const MONTHS = {
   en: ["January","February","March","April","May","June","July","August","September","October","November","December"],
@@ -22,6 +22,33 @@ const rich = text => esc(text).replace(/\*([^*]+)\*/g, "<em>$1</em>");
 const two = n => String(n).padStart(2, "0");
 const pick = (value, lang) => value == null ? "" : typeof value === "string" ? value : (value[lang] ?? value.en ?? "");
 const route = (lang, strip, page) => "#prototypes/doomer/" + lang + (strip ? "/" + encodeURIComponent(strip) + "/" + encodeURIComponent(page) : "");
+function pageLink(lang, page) {
+  const edition = page.strip.edition;
+  const number = edition?.pages[page.id];
+  if (number) return edition.reader + "?lang=" + lang + "#" + number;
+  return route(lang, page.strip.id, page.id);
+}
+
+function illustratedIssue(strip, pages, lang) {
+  const issue = strip.edition, t = UI[lang];
+  const first = pages.find(page => page.strip === strip);
+  const chapters = pages.filter(page => page.strip === strip && (page.section?.number > 0 || page.facts));
+  const other = lang === "ru" ? "en" : "ru";
+  return `<article class="dm-edition">
+    <div class="dm-edition-plate"><img src="${esc(issue.plate)}" alt="${esc(pick(issue.alt, lang))}" loading="lazy" decoding="async"></div>
+    <div class="dm-edition-copy">
+      <time datetime="${esc(strip.date)}">${esc(dateLabel(strip.date, lang))}</time>
+      <h3><a href="${esc(pageLink(lang, first))}">${esc(pick(strip.title, lang))}</a></h3>
+      <p class="dm-edition-script" lang="${other}">${esc(pick(strip.title, other))}</p>
+      <p class="dm-edition-blurb">${esc(pick(issue.blurb, lang))}</p>
+      <div class="dm-edition-actions"><a class="dm-read" href="${esc(pageLink(lang, first))}">${esc(t.open)} <span aria-hidden="true">→</span></a>
+        <a class="dm-pdf" href="${esc(issue.pdf)}">${esc(t.pdf)}</a></div>
+      <details class="dm-chapters"><summary>${esc(t.chapters)}</summary>
+        <ul>${chapters.map(p => `<li><a href="${esc(pageLink(lang, p))}">${esc(pageTitle(p, lang))}</a></li>`).join("")}</ul>
+      </details>
+    </div>
+  </article>`;
+}
 function dateLabel(iso, lang) {
   const [y, m, d] = String(iso).split("-").map(Number);
   if (!y || !m || !d) return String(iso);
@@ -153,6 +180,11 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
   const stripID = parts[1], pageID = parts[2];
   let at = stripID ? pages.findIndex(p => p.strip.id === stripID && p.id === pageID) : -1;
   if (stripID && at < 0) at = Math.max(0, pages.findIndex(p => p.strip.id === stripID));
+  // Keep previously shared prototype chapter links pointing at the published comic.
+  if (at >= 0 && pages[at].strip.edition?.pages[pages[at].id]) {
+    location.replace(pageLink(lang, pages[at]));
+    return;
+  }
   view.dataset.prototype = "doomer";
   try { view.dataset.typeSize = localStorage.getItem(SIZE_KEY) === "large" ? "large" : "normal"; } catch { view.dataset.typeSize = "normal"; }
 
@@ -161,17 +193,18 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
     const t = UI[lang], other = lang === "en" ? "ru" : "en";
     const page = at >= 0 ? pages[at] : null;
     const title = pick(book.title, lang);
-    document.title = (page ? pageTitle(page, lang) + " · " : "") + "DOOMER · Oddly Enough";
+    document.title = (page ? pageTitle(page, lang) + " · " : "") + "D O O M E R · Oddly Enough";
     const langSwitch = `<div class="dm-langs" role="group" aria-label="${esc(t.language)}">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="${l === lang}">${l === "en" ? "English" : "Русский"}</button>`).join("")}</div>`;
     const tools = `<div class="dm-tools">${page ? `<a class="dm-back" href="${route(lang)}">← ${esc(t.back)}</a>` : `<span class="dm-imprint">${esc(t.imprint)}</span>`}${langSwitch}</div>`;
     let html;
     if (!page) {
       // Newest strip first in the contents; reading order stays chronological.
       const contents = [...strips].reverse().map(strip => {
+        if (strip.edition) return illustratedIssue(strip, pages, lang);
         const entries = pages.filter(p => p.strip === strip).map(p => `<li><a href="${route(lang, strip.id, p.id)}"><span class="dm-no">${p.facts ? "§" : two(p.section.number ?? 0)}</span><span>${esc(pageTitle(p, lang))}<small lang="${other}">${esc(pageTitle(p, other))}</small></span><span aria-hidden="true">↗</span></a></li>`).join("");
         return `<section class="dm-issue"><h3><span>${esc(dateLabel(strip.date, lang))}</span>${esc(pick(strip.title, lang))}</h3>${strip.dek ? `<p class="dm-dek">${rich(pick(strip.dek, lang))}</p>` : ""}<ol>${entries}</ol></section>`;
       }).join("");
-      const first = pages[0];
+      const first = pages.find(page => page.strip === strips[strips.length - 1]);
       const resume = lastRead(pages);
       html = `<header class="dm-cover">
         <div class="dm-cover-art"><img src="${esc(book.cover.picture)}" alt="${esc(pick(book.cover.alt, lang))}" width="${book.cover.width}" height="${book.cover.height}" fetchpriority="high" decoding="async"></div>
@@ -179,11 +212,13 @@ export async function showDoomer(view, parts, {navigation, isCurrent}) {
           <h1 aria-label="${esc(title.replace(/\s+/g, ""))}">${esc(title)}</h1>
           <span class="dm-subtitle">${esc(pick(book.subtitle, lang))}</span>
           <span class="dm-other" lang="${other}">${esc(pick(book.title, other))} · ${esc(pick(book.subtitle, other))}</span>
-          <div class="dm-overview">${(book.overview[lang] || []).map(p => `<p>${rich(p)}</p>`).join("")}</div>
-          <div class="dm-starts">${first ? `<a class="dm-start" href="${route(lang, first.strip.id, first.id)}">${esc(t.start)} <span aria-hidden="true">→</span></a>` : ""}${resume && resume !== first ? `<a class="dm-start dm-resume" href="${route(lang, resume.strip.id, resume.id)}">${esc(t.resume)} · ${esc(pageTitle(resume, lang))} <span aria-hidden="true">→</span></a>` : ""}</div>
+          <div class="dm-overview"><p>${rich(book.overview[lang][0])}</p>
+            <details><summary>${esc(t.introduction)}</summary>${book.overview[lang].slice(1).map(p => `<p>${rich(p)}</p>`).join("")}</details>
+          </div>
+          <div class="dm-starts">${first ? `<a class="dm-start" href="${esc(pageLink(lang, first))}">${esc(t.start)} <span aria-hidden="true">→</span></a>` : ""}${resume && resume !== first ? `<a class="dm-start dm-resume" href="${esc(pageLink(lang, resume))}">${esc(t.resume)} · ${esc(pageTitle(resume, lang))} <span aria-hidden="true">→</span></a>` : ""}</div>
         </div>
       </header>
-      <nav class="dm-index" aria-labelledby="dmContents"><h2 id="dmContents">${esc(t.contents)}</h2>${contents}</nav>`;
+      <nav class="dm-index" aria-labelledby="dmContents"><h2 id="dmContents">${esc(t.archive)}</h2>${contents}</nav>`;
     } else {
       const before = pages[at - 1], after = pages[at + 1];
       const prev = before ? `<a href="${route(lang, before.strip.id, before.id)}">← ${esc(t.prev)}<strong>${esc(pageTitle(before, lang))}</strong></a>` : `<a href="${route(lang)}">← ${esc(t.contents)}</a>`;
