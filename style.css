@@ -569,7 +569,7 @@ main { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
 .proprietor-dialog { width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0; overflow: auto; border: 1px solid #ac8d74; color: var(--ink); background: var(--surface); box-shadow: 4px 4px 0 #436158, 0 20px 50px #000a; }
 .proprietor-dialog::backdrop { background: #0d0b12d9; }
 .proprietor-note { display: grid; gap: 0; margin: 0; }
-.proprietor-note .note-plate { display: block; width: 100%; height: auto; max-height: 46vh; object-fit: cover; object-position: 50% 30%; border-bottom: 3px double #ac8d74; background: #17141d; }
+.proprietor-note .note-plate { display: block; width: 100%; height: auto; aspect-ratio: 1; max-height: 46vh; max-height: 46dvh; object-fit: contain; border-bottom: 3px double #ac8d74; background: #e6dcc6; }
 .proprietor-note .note-heading { padding: 18px 22px 4px; }
 .proprietor-note .note-label { margin: 0 0 6px; color: #d9b77d; font: 700 10px/1.5 ui-monospace, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; }
 .proprietor-note h1 { margin: 0; color: #efdab2; font-size: clamp(25px, 5.5vw, 34px); font-style: italic; line-height: 1.08; letter-spacing: -.03em; }
@@ -579,6 +579,19 @@ main { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
 .proprietor-note .note-accept { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; margin-top: 6px; padding: 10px 18px; border: 1px solid #dec08b; border-radius: 2px; color: #29212c; background: #d0b381; font: 700 15px/1.3 Georgia, serif; text-decoration: none; cursor: pointer; box-shadow: 2px 2px 0 #755062; }
 .proprietor-note .note-accept:hover { border-color: #f2dab1; }
 body.note-page main { max-width: 680px; padding-top: 24px; }
+/* Wide screens: the plate sits whole beside the text, and the whole note fits without scrolling. */
+@media (min-width: 860px) {
+  .proprietor-dialog { width: min(1120px, calc(100vw - 48px)); }
+  .proprietor-note { grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); grid-template-rows: auto 1fr; align-items: start; }
+  .proprietor-note .note-plate { grid-row: 1 / span 2; align-self: stretch; width: 100%; height: 100%; max-height: none; aspect-ratio: auto; min-height: 0; contain: size; object-fit: contain; object-position: 50% 50%; border-bottom: 0; border-right: 3px double #ac8d74; }
+  .proprietor-note .note-heading { padding: 22px 26px 4px; }
+  .proprietor-note h1 { font-size: clamp(24px, 2.4vw, 31px); }
+  .proprietor-note .note-text { padding: 8px 26px 22px; }
+  .proprietor-note .note-text p { margin-bottom: 10px; font-size: clamp(14.5px, 1.95vh, 16px); line-height: 1.5; }
+  .proprietor-note .note-accept { margin-top: 4px; }
+  body.note-page main { max-width: 1120px; }
+  body.note-page .proprietor-note .note-plate { object-position: 50% 0; }
+}
 body.note-page .proprietor-note { border: 1px solid #ac8d74; background: var(--surface); box-shadow: 4px 4px 0 #436158; }
 
 /* Edition 12: NEWS pickers and dispatches */
