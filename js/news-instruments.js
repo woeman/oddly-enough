@@ -1,11 +1,11 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs, emblem, rayInk} from "./framework-objects.js?v=2d01fa0863";
+import {objectHTML, glyphs, emblem, rayInk} from "./framework-objects.js?v=e97c5c1aed";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=524781b0ad";
+const NEWS_CSS = "./news.css?v=7170328780";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;

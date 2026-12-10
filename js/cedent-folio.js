@@ -20,7 +20,7 @@ class CedentFolio extends HTMLElement {
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
     const pressCSS = './data/cedent/press/'+issue.id+'.css?v=a824382060'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
-    root.innerHTML = '<link rel="stylesheet" href="'+pressCSS+'"><link rel="stylesheet" href="./cedent-folio.css?v=e60aed89ca">'+
+    root.innerHTML = '<link rel="stylesheet" href="'+pressCSS+'"><link rel="stylesheet" href="./cedent-folio.css?v=9e3d07fdab">'+
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><span>'+esc(issue.date)+'</span><em>Satirical reinsurance paper</em></div>'+
