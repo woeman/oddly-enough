@@ -5,7 +5,7 @@ import {objectHTML, glyphs, emblem} from "./framework-objects.js?v=fw4";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=fw4";
+const NEWS_CSS = "./news.css?v=fw5";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
@@ -284,22 +284,9 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const start = lensState.position[memoryKey] ?? Math.max(0, focusIndex);
     const fit = entry?.fit;
     const sharp = sharpestKey(def, entry);
-    const tl = story.tldr;
-    const tldrItems = tl ? [...defs].filter(d => tl.lenses?.[d.id]).sort((a, b) =>
-      (fitRank[readingFor(story, a.id)?.fit?.level] ?? 1) - (fitRank[readingFor(story, b.id)?.fit?.level] ?? 1)) : [];
-    const awake = tldrItems.filter(d => readingFor(story, d.id)?.fit?.level !== "frosted");
-    const asleep = tldrItems.filter(d => readingFor(story, d.id)?.fit?.level === "frosted");
-    const tldrHTML = tl ? `<div class="fw-tldr${lensState.tldr ? " is-open" : ""}">
-            <button type="button" class="tldr-toggle" aria-expanded="${lensState.tldr ? "true" : "false"}" aria-controls="fwTldr"><span class="tldr-bolt" aria-hidden="true">⚡</span><b>TL;DR</b><span class="tldr-hint">${lensState.tldr ? "Hide" : "The whole story in eight lines"}</span><span class="tldr-chev" aria-hidden="true">▾</span></button>
-            <div class="tldr-body" id="fwTldr"><div class="tldr-inner">
-              <p class="tldr-line">${escape(tl.line)}</p>
-              <ul>${awake.map(d => { const lv = readingFor(story, d.id)?.fit?.level; return `<li class="tldr-${lv}${d.id === def.id ? " is-here" : ""}"><a href="${route(story.id)}/${d.id}" data-lens="${d.id}">${fitIcon(lv)}<b>${escape(d.name)}</b></a><span>${escape(tl.lenses[d.id])}</span></li>`; }).join("")}</ul>
-              ${asleep.length ? `<p class="tldr-asleep">${fitIcon("frosted")}<span>Asleep on this story: ${asleep.map(d => `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}">${escape(d.name)}</a> <i>${escape(tl.lenses[d.id])}</i>`).join(" · ")}</span><span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span></p>` : ""}
-            </div></div>
-          </div>` : "";
     view.innerHTML = `<section class="desk-work frameworks-page">
       <div class="fw-bar">
-        <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}>${escape(s.title)}</a>`).join("")}</nav>
+        <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}>${escape(s.title)}</a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
         <nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
           return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
@@ -313,8 +300,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
         </div>
         <div class="lens-copy">
           <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
-          <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}</h2>
-          ${tldrHTML}
+          <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}${story.tldr ? ` <button type="button" class="tldr-bolt tldr-bolt-title" data-tldr="${escape(story.id)}" aria-label="TL;DR: ${escape(story.title)}" title="TL;DR">⚡<span>TL;DR</span></button>` : ""}</h2>
           ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
           <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span></button>`).join("")}</div>
           <div class="lens-reading" aria-live="polite"></div>
@@ -372,6 +358,31 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     select(start);
   };
 
+  const level = (s, id) => readingFor(s, id)?.fit?.level;
+  const openTldr = (s, opener) => {
+    const tl = s?.tldr;
+    if (!tl) return;
+    const items = defs.filter(d => tl.lenses?.[d.id]).sort((a, b) => (fitRank[level(s, a.id)] ?? 1) - (fitRank[level(s, b.id)] ?? 1));
+    const awake = items.filter(d => level(s, d.id) !== "frosted"), asleep = items.filter(d => level(s, d.id) === "frosted");
+    const link = d => `href="${route(s.id)}/${d.id}" data-lens="${d.id}" data-story="${escape(s.id)}"`;
+    view.querySelector(".tldr-dialog")?.remove();
+    const dlg = document.createElement("dialog");
+    dlg.className = "tldr-dialog";
+    dlg.setAttribute("aria-labelledby", "tldrTitle");
+    dlg.innerHTML = `<div class="tldr-card">
+      <header><span class="tldr-badge" aria-hidden="true">⚡</span><div><p class="news-eyebrow">TL;DR</p><h2 id="tldrTitle">${escape(s.title)}</h2></div><button type="button" class="tldr-close" aria-label="Close">×</button></header>
+      <p class="tldr-line">${escape(tl.line)}</p>
+      ${tl.verdict ? `<p class="tldr-verdict">${defs.reduce((html, d) => html.replace(new RegExp(`\\b${d.name}\\b`, "gi"), m => `<b class="v-${level(s, d.id) || "none"}">${m}</b>`), escape(tl.verdict))}</p>` : ""}
+      <ol>${awake.map(d => `<li class="tldr-${level(s, d.id)}${s.id === story.id && d.id === def.id ? " is-here" : ""}"><a ${link(d)}>${fitIcon(level(s, d.id))}<b>${escape(d.name)}</b></a><span>${escape(tl.lenses[d.id])}</span></li>`).join("")}</ol>
+      ${asleep.length ? `<p class="tldr-asleep">${fitIcon("frosted")}<span>Asleep: ${asleep.map(d => `<a ${link(d)}>${escape(d.name)}</a> <i>${escape(tl.lenses[d.id])}</i>`).join(" · ")}</span><span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span></p>` : ""}
+      <p class="tldr-foot">Tap a lens to read it in full.</p>
+    </div>`;
+    view.append(dlg);
+    dlg.addEventListener("click", e => { if (e.target === dlg || e.target.closest(".tldr-close")) dlg.close(); });
+    dlg.addEventListener("close", () => { dlg.remove(); opener?.isConnected && opener.focus({preventScroll: true}); });
+    dlg.showModal();
+  };
+
   let popover, currentSelect;
   const closePopover = () => { popover?.remove(); popover = null; view.querySelectorAll(".concept[aria-expanded=true]").forEach(b => b.setAttribute("aria-expanded", "false")); };
   view.onclick = event => {
@@ -382,20 +393,13 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       const y = scrollY;
       if (lensLink) def = defs.find(d => d.id === lensLink.dataset.lens) || def;
       if (storyLink) { story = stories.find(s => s.id === storyLink.dataset.story) || story; }
-      closePopover(); draw();
+      closePopover(); view.querySelector(".tldr-dialog")?.close(); draw();
       scrollTo({top: y, behavior: "auto"});
       view.querySelector(lensLink ? `[data-lens="${def.id}"]` : `[data-story="${story.id}"]`)?.focus({preventScroll: true});
       return;
     }
-    const tldrToggle = event.target.closest(".tldr-toggle");
-    if (tldrToggle) {
-      lensState.tldr = !lensState.tldr;
-      const box = tldrToggle.closest(".fw-tldr");
-      box.classList.toggle("is-open", lensState.tldr);
-      tldrToggle.setAttribute("aria-expanded", String(lensState.tldr));
-      tldrToggle.querySelector(".tldr-hint").textContent = lensState.tldr ? "Hide" : "The whole story in eight lines";
-      return;
-    }
+    const bolt = event.target.closest("[data-tldr]");
+    if (bolt) { openTldr(stories.find(x => x.id === bolt.dataset.tldr), bolt); return; }
     const concept = event.target.closest(".concept");
     if (concept) {
       const open = concept.getAttribute("aria-expanded") === "true";

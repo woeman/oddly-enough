@@ -85,7 +85,7 @@ Each lens entry also carries:
 
 Inside any reading, `{{concept-id}}` or `{{concept-id|shown text}}` marks a concept. The id must exist in `data/news/concepts.json` with `name`, `gist`, `who`, `work` and `year`; the validator rejects unknown ids. Add a concept only when its origin can be named accurately.
 
-Story-level `tldr`: `{"line": "one or two sentences, under 140 characters", "lenses": {"<framework id>": "one punchline under 90 characters", …}}`. It appears under the story title, ordered by fit, with Frosted lenses folded into an "asleep" line.
+Story-level `tldr`: `{"line": "one or two sentences, under 140 characters", "verdict": "one poetic, brutally blunt sentence naming the lenses that matter and the ones that don't (lens names are highlighted by fit automatically)", "lenses": {"<framework id>": "one punchline under 90 characters", …}}`. It opens from the ⚡ beside each story title as a card over a dimmed page, with lenses ordered by fit and Frosted lenses folded into an "asleep" line.
 
 Prism also takes `cards`: `{"<thinker>": {"verdict": "one or two words", "watch": "the next thing they'd look at", "spar": "<another Prism thinker>"}}`. These appear under the thinker card.
 
