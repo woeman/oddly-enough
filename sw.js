@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}1d013c296c`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}19468814d6`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -53,7 +53,7 @@ const SHELL_URLS = [
   "./prototypes.css?v=26b0b93359",
   "./doomer.css?v=f4ebe08316",
   "./js/doomer.js?v=2467eaec4b",
-  "./shell.css?v=98ab1e082c",
+  "./shell.css?v=8258d1e968",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=085ee1cbe7",
   "./proprietors-note.html",
