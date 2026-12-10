@@ -144,21 +144,9 @@ html[data-cover="lunar"] { --jacket:url("./art/theme-backdrops/lunar.webp"); --j
   html[data-cover="ripple"] .mast-signature { justify-content:center; }
   html[data-cover="ripple"] .mast-subtitle { margin-top:6px; }
   body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast { display:block; }
-  body.observatory[data-mode="news"]:has(cedent-folio) .mast-print,
-  body.observatory.note-page .mast-print,
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print {
+  body.observatory.note-page .mast-print {
     display:flex; min-height:64px; padding:8px 18px;
   }
-  body.observatory[data-mode="news"]:has(cedent-folio) .mast-subtitle,
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-subtitle { display:none; }
-  body.observatory[data-mode="news"]:has(cedent-folio) .wordmark,
-  body.observatory:has(#protoView:not([hidden]) .yh-story) .wordmark { width:clamp(130px,23vw,245px); }
-  html.has-jacket body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast::before,
-  html.has-jacket body.observatory:has(#protoView:not([hidden]) .yh-story) .observatory-mast::before {
-    background-position:right center; background-size:auto 100%;
-  }
-  html.has-jacket body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-actions,
-  body.observatory[data-mode="news"]:has(cedent-folio) .mast-actions { position:absolute; }
 
 }
 body.observatory .dock.modes .theme-trigger,
@@ -214,8 +202,6 @@ body.observatory .dock.modes .theme-trigger:hover,.note-page .theme-trigger:hove
   html.has-jacket body.observatory .mast-print { min-height:clamp(126px,35vw,214px); }
   html.has-jacket .mast-actions a,html.has-jacket .mast-actions button { min-height:36px; }
   html.has-lettering body.observatory .mast-actions { top:5px; left:6px; }
-  html.has-jacket body.observatory[data-mode="news"]:has(cedent-folio) .mast-print,
-  html.has-jacket body.observatory:has(#protoView:not([hidden]) .yh-story) .mast-print { min-height:52px; }
   html.has-jacket .mast-signature .mast-subtitle { font-size:7px; }
   #theme-picker { padding:14px; }
 }
