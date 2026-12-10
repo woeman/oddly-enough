@@ -36,7 +36,7 @@ export const rayInk = index => `color-mix(in srgb, var(--chart-primary) ${100 - 
 function prism(def, data) {
   const n = def.positions.length;
   const apex = [140, 40], base = [[80, 206], [200, 206]];
-  const exit = [168, 124];
+  const exit = [170, 124];
   const rays = def.positions.map((p, i) => {
     const y = 22 + i * (204 / (n - 1)), x = 252;
     const focus = data?.focus === p.key;
@@ -46,11 +46,15 @@ function prism(def, data) {
       <text x="${x + 30}" y="${y + 5}" class="fo-ray-label">${esc(p.key)}</text>${focus ? `<g class="fo-flame" transform="translate(${x + 34 + p.key.length * 8.4} ${y - 9}) scale(.6)"><path d="M12 2.5c1 3.2 4.8 5.4 4.8 10.1A4.8 4.8 0 0 1 12 21.5a4.8 4.8 0 0 1-4.8-4.9c0-2.4 1.2-3.9 2.4-5.1.2 1.6.9 2.7 2 3.2-.6-3.6.7-7.4.4-12.2Z"/></g>` : ""}</g>`;
   }).join("");
   return `<svg class="fo-svg" viewBox="0 0 400 246" aria-hidden="true">
-    <defs><linearGradient id="foGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset=".55" stop-color="#bfe3ef" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".32"/></linearGradient></defs>
-    <path d="M6 140L114 120" class="fo-beam" pathLength="100"/>
-    ${rays}
+    <defs><linearGradient id="foGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--chart-paper)"/><stop offset=".45" stop-color="var(--glass-light)"/><stop offset="1" stop-color="var(--glass-shadow)"/>
+    </linearGradient></defs>
+    <path d="M6 140L110 124" class="fo-beam" pathLength="100"/>
+    <path d="M140 40l14 -9 60 166 -14 9Z" class="fo-glass-side"/>
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
-    <path d="M${apex}L${base[0]}" class="fo-glass-edge"/>
+    <path d="M138 61l-14 38m9-10-5 14M153 47l47 130" class="fo-glass-highlight"/>
+    <path d="M110 124L170 124" class="fo-through"/>
+    ${rays}
   </svg>${data?.focus ? `<p class="fo-caption fo-sharpest">Sharpest on this story: <b>${esc(data.focus)}</b></p>` : ""}`;
 }
 
