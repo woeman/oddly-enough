@@ -44,7 +44,8 @@ function dateLabel(iso) {
 
 async function getJSON(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(path).then(response => {
+    // Revalidate edition data and separate it from earlier app-shell HTTP caches.
+    cache.set(path, fetch(`${path}?v=23`, {cache: "no-cache"}).then(response => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));

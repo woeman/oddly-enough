@@ -134,3 +134,5 @@ Cedent No. 4 was imported from `woeman/sunday-papers/site/library/cedent/no-4.ht
 Publication ordering uses `dateISO` / `publishedAt` metadata. New Cedent issues belong at the top of `data/cedent/index.json`; supply dates, topics, section labels and optional `briefings` to update the dashboard. This is an imported publication archive, not an automatic live-news synchronisation.
 
 Edition 22 includes the news module, stylesheet and Cedent No. 4 in the service-worker shell. Existing artwork and other reading modes are retained. For a manual responsive check, open `tests/news-preview.html`, choose 320, 390 or 900 pixels, navigate within the embedded app and select **Check layout**. The preview is excluded from indexing and is not linked in the app navigation.
+
+Edition 23 revalidates the news data and versions its cache URLs with the app shell. This prevents an existing browser HTTP cache from pairing the new dashboard with an older Cedent index.
