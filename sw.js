@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v40-fw7-cols1-note1-doomer4-night1`;
+const CACHE_NAME = `${CACHE_PREFIX}v40-fw7-cols1-note1-doomer4-night2`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -50,7 +50,7 @@ const SHELL_URLS = [
   "./data/news/desk.json?v=29",
   "./data/news/interim.json?v=29",
   "./prototypes.css?v=doomer1",
-  "./doomer.css?v=night1",
+  "./doomer.css?v=night2",
   "./js/doomer.js?v=doomer4",
   "./js/disclaimer.js?v=19",
   "./js/feed-columns.js?v=cols1",
