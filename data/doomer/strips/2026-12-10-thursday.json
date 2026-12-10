@@ -1,0 +1,489 @@
+{
+  "id": "2026-12-10-thursday",
+  "date": "2026-12-10",
+  "title": {
+    "en": "Three Thursday sketches",
+    "ru": "Три наброска одного четверга"
+  },
+  "dek": {
+    "en": "In which interest rates rise, a chief executive is paid one dollar, a football match ends in nothing, and a man in Wollongong takes all three personally.",
+    "ru": "в которых повышается ставка, генеральному директору платят доллар, футбольный матч оканчивается ничем, а один человек в Вуллонгонге принимает всё это на свой счёт."
+  },
+  "sections": [
+    {
+      "id": "before-you-begin",
+      "number": 0,
+      "title": {
+        "en": "Before you begin",
+        "ru": "Прежде чем начать"
+      },
+      "cards": [
+        {
+          "kind": "aside",
+          "en": [
+            "Before you go any further, you should know that nothing good happens in the following pages. A man buys biscuits. A coin goes into a trolley and comes out again. Three socks are thrown at a basket. If you were hoping for triumph, romance or a satisfying end to the international situation, I can only suggest the business pages, where things are at least reported as though they make sense."
+          ],
+          "ru": [
+            "Прежде чем читать дальше, вам надлежит знать, что на следующих страницах не случится ровным счётом ничего хорошего. Человек покупает печенье. Монета входит в тележку и выходит обратно. Три носка летят в корзину. Если вы надеялись на триумф, на любовную историю или хотя бы на сколько-нибудь удовлетворительную развязку международного положения, могу лишь отослать вас к деловым страницам: там о происходящем по крайней мере пишут так, будто в нём есть смысл."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ample-reserves",
+      "number": 1,
+      "title": {
+        "en": "Ample Reserves",
+        "ru": "Резервы в достатке"
+      },
+      "setting": {
+        "en": "Wollongong · The biscuit aisle",
+        "ru": "Вуллонгонг · Отдел печенья"
+      },
+      "cards": [
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-outside-woolies.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "Lev stands under a supermarket awning in the rain at dusk, reading his phone beside a row of trolleys.",
+            "ru": "Лев стоит под навесом супермаркета в дождливых сумерках и читает новости в телефоне; рядом выстроились тележки."
+          },
+          "en": [
+            "Twelve people in Washington had voted to raise interest rates. Lev heard about it outside Woolies, where he had been sent for biscuits, which was a more important mission than it sounds and a less important one than he believed.",
+            "“Put it in,” said his flatmate. “I’ll get the milk.”",
+            "Lev put his only dollar into the trolley."
+          ],
+          "ru": [
+            "Двенадцать человек в Вашингтоне проголосовали за повышение процентной ставки. Лев узнал об этом у дверей «Вулиз», куда его послали за печеньем, — поручение более важное, чем кажется, и менее важное, чем полагал он сам.",
+            "— Опускай, — сказал сосед по квартире. — Я за молоком.",
+            "Лев опустил в тележку свой единственный доллар."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-the-coin.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "Lev pushes a gold coin into the lock of a wet shopping trolley.",
+            "ru": "Лев вставляет золотистую монету в замок мокрой магазинной тележки."
+          },
+          "en": [
+            "His reserves, which consisted of one dollar, were now held by a trolley, and would be released only when the trolley came back. I am told this is roughly how the banking system works, though the banking system has more trolleys. The statement from Washington promised that reserves would remain ample, a word which here means “enough, in the opinion of people who have never run out.”"
+          ],
+          "ru": [
+            "Его резервы, состоявшие из одного доллара, теперь удерживала тележка, и высвободить их можно было лишь вместе с её возвращением. Мне говорили, что примерно так устроена банковская система, хотя тележек у неё больше. Заявление из Вашингтона обещало, что резервы останутся достаточными, — слово, которое в данном случае означает «хватает, по мнению людей, у которых никогда ничего не кончалось»."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-the-statement.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "Lev reflected in a supermarket fridge door, reading his phone.",
+            "ru": "Лев отражается в дверце магазинного холодильника, уткнувшись в телефон."
+          },
+          "en": [
+            "He read the statement twice. It is my unhappy duty to tell you what it left out. In the days before, the President had emailed members of the board to ask for a cut. The chairman said he had heard about this from them, the way one hears about weather. The twelve raised rates anyway. I have sent emails like the President’s, demanding things of people who owed me nothing, and I can report that they work about as well as his did."
+          ],
+          "ru": [
+            "Он перечитал заявление дважды. Мой печальный долг — сообщить вам, о чём в нём умолчали. За несколько дней до того Президент писал членам правления, требуя снизить ставку. Председатель сказал, что узнал об этом от них, — так узнают о погоде. Двенадцать всё равно подняли ставку. Мне и самому случалось писать подобные письма, требуя чего-то от людей, которые ничем мне не были обязаны, и могу засвидетельствовать: действуют они примерно так же, как подействовало его."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-chocolate.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "A hand hovers over a packet of chocolate biscuits on a shelf.",
+            "ru": "Рука замерла над пачкой шоколадного печенья на полке."
+          },
+          "en": [
+            "At home there were three plain biscuits, one of them structural. It was holding up the other two.",
+            "Inside, the chocolate ones cost eighty cents more. Lev held his hand above them while he considered the international situation. This is a phrase people use when they would like their hesitation to seem larger than eighty cents."
+          ],
+          "ru": [
+            "Дома оставалось три простых печенья, одно из них — несущее. На нём держались два других.",
+            "В магазине шоколадное стоило на восемьдесят центов дороже. Лев занёс над ним руку и задумался о международном положении. Так говорят, когда хотят, чтобы нерешительность казалась весомее восьмидесяти центов."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-the-milk.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "In a bright supermarket aisle, the flatmate holds up a bottle of milk to Lev.",
+            "ru": "В ярко освещённом проходе сосед протягивает Льву бутылку молока."
+          },
+          "en": [
+            "His flatmate came back with the milk.",
+            "“Mum’s coming. Get the good ones.”",
+            "I should explain that this is the moment every central bank fears. It is not a war, or a crash, or a sudden collapse in the price of copper. It is someone you live with, holding milk, asking nicely. The twelve in Washington had been asked by the most powerful man in the world. Lev had been asked by someone holding two litres of full cream."
+          ],
+          "ru": [
+            "Вернулся сосед с молоком.",
+            "— Мама едет. Бери хорошее.",
+            "Должен пояснить, что именно этого мгновения страшится всякий центральный банк. Не войны, не краха и не внезапного обвала цен на медь, а того, кто живёт с тобой под одной крышей, держит в руках молоко и вежливо просит. Двенадцать в Вашингтоне выслушали просьбу самого могущественного человека на свете. Льва попросил человек с двумя литрами цельного молока."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/01-the-bus.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "Lev on a night bus, rain on the window.",
+            "ru": "Лев в вечернем автобусе; по стеклу стекает дождь."
+          },
+          "en": [
+            "He paid the extra eighty cents. The twelve had held out against a president. Lev had lasted eleven minutes against a flatmate. He laid the packet face down in the trolley, which is the posture of a policy that has been abandoned and would rather the other shoppers didn’t know.",
+            "I will not tell you what happened to the plain biscuits. You will find out at half past seven, and so will they."
+          ],
+          "ru": [
+            "Он доплатил восемьдесят центов. Двенадцать устояли перед президентом. Лев продержался против соседа одиннадцать минут. Он положил пачку в тележку лицом вниз — в позе политического курса, от которого отказались и о котором предпочли бы не извещать прочих покупателей.",
+            "Я не скажу вам, что сталось с простым печеньем. Вы узнаете это в половине восьмого — и оно тоже."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-exit-package",
+      "number": 2,
+      "title": {
+        "en": "The Exit Package",
+        "ru": "Выходное пособие"
+      },
+      "setting": {
+        "en": "Wollongong · The trolley bay",
+        "ru": "Вуллонгонг · Стоянка тележек"
+      },
+      "cards": [
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/02-trolley-bay.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "Lev stands alone beside a long trolley bay in the rain.",
+            "ru": "Лев стоит один у длинной стоянки тележек под дождём."
+          },
+          "en": [
+            "At the checkout, Lev’s phone told him that the chief executive of Nvidia, one of the most valuable companies on earth, would be paid one US dollar a year. Lev took stock of his own career, a phrase which here means “patted his pockets.” They were empty. His dollar was still being held by the trolley, pending his return."
+          ],
+          "ru": [
+            "У кассы телефон сообщил Льву, что генеральный директор Nvidia, одной из самых дорогих компаний на земле, будет получать один доллар США в год. Лев подвёл итоги собственной карьеры, что в данном случае означает «похлопал себя по карманам». Карманы были пусты. Его доллар по-прежнему удерживала тележка — вплоть до его возвращения."
+          ]
+        },
+        {
+          "kind": "panel",
+          "scene": "A cross-section of a building: Lev on the ground floor holding one coin; upstairs, out of frame, a glow of enormous wealth.",
+          "en": [
+            "It is a curious feature of the modern economy that the very rich and the very skint can be on the same base salary. The difference lies in the word “base”: the part of the money nobody important ever looks at. Lev’s entire fortune was base. The chief executive’s was mostly upstairs."
+          ],
+          "ru": [
+            "Любопытная черта современной экономики: очень богатые и совсем безденежные могут состоять на одном и том же базовом окладе. Разница кроется в слове «базовый», то есть в той части денег, на которую никто из важных людей никогда не смотрит. Всё состояние Льва было базовым. Состояние директора располагалось главным образом этажом выше."
+          ]
+        },
+        {
+          "kind": "panel",
+          "scene": "A crumpled draft manuscript with a paragraph crossed out twice, the crossed-out words creeping back across the page.",
+          "en": [
+            "I had hoped to skip the next part. I have tried to skip it twice already, in drafts you will never see, and both times it crept back in, a habit it shares with the chief executive. In November he resigned while his board looked into the sort of things boards look into. Leaving cost him a hundred and eighty-nine million dollars in shares he had not yet been given. Twelve days later he was back."
+          ],
+          "ru": [
+            "Я надеялся пропустить следующую часть. Я уже дважды пытался её вычеркнуть — в черновиках, которых вы никогда не увидите, — и оба раза она прокрадывалась обратно; эту привычку она разделяет с генеральным директором. В ноябре он подал в отставку, пока совет директоров изучал то, что обыкновенно изучают советы директоров. Уход стоил ему ста восьмидесяти девяти миллионов долларов в акциях, которых ему ещё не выдали. Через двенадцать дней он вернулся."
+          ]
+        },
+        {
+          "kind": "panel",
+          "scene": "A row of shopping trolleys standing in a dignified line, like elders in a portrait gallery.",
+          "en": [
+            "He is not the first. Steve Jobs also left and came back, though it took him twelve years rather than twelve days, and he too settled on a salary of one dollar. The dollar, it seems, is the customary fee for coming back. Trolleys, which are older and wiser institutions, give it back to you."
+          ],
+          "ru": [
+            "Он не первый. Стив Джобс тоже ушёл и вернулся, хотя на это у него ушло двенадцать лет, а не двенадцать дней, и он тоже согласился на оклад в один доллар. Доллар, по всей видимости, — обычная плата за возвращение. Тележки, учреждения более древние и мудрые, этот доллар отдают обратно."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/02-the-fleet.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "Lev pushes a single trolley across a wet car park.",
+            "ru": "Лев толкает одну-единственную тележку через мокрую парковку."
+          },
+          "en": [
+            "For the next four minutes Lev directed a vehicle fleet across the car park. There was one vehicle. Its front left wheel wished to go to Bunnings; the other three had no strong views, which is how most boards are assembled. The chocolate biscuits rode in the child seat, face down. I will not pretend Lev was fully in control. Neither are most chief executives, but they have people to push the other wheels."
+          ],
+          "ru": [
+            "Следующие четыре минуты Лев вёл автопарк через всю парковку. Автопарк состоял из одной единицы. Её переднее левое колесо стремилось в «Баннингс»; у прочих трёх твёрдых убеждений не было — так и комплектуется большинство советов директоров. Шоколадное печенье ехало на детском сиденье лицом вниз. Не стану притворяться, будто Лев полностью владел положением. Большинство генеральных директоров тоже им не владеют, но у них есть люди, которые толкают остальные колёса."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/02-exit-package.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "A coin rests in an open palm.",
+            "ru": "Монета лежит на раскрытой ладони."
+          },
+          "en": [
+            "At the bay, the chain clicked and the coin slid into his palm. There was no ceremony, no filing and no investigation.",
+            "*His exit package was also one dollar.*",
+            "He, too, had left and come back. Nobody mentioned shares."
+          ],
+          "ru": [
+            "На стоянке щёлкнула цепочка, и монета скользнула ему в ладонь. Ни церемонии, ни отчётности, ни расследования.",
+            "*Его выходное пособие тоже составило один доллар.*",
+            "Он тоже ушёл и вернулся. Об акциях никто не заговаривал."
+          ]
+        },
+        {
+          "kind": "aside",
+          "en": [
+            "A hundred and eighty-nine million dollars, at Woolies prices, is about two hundred and thirty-six million chocolate-biscuit upgrades, before conversion. I once lost a dollar to a trolley myself, at the top of a hill in a town I will not name, in a year I try not to count. The trolley went down the hill. The dollar went with it. A dollar you get back is not nothing. For most of us it is the only exit package there will ever be. Hold it the way Lev carried the biscuits on the bus home: tightly, and face down."
+          ],
+          "ru": [
+            "Сто восемьдесят девять миллионов долларов по ценам «Вулиз» — это примерно двести тридцать шесть миллионов переходов с простого печенья на шоколадное, без учёта конвертации. Я и сам однажды лишился доллара из-за тележки — на вершине холма, в городе, который не стану называть, в году, который стараюсь не считать. Тележка покатилась под гору. Доллар — вместе с ней. Доллар, который к вам вернулся, — не пустяк. Для большинства из нас это единственное выходное пособие, какое когда-либо будет. Держите его так, как Лев вёз печенье в автобусе домой: крепко и лицом вниз."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-woodwork",
+      "number": 3,
+      "title": {
+        "en": "The Woodwork",
+        "ru": "Каркас ворот"
+      },
+      "setting": {
+        "en": "Wollongong · The domestic league",
+        "ru": "Вуллонгонг · Домашнее первенство"
+      },
+      "cards": [
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/03-highlights.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "Lev sits at a small table beside a closed laptop, staring out of the window.",
+            "ru": "Лев сидит за столиком у закрытого ноутбука и смотрит в окно."
+          },
+          "en": [
+            "That afternoon Lev watched the highlights. Real Betis, who had scored six against Atlético Madrid on Sunday, hit the woodwork three times against Como and did not score at all. Nil–nil. Lev closed the laptop and sat for a while with what this implied about effort."
+          ],
+          "ru": [
+            "После обеда Лев смотрел обзор матча. «Реал Бетис», в воскресенье забивший шесть мячей «Атлетико», трижды попал в каркас ворот «Комо» и не забил ни разу. Ноль — ноль. Лев закрыл ноутбук и некоторое время сидел, размышляя о том, что из этого следует применительно к усилиям."
+          ]
+        },
+        {
+          "kind": "panel",
+          "scene": "A gleaming aluminium goalpost with a faded wooden ghost of an older goalpost behind it.",
+          "en": [
+            "“The woodwork” is a term which here means “the aluminium.” Goalposts have not been made of wood for many years, but football, like central banking and my own family, prefers to describe things as they were rather than as they are. Como, for their part, had now gone three matches without scoring, a first under their manager. Their best chance was cleared off the line by a Betis player, who for that moment was the woodwork, only more pleased about it."
+          ],
+          "ru": [
+            "Англичане называют каркас ворот «деревом», что в данном случае означает «алюминий». Штанги давно не делают из дерева, но футбол, подобно центральным банкам и моей собственной семье, предпочитает описывать вещи такими, какими они были, а не такими, каковы они есть. «Комо», со своей стороны, провёл уже третий матч кряду без забитых мячей — впервые при нынешнем тренере. Лучший их момент снял с линии игрок «Бетиса», который на это мгновение сам сделался каркасом ворот, только куда более довольным."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/03-the-throw.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "Lev hurls a rolled sock across a laundry towards a wicker basket.",
+            "ru": "Лев швыряет скатанный носок через прачечную в плетёную корзину."
+          },
+          "en": [
+            "Across the laundry sat a basket. It was unmarked. He had time, space and three rolled socks."
+          ],
+          "ru": [
+            "В дальнем углу прачечной стояла корзина. Её никто не опекал. У него было время, пространство и три скатанных носка."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/03-away-point.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "A sock rolls out through a gap in the wicker basket, two others lying on the floor.",
+            "ru": "Носок выкатывается сквозь щель в плетёной корзине; два других лежат на полу."
+          },
+          "en": [
+            "The first came back off the rim. The second struck the hinge. The third landed inside, then rolled out through a gap in the wicker.",
+            "Lev stayed very still.",
+            "“An away point,” he said eventually."
+          ],
+          "ru": [
+            "Первый отскочил от края. Второй ударился о петлю крышки. Третий упал внутрь — и выкатился сквозь щель в плетении.",
+            "Лев застыл.",
+            "— Очко в гостях, — произнёс он наконец."
+          ]
+        },
+        {
+          "kind": "aside",
+          "en": [
+            "I am sorry to report that the Betis player who struck both the post and the crossbar was sent off in stoppage time for elbowing a Como player. This is what happens when you hit the frame of things too often: eventually you hit someone. I mention it only so you understand why Lev, after the third sock, did not throw anything else. He knew his limits, which is more than can be said for several people in this story, and at least one in Seville."
+          ],
+          "ru": [
+            "С прискорбием сообщаю, что игрок «Бетиса», попавший и в штангу, и в перекладину, в компенсированное время был удалён за удар локтем игрока «Комо». Вот что бывает, когда слишком часто бьёшь в каркас вещей: рано или поздно попадаешь в человека. Упоминаю об этом лишь затем, чтобы вы поняли, отчего Лев после третьего носка больше ничего не бросал. Он знал свои пределы, чего не скажешь о нескольких действующих лицах этой истории и по меньшей мере об одном человеке в Севилье."
+          ]
+        },
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/03-new-manager.webp",
+          "width": 623,
+          "height": 623,
+          "alt": {
+            "en": "The flatmate drops the socks into the basket while Lev watches.",
+            "ru": "Сосед складывает носки в корзину, а Лев наблюдает."
+          },
+          "en": [
+            "His flatmate walked over and put the socks in.",
+            "*A change of manager had produced an immediate result.*"
+          ],
+          "ru": [
+            "Сосед подошёл и положил носки в корзину.",
+            "*Смена тренера принесла немедленный результат.*"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "half-past-seven",
+      "number": 4,
+      "title": {
+        "en": "Half past seven",
+        "ru": "Половина восьмого"
+      },
+      "setting": {
+        "en": "Wollongong · The plate",
+        "ru": "Вуллонгонг · Тарелка"
+      },
+      "cards": [
+        {
+          "kind": "panel",
+          "picture": "art/doomer/2026-12-10/04-the-plate.webp",
+          "width": 623,
+          "height": 414,
+          "alt": {
+            "en": "A plate of chocolate biscuits and mugs of tea on a kitchen table.",
+            "ru": "Тарелка шоколадного печенья и чашки чая на кухонном столе."
+          },
+          "en": [
+            "At seven, Mum arrived. The plate held the chocolate biscuits and, at its edge, the structural one. It had been relieved of its duties that afternoon and had broken under the strain, as structural things often do once nobody needs them.",
+            "His mother took a second biscuit. Then she turned the plate round so the broken one faced her."
+          ],
+          "ru": [
+            "В семь приехала мама. На тарелке лежало шоколадное печенье, а с краю — то самое, несущее. Днём его освободили от обязанностей, и оно треснуло под тяжестью, как нередко трескается всё несущее, едва в нём перестают нуждаться.",
+            "Мама взяла второе печенье. Потом повернула тарелку так, чтобы сломанное оказалось к ней."
+          ]
+        },
+        {
+          "kind": "panel",
+          "scene": "Mum, small and dignified, eating the broken biscuit; on the wall behind her, a faint shadow shaped like a central bank's columned facade.",
+          "en": [
+            "There is a name for the person who takes the broken one so that nobody else has to. Economists call it the lender of last resort. Everyone else calls it Mum. Central banks were invented to do this for whole countries, and on the whole they do it less graciously.",
+            "*By half past seven there were ample crumbs. Nobody had voted for them.*"
+          ],
+          "ru": [
+            "Есть название для того, кто берёт сломанное, чтобы никому другому не пришлось. Экономисты называют его кредитором последней инстанции. Все остальные называют его мамой. Центральные банки придуманы затем, чтобы делать то же самое для целых стран, и делают они это, в общем, с куда меньшим изяществом.",
+            "*К половине восьмого крошек было в достатке. За них никто не голосовал.*"
+          ]
+        },
+        {
+          "kind": "aside",
+          "en": [
+            "If you are still reading, I am sorry. I did warn you. The twelve people in Washington have gone home. The chief executive is back at work for a dollar a year, no trolley required. Betis and Como are level on points. The coin is in Lev’s pocket, the socks are in the basket, and somewhere at the bottom of a hill I will not describe, a trolley I once knew has finally come to rest."
+          ],
+          "ru": [
+            "Если вы всё ещё читаете, мне жаль. Я ведь предупреждал. Двенадцать человек в Вашингтоне разошлись по домам. Генеральный директор вернулся к работе за доллар в год, и никакой тележки ему для этого не понадобилось. «Бетис» и «Комо» идут вровень по очкам. Монета у Льва в кармане, носки в корзине, а где-то у подножия холма, который я не стану описывать, наконец обрела покой тележка, которую я когда-то знал."
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": {
+    "intro": {
+      "en": "The facts below are as reported on Thursday 10 December 2026, Sydney time. This card stays dry on purpose: the plain facts are the straight man.",
+      "ru": "Ниже — факты в том виде, в каком о них сообщалось в четверг, 10 декабря 2026 года, по сиднейскому времени. Эта карточка нарочито суха: голые факты здесь играют роль серьёзного партнёра."
+    },
+    "items": [
+      {
+        "section": "ample-reserves",
+        "en": "At 6 am Sydney time, the US Federal Reserve raised its target range by a quarter point to 4.00–4.25%. The vote was 12–0. In the days before, President Trump emailed Fed board members to push for lower rates, and Chair Kevin Warsh said he heard about it from them. Lev and the biscuits belong to the comic.",
+        "ru": "В 6 утра по сиднейскому времени Федеральная резервная система США повысила целевой диапазон ставки на четверть пункта, до 4,00–4,25 %. Решение принято единогласно, 12 голосами против 0. За несколько дней до этого президент Трамп писал членам совета ФРС, добиваясь снижения ставок; председатель Кевин Уорш сказал, что узнал об этом от них. Лев и печенье принадлежат комиксу.",
+        "source": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/"
+      },
+      {
+        "section": "the-exit-package",
+        "en": "In a filing reported on Thursday morning in Sydney, Nvidia disclosed that Jensen Huang will receive a US$1 base salary through fiscal 2028, after deductions for employee benefit contributions, with no new cash or equity incentive awards. He resigned on 11 November and was reinstated effective 23 November. Resigning reportedly cost him about US$189 million in unvested equity. Steve Jobs took a US$1 salary at Apple after returning in 1997, twelve years after he left. The trolley operates in Australian dollars.",
+        "ru": "Согласно документу, о котором сообщили в четверг утром по сиднейскому времени, Nvidia раскрыла, что Дженсен Хуанг будет получать базовый оклад в 1 доллар США до конца 2028 финансового года (за вычетом взносов на льготы для сотрудников), без новых денежных или акционерных поощрений. Он подал в отставку 11 ноября и был восстановлен в должности с 23 ноября. Отставка, по имеющимся сведениям, стоила ему около 189 млн долларов США в акциях, права на которые ещё не наступили. Стив Джобс получал в Apple 1 доллар в год после возвращения в 1997 году, через двенадцать лет после ухода. Тележка принимает австралийские доллары.",
+        "source": "https://www.outlookindia.com/international/nvidia-cuts-jensen-huangs-salary-to-1-through-fiscal-2028-amid-governance-scrutiny"
+      },
+      {
+        "section": "the-woodwork",
+        "en": "Real Betis and Como drew 0–0 in the Champions League in Seville on Wednesday evening, Thursday morning in Sydney. Facundo Bernal hit the crossbar and the post for Betis and was sent off in stoppage time for elbowing Nico Paz. Isco hit the post from a corner. A late Paz effort was cleared off the line. Betis had beaten Atlético Madrid 6–5 in La Liga the Sunday before. The laundry fixture survives only in Lev’s account.",
+        "ru": "«Реал Бетис» и «Комо» сыграли вничью 0:0 в Лиге чемпионов в Севилье в среду вечером, то есть в четверг утром по Сиднею. Факундо Бернал попал за «Бетис» в перекладину и в штангу и в компенсированное время был удалён за удар локтем Нико Паса. Иско попал в штангу с углового. Поздний удар Паса выбили с линии ворот. В предыдущее воскресенье «Бетис» обыграл «Атлетико» со счётом 6:5 в Ла Лиге. Матч в прачечной известен лишь в изложении Льва.",
+        "source": "https://www.uefa.com/uefachampionsleague/match/2049655/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fed raises interest rates again, as Trump demands cuts",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/"
+    },
+    {
+      "title": "Fed raises rates to 4%–4.25% range",
+      "publisher": "Latin Times",
+      "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1 through fiscal 2028",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/international/nvidia-cuts-jensen-huangs-salary-to-1-through-fiscal-2028-amid-governance-scrutiny"
+    },
+    {
+      "title": "Nvidia reinstates Jensen Huang as CEO",
+      "publisher": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/nvidia-reinstates-jensen-huang-1-salary/"
+    },
+    {
+      "title": "Nvidia cuts Huang’s salary to $1 after $189M stock loss",
+      "publisher": "Interesting Engineering",
+      "url": "https://interestingengineering.com/culture/nvidia-jensen-huang-1-dollar-salary-2028"
+    },
+    {
+      "title": "Why did Steve Jobs only make $1 a year?",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/personal-finance/2014/02/01/why-did-steve-jobs-only-make-1-a-year-and-what-you.aspx"
+    },
+    {
+      "title": "Real Betis vs Como match page",
+      "publisher": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/match/2049655/"
+    },
+    {
+      "title": "Betis and Como play out Champions League draw",
+      "publisher": "Flashscore",
+      "url": "https://www.flashscoreusa.com/news/soccer-champions-league-betis-como-report-09-12-2026/xYmONoBT/"
+    },
+    {
+      "title": "Nico Paz: Como must ‘have fun’",
+      "publisher": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/nico-paz-como-must-fun-205000409.html"
+    }
+  ]
+}

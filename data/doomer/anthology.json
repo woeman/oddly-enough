@@ -1,0 +1,33 @@
+{
+  "title": { "en": "D O O M E R", "ru": "Д У М Е Р" },
+  "subtitle": { "en": "An anthology of small catastrophes", "ru": "Антология малых катастроф" },
+  "cover": {
+    "picture": "art/doomer/cover.webp",
+    "width": 311,
+    "height": 414,
+    "alt": {
+      "en": "A young man in a long coat and scarf stands under a supermarket awning at dusk, lit by his phone, while rain falls on the road behind him.",
+      "ru": "Молодой человек в длинном пальто и шарфе стоит под навесом супермаркета в дождливых сумерках, освещённый экраном телефона."
+    }
+  },
+  "overview": {
+    "en": [
+      "If you have opened this anthology in the hope of being cheered up, I must ask you to close it at once and walk briskly in the opposite direction. There is a cheerful book somewhere, very probably with a dog on the cover, and I am sure it is waiting for you.",
+      "D O O M E R is a collection of very small catastrophes. Each one begins with a very large one: an interest rate, a war, an election in a country its hero has never visited, a football match he did not even watch live. The large catastrophe happens far away, to other people, while he is asleep. The small one happens in Wollongong, to Lev, who reads about the large one on his phone and decides, against all available evidence, that it is about him.",
+      "The word “doomer” here means “a person who has read the news before breakfast and has not recovered by lunch.” It does not mean a person to whom anything bad has actually happened. Lev has a flat, a flatmate, a mother who visits on Thursdays and reliable access to biscuits. That is precisely the trouble. Nothing is wrong, and he is devastated about it.",
+      "Every sketch begins with something that really happened, and each set ends with the facts, laid out plainly on a dark card at the back, so that you may see how little they had to do with him. I have checked them myself, which is more than Lev did.",
+      "I would like to tell you that he learns something. I have read ahead, and he does not. The news keeps happening, he keeps taking it personally, and the biscuits keep running out. You have been warned, which is more than the headlines ever do."
+    ],
+    "ru": [
+      "Если вы раскрыли эту антологию в надежде приободриться, я вынужден просить вас немедленно её закрыть и быстрым шагом удалиться в противоположном направлении. Где-то на свете есть весёлая книга — по всей вероятности, с собакой на обложке, — и я не сомневаюсь, что она вас ждёт.",
+      "«Думер» — собрание совсем маленьких катастроф. Каждая из них начинается с катастрофы очень большой: с процентной ставки, с войны, с выборов в стране, где герой ни разу не бывал, с футбольного матча, который он даже не смотрел в прямом эфире. Большая катастрофа случается далеко, с другими людьми и в тот час, когда он спит. Маленькая случается в Вуллонгонге, со Львом, который читает о большой в телефоне и решает, вопреки всем имеющимся сведениям, что она касается лично его.",
+      "Слово «думер» в данном случае означает «человек, прочитавший новости до завтрака и не оправившийся от них к обеду». Оно отнюдь не означает человека, с которым действительно стряслось что-нибудь дурное. У Льва есть квартира, сосед, мама, навещающая его по четвергам, и надёжный доступ к печенью. В этом-то вся беда. Ничего дурного не происходит, и он совершенно этим раздавлен.",
+      "Читатель, чуткий к родной речи, расслышит в этом слове «думу» — и будет прав лишь отчасти. Лев думает много, но это ещё не делает его мыслителем, точно так же как привычка смотреть на дождь не делает человека метеорологом.",
+      "Каждый набросок начинается с того, что действительно произошло на свете, и каждый выпуск завершается фактами, изложенными без затей на тёмной карточке в конце, — дабы вы убедились, сколь мало они имели к нему отношения. Я проверил их сам, чего о Льве не скажешь.",
+      "Мне хотелось бы сообщить вам, что он чему-нибудь научится. Я заглянул вперёд: не научится. Новости продолжают случаться, он продолжает принимать их на свой счёт, а печенье продолжает заканчиваться. Вы предупреждены, а это больше, чем когда-либо делали для вас заголовки."
+    ]
+  },
+  "strips": [
+    "2026-12-10-thursday"
+  ]
+}

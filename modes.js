@@ -1,6 +1,6 @@
 // Oddly Enough · reading modes. COMICS is the original funny-pages feed (app.js);
 // PROTOTYPES, NEWS and UPLINK are drawn here. Routes are hashes so Back and deep links work:
-//   #comics · #prototypes[/yohaku/<language>/<story>|/thicker-papers|/<chapter>|/anthology/<category>/<story>] · #news[/cedent/<edition>[/<page>]] · #uplink
+//   #comics · #prototypes[/yohaku/<language>/<story>|/thicker-papers|/<chapter>|/doomer/<language>/<strip>/<sketch>] · #news[/cedent/<edition>[/<page>]] · #uplink
 (() => {
   const MODES = ["comics", "prototypes", "news", "uplink"];
   const views = {comics: $("#main"), prototypes: $("#protoView"), news: $("#newsView"), uplink: $("#uplinkView")};
@@ -57,7 +57,7 @@
 
   // ---------- PROTOTYPES: independently browsable illustrated collections ----------
   function closePrototypeArt() {
-    for (const id of ["novelPlateDialog", "anthologyPlateDialog"]) {
+    for (const id of ["novelPlateDialog"]) {
       const dialog = document.getElementById(id);
       if (dialog?.open) dialog.close("route");
     }
@@ -67,7 +67,7 @@
     return `<nav class="prototype-shelf" aria-label="Prototype collections"><span>The prototype shelf</span><label for="prototypeCollection"><span>Prototype collection</span><select id="prototypeCollection">
       <option value="yohaku"${collection === "yohaku" ? " selected" : ""}>Yohaku · 余白について</option>
       <option value="thicker-papers"${collection === "thicker-papers" ? " selected" : ""}>Thicker Papers · ${novelEdition ? "Unlocked" : "Locked"}</option>
-      <option value="anthology"${collection === "anthology" ? " selected" : ""}>Satirical Anthology · 25 stories</option>
+      <option value="doomer"${collection === "doomer" ? " selected" : ""}>D O O M E R · Д У М Е Р</option>
     </select></label></nav>`;
   }
 
@@ -81,9 +81,9 @@
   async function showPrototypes(parts) {
     const hash = location.hash;
     const isCurrent = () => current === "prototypes" && location.hash === hash;
-    if (parts[0] === "anthology") {
-      const {showAnthology} = await import("./js/anthology.js?v=19");
-      if (isCurrent()) await showAnthology(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("anthology"), isCurrent});
+    if (parts[0] === "doomer") {
+      const {showDoomer} = await import("./js/doomer.js?v=doomer1");
+      if (isCurrent()) await showDoomer(views.prototypes, parts.slice(1), {navigation: prototypeNavigation("doomer"), isCurrent});
     } else if (parts[0] === "thicker-papers" || /^\d+$/.test(parts[0] || "")) {
       await showNovel(parts[0] === "thicker-papers" ? parts[1] : parts[0], isCurrent);
     } else {
