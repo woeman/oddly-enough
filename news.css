@@ -411,8 +411,10 @@
 #newsView .ced-body .byline { color: #ebc699; font-size: 11px; line-height: 1.5; }
 #newsView .ced-body h4 { color: #efcaa0; }
 #newsView .ced-body :is(ul, dl) { font-size: 16px; line-height: 1.6; }
-#newsView .ced-body :is(a, td, th) { overflow-wrap: anywhere; }
-#newsView .ced-body .ck-table { border: 1px solid #4a666c; border-bottom: 0; }
+#newsView .ced-body a { overflow-wrap: anywhere; }
+#newsView .ced-body :is(td, th) { overflow-wrap: normal; word-break: normal; }
+#newsView .ced-body .ck-table table { min-width: 480px; }
+#newsView .ced-body .ck-table { scrollbar-color: #a8b2a0 #102831; border: 1px solid #4a666c; border-bottom: 0; }
 #newsView .ced-body .ck-table th { color: #edc894; background: #1c3540; }
 #newsView .ced-body .ck-table :is(th, td) { border-bottom-color: #456067; }
 #newsView .cedent-pager {
@@ -478,6 +480,7 @@
   #newsView .cedent-reader .paper-masthead { padding: 18px 15px; }
   #newsView .cedent-section { padding: 20px 15px; }
   #newsView .ced-body p { font-size: 17px; line-height: 1.7; }
+  #newsView .ced-body .ck-table::before { content: "Scroll sideways to read the full table →"; display: block; position: sticky; left: 0; width: fit-content; max-width: 100%; padding: 8px; color: #e6c69b; font: 10px/1.4 ui-monospace, monospace; }
   #newsView .ced-body :is(.ck-note, .ck-s) { font-size: 13px; }
   #newsView .ced-body .byline { font-size: 10px; }
   #newsView .cedent-pager { gap: 8px; }
