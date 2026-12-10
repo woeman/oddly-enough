@@ -3,6 +3,8 @@
   'use strict';
   const covers = {cedent:'Cedent Blue', fire:'Matchbox'};
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};
+  const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', plum:'Midnight plum'};
+  const sectionPalettes = {today:'brass', comics:'terracotta', news:'cedent', uplink:'signal', yohaku:'teal', doomer:'plum', 'thicker-papers':'archive'};
   const chartRoles = {primary:'First series', secondary:'Second series', paper:'Chart paper', labels:'Labels', grid:'Gridlines'};
   const scopes = {
     all:['Whole site', ''], today:['Today','#todayView'], comics:['Comics','#main, #lightbox'],
@@ -51,11 +53,12 @@
       const value = saved?.charts?.cedent?.[role];
       if (hex(value)) charts.cedent[role] = value;
     }
-    return {backdrop, cover:matchbox ? 'fire' : 'cedent', charts, motion:saved?.motion !== false,
+    return {palette:known(palettes,saved?.palette) ? saved.palette : 'auto', backdrop, cover:matchbox ? 'fire' : 'cedent', charts, motion:saved?.motion !== false,
       brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight),
       fade:level('fade',saved?.fade), expanded:saved?.expanded === true, inks:readInks(saved?.inks)};
   }
   let prefs = read();
+  let section = 'news'; // Shared stationery for the standalone proprietor’s note.
   let canvas, dialog, opener, effects, loading, toggle, inkStyle;
   const controls = () => dialog.querySelector('form').elements;
   function store() {
@@ -116,7 +119,7 @@
   function apply() {
     const {cover, backdrop, motion, expanded} = prefs;
     const animated = backdrop === 'magma';
-    root.dataset.theme = 'cedent';
+    root.dataset.theme = prefs.palette === 'auto' ? sectionPalettes[section] : prefs.palette;
     root.dataset.cover = cover;
     root.dataset.backdrop = backdrop;
     root.dataset.stock = animated ? 'illustrated' : 'plain';
@@ -141,6 +144,7 @@
     }
     if (dialog) {
       const form = controls();
+      form.palette.value = prefs.palette;
       form.backdrop.value = backdrop;
       form.cover.value = cover;
       form.motion.checked = animated && motion && !reducedMotion.matches;
@@ -151,18 +155,26 @@
   function save() { store(); apply(); }
   const page = new URL(location.href);
   const params = page.searchParams;
-  if (['backdrop','masthead','theme'].some(key => params.has(key))) {
+  if (['backdrop','masthead','theme','palette'].some(key => params.has(key))) {
     const oldTheme = params.get('theme');
     if (oldTheme) {
+      prefs.palette = 'cedent';
       prefs.backdrop = oldTheme === 'magma' ? 'magma' : 'paper';
       prefs.cover = oldTheme === 'matchbox' ? 'fire' : 'cedent';
     }
+    if (known(palettes, params.get('palette'))) prefs.palette = params.get('palette');
     if (params.has('backdrop')) prefs.backdrop = params.get('backdrop') === 'magma' ? 'magma' : 'paper';
     if (params.has('masthead')) prefs.cover = ['fire','matchbox'].includes(params.get('masthead')) ? 'fire' : 'cedent';
     store();
-    for (const key of ['backdrop','masthead','theme']) params.delete(key);
+    for (const key of ['backdrop','masthead','theme','palette']) params.delete(key);
     history.replaceState(history.state, '', page);
   }
+  document.addEventListener('oddly-section', event => {
+    if (known(sectionPalettes, event.detail) && event.detail !== section) {
+      section = event.detail;
+      apply();
+    }
+  });
   apply();
 
   function preview(on) {
@@ -187,8 +199,9 @@
     const chartInputs = Object.entries(chartRoles).map(([role,label]) =>
       '<label class="ink-field">'+label+'<input type="color" data-chart="'+role+'"></label>'
     ).join('');
-    dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Cedent Normal</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
-      '<form><details class="appearance-group" open><summary>Backdrop</summary>'+
+    dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
+      '<form><label class="palette-choice">Reading palette<select name="palette">'+options(palettes)+'</select></label>'+
+      '<details class="appearance-group" open><summary>Backdrop</summary>'+
       '<label class="cover-choice">Paper or motion<select name="backdrop">'+options(backdrops)+'</select></label>'+
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
       rangeControl('brightness')+'</details>'+
@@ -229,6 +242,7 @@
       switch (target.name) {
         case 'scope': case 'role': applyInks(); return;
         case 'backdrop': if (known(backdrops,target.value)) prefs.backdrop = target.value; break;
+        case 'palette': if (known(palettes,target.value)) prefs.palette = target.value; break;
         case 'cover': if (known(covers,target.value)) prefs.cover = target.value; break;
         case 'motion': prefs.motion = target.checked; break;
         case 'ink': changeInk(target.value); break;

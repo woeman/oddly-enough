@@ -107,3 +107,59 @@ html.show-art-slots [data-art-slot]::after {
     html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) { font-size:10px; letter-spacing:0; }
   }
 }
+
+/* Section bindings carry the palette through the shared chrome and into each book. */
+@media screen {
+  html[data-theme] { --panel-rule:color-mix(in srgb,var(--ui-accent) 38%,transparent); }
+  html[data-theme] body.observatory .dock.modes,
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger) {
+    background:var(--binding); color:var(--binding-ink);
+  }
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.theme-trigger):is(:hover,:focus-visible),
+  html[data-theme] body.observatory .dock.modes a[data-mode].dock-on {
+    background:var(--ui-panel); color:var(--ui-accent);
+    box-shadow:inset 0 -3px var(--ui-accent);
+  }
+  html[data-cover] body.observatory .observatory-mast::after {
+    background:linear-gradient(to bottom,var(--binding) 1px,var(--ui-panel) 1px 2px,var(--ui-accent) 2px);
+  }
+  #theme-picker .palette-choice {
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin:0 0 12px; padding:8px 0; border-block-start:3px solid var(--ui-accent);
+    font:600 15px/1.4 Georgia,serif;
+  }
+  #theme-picker .palette-choice select { min-height:44px; min-width:0; }
+  html[data-theme] #main .artwork { border-color:var(--ui-line); }
+  html[data-theme] #protoView .novel-lock-box { background:var(--ui-panel); color:var(--ui-ink); border-color:var(--ui-line); }
+  html[data-theme] #protoView .novel-lock-box button { background:var(--binding); color:var(--binding-ink); }
+  html[data-theme] #protoView .novel-lock-box [role=status] { color:var(--ui-accent); }
+  html[data-theme] #protoView :is(.novel-name,.novel-volume-title,.novel-chapter-title) { color:var(--novel-ink); }
+
+  html[data-stock="plain"] body.observatory[data-mode="prototypes"]:has(#protoView[data-prototype="yohaku"])::before {
+    background:var(--binding);
+  }
+  html[data-theme] .observatory #protoView[data-prototype="yohaku"] .prototype-shelf,
+  html[data-theme] #protoView .yh-book { background:var(--binding); color:var(--binding-ink); }
+  html[data-theme] #protoView .yh-book { border:1px solid color-mix(in srgb,var(--binding-ink) 36%,var(--binding)); }
+  html[data-theme] #protoView[data-prototype="yohaku"] .prototype-shelf > span { color:var(--binding-ink); }
+  html[data-theme] #protoView .yh-story {
+    --yh-ink:#243b37; --yh-muted:#53605a; --yh-copper:#775034;
+    margin:0 clamp(5px,1.2vw,16px) clamp(6px,1.2vw,16px); background:#faf4e7;
+    border-top-color:var(--binding);
+  }
+  html[data-theme] #protoView .yh-story h1 { color:var(--yh-ink); }
+  html[data-theme] #protoView .yh-cover h1 { color:var(--binding-ink); }
+  html[data-theme] #protoView .yh-langs button[aria-pressed="true"] { background:var(--binding-ink); color:var(--binding); }
+  html[data-theme] .observatory #protoView[data-prototype="doomer"] .prototype-shelf { background:var(--binding); }
+  html[data-theme] #protoView[data-prototype="doomer"] { --dm-night:var(--binding); }
+}
+@media screen {
+  html[data-theme] #uplinkView #view-work {
+    --up-card:var(--ui-panel); --up-card2:var(--ui-panel);
+    --up-link:var(--ui-accent); --up-line:var(--ui-line);
+    --up-brass:linear-gradient(90deg,var(--ui-accent),var(--ui-line));
+  }
+  html[data-theme] #uplinkView :is(.up-chart,.up-job,.up-search,.up-promo-bar) {
+    background:var(--ui-raised);
+  }
+}
