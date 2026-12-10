@@ -91,5 +91,26 @@
     showNote().catch(() => location.assign(link.href));
   });
 
-  if (!wasDismissed()) showNote().catch(() => { /* The permanent link remains available. */ });
+  // A shared link to a particular page should open on that page, so a deep link gets a slim notice
+  // instead of the full dialog. The front page and Comics still show the dialog once per visit.
+  function showBanner() {
+    const banner = document.createElement('aside');
+    banner.className = 'note-banner';
+    banner.setAttribute('aria-label', 'AI disclaimer');
+    banner.innerHTML = '<p>Everything here was made by machines, read aloud under supervision. <a href="' + link.getAttribute('href') + '">Read the AI disclaimer</a></p><button type="button" aria-label="Dismiss the AI disclaimer notice">OK</button>';
+    banner.querySelector('a').addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      banner.remove();
+      showNote().catch(() => location.assign(link.href));
+    });
+    banner.querySelector('button').addEventListener('click', () => { rememberDismissal(); banner.remove(); });
+    document.body.append(banner);
+  }
+
+  const deepLink = !['', '#', '#comics', '#today'].includes(location.hash);
+  if (!wasDismissed()) {
+    if (deepLink) showBanner();
+    else showNote().catch(() => { /* The permanent link remains available. */ });
+  }
 })();
