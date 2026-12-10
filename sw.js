@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}c5005c60df`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}00e545d7d8`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -10,8 +10,8 @@ const SHELL_URLS = [
   "./index.html",
   "./style.css?v=aa0838cf3a",
   "./observatory.css?v=ae9e14a9fc",
-  "./themes.css?v=541d6a7120",
-  "./js/themes.js?v=b218501fd8",
+  "./themes.css?v=13fde0a52c",
+  "./js/themes.js?v=ff22f2993b",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",
@@ -41,10 +41,10 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=8f01c8a024",
-  "./modes.js?v=acc1cf71de",
-  "./news.css?v=d3442ff77a",
-  "./js/news.js?v=23500c943e",
-  "./js/news-instruments.js?v=d7856562f5",
+  "./modes.js?v=46e570c8ea",
+  "./news.css?v=6e14c5ad95",
+  "./js/news.js?v=7bf7cb318f",
+  "./js/news-instruments.js?v=558d0d7ba5",
   "./js/framework-objects.js?v=e97c5c1aed",
   "./data/news/frameworks.json?v=a824382060",
   "./data/news/concepts.json?v=a824382060",
@@ -61,8 +61,8 @@ const SHELL_URLS = [
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
-  "./js/cedent-folio.js?v=51b4e00ff6",
-  "./cedent-folio.css?v=9f8e086284",
+  "./js/cedent-folio.js?v=250afce8ab",
+  "./cedent-folio.css?v=c27e674184",
   "./data/cedent/press/no-3.css?v=a824382060",
   "./data/cedent/press/no-4.css?v=a824382060",
   "./data/cedent/press/no-3.json?v=a824382060",

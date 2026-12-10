@@ -2,7 +2,7 @@
 // the Cedent headline, the FRAMEWORKS verdict and a key figure, each linking into its section.
 // Every card has an art slot (data-art-slot) that stays quiet until a picture is supplied;
 // see editorial/art-slots.md.
-import {resolveStories} from "./news-instruments.js?v=d7856562f5";
+import {resolveStories} from "./news-instruments.js?v=558d0d7ba5";
 
 const esc = s => String(s ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const getJSON = async path => {
