@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "oddly-enough-";
-const CACHE_NAME = `${CACHE_PREFIX}v33-fw2-cols1`;
+const CACHE_NAME = `${CACHE_PREFIX}v34-fw2-cols1-note1`;
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -7,7 +7,7 @@ const MOVING_PLATES = ["dusk","ripple","swirl","wave","fire","spiral","magma","a
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=20",
+  "./style.css?v=21",
   "./observatory.css?v=21",
   "./themes.css?v=32",
   "./js/themes.js?v=32",
