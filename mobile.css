@@ -1,7 +1,7 @@
 /* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
    phone query so the desktop layout is untouched. */
 body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #newsView .fw-bar .fw-lens-more,
-#newsView .fw-howto, #newsView .fo-crystal, #newsView .fw-bar .fw-story-more, #newsView :is(.pill-hot,.pill-clash,.fw-info-steps,.fw-info-steps-title), #newsView .fo-fan, #newsView .fo-hot-mark, html body #newsView[data-news-view] .lens-stage .lens-points .fw-fusion { display:none; }
+#newsView .fw-howto, #newsView .fo-crystal, #newsView .fw-bar .fw-story-more, #newsView :is(.pill-hot,.pill-clash,.fw-info-steps,.fw-info-steps-title), #newsView .fo-fan, #newsView .fo-fan-glow, #newsView .fo-fan-tail, #newsView .fo-stars, #newsView .fo-beam-wide, #newsView .fo-hot-mark, html body #newsView[data-news-view] .lens-stage .lens-points .fw-fusion { display:none; }
 
 @media screen and (max-width:700px) {
   /* ---------- Colour: one even paper ---------- */
@@ -497,3 +497,26 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
 /* The tab names are written in sentence case. Desktop keeps its capitals. */
 body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
 @media screen and (max-width:700px) { body.observatory .dock.modes a[data-mode] { text-transform:none; } }
+
+/* Prism glow-up (PR 56, round 6): a broad crystal, a wider rainbow with a soft halo, a faint star field. */
+@media screen and (max-width:700px) {
+  #newsView .fo-prism .fo-beam, #newsView .fo .fo-prism .fo-beam, #newsView .fo-prism .fo-through { display:none !important; }
+  #newsView .fo-prism .fo-beam-wide { display:inline; fill:none; stroke:#fff; stroke-width:3.2; stroke-linecap:round; filter:drop-shadow(0 0 5px #fff); }
+  #newsView .fo-prism .fo-through-wide { stroke:#fff; stroke-width:2; opacity:.75; stroke-dasharray:3 3; }
+  #newsView .fo-prism .fo-fan { opacity:.95; filter:none; }
+  #newsView .fo-prism .fo-fan-glow { display:inline; opacity:.45; filter:blur(9px); }
+  #newsView .fo-prism .fo-fan-tail { display:inline; filter:blur(2px); }
+  #newsView .fo-prism .fo-ray-label { paint-order:stroke; stroke:#0c173099; stroke-width:3px; }
+  #newsView .fo-prism .fo-stars { display:inline; fill:#dfe8ff; opacity:.7; }
+  #newsView .fo-prism .fo-crystal { filter:drop-shadow(0 0 10px #9fc3ff55); }
+  #newsView .fo-prism .fo-crystal-face { fill:url(#foCrystal); fill-opacity:.1; }
+  #newsView .fo-prism .fo-facet { stroke:#cfe0ff; stroke-width:.9; opacity:.3; }
+  #newsView .fo-prism .fo-edge { stroke-width:2.2; }
+  #newsView .fo-prism .fo-edge-tint { fill:none; stroke:url(#foFan); stroke-width:3; opacity:.8; filter:blur(1.2px); }
+  #newsView .fo-prism .fo-svg { overflow:visible; }
+  @media (prefers-reduced-motion:no-preference) {
+    #newsView .fo-prism .fo-stars circle { animation:fo-twinkle 4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+    #newsView .fo-prism .fo-stars circle:nth-child(3n) { animation-delay:-1.3s; }
+    #newsView .fo-prism .fo-stars circle:nth-child(3n+1) { animation-delay:-2.6s; }
+  }
+}

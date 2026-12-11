@@ -53,19 +53,24 @@ function prism(def, data) {
     </linearGradient>
     <linearGradient id="foCrystal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#dcecf6" stop-opacity=".8"/><stop offset=".7" stop-color="#b9cde8" stop-opacity=".75"/><stop offset="1" stop-color="#d9c8ec" stop-opacity=".85"/></linearGradient>
     <linearGradient id="foFan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0473f"/><stop offset=".18" stop-color="#f08a2c"/><stop offset=".34" stop-color="#f3d23a"/><stop offset=".5" stop-color="#53b36a"/><stop offset=".66" stop-color="#3a9ad6"/><stop offset=".83" stop-color="#5a5fc8"/><stop offset="1" stop-color="#9a5ac0"/></linearGradient>
-    <linearGradient id="foCrystalSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb6d4"/><stop offset="1" stop-color="#6f86a9"/></linearGradient></defs>
+    <linearGradient id="foTailFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="foTail" maskUnits="userSpaceOnUse" x="252" y="0" width="148" height="246"><rect x="252" y="0" width="148" height="246" fill="url(#foTailFade)"/></mask><linearGradient id="foCrystalSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb6d4"/><stop offset="1" stop-color="#6f86a9"/></linearGradient></defs>
     <path d="M6 140L110 124" class="fo-beam" pathLength="100"/>
     <path d="M140 40l14 -9 60 166 -14 9Z" class="fo-glass-side"/>
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
     <path d="M138 61l-14 38m9-10-5 14M153 47l47 130" class="fo-glass-highlight"/>
-    <path class="fo-fan" d="M170 124L252 14V232Z" fill="url(#foFan)"/>
+    <path class="fo-fan" d="M170 124L252 8V238Z" fill="url(#foFan)"/>
+    <g class="fo-stars"><circle cx="24" cy="30" r=".9"/><circle cx="60" cy="12" r="1.2"/><circle cx="196" cy="34" r=".8"/><circle cx="12" cy="88" r="1"/><circle cx="44" cy="206" r=".8"/><circle cx="236" cy="238" r="1"/><circle cx="388" cy="14" r="1.1"/><circle cx="384" cy="120" r=".8"/><circle cx="392" cy="226" r="1"/><circle cx="214" cy="96" r=".7"/><circle cx="96" cy="236" r="1"/><circle cx="160" cy="8" r=".8"/></g>
+    <path class="fo-fan-tail" d="M252 8H400V238H252Z" fill="url(#foFan)" mask="url(#foTail)"/>
+    <path class="fo-fan-glow" d="M170 124L262 0V246Z" fill="url(#foFan)"/>
+    <path d="M0 152L75 122" class="fo-beam-wide" pathLength="100"/>
     <g class="fo-crystal">
-      <path d="M140 40l14 -9 60 166 -14 9Z" fill="url(#foCrystalSide)" class="fo-crystal-side"/>
-      <path d="M140 40L200 206L80 206Z" fill="url(#foCrystal)" class="fo-crystal-face"/>
-      <path d="M140 40L118 206M140 40L163 206M104 152L176 152M104 152L118 206M176 152L163 206M118 206L140 172L163 206M104 152L140 172L176 152" class="fo-facet"/>
-      <path d="M140 40L80 206H200Z" class="fo-edge"/>
-      <path d="M134 62L112 122" class="fo-glint"/>
-      <path class="fo-sparkle" d="M141 30l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+      <path d="M122 20L216 224L28 224Z" fill="url(#foCrystal)" class="fo-crystal-face"/>
+      <path d="M75 122L170 124" class="fo-through-wide"/>
+      <path d="M122 20L82 224M122 20L162 224M62 150L182 150M62 150L82 224M182 150L162 224M82 224L122 188L162 224M62 150L122 188L182 150M122 20L122 188" class="fo-facet"/>
+      <path d="M170 124L216 224" class="fo-edge-tint"/>
+      <path d="M122 20L28 224H216Z" class="fo-edge"/>
+      <path d="M119 48L104 84" class="fo-glint"/>
+      <path class="fo-sparkle" d="M123 9l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
     </g>
     <path d="M110 124L170 124" class="fo-through"/>
     ${rays}
