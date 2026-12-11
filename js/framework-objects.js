@@ -39,8 +39,9 @@ function prism(def, data) {
   const n = def.positions.length;
   const apex = [140, 40], base = [[80, 206], [200, 206]];
   const exit = [170, 124];
-  // Phones push the colour screen and names out towards the right edge; desktop keeps 252.
-  const sx = typeof matchMedia === "function" && matchMedia("(max-width:700px)").matches ? 308 : 252;
+  // The colour screen and names sit out towards the right edge. This was phones only; desktops
+  // now use the phone layout of the page too, so it holds at every width.
+  const sx = 308;
   const rays = def.positions.map((p, i) => {
     const y = 22 + i * (204 / (n - 1)), x = sx;
     const focus = data?.focus === p.key;
