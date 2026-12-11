@@ -31,11 +31,11 @@
     },
     {
      "t": "p",
-     "x": "We, the Crown, this eleventh day of December, proclaim that <b>Wall Street</b> lost about 3% in one session because somebody asked who is paying for the data centres; that <b>American prices</b> fell 0.1% in November and nobody was grateful; that <b>the Treasurer</b> found $13.2bn over four years, $300m of it this year; that <b>the reinsurers</b> will sell their cover about 15% cheaper at 1 January; and that a gang calling itself <b>2027 Dataleaks</b> has set a Sunday deadline for 18,000 fertility patients. Each story is argued four ways on page 2. None of the four wins. Prove us wrong."
+     "x": "We, the Crown, this eleventh day of December, proclaim that <b>Wall Street</b> lost about 3% in one session because somebody asked who is paying for the data centres; that <b>American prices</b> fell 0.1% in November and nobody was grateful; that <b>the Treasurer</b> found $13.2bn over four years, $300m of it this year; that <b>the reinsurers</b> are expected to sell catastrophe cover about 15% cheaper at 1 January; and that a gang calling itself <b>2027 Dataleaks</b> has set a Sunday deadline for 18,000 fertility patients. Each story is argued four ways on page 2. None of the four wins. Prove us wrong."
     },
     {
      "t": "note",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> real, sourced, timed · everything unmarked is sample · invented quotes are labelled invented · the four benches are satire, labelled · sources on page 4"
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures, sourced and timed · the news reports are sourced too, on page 4 · only the letters, overheard quotes, worked example, four benches and Nightcap are invented, and each is labelled"
     },
     {
      "t": "k",
@@ -47,7 +47,7 @@
     },
     {
      "t": "deck",
-     "x": "The Dow fell 1,586 points. Nvidia lost 5.5% the morning after its chief executive spent three hours with the House Intelligence Committee. A data centre for Anthropic stopped for want of a loan. And Broadcom rose, because it had just raised its forecast and guaranteed its customers’ chips."
+     "x": "The Dow fell 1,586 points. Nvidia lost 5.5% on the day its chief executive spent nearly three hours with the House Intelligence Committee. A data centre for Anthropic stopped for want of a loan. And Broadcom rose, because it had just raised its forecast and guaranteed its customers’ chips."
     },
     {
      "t": "by",
@@ -76,11 +76,11 @@
     },
     {
      "t": "p",
-     "x": "Then the hearing. Jensen Huang spent about three hours in a closed, classified session of the House Intelligence Committee on Thursday afternoon, Washington time. The committee’s top Democrat, Jim Himes, came out and said: “From start to finish, this is a counterintelligence catastrophe,” <a href=\"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a> reports. In prepared remarks Mr Huang called his relationship with a former Megaspeed executive “a serious personal mistake” that “reflected poor judgment about security”. He also told members that Nvidia would keep ownership of some systems “for their entire useful life, giving us visibility into where every system is and who is using it”, <a href=\"https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12\" rel=\"noopener noreferrer\" target=\"_blank\">Business Insider</a> reports, because “a cloud provider cannot resell systems it does not own.” A chip seller turning chip landlord, in the week the landlords ran short of money. The Crown merely notes it. Nobody at Nvidia has been charged with anything."
+     "x": "Then the hearing. Jensen Huang spent nearly three hours in a closed, classified session of the House Intelligence Committee on Thursday afternoon, Washington time. The committee’s top Democrat, Jim Himes, came out and said: “From start to finish, this is a counterintelligence catastrophe,” <a href=\"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a> reports. In prepared remarks Mr Huang called his relationship with a former Megaspeed executive “a serious personal mistake” that “reflected poor judgment about security”. He also told members that Nvidia would keep ownership of some systems “for their entire useful life, giving us visibility into where every system is and who is using it”, <a href=\"https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12\" rel=\"noopener noreferrer\" target=\"_blank\">Business Insider</a> reports, because “a cloud provider cannot resell systems it does not own.” A chip seller turning chip landlord, in the week the landlords ran short of money. The Crown merely notes it. Nobody at Nvidia has been charged with anything."
     },
     {
      "t": "p",
-     "x": "And the odd one out. Broadcom rose about <span title=\"Real figure, sourced\" class=\"real\">●</span>2% after lifting its fiscal 2027 AI revenue forecast to <span title=\"Real figure, sourced\" class=\"real\">●</span>US$125bn, from US$115bn. It is also helping two customers, one of them Anthropic, finance their chips with a guarantee on what the equipment will be worth over five-year leases, <a href=\"https://www.forbes.com/sites/jonmarkman/2026/12/10/broadcom-raises-2027-ai-chip-outlook-to-125-billion-as-sales-nearly-double/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes</a> reports: exposure of US$1.5bn on 1 November, expected to reach about US$50bn by the end of fiscal 2027. That is a residual-value guarantee, which is insurance wearing a chip company’s lanyard. Somebody should tell the underwriters they have competition."
+     "x": "And the odd one out. Broadcom rose about <span title=\"Real figure, sourced\" class=\"real\">●</span>2% after lifting its fiscal 2027 AI revenue forecast to <span title=\"Real figure, sourced\" class=\"real\">●</span>US$125bn, from US$115bn. It is also helping two customers, one of them Anthropic, finance their chips with a guarantee on what the equipment will be worth over five-year leases, <a href=\"https://www.forbes.com/sites/jonmarkman/2026/12/10/broadcom-raises-2027-ai-chip-outlook-to-125-billion-as-sales-nearly-double/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes</a> reports: exposure of US$1.5bn on 1 November, expected to reach about US$50bn by the end of fiscal 2027. Broadcom pays only if a customer defaults and the equipment has lost value, which its finance chief calls unlikely. That is a residual-value guarantee, which is insurance wearing a chip company’s lanyard. Somebody should tell the underwriters they have competition."
     },
     {
      "t": "p",
@@ -189,11 +189,11 @@
     },
     {
      "t": "h3",
-     "x": "The reinsurers prepare to cut their own prices by about 15% at 1 January, and the buyers are in no hurry"
+     "x": "Catastrophe reinsurance is set to get about 15% cheaper at 1 January, and the buyers are in no hurry"
     },
     {
      "t": "deck",
-     "x": "TD Cowen expects risk-adjusted property-catastrophe rates down by the mid-teens, the top layers by 20% or more, and retrocession by 15–20%. A quiet catastrophe year did the work, not pricing, says Morningstar DBRS."
+     "x": "TD Cowen expects risk-adjusted property-catastrophe rates down by the mid-teens; one participant sees the top layers down 20% or more, and an early sample puts retrocession down 15–20%. A quiet catastrophe year did the work, not pricing, says Morningstar DBRS."
     },
     {
      "t": "by",
@@ -210,11 +210,11 @@
     },
     {
      "t": "p",
-     "x": "The 1 January renewal, when much of the world’s reinsurance is repriced in one go, is “progressing slowly”, analysts at TD Cowen say, because with “ample capacity available, buyers can afford to wait”. They expect risk-adjusted property-catastrophe rates to fall by about <span title=\"Real figure, sourced\" class=\"real\">●</span><b>15%</b>, <a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Bermuda Re</a> reports, and retrocession, the reinsurance reinsurers buy, by 15–20%."
+     "x": "The 1 January renewal, when much of the world’s reinsurance is repriced in one go, is “progressing slowly”, analysts at TD Cowen say, because with “ample capacity available, buyers can afford to wait”. They expect risk-adjusted property-catastrophe rates to fall by about <span title=\"Real figure, sourced\" class=\"real\">●</span><b>15%</b>, <a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Bermuda Re</a> reports, and retrocession, the reinsurance reinsurers buy, by 15–20% on a small early sample."
     },
     {
      "t": "p",
-     "x": "The top layers, priced at a 4–8% rate on line (the premium as a share of the cover), face cuts of 20% or more, <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> reports; those are the layers where catastrophe bonds compete. Rates head back towards 2022 levels: “adequate but less attractive than in 2023-2025”. The higher attachment points won in 2023 are mostly holding, but terms are loosening: free reinstatements, and requests to add terrorism as a covered peril."
+     "x": "The top layers, priced at a 4–8% rate on line (the premium as a share of the cover), face cuts of 20% or more, one participant expects, <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> reports; those are the layers where catastrophe bonds compete. Rates head back towards 2022 levels: “adequate but less attractive than in 2023-2025”. The higher attachment points won in 2023 are mostly holding, but terms are loosening: free reinstatements, and requests to add terrorism as a covered peril."
     },
     {
      "t": "p",
@@ -263,7 +263,7 @@
     },
     {
      "t": "p",
-     "x": "So why the 3% fall in shares? Because a 3.7% inflation rate does not let the Fed stop raising, and the Fed raised on Wednesday to 4.00–4.25%. A month of cheaper petrol is welcome. It is not a trend. And the tomato, my liege, has not yet been told."
+     "x": "So why did shares fall 3% anyway? Not because of the tomato: the sell-off was about who pays for the AI build-out (see the lead). The inflation figure simply brought no relief, because a 3.7% rate does not let the Fed stop raising, and the Fed raised on Wednesday to 4.00–4.25%. A month of cheaper petrol is welcome. It is not a trend. And the tomato, my liege, has not yet been told."
     },
     {
      "t": "note",
@@ -295,11 +295,11 @@
     },
     {
      "t": "h3",
-     "x": "A gang called 2027 Dataleaks sets a Sunday deadline for 18,000 Monash IVF patients, and Bunnings, Crown and Queensland’s justice department join the list"
+     "x": "A gang called 2027 Dataleaks sets a Sunday deadline for 18,000 Monash IVF patients, in a week when Bunnings, Crown and Queensland’s justice department also report breaches"
     },
     {
      "t": "deck",
-     "x": "The ABC reports at least 10 Australian health and aged-care providers hit by the same group. Bunnings says about 70,000 records were accessed. Woolworths is refunding every online order."
+     "x": "The ABC reports at least 10 Australian health and aged-care providers on the same group’s list. In separate incidents, Bunnings says about 70,000 records were accessed, and Woolworths is refunding every online order."
     },
     {
      "t": "art",
@@ -312,7 +312,7 @@
     },
     {
      "t": "p",
-     "x": "The group claims <span title=\"Real figure, sourced\" class=\"real\">●</span>18,395 Monash IVF client IDs, with “pregnancy results and outcomes”, and has posted a countdown to <span title=\"Real figure, sourced\" class=\"real\">●</span>9am AEDT on Sunday, the <a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a> reports. Its site lists 21 victims, at least 13 Australian. A forensic firm, NSB Cyber, says it shares infrastructure with Silent Ransom Group and uses a human on the phone posing as IT support. Wesfarmers says about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records were accessed, without cards or passwords; Crown says about 10,000 guests were caught in a third-party breach, <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a> reports. The Signals Directorate warned of fake IT staff on Microsoft Teams moving from first contact to data theft “in under 10 minutes”. An ABC analysis found 182 ASX 200 companies mention cyber risk and only CBA discloses what it spends on cyber security."
+     "x": "The group claims <span title=\"Real figure, sourced\" class=\"real\">●</span>18,395 Monash IVF client IDs, with “pregnancy results and outcomes”, and has posted a countdown to <span title=\"Real figure, sourced\" class=\"real\">●</span>9am AEDT on Sunday, the <a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a> reports. Its site lists 21 victims, at least 13 Australian. A forensic firm, NSB Cyber, says it shares infrastructure with Silent Ransom Group and uses a human on the phone posing as IT support. Separately, Wesfarmers says about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records were accessed, without cards or passwords; Crown says about 10,000 guests were caught in a third-party breach, <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a> reports. The Signals Directorate warned of fake IT staff on Microsoft Teams moving from first contact to data theft “in under 10 minutes”. A Data Channel analysis, reported by the ABC, found 182 ASX 200 companies mention cyber risk and only CBA discloses what it spends on cyber security (more than $1bn)."
     },
     {
      "t": "p",
@@ -320,7 +320,7 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC News</a>, 10 Dec; <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a>, 10 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a> (Woolworths, the ASX 200 cyber analysis), 11 Dec."
+     "x": "<b>Sources</b><a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC News</a>, 10 Dec; <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a>, 10 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a> (Woolworths; Data Channel’s ASX 200 cyber analysis), 11 Dec."
     },
     {
      "t": "k",
@@ -490,7 +490,7 @@
     },
     {
      "t": "note",
-     "x": "<b>The Crown replies:</b> Neither, subject. One month of cheap petrol does not stop the Fed, and the Fed is what your shares were afraid of. Read page 1 again, slowly. (Sample letter.)"
+     "x": "<b>The Crown replies:</b> Neither, subject. Your shares fell because the market started asking who pays for the data centres, and one month of cheap petrol does not stop the Fed either. Read page 1 again, slowly. (Sample letter.)"
     },
     {
      "t": "p",
@@ -578,7 +578,7 @@
     },
     {
      "t": "p",
-     "x": "Years of cheap money pointed capital at the most fashionable projects. Now money costs something again, and the projects that only worked at zero rates are being repriced. That is painful, and it is the system working. Broadcom, which checks sites and takes payment in advance, rose. Discipline is rewarded even on a bad day."
+     "x": "Years of cheap money pointed capital at the most fashionable projects. Now money costs something again, and the projects that only worked at zero rates are being repriced. That is painful, and it is the system working."
     },
     {
      "t": "note",
@@ -654,11 +654,11 @@
     },
     {
      "t": "h3",
-     "x": "The 1/1 renewals: reinsurers cut prices about 15% after a quiet catastrophe year"
+     "x": "The 1/1 renewals: catastrophe reinsurance about 15% cheaper after a quiet catastrophe year"
     },
     {
      "t": "p",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: TD Cowen expects risk-adjusted property-cat rates down about 15%, upper layers 20% or more, retro 15–20%; Morningstar DBRS says eight majors ran an 81.8% combined ratio for nine months, “driven more by a benign natural catastrophe year rather than by pricing”."
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: TD Cowen expects risk-adjusted property-cat rates down about 15%, upper layers 20% or more (one participant), retro 15–20% (early sample); Morningstar DBRS says eight majors ran an 81.8% combined ratio for nine months, “driven more by a benign natural catastrophe year rather than by pricing”."
     },
     {
      "t": "h4",
@@ -710,7 +710,7 @@
     },
     {
      "t": "h3",
-     "x": "The cyber spree: Monash IVF’s Sunday deadline, Bunnings, Crown and a state justice department"
+     "x": "The cyber spree: Monash IVF’s Sunday deadline, plus separate breaches at Bunnings, Crown and a state justice department"
     },
     {
      "t": "p",
@@ -758,7 +758,7 @@
     },
     {
      "t": "p",
-     "x": "The government cannot keep hackers out of its own Department of Justice, yet it wants your digital ID, your health record and your bank login in one place. Splendid. The first job of a state is to protect its citizens; this one issues “critical alerts” in a press release and convenes a committee. The criminals, meanwhile, work weekends."
+     "x": "Queensland cannot keep hackers out of its own justice department, and Canberra still wants your digital ID, your health record and your bank login in one place. Splendid. The first job of a state is to protect its citizens; this one issues “critical alerts” in a press release and convenes a committee. The criminals, meanwhile, work weekends."
     },
     {
      "t": "note",
@@ -931,7 +931,7 @@
       [
        "Middle layers",
        "8–15%",
-       "mid-teens"
+       "about −15% (mid-teens)"
       ],
       [
        "Property cat, overall (risk-adjusted)",
@@ -1402,7 +1402,7 @@
     },
     {
      "t": "p",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Thursday 10 December, New York, which is Friday morning in Sydney. The ABC’s 6:30am snapshot had Wall Street lower by 2.6–2.8%; the final AP closes were deeper (S&P −2.91%), so we print the closes and note the gap. Everything without the mark (the letters, the overheard quotes, the four benches’ opinions, the worked loss-ratio example, the Nightcap) is sample or satire, and is labelled."
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Thursday 10 December, New York, which is Friday morning in Sydney. The ABC’s 6:30am snapshot had Wall Street lower by 2.6–2.8%; the final AP closes were deeper (S&P −2.91%), so we print the closes and note the gap. The news reports are sourced whether or not a figure carries the mark. Only the letters, the overheard quotes, the four benches’ opinions, the worked loss-ratio example and the Nightcap are sample or satire, and each is labelled."
     },
     {
      "t": "h3",
@@ -1410,11 +1410,11 @@
     },
     {
      "t": "li",
-     "x": "<b>Left out for want of an open source:</b> Reuters pages would not open for us (they returned 401), so Reuters-only details are not used; where Reuters is cited it is through FXStreet or Dow Jones copies, or other outlets reporting the same fact. Lagarde’s 9 December remarks (Bloomberg, paywalled) are not quoted. No cat bond issuance figure for December is printed: we could not open a current one."
+     "x": "<b>Left out for want of an open source:</b> Reuters-only details are not used; where Reuters is cited it is through FXStreet or Dow Jones copies, or other outlets reporting the same fact. Lagarde’s 9 December remarks (Bloomberg, paywalled) are not quoted. No cat bond issuance figure for December is printed: we could not open a current one."
     },
     {
      "t": "li",
-     "x": "<b>Not used as current:</b> Huang’s US$1 salary and the 12–0 Fed decision are 9–10 December news, used as context only. The ASX open this morning had not posted when we went to press (about 10:20am AEDT)."
+     "x": "<b>Not used as current:</b> the 12–0 Fed decision is 9 December news, used as context only. The ASX open this morning had not posted when we went to press (about 10:20am AEDT)."
     },
     {
      "t": "li",
@@ -1434,7 +1434,7 @@
     },
     {
      "t": "note",
-     "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The editor asked for four ideologies and no pictures. The Crown supplied four benches, fourteen dead and living economists, and seven notes to the engraver, who is on leave. The pictures will come. The ideologies, the Crown suspects, will still be arguing.</p> <dl> <div><dt>Neocloud</dt><dd>A firm that borrows to buy AI chips and data centres, then rents the computing power out. Think landlord, with a GPU.</dd></div> <div><dt>Retrocession</dt><dd>Reinsurance bought by reinsurers. Risk, handed on again.</dd></div> <div><dt>Rate on line</dt><dd>Premium ÷ cover limit. The lower the number, the less likely the layer is to pay.</dd></div> <div><dt>Loss ratio</dt><dd>Incurred losses ÷ earned premium. The first sum. See page 3.</dd></div> <div><dt>MYEFO</dt><dd>The mid-year economic and fiscal outlook: the budget, revised. Out this morning. You still won’t read it.</dd></div> </dl> <p class=\"colophon\">Cedent is satire, narrated by the Crown. Figures marked ● are real, sourced and timed (sources on page 4); everything else is sample. The four benches’ opinions are invented. Nothing here is advice. Written, typeset and formatted by itself. No CDN.</p>"
+     "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The Crown supplied four benches, fourteen dead and living thinkers, and seven notes to the engraver, who is on leave. Old plates from the archive stand in until the new pictures come. The ideologies, the Crown suspects, will still be arguing.</p> <dl> <div><dt>Neocloud</dt><dd>A firm that borrows to buy AI chips and data centres, then rents the computing power out. Think landlord, with a GPU.</dd></div> <div><dt>Retrocession</dt><dd>Reinsurance bought by reinsurers. Risk, handed on again.</dd></div> <div><dt>Rate on line</dt><dd>Premium ÷ cover limit. The lower the number, the less likely the layer is to pay.</dd></div> <div><dt>Loss ratio</dt><dd>Incurred losses ÷ earned premium. The first sum. See page 3.</dd></div> <div><dt>MYEFO</dt><dd>The mid-year economic and fiscal outlook: the budget, revised. Out this morning. You still won’t read it.</dd></div> </dl> <p class=\"colophon\">Cedent is satire, narrated by the Crown. Figures marked ● are real, sourced and timed, and the news reports are sourced on page 4; only the letters, overheard quotes, worked example and Nightcap are sample. The four benches’ opinions are invented. Nothing here is advice. Written, typeset and formatted by itself.</p>"
     }
    ]
   }

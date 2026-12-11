@@ -34,6 +34,14 @@ Done by Ceded Designer, at Will Turton’s request (“please refresh … make s
 
 **Still open (unchanged facts, flagged in the editions themselves):** No. 4: Woolworths “not cards or passwords”, the Reuters vs StockNewsroom compliance-chief reporting line (both shown), the Business Times oil settle, the CNBC Broadcom/Adobe items. No. 3: the CNBC Supermicro/Megaspeed statement, the Guardian/POLITICO ballot detail, and the Axios and The Market Online figures. The seven `cedent-05-*` slots now show recycled No. 3/No. 4 plates as placeholders (`229cc3c`, landed during this pass); fresh artwork from Codex/ChatGPT should overwrite those `art/slots/<id>.webp` files. Cache stamps are left to the “Stamp cache versions” action.
 
+## 11 December 2026 (evening): Cedent No. 5 editorial fixes and placeholder plates
+
+At Will’s request. Straight to `main`.
+
+- `art/slots/cedent-05-*.webp`: the seven No. 5 slots are filled with recycled plates from No. 3 and No. 4 (original-22, original-1, original-5, original-20, original-26, original-strip-3, nightcap-2) until the new artwork arrives. Overwrite each file with the new picture; the captions already describe the new scenes.
+- `data/cedent/no-5.json` and `data/news/desk.json`: editorial fixes to the Grok draft. The cyber headline and deck no longer put Bunnings, Crown and Queensland’s justice department on 2027 Dataleaks’ list (the ABC names none of them). The ● note now says the news reports are sourced and lists what is invented. Other fixes: the Nvidia “morning after” timing, one cause for the sell-off across the CPI story and Jesmond letter, Data Channel credited for the ASX 200 cyber analysis, the unsourced Broadcom line on the Counting House bench cut, 1/1 figures attributed (one participant; early retro sample), a minus sign in the layer table, Broadcom’s guarantee terms, and process notes (Reuters 401, Huang’s salary, “No CDN”, “the editor asked”) removed.
+- Not changed: the source issue in `woeman/sunday-papers` (`site/library/cedent/no-5.html`) still has the original text. “My liege” and “Your highness” were left as house style.
+
 ## 11 December 2026 (afternoon): Cedent No. 5 frameworks written to full depth; issue audit
 
 Done by Ceded Designer, at Will Turton’s request (“ensure everything in the cedent 5 is on oddly enough app … extremely high quality and applied to the frameworks properly”). Straight to `main`, on top of `a00d391`.
