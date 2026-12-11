@@ -158,6 +158,7 @@
   html[data-theme] #newsView .news-rail { border-left:1px solid var(--panel-rule); }
 
   /* ---------- Uplink and Prototypes keep their own pages, centred in the column ---------- */
+  html[data-theme] #newsView .news-edition-row h3 a { color:var(--ui-accent); }
   html[data-theme] body.observatory #uplinkView { padding-top:20px; }
 }
 
