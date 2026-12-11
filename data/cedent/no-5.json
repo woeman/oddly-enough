@@ -1,0 +1,50 @@
+{
+  "standfirst": "Money, risk & the people who pass it on. By royal command, we’ll explain.",
+  "id": "no-5",
+  "no": "No. 5",
+  "date": "Friday 11 December 2026",
+  "dateISO": "2026-12-11",
+  "masthead": "Cedent",
+  "tagline": "Risk, handed on daily",
+  "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
+  "datebar": "Vol. CXII · No. 5 · Friday 11 December 2026 · Price: one fiver, or a firm handshake · Penthouse Lounge Edition",
+  "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-5.html",
+  "pages": [
+    {
+      "n": 1,
+      "title": "Front page",
+      "blurb": "",
+      "blocks": [
+        {"t": "k", "x": "By Order of the Crown"},
+        {"t": "h2", "x": "A Fifth Proclamation: The Margin Call, the Budget, and the Benches That Argue About Both"},
+        {"t": "p", "x": "Cedent No. 5 arrives with the usual four benches reading the same facts from different chairs. Topics on the table: an AI margin call, MYEFO, US CPI, ECB and BoJ moves, 1/1 reinsurance renewals, and cyber extortion. Figures marked real are sourced; the rest is sample colour from the Crown."},
+        {"t": "note", "x": "Full illustrated edition lives in sunday-papers. This is the structured import for the Oddly Enough reader."}
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The Shop Floor",
+      "blocks": [{"t": "p", "x": "Shop floor coverage of the AI margin call and related technology risk."}]
+    },
+    {
+      "n": 3,
+      "title": "The Penthouse & The Pier",
+      "blocks": [{"t": "p", "x": "Penthouse view on central bank moves (ECB, BoJ) and market reaction."}]
+    },
+    {
+      "n": 4,
+      "title": "Markets",
+      "blocks": [{"t": "p", "x": "Markets: US CPI print, 1/1 renewals, and cyber extortion pricing."}]
+    },
+    {
+      "n": 5,
+      "title": "The Nightcap & The Funny Pages",
+      "blocks": [{"t": "p", "x": "Nightcap notes and the usual satirical strips."}]
+    },
+    {
+      "n": 6,
+      "title": "The Colophon",
+      "blocks": [{"t": "p", "x": "Sources and the four-bench arguments."}]
+    }
+  ]
+}

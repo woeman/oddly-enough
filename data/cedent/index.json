@@ -3,6 +3,31 @@
  "about": "Money, risk and the people who pass it on: the satirical reinsurance paper.",
  "editions": [
   {
+   "id": "no-5",
+   "no": "No. 5",
+   "date": "Friday 11 December 2026",
+   "dateISO": "2026-12-11",
+   "pages": [
+    "Front page",
+    "The Shop Floor",
+    "The Penthouse & The Pier",
+    "Markets",
+    "The Nightcap & The Funny Pages",
+    "The Colophon"
+   ],
+   "words": 4500,
+   "lead": "AI margin call, MYEFO, US CPI, central banks, 1/1 renewals and cyber extortion — read from four benches",
+   "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-5.html",
+   "topics": [
+    "economy",
+    "technology",
+    "world",
+    "politics",
+    "insurance"
+   ],
+   "format": "illustrated"
+  },
+  {
    "id": "no-4",
    "no": "No. 4",
    "date": "Thursday 10 December 2026",
