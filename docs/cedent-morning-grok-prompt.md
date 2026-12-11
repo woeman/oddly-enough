@@ -29,6 +29,7 @@ THE FOUR PAGES, in this order
 2. The Four Benches: for each main story, a facts paragraph starting "● The facts:", then four takes, The Barricade (hard left, derisive), The Commons (centre-left, measured), The Counting House (centre-right, measured), The Ramparts (hard right, derisive), each ending "Reading: {thinker} ({dates}), {one line on the idea}". Then "Who Are These People?": a dl of every thinker, one line each.
 3. The Penthouse & The Shop Floor: reinsurance by layer, a worked loss-ratio example, the shop-floor briefs.
 4. Markets & The Record: The Closing Bell (prices first, each with its time), The Crown's Confessional (what you could not confirm and left out, and what is coming next), Sources (one list of every outlet, headline and date), then The Colophon last.
+   Do not write a ticker, horoscopes, classifieds, obituaries, mock company tables or extra letters to the editor: the site adds its own Back Pages from a separate bank.
 
 EACH STORY, in this order
 Kicker (one short line), headline (h3), deck (one or two sentences), byline, ART note, paragraphs, Chaser (a paragraph starting <b>Chaser</b>, one line), Sources (one paragraph starting <b>Sources</b>, outlet names linked to the pages).

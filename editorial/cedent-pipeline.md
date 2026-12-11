@@ -100,6 +100,10 @@ that id: the page leaves the space out rather than showing a stand-in.
   picture keeps its shape while loading.
 - Figure lists as name-left, value-right rows; Sources folded; the Colophon as the closing
   section.
+- **The Back Pages** before the Colophon: ticker, mock share board, obituary, classifieds,
+  letters to the editor, market stars and more glossary terms, picked by date from Grok's banks
+  (`data/cedent/extras.json`; see "The Back Pages" in `editorial/cedent-style.md`). Nobody writes
+  these each morning.
 
 ## Standing prompts
 

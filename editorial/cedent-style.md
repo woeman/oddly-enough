@@ -37,6 +37,22 @@ page 4, folded.
 4. Markets & The Record: The Closing Bell (prices first, the picture beside them), the Crown's
    Confessional, The Colophon, and Sources, folded, at the very back (the template moves them there).
 
+## The Back Pages
+
+The template adds The Back Pages to every edition, just before the Colophon: a ticker tape (four
+lines), The Mock Board (five invented companies with made-up prices), one obituary, one classified
+from each section, two Letters to the Editor, three Market Stars signs (the rest folded) and three
+More Terms (the rest of the glossary folded). The picks change with the edition's date.
+
+- The words come from Grok's banks in `text/grok-bank/cedent-*.md`, built into
+  `data/cedent/extras.json` by `node tools/cedent-extras.mjs`. Neither Grok's morning prompt nor
+  the edition writes them.
+- Everything there is invented and says so once at the top. Before a bank goes in, check it names
+  no real company, person, brand or product: rename look-alikes so they read as made up
+  (QuantumLurch, Rearguard Mosaic), and swap brands for plain words (earbud, market-data terminal).
+- To top a bank up, ask Grok for more in the same format, add them to the markdown file, run the
+  tool and commit both files.
+
 ## The Colophon glossary
 
 - Five to eight terms from that day's stories, accurate first, then savage. The definition must
