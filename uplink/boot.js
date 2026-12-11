@@ -1,5 +1,6 @@
 // Uplink inside Oddly Enough: Intergram's business feed (js/ copied from woeman/intergram),
 // started only when the UPLINK mode first opens. Data lives in data/uplink/.
+import { farShoreReader } from './far-shore.js';
 import { setAccounts } from './js/ui.js';
 import { setMediaBase, url } from './js/media.js';
 import { initTalk } from './js/talk.js';
@@ -44,5 +45,16 @@ export async function boot(view) {
     const item = post.items?.find(i => i.src);
     if (item) window.open(url(item.src), '_blank', 'noopener');
   });
-  window.OddlyUplink = { show: rest => showUplink(rest), stop: () => stopUplink() };
+  const showFarShore = farShoreReader(view, get);
+  window.OddlyUplink = {
+    show(rest) {
+      if (rest[0] === 'far-shore') {
+        stopUplink();
+        return showFarShore(rest[1] || 'signal');
+      }
+      showFarShore(null);
+      showUplink(rest);
+    },
+    stop() { showFarShore(null); stopUplink(); }
+  };
 }
