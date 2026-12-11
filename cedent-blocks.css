@@ -1,3 +1,6 @@
+/* Layout for every Cedent edition written as blocks (plain text laid out by js/news.js).
+   Shared by all such editions, so a new edition looks right with no stylesheet of its own.
+   Pictures never sit beside text; labels, quotes and tables are set the same way every time. */
 .edition-intro, .block-edition { max-width: 76ch; margin-inline: auto; }
 .edition-intro { text-align: center; border-block-end: 3px double var(--rule); font-style: italic; }
 .block-edition { display: flow-root; color: var(--ink); container-type: inline-size; }
@@ -53,3 +56,30 @@
 /* Long stories breathe: a clear gap between paragraphs, and source notes set a little smaller. */
 .block-edition p { margin: 0 0 1.05em; line-height: 1.62; }
 .block-edition .ck-note { font-size: .92em; }
+/* Tables: the first column (a name such as Fed or RBA) never breaks inside a word. */
+.ck-table :is(td,th):first-child { white-space: nowrap; padding-inline-end: .9em; }
+/* The ● that marks a real, sourced figure is a small raised mark, not a bullet in the sentence. */
+.block-edition .real { font-size: .55em; vertical-align: .5em; margin-inline: .12em .05em; opacity: .7; white-space: nowrap; }
+/* The masthead block: motto, its translation, the date line, then the standfirst, each on its own line. */
+.edition-intro { padding-bottom: 1.1rem; margin-bottom: 1.4rem; }
+.edition-intro p { margin: 0 0 .7rem; }
+.edition-intro .motto span { display: block; }
+.edition-intro .motto span:first-child { font-size: 1.15em; letter-spacing: .02em; }
+.edition-intro .motto .motto-en { font-size: .9em; opacity: .8; }
+.edition-intro .datebar { font: 600 .72rem/1.5 var(--label); font-style: normal; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.edition-intro .standfirst { font-size: 1.05em; }
+/* Stories in this section: a list that jumps straight to each one, and a button back to it. */
+.ck-contents { max-width: 68rem; margin: 0 auto 1.6rem; border-block: 1px solid var(--hair); scroll-margin-top: 5.5rem; }
+.ck-contents summary { display: flex; justify-content: space-between; align-items: center; min-height: 44px; cursor: pointer; font: 700 .8rem/1.3 var(--label); letter-spacing: .05em; text-transform: uppercase; }
+.ck-contents summary span { font-weight: 500; text-transform: none; letter-spacing: 0; opacity: .75; }
+.ck-contents ol { margin: 0 0 .9rem; padding-left: 1.4rem; columns: 2 18rem; column-gap: 2.5rem; }
+.ck-contents li { break-inside: avoid; margin: 0 0 .45rem; line-height: 1.35; }
+.ck-contents a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.block-edition [data-block] { scroll-margin-top: 5.5rem; }
+.ck-to-contents { position: fixed; z-index: 30; right: 14px; bottom: calc(78px + env(safe-area-inset-bottom)); padding: .55rem .95rem; border-radius: 999px; background: var(--ink); color: var(--paper, #f6f0e2) !important; font: 700 .78rem/1 var(--label); letter-spacing: .04em; text-decoration: none; box-shadow: 0 3px 12px #0004; }
+.ck-to-contents[hidden] { display: none; }
+@media(min-width:701px) { .ck-to-contents { bottom: 24px; right: 24px; } }
+@media(max-width:600px) {
+ .ck-brief .edition-plate.spot img { max-height: 15rem; }
+ .ck-contents ol { columns: 1; }
+}

@@ -378,6 +378,18 @@ function blocksHTML(blocks, plates = null) {
   return html;
 }
 
+// Every story on a page of a block edition, as a list that jumps straight to it.
+function contentsHTML(section, id) {
+  const plain = text => String(text).replace(/<[^>]+>/g, "").replace(/\s+·\s.*$/, "").replace(/\s*●\s*/g, " ").trim();
+  const cut = text => text.length > 72 ? text.slice(0, 70).replace(/\s+\S*$/, "") + "…" : text;
+  const items = section.blocks.map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3");
+  if (items.length < 3) return "";
+  const href = index => `#news/cedent/${encodeURIComponent(id)}/${section.n}/block-${index}`;
+  const list = items.map(([index, block]) => `<li><a href="${href(index)}" data-jump="block-${index}">${esc(cut(plain(block.x)))}</a></li>`).join("");
+  return `<nav class="ck-contents" aria-label="Stories in this section"><details><summary>In this section <span>${items.length} stories</span></summary><ol>${list}</ol></details></nav>` +
+    `<a class="ck-to-contents" href="#news/cedent/${encodeURIComponent(id)}/${section.n}" data-jump="contents" hidden>Contents</a>`;
+}
+
 // A bold label that opens a paragraph ("Chaser", "Sources") gets a line of its own.
 const labelled = text => String(text).replace(/^<b>([^<]{1,30})<\/b>\s*/, '<b class="ck-label">$1</b> ');
 
@@ -491,7 +503,7 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       if (!active()) return;
       if (metadata.layout === "blocks") {
         for (const section of edition.pages) {
-          section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
+          section.html = `${contentsHTML(section, metadata.id)}<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
         }
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);

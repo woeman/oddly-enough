@@ -71,6 +71,21 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const tops = await folio.locator(".ck-briefs").first().locator(".ck-brief").evaluateAll(cards => cards.slice(0, 2).map(card => Math.round(card.getBoundingClientRect().top)));
       if (tops.length < 2 || (size === "desktop") !== (tops[0] === tops[1])) problems.push(size + " " + route + ": brief cards are not laid out for this screen");
     }
+    if (pageNo === 1) {
+      // The motto and its translation are two lines; labels sit on their own line; table names never break.
+      if (await folio.locator(".edition-intro .motto span").count() !== 2) problems.push(size + " " + route + ": motto is not split from its translation");
+      const labels = await folio.locator(".ck-label").evaluateAll(els => els.length && els.every(el => getComputedStyle(el).display === "block"));
+      if (!labels) problems.push(size + " " + route + ": Chaser and Sources labels run into their text");
+      const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => cell.scrollWidth > cell.clientWidth + 1 || cell.getClientRects().length !== 1 || cell.offsetHeight > 2.2 * parseFloat(getComputedStyle(cell).lineHeight)).length);
+      if (broken) problems.push(`${size} ${route}: ${broken} table name(s) break across lines`);
+      // The contents list jumps straight to a story further down.
+      const jump = folio.locator(".ck-contents a", {hasText: "Battler"});
+      if (!(await jump.isVisible())) await folio.locator(".ck-contents summary").click();
+      await jump.click();
+      await page.waitForTimeout(900);
+      const top = await folio.locator("h2", {hasText: "Battler"}).evaluate(el => el.getBoundingClientRect().top);
+      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)})`);
+    }
     // No picture sits beside text: none floats, and a card's picture comes before its text.
     const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
     if (floated) problems.push(`${size} ${route}: ${floated} picture(s) still float beside text`);
