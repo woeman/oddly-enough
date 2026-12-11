@@ -2,6 +2,38 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 11 December 2026 (evening): Cedent No. 3 and No. 4 checked against their 10 December revisions; copy and data polish
+
+Done by Ceded Designer, at Will Turton’s request (“please refresh … make sure all the content is phrased extremely well … the app is pristine and crystal clear”). Straight to `main`, on top of `b59f682`, in three commits: `511277f` (reader pages and deep reads), `0e4396f` (text editions and the loss-ratio correction) and this note with the art-slot list.
+
+**Audit first.** Both sources were downloaded from `woeman/sunday-papers` `main` and matched by blob: `no-3.html` `6b15f14` (revision `bbecad8`) and `no-4.html` `920319b` (revision `ab59ef5`). Every text run, page by page, was compared with the illustrated folio pages the reader actually shows (`data/cedent/press/no-3.json`, `no-4.json`). **The folio was already on the revised text**, set in `3b467bd` on 10 December: the short proclamations, barrel vs voyage, the Nvidia lead on disclosure controls, the “49 minutes” Nightcap, the de-duplicated Shop Floor, incurred ÷ earned in every place, the 4:41 (EDGAR) vs 4:42 (CNBC) note and the linked sources. The only differences were the masthead and section headers, which the folio draws itself, and the text of the two four-panel comics. The note further down saying No. 3 and No. 4 “predate their 10 December revisions” was true of the text files (`data/cedent/no-3.json`, `no-4.json`), not of what readers see.
+
+**What changed**
+
+- `data/cedent/no-3.json`, `no-4.json`: the text editions were rebuilt from the folio pages, so they now carry the revised copy too: no “claims paid” loss ratio, the old Nightcap or the Obituary for a Trade. Every folio text run is present (checked automatically, 0 missing). In-app links go to `#news/cedent/no-N/2`–`6`. Source blob and commit are recorded. These files are a fallback; the reader uses `press/`.
+- `data/cedent/press/no-3.json`: the proclamation was headed “A **Second** Proclamation”, but No. 4 is the Fourth and No. 5 the Fifth, so it now reads “A Third Proclamation”. The Plate XIX three-panel strip on page 6 was a blank box, because its inline URL resolved from the issue stylesheet to `data/cedent/press/art/…`, which doesn’t exist. The inline style is gone and `press/no-3.css` sets the URL, as `no-4.css` already does. The strip now draws.
+- `data/cedent/press/no-4.json`, clarity only, with no facts changed:
+  - the Nvidia lead now attributes the time plainly: “49 minutes before the cutoff by the EDGAR acceptance time, StockNewsroom reports”;
+  - “Sedent source pack” on page 4 now reads **Cedent** (the jokes about the name on page 6 are intended and stay);
+  - the loose “via the pack” / “per the pack” / “the pack” labels now say “the Analyst’s pack” (or “in its source pack” where the Newsroom Analyst is already named), and the IRGC claim is marked “not re-opened by the Crown”;
+  - the calendar’s “US November CPI (Analyst; one source)” now reads “(time not yet confirmed by a second source)”, as page 1 says.
+- `data/cedent/no-1.json`, `no-2.json`: these still used the old definition, “claims paid divided by premiums earned”. The Shop Floor paragraph, table header and Corrections line now use the 10 December wording, incurred losses ÷ earned premiums, with a dated “Corrected 11 December” note. `sunday-papers` No. 2 and the No. 1 prototype still have the old line; this correction exists only in the app.
+- `data/news/desk.json`: five deep reads opened with the same sentence as the short reading above them (MYEFO › Game › Both defect ×2, Renewals › Behav › Anchoring, Cyber › Behav › Anchoring and Availability). Their openings are rewritten so the deep read adds to the short reading rather than repeating it. No facts changed.
+- `editorial/art-slots.md`: the four ART ids from the 10 December revisions are listed. `cedent-03-barrel-vs-voyage`, `cedent-03-biscuit-ratio`, `cedent-04-filing-bell` and `cedent-04-nightcap-49-minutes` are **already drawn** (`art/cedent/barrel.webp`, `biscuit-1…4`, `bell.webp`, `nightcap-1…4`) and sit in the folio as `<figure id>`s, so they are deliberately not `art/slots/` slots. No art file was touched.
+- Desk, glossary, concepts, interim and the Today card hold nothing stale from No. 3 or No. 4 (they are on No. 5). `index.json` entries for No. 3 and No. 4 already match the revised headlines, and their word counts are within ten words of a fresh recount of the sources.
+
+**Checks run:**
+- JSON parse of every changed file.
+- `node tests/news-frameworks-check.mjs`: OK, 0 warnings.
+- `node tests/doomer-check.mjs`: OK, with its existing warnings.
+- `node tools/stamp.mjs --refs`: OK.
+- `node tests/smoke.mjs`: passed, 8 routes × 2 sizes.
+- The 256-position FRAMEWORKS pass at 390 and 1024px: 0 problems.
+- A browser sweep of every page of No. 1–5, plus `#news`, `#news/frameworks`, `#today` and home, at 390, 1024 and 1440px (96 views), counting shadow-DOM pictures: 0 page errors, 0 broken pictures, 0 dead `#p2`-style links, 0 sideways scroll, 0 raw `{{…}}`. It also found no requests for missing local files: the only one before this change was the No. 3 strip.
+- The same sweep with the text reader forced on for No. 3 and No. 4: clean.
+
+**Still open (unchanged facts, flagged in the editions themselves):** No. 4: Woolworths “not cards or passwords”, the Reuters vs StockNewsroom compliance-chief reporting line (both shown), the Business Times oil settle, the CNBC Broadcom/Adobe items. No. 3: the CNBC Supermicro/Megaspeed statement, the Guardian/POLITICO ballot detail, and the Axios and The Market Online figures. The seven `cedent-05-*` slots now show recycled No. 3/No. 4 plates as placeholders (`229cc3c`, landed during this pass); fresh artwork from Codex/ChatGPT should overwrite those `art/slots/<id>.webp` files. Cache stamps are left to the “Stamp cache versions” action.
+
 ## 11 December 2026 (afternoon): Cedent No. 5 frameworks written to full depth; issue audit
 
 Done by Ceded Designer, at Will Turton’s request (“ensure everything in the cedent 5 is on oddly enough app … extremely high quality and applied to the frameworks properly”). Straight to `main`, on top of `a00d391`.

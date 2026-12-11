@@ -64,6 +64,20 @@ text for each is in that JSON. All are Cedent etching: cream paper, navy line, c
 | `cedent-05-four-benches` | 1600×400 | Cedent No. 5 page 2, head of The Four Benches | Wide strip, 4:1. A parliamentary gallery with four carved benches |
 | `cedent-05-nightcap-fire-alarm` | 800×800 | Cedent No. 5 page 3, The Nightcap | Small vignette, square. A brass fire alarm in a club at midnight |
 
+### Cedent No. 3 and No. 4 plates (10 December revision, already drawn)
+
+The four `<!-- ART … -->` briefs from the 10 December revisions of No. 3 and No. 4 (`sunday-papers` `bbecad8`, `ab59ef5`)
+are already illustrated in the folio reader (`data/cedent/press/no-3.json`, `no-4.json`), so they are **not** hidden
+`art/slots/` slots: each is a `<figure id="…">` with its picture in `art/cedent/`. To redraw one, overwrite the file(s)
+named here at the same size; do not add an `art/slots/<id>.webp`, which nothing reads for these ids.
+
+| ART id | Size | Where it shows | Current file(s) |
+| --- | --- | --- | --- |
+| `cedent-03-barrel-vs-voyage` | 1250×833 | No. 3 page 1, lead plate of the Hormuz story | `art/cedent/barrel.webp` |
+| `cedent-03-biscuit-ratio` | 4 × 600×600 | No. 3 page 2, before Corrections: the loss-ratio comic | `art/cedent/biscuit-1.webp` … `biscuit-4.webp` |
+| `cedent-04-filing-bell` | 1250×833 | No. 4 page 1, lead plate of the Nvidia story | `art/cedent/bell.webp` |
+| `cedent-04-nightcap-49-minutes` | 4 × 600×600 | No. 4 page 5, head of the Nightcap | `art/cedent/nightcap-1.webp` … `nightcap-4.webp` |
+
 New stories add new ids automatically: `today-verdict-<story id>` and `fw-verdict-<story id>`,
 using the ids in `data/news/desk.json`.
 
