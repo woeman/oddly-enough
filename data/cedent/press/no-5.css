@@ -16,6 +16,8 @@
 .edition-plate.wide img { max-height: 29rem; }
 .edition-plate figcaption { font: italic .86rem/1.4 var(--serif); margin-top: .45rem; }
 .ck-table { overflow-x: auto; }
+/* A small plate that leads straight into a table sits centred above it rather than squeezing it. */
+.edition-plate.spot:has(+ .ck-table) { float: none; width: min(100%,12rem); margin: .4rem auto .9rem; }
 .ck-table table { border-collapse: collapse; width: 100%; }
 .ck-table :is(td,th) { padding: .4em; border-bottom: 1px solid var(--hair); text-align: start; }
 .block-edition dt { font-weight: bold; }
