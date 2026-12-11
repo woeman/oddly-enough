@@ -569,7 +569,6 @@ export function showUplink(rest = []) {
           <div class="up-brand"><svg class="up-emblem" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="22" rx="17" ry="6.5" transform="rotate(-18 20 22)"/><path d="M20 30V9M13.5 15.5L20 9l6.5 6.5"/></svg>
             <span><b>${tr('Uplink')}</b><small>${tr('The professional network for every dimension')}</small></span></div>
           <button type="button" class="up-start" data-start-post><span class="up-av" style="--s:40px">${GUEST_BADGE}</span><span>${tr('Start a post, guest')}</span></button>
-          <a class="far-cover" href="#uplink/far-shore"><img src="art/far-shore/signal/laundry-eclipse-1-480.webp" width="80" height="51" alt=""><span>Far Shore · 80 illustrations</span></a>
         </header>
         <div class="up-feed" aria-live="off"></div>
         <div class="up-sentinel" aria-hidden="true"></div>

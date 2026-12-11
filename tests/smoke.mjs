@@ -191,26 +191,6 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   }
   route = "#uplink";
   await page.goto(base + route);
-  await page.getByRole("link", {name: "Far Shore · 80 illustrations"}).click();
-  const gallery = page.locator(".far-shore");
-  for (const [section, count] of [["Signal", 48], ["Swap Orbit", 16], ["Drift", 16]]) {
-    await gallery.getByRole("link", {name: section, exact: true}).click();
-    const group = gallery.locator(".far-stories").and(gallery.locator('[aria-label="' + section + '"]'));
-    await group.waitFor();
-    const pictures = group.locator(".far-pictures img");
-    if (await group.locator("article").count() !== 16 || await pictures.count() !== count)
-      throw Error(size + " Far Shore: incomplete " + section);
-    const imagesReady = await pictures.evaluateAll(async images => {
-      for (const image of images) image.loading = "eager";
-      await Promise.all(images.map(image => image.decode()));
-      return images.every(image => image.alt && image.naturalWidth && image.closest("a")?.href);
-    });
-    if (!imagesReady) problems.push(size + " Far Shore: missing image or description in " + section);
-    if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2))
-      problems.push(size + " Far Shore: horizontal overflow in " + section);
-  }
-  await gallery.getByRole("link", {name: "← Uplink"}).click();
-  await page.locator(".far-cover").waitFor();
 
   route = "#today";
   await page.goto(base + route);

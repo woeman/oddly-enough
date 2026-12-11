@@ -8,8 +8,6 @@ const MOVING_PLATES = ["dusk","ripple","magma","aurora","tram","organ","moth","l
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./data/uplink/far-shore.json?v=a028b196fc",
-  "./uplink/far-shore.js?v=35bed31483",
   "./style.css?v=18b75adb2b",
   "./observatory.css?v=ae9e14a9fc",
   "./themes.css?v=ecb6de64e1",
