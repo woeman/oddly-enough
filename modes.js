@@ -38,8 +38,8 @@
     document.dispatchEvent(new CustomEvent("oddly-section", {detail: mode === "prototypes" ? collection : mode}));
     if (mode === "comics") {
       document.title = "Oddly Enough · The Funny Pages";
-      // #comics is the comics-only feed; the bare address keeps the original mixed feed.
-      if (parts[0] === "comics" && filter !== "Comics" && location.hash !== lastHash) setFilter("Comics");
+      // #comics opens on the All feed: every comic, ad and poster we have made.
+      if (parts[0] === "comics" && filter !== "All" && location.hash !== lastHash) setFilter("All");
       else if (was && was !== "comics") top();
       lastHash = location.hash;
       return;
@@ -361,8 +361,8 @@
   }
 
   window.oddlySetMode = setMode;
-  // Pressing COMICS while already on #comics still returns to the comics-only feed.
-  $('.dock a[data-mode="comics"]').addEventListener("click", () => { if (location.hash === "#comics" && filter !== "Comics") setFilter("Comics"); });
+  // Pressing COMICS while already on #comics returns to the All feed.
+  $('.dock a[data-mode="comics"]').addEventListener("click", () => { if (location.hash === "#comics" && filter !== "All") setFilter("All"); });
   window.addEventListener("hashchange", route);
   route();
 })();

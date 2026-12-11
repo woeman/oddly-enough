@@ -855,19 +855,17 @@ const FORMATS=["All","Comics","Satirical Ads",...(POSTER_VOLUMES.length ? ["Post
 const SETTINGS=["Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const categories=[...FORMATS,...SETTINGS];
 const FEED_FIRST_KEY = "oddly-feed-first";
-// The Comics feed (the default on #comics) and the All feed slip one poster in after every
-// POSTERS_EVERY comics, taking turns between the series and drawing a fresh sample with each
-// shuffle, so the posters show without the Posters chip.
-const POSTERS_EVERY = 2;
-let feedPosters = new Set();
+// The All feed (the default on #comics) and the Comics feed carry every poster, spread evenly
+// between the strips and taking turns between the series, so nothing we have made is hidden
+// behind the Posters chip.
 const isStrip = ({s}) => s.format !== "sketch" && s.format !== "poster";
 const isComic = ({s}) => s.format !== "poster" && String(s.art || "").startsWith("./assets/comics/");
 
 function matchesFilter(strip, category = filter) {
-  if (category === "All") return strip.format !== "sketch" && (strip.format !== "poster" || feedPosters.has(strip.id));
+  if (category === "All") return strip.format !== "sketch";
   if (category === "Saved") return favorites.has(strip.id);
   if (category === "Posters") return strip.format === "poster";
-  if (category === "Comics") return isComic({s: strip}) || feedPosters.has(strip.id);
+  if (category === "Comics") return isComic({s: strip}) || strip.format === "poster";
   if (category === "Sketchbook") return strip.format === "sketch";
   if (category === "Satirical Ads") return strip.format === "ad";
   return strip.category === category;
@@ -897,21 +895,33 @@ function shuffledEntries(entries, previousFirstId, isVisible = () => true) {
   return order;
 }
 
-// Takes an already shuffled order, so the first posters of each series in it are a random sample.
+// Takes an already shuffled order and spreads every poster evenly through the strips, the series taking
+// turns, so the feed opens on a strip and posters keep coming all the way down.
 function mixPosters(order) {
   const pools = POSTER_SERIES.map(series => order.filter(({s}) => s.format === "poster" && s.series === series.key));
-  const picks = [];
-  for (let turn = 0; picks.length < Math.floor(order.filter(isComic).length / POSTERS_EVERY) && pools.some(pool => pool.length); turn++) {
+  const posters = [];
+  for (let turn = 0; pools.some(pool => pool.length); turn++) {
     const pool = pools[turn % pools.length];
-    if (pool.length) picks.push(pool.shift());
+    if (pool.length) posters.push(pool.shift());
   }
-  const picked = new Set(picks);
-  feedPosters = new Set(picks.map(({s}) => s.id));
-  let comics = 0;
-  return order.filter(entry => !picked.has(entry)).flatMap(entry => {
-    const poster = isComic(entry) && ++comics % POSTERS_EVERY === 0 ? picks[comics / POSTERS_EVERY - 1] : null;
-    return poster ? [entry, poster] : [entry];
-  });
+  const rest = order.filter(({s}) => s.format !== "poster");
+  const strips = rest.filter(isStrip), others = rest.filter(entry => !isStrip(entry));
+  // Posters go among the comics first, then the ads among both, so the Comics view and the All view
+  // each open on a comic.
+  const comics = strips.filter(isComic), ads = strips.filter(entry => !isComic(entry));
+  return [...spread(spread(comics, posters), ads), ...others];
+}
+
+// Spreads `extra` evenly through `base`, keeping the order of each and starting with `base`.
+function spread(base, extra) {
+  if (!base.length) return [...extra];
+  const mixed = [];
+  let a = 0, b = 0;
+  while (a < base.length || b < extra.length) {
+    const takeBase = a < base.length && (b >= extra.length || a / base.length <= b / extra.length);
+    mixed.push(takeBase ? base[a++] : extra[b++]);
+  }
+  return mixed;
 }
 
 // Original indices keep each printed ODDLY number stable across every shuffle.
@@ -1151,4 +1161,4 @@ $("#shuffleTab")?.addEventListener("click", random);
 $("#savedTab")?.addEventListener("click", () => setFilter("Saved"));
 $("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=bddebc3c11").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=998a536609").catch(() => {});
