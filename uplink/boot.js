@@ -19,7 +19,7 @@ const IDENTITY = `<dialog id="identity" class="sheet paper" aria-labelledby="ide
     <button class="text-btn" type="submit">Save</button></form></dialog>`;
 
 async function get(file, fallback) {
-  try { const r = await fetch('./data/uplink/' + file + '?v=a095a20ba2'); // stamp:uplink-data
+  try { const r = await fetch('./data/uplink/' + file + '?v=7409f6c651'); // stamp:uplink-data
     if (!r.ok) throw new Error(file); return await r.json(); }
   catch (error) { console.warn('Uplink data', file, error); return fallback; }
 }
