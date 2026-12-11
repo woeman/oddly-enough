@@ -93,6 +93,7 @@ const SHELL_URLS = [
   "./data/cedent/no-4.json?v=698facbe21",
   "./data/cedent/no-5.json?v=698facbe21",
   "./data/cedent/letters.json?v=698facbe21",
+  "./data/cedent/extras.json?v=698facbe21",
 ].map(path => new URL(path, APP_URL).href);
 const OFFLINE_ART = new Map(["ring-sea", "star-atlas"].map(name => [
   new URL("art/observatory/" + name + ".webp", APP_URL).href,

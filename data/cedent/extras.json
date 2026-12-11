@@ -1,0 +1,760 @@
+{
+ "note": "Everything on the back pages is invented satire: the companies, prices, people and letters are made up, and none of it is financial advice.",
+ "source": "text/grok-bank/cedent-*.md (written by Grok, checked for real names), built by tools/cedent-extras.mjs",
+ "ticker": [
+  "BREAKING: Central bank raises rates to fight inflation caused by previous rate cuts, promises this time it is different.",
+  "Markets rally on news that a major bank has not collapsed yet; analysts call it a bullish signal.",
+  "CEO announces record quarterly loss as \"strategic investment in future optionality\"; share price rises 4%.",
+  "Economists revise growth forecast downward for the sixth consecutive month; still describe outlook as \"broadly positive.\"",
+  "Bond yields fall after central bank hints it may eventually stop raising rates at some unspecified date.",
+  "Company reports weaker-than-expected sales, attributes shortfall to \"temporary consumer hesitation\" and raises guidance.",
+  "Analysts upgrade stock to \"buy\" after three consecutive downgrades; cite \"attractive valuation\" at new lower price.",
+  "Central bank governor says economy is resilient; definition of resilient updated to include two quarters of contraction.",
+  "Markets ignore rising unemployment data, focus instead on one better-than-expected survey of business confidence.",
+  "Firm announces 15% workforce reduction as part of \"efficiency enhancement initiative\"; executives receive retention bonuses.",
+  "Yield curve inverts again; economists debate whether this inversion is the one that finally means something.",
+  "Company misses earnings by 40%, issues statement praising \"disciplined capital allocation\" and \"long-term focus.\"",
+  "Central bank buys more of its own bonds to support prices; describes purchase as \"technical adjustment.\"",
+  "Stock surges after CEO posts a single emoji; analysts scramble to update models with \"sentiment factor.\"",
+  "Inflation remains above target; central bank reiterates commitment to price stability \"over the medium term.\"",
+  "Private equity firm acquires struggling retailer, announces plan to \"unlock value\" by closing half the stores.",
+  "Markets price in six rate cuts by year-end; central bank has so far cut rates zero times.",
+  "Company restates last year's profits downward; management expresses \"full confidence\" in current accounting.",
+  "Economists declare soft landing achieved; note that unemployment has risen only 1.8 percentage points so far.",
+  "Bank reports strong trading profits; attributes success to \"client activity\" and not the central bank's liquidity.",
+  "Share buyback program expanded after stock falls 30%; board describes move as \"returning capital to shareholders.\"",
+  "Central bank official says no one could have predicted the current inflation; transcript from 2021 shows several people did.",
+  "Company guides for \"flat to slightly positive\" growth; previous guidance had been \"robust double-digit expansion.\"",
+  "Markets fall on strong jobs report; traders explain that good news is now bad news until further notice.",
+  "CEO sells $40 million in shares days before earnings miss; spokesperson calls timing \"entirely coincidental.\"",
+  "Central bank extends emergency lending facility; emergency now in its fourth year.",
+  "Analysts lower price target by 25% while maintaining \"outperform\" rating; note \"limited downside from here.\"",
+  "Company announces special dividend funded by new debt; describes balance sheet as \"optimised.\"",
+  "Markets celebrate cooling inflation that remains twice the central bank's stated target.",
+  "Economists forecast recession probability at 40%; same economists forecasted 15% six months ago and 60% six months before that."
+ ],
+ "horoscopes": [
+  {
+   "sign": "Aries",
+   "text": "This week the stars say buy the dip, but only if the dip is screaming your name in all-caps on the group chat. Your portfolio is a war zone and you are the general who keeps ordering cavalry charges into machine guns. Just remember: past performance is not indicative of future results, except when it is and you already posted the screenshot."
+  },
+  {
+   "sign": "Taurus",
+   "text": "The market is a buffet and you are still filling your plate with yesterday’s leftovers because “it was good once.” Resistance is forming at the level where your broker starts sending wellness check emails. Stay the course, they say. The course is a circle and you have already been around it three times."
+  },
+  {
+   "sign": "Gemini",
+   "text": "You will feel an overwhelming urge to explain the difference between alpha and beta to someone who only asked what time it is. Dual positions are your brand; so is the margin call that arrives while you are mid-sentence. The universe recommends a quiet week. You will interpret this as “launch a newsletter.”"
+  },
+  {
+   "sign": "Cancer",
+   "text": "Emotional support assets are trending, and your portfolio is basically a weighted average of things that make you feel safe at 2 a.m. The crab walks sideways; so does your equity curve. When in doubt, add another defensive stock and call it risk management."
+  },
+  {
+   "sign": "Leo",
+   "text": "The market exists primarily so you can post about it. Every candle is a stage and you are the main character who bought the top and is now explaining why this time is different. Your followers are not a sample size. They are an audience. Perform accordingly."
+  },
+  {
+   "sign": "Virgo",
+   "text": "You have already recalculated your expected return to four decimal places and still feel the need to check one more time. Analysis paralysis is just another name for “I read the footnotes.” The stars suggest taking a position. You will take twelve and then rebalance them before lunch."
+  },
+  {
+   "sign": "Libra",
+   "text": "Balance is key, which is why you are long both the narrative and its exact opposite. Your portfolio looks like a debate club that never votes. When the market picks a direction you will be the one saying “well, both sides have a point” while your P&L does not."
+  },
+  {
+   "sign": "Scorpio",
+   "text": "Trust no one, including the person who sold you the “asymmetric upside” story at 11 p.m. You already know the real thesis is the one nobody is talking about, which is why you are the only one in the position. The sting comes later. It always does."
+  },
+  {
+   "sign": "Sagittarius",
+   "text": "You are one viral thread away from renaming your brokerage account “Adventure Capital.” International diversification means you now lose money in three time zones. The arrow is pointed at the moon. The moon has a short interest report."
+  },
+  {
+   "sign": "Capricorn",
+   "text": "Discipline is your brand and also the reason your friends stop inviting you to things. You will climb the wall of worry one carefully sized position at a time, then write a thread about the climb. The mountain does not care. Your spreadsheet does."
+  },
+  {
+   "sign": "Aquarius",
+   "text": "You are not like other investors. You are building a parallel financial system in a Discord that still has a #general channel full of frog emojis. Disruption is just another word for “I haven’t been liquidated yet.” The future is decentralized; your losses are not."
+  },
+  {
+   "sign": "Pisces",
+   "text": "The market is an ocean and you are swimming with the current while insisting you are a contrarian. Dreams of ten-baggers keep you afloat; reality sends the occasional wave. When the tide goes out we will all see who was swimming naked. You will claim you were conducting research."
+  }
+ ],
+ "classifieds": [
+  {
+   "section": "Jobs",
+   "text": "Seeking junior analyst who can say “synergies” with a straight face. Must own at least two navy suits and one opinion about interest rates. Spreadsheet skills optional; confidence mandatory."
+  },
+  {
+   "section": "Jobs",
+   "text": "Crypto project hiring community manager. Duties include explaining why the token is down only 90 percent and hosting AMAs no one attends. Payment in the same token. Accommodation not provided."
+  },
+  {
+   "section": "Jobs",
+   "text": "Central bank intern wanted. Ideal candidate enjoys phrases such as “data-dependent” and “higher for longer” and does not ask what either means. Free coffee, paid in credibility."
+  },
+  {
+   "section": "Jobs",
+   "text": "Management consultant required for six-week engagement. Will mostly rename existing processes and charge for the new nouns. Bring your own framework."
+  },
+  {
+   "section": "Jobs",
+   "text": "Hedge fund seeking “people person” who has never met a person they liked. Bonus tied to AUM. Personality not required and actively discouraged."
+  },
+  {
+   "section": "For Sale",
+   "text": "One slightly used ESG framework. Comes with 47 metrics, none of which affect the actual business. Buyer collects. No refunds if the planet remains on fire."
+  },
+  {
+   "section": "For Sale",
+   "text": "Vintage 2021 NFT of a rock. Floor price was meaningful once. Now offered free to anyone who will take the JPEG off my hard drive. Serious enquiries only."
+  },
+  {
+   "section": "For Sale",
+   "text": "Complete set of central-bank forward-guidance statements, 2019–2024. Lightly contradicted. Ideal for lining drawers or starting fires. Collection only."
+  },
+  {
+   "section": "For Sale",
+   "text": "Barely used standing desk. Previous owner discovered that standing does not improve returns. Includes cable-management solution and one lingering sense of superiority."
+  },
+  {
+   "section": "For Sale",
+   "text": "Lot of 200 “We’re a family” mugs from various fintechs. Family has since been restructured. Mugs remain. Bulk discount available."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Lost: one interest rate cut, last seen in March. Answers to “transitory.” If found, please return to the bond market; it has been asking."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Found: single earbud in the quiet carriage of the 7:42. Owner was explaining carry trades at volume. Earbud may be claimed after a brief lecture on indoor voices."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Lost: sense of proportion regarding a 2 percent move in the index. Last seen panicking in a group chat. Reward: temporary calm."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Found: abandoned pitch deck titled “an app for X.” X appears to be “everything.” Owner may collect after explaining the unit economics without using the word “flywheel.”"
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Lost: one risk appetite. Fell out of pocket somewhere between the all-hands and the all-time high. If located, please do not return; it was getting expensive."
+  },
+  {
+   "section": "Personals",
+   "text": "M4F: Quantitative analyst seeks someone who will listen to him explain volatility surfaces and then change the subject. Must tolerate hoodies in restaurants. No crypto bros."
+  },
+  {
+   "section": "Personals",
+   "text": "F4M: Former consultant looking for a man who does not own a single slide template. Bonus points if he has never said “let’s take a step back.” Photo of actual face required."
+  },
+  {
+   "section": "Personals",
+   "text": "M4M: Central banker, 40s, seeks discreet companion for quiet weekends away from the yield curve. Must not ask about the dot plot. Discretion guaranteed; excitement not."
+  },
+  {
+   "section": "Personals",
+   "text": "F4F: Crypto founder, recently rekt, seeks fellow survivor for mutual support and occasional main-character monologues. Must supply own hopium."
+  },
+  {
+   "section": "Personals",
+   "text": "M4F: Private-equity associate seeks someone impressed by carry. Will talk about portcos on first date. Second date unlikely. Serious replies only."
+  },
+  {
+   "section": "Jobs",
+   "text": "Fintech hiring “growth hacker.” Role involves posting on a careers network until something happens. Equity offered in lieu of salary and also in lieu of product."
+  },
+  {
+   "section": "Jobs",
+   "text": "Risk manager wanted. Must be able to say “I told you so” in a professionally muted tone. Experience with ignored warnings essential."
+  },
+  {
+   "section": "Jobs",
+   "text": "Family office seeking personal assistant who can book tables and also pretend the principal’s crypto bags are a sophisticated strategy. Discretion non-negotiable."
+  },
+  {
+   "section": "For Sale",
+   "text": "Slightly bruised reputation from 2022. Comes with three explanatory threads and one deleted account. Best offer."
+  },
+  {
+   "section": "For Sale",
+   "text": "Collection of lanyards from conferences no one remembers attending. Suitable for craft projects or evidence."
+  },
+  {
+   "section": "For Sale",
+   "text": "One (1) working market-data terminal. Previous user has moved on to vibes. Password not included; vibes also not included."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Lost: the plot. Last seen during a four-hour strategy offsite. If found, please summarise in one slide."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Found: single cufflink shaped like a bull. Owner was last heard saying “this time is different.” Cufflink remains sceptical."
+  },
+  {
+   "section": "Lost and Found",
+   "text": "Lost: ability to enjoy a meal without checking futures prices. Reward: one uninterrupted dinner. Applicant must demonstrate basic conversation."
+  },
+  {
+   "section": "Personals",
+   "text": "F4M: Actuary seeks man who finds mortality tables romantic. Must be comfortable with long time horizons and short small talk. Non-smoker preferred; longevity modeller essential."
+  },
+  {
+   "section": "Personals",
+   "text": "M4F: Recently promoted VP seeks someone who will not ask what the promotion actually changed. Expense account available for first three dates. Personality sold separately."
+  }
+ ],
+ "obituaries": [
+  {
+   "name": "SynergyForge Inc.",
+   "years": "2018–2024",
+   "text": "SynergyForge Inc. passed quietly after six years of “leveraging cross-functional synergies” that somehow never reached the income statement. The board awarded itself retention bonuses for “navigating unprecedented headwinds,” then hired three rounds of consultants to explain why the synergies had not materialised. In the end the only thing that scaled was the language. The company is survived by a slide deck and a very expensive offsite."
+  },
+  {
+   "name": "Disruption Dynamics",
+   "years": "2016–2023",
+   "text": "Disruption Dynamics disrupted itself into insolvency after a series of pivots that left customers, employees and the business model equally confused. Executives collected performance bonuses for “challenging the status quo,” while consultants billed hourly to rebrand the same failing product. The final pivot was into Chapter 11. Friends and family are asked to donate to the executive severance fund in lieu of flowers."
+  },
+  {
+   "name": "QuantumLurch Solutions",
+   "years": "2019–2025",
+   "text": "QuantumLurch Solutions leaped boldly into a market that did not exist and landed on a balance sheet that no longer did either. A government bailout was requested on the grounds of “strategic importance to the national innovation ecosystem.” The request was denied. The C-suite departed with fully vested equity and a shared post on a careers network about lessons learned."
+  },
+  {
+   "name": "AgileAscent Ltd.",
+   "years": "2017–2022",
+   "text": "AgileAscent Ltd. sprinted into oblivion after seventeen consecutive “successful” quarters that somehow never produced free cash flow. Consultants were retained to implement an agile transformation; the transformation succeeded in making every meeting longer. Executive bonuses were tied to velocity metrics that proved easier to game than to earn. The company is mourned primarily by its former landlords."
+  },
+  {
+   "name": "Horizonish Partners",
+   "years": "2015–2024",
+   "text": "Horizonish Partners gazed toward the future until the present arrived with a margin call. A series of bailouts from patient limited partners kept the lights on long enough for three more capital raises. Consultants were engaged to “right-size the organisation,” which they did by right-sizing themselves onto the payroll. The partners exited with carried interest intact. The portfolio companies were less fortunate."
+  },
+  {
+   "name": "NexusNoodle Collective",
+   "years": "2020–2025",
+   "text": "NexusNoodle Collective spent five years building a platform for platforms that would connect ecosystems of ecosystems. The only connection that ultimately mattered was the one between the company credit card and the executive travel account. A last-minute bailout was framed as “bridge financing to profitability.” The bridge collapsed. Survivors include a trademark and a very large cloud bill."
+  },
+  {
+   "name": "Velocitude Ventures",
+   "years": "2018–2023",
+   "text": "Velocitude Ventures achieved escape velocity from solvency after a prolonged period of “growth at all costs.” Executive bonuses were calculated on user acquisition numbers that included several thousand bots. Consultants recommended a return to basics; the basics turned out to include paying suppliers. The company closed its doors with a blog post titled “Onward.” No one followed."
+  },
+  {
+   "name": "Synergoop Dynamics",
+   "years": "2018–2024",
+   "text": "Synergoop Dynamics passed quietly after six years of “unlocking cross-functional value.” The consultants had optimised the org chart into a perfect circle; the executives had optimised their bonuses into a perfect exit. By the time the last synergy was leveraged, there was nothing left to synergise but the bankruptcy filing."
+  },
+  {
+   "name": "QuantumShrug Capital",
+   "years": "2016–2023",
+   "text": "QuantumShrug Capital sought to disrupt traditional finance through “next-generation paradigms.” It succeeded mainly in disrupting its own cash flow. A series of well-compensated strategic advisors recommended one final pivot; the creditors recommended a different one."
+  },
+  {
+   "name": "NexusForge Solutions",
+   "years": "2019–2025",
+   "text": "NexusForge Solutions was built on the unshakeable conviction that every problem could be solved by another layer of middleware and another round of funding. The middleware outlived the company. The executives, enriched by retention bonuses, outlived both."
+  },
+  {
+   "name": "Aetherial Holdings",
+   "years": "2015–2022",
+   "text": "Aetherial Holdings specialised in “intangible asset optimisation.” Its most valuable intangible proved to be the belief that the bailout would arrive before the auditors. It did not. The board expressed profound disappointment in the market’s failure to understand their vision."
+  },
+  {
+   "name": "PivotPointless Innovations",
+   "years": "2020–2024",
+   "text": "PivotPointless Innovations pivoted seventeen times, each time accompanied by a fresh cohort of change-management consultants and a fresh tranche of executive equity. The final pivot was into administration. Shareholders were thanked for their patience and invited to the next venture."
+  },
+  {
+   "name": "Holistic Revenue Partners",
+   "years": "2017–2023",
+   "text": "Holistic Revenue Partners promised to align purpose with profit. Purpose remained elusive; profit remained theoretical. After three government support packages and two rounds of “transformation consultants,” the only thing fully aligned was the executive compensation committee with reality."
+  },
+  {
+   "name": "Rearguard Mosaic Group",
+   "years": "2014–2021",
+   "text": "Rearguard Mosaic Group assembled a mosaic of acquisitions, each justified by “strategic fit” and each accompanied by integration consultants. The mosaic eventually resembled a jigsaw missing most of its pieces. The remaining executives received bonuses for successfully managing the orderly wind-down."
+  },
+  {
+   "name": "SynergyFudge Ltd.",
+   "years": "2018–2023",
+   "text": "SynergyFudge promised to disrupt vertical integration by leveraging cross-functional synergies across three continents. After four rounds of strategic consultants and a modest government bailout, the only thing left was a very expensive slide deck. The CEO’s bonus was paid in full the week before the administrators arrived."
+  },
+  {
+   "name": "PivotPioneers Inc.",
+   "years": "2019–2024",
+   "text": "PivotPioneers specialised in agile transformations that never quite finished transforming. Their final pivot was into bankruptcy, guided by a team of change-management consultants billing by the hour. Shareholders were assured the executive retention bonuses were “necessary to preserve institutional knowledge,” most of which turned out to be the location of the good coffee machine."
+  },
+  {
+   "name": "BlockchainBridgeless Corp.",
+   "years": "2020–2023",
+   "text": "BlockchainBridgeless set out to tokenise the future of supply chains. The future, it turned out, still preferred spreadsheets. After a series of “strategic realignments” and one discreet bailout, the remaining assets were a pile of unused whitepapers and a very large bill from the innovation consultancy."
+  },
+  {
+   "name": "EcoDisrupt Dynamics",
+   "years": "2017–2022",
+   "text": "EcoDisrupt Dynamics aimed to make sustainability profitable through circular economy frameworks and stakeholder capitalism. The circle closed when the money ran out and the executives exercised their options. Consultants later described the collapse as “a valuable learning journey for the sector.”"
+  },
+  {
+   "name": "QuantumLimp Logistics",
+   "years": "2021–2024",
+   "text": "QuantumLimp Logistics claimed its AI-powered routing would revolutionise last-mile delivery. The algorithm mostly revolutionised the size of the cloud computing bill. A last-minute bailout kept the lights on long enough for the C-suite to collect their performance bonuses before the servers were switched off."
+  },
+  {
+   "name": "NarrativeCapital Partners",
+   "years": "2016–2023",
+   "text": "NarrativeCapital Partners specialised in storytelling for pre-revenue companies. The story ended when investors finally asked for revenue. The founding partners departed with full bonuses, leaving a trail of mission statements and one very confused junior analyst."
+  }
+ ],
+ "companies": [
+  {
+   "name": "SynergyForge Dynamics",
+   "ticker": "SYFD",
+   "industry": "Consulting",
+   "profile": "We synergise stakeholder ecosystems to unlock paradigm-shifting value, which is consultant for “we send invoices”."
+  },
+  {
+   "name": "QuantumSip Beverages",
+   "ticker": "QSB",
+   "industry": "Consumer",
+   "profile": "Disrupting hydration with AI-infused mineral water that costs more because the algorithm said so."
+  },
+  {
+   "name": "ApexPivot Logistics",
+   "ticker": "APL",
+   "industry": "Transport",
+   "profile": "Optimising last-mile journeys through agile frameworks, or as drivers call it, “the usual traffic”."
+  },
+  {
+   "name": "HorizonVista Media",
+   "ticker": "HVM",
+   "industry": "Media",
+   "profile": "Creating authentic content experiences that drive engagement, meaning we post the same three ideas repeatedly."
+  },
+  {
+   "name": "NovaChore Technologies",
+   "ticker": "NCT",
+   "industry": "Software",
+   "profile": "Building scalable cloud-native solutions for the enterprise of tomorrow, which is still on last year’s software."
+  },
+  {
+   "name": "GreenPatter Renewables",
+   "ticker": "GPR",
+   "industry": "Energy",
+   "profile": "Accelerating the energy transition with proprietary insights, and a marketing budget larger than the turbines."
+  },
+  {
+   "name": "VelocityStream Finance",
+   "ticker": "VSF",
+   "industry": "Finance",
+   "profile": "Delivering personalised wealth journeys powered by data, or a slightly nicer spreadsheet."
+  },
+  {
+   "name": "PinnacleHarvest Foods",
+   "ticker": "PHF",
+   "industry": "Food",
+   "profile": "Farm-to-table excellence reimagined for the modern consumer who still wants it cheap and fast."
+  },
+  {
+   "name": "LumenBridge Health",
+   "ticker": "LBH",
+   "industry": "Healthcare",
+   "profile": "Empowering patient outcomes through integrated care platforms that mostly integrate the billing."
+  },
+  {
+   "name": "TitanEdge Construction",
+   "ticker": "TEC",
+   "industry": "Construction",
+   "profile": "Engineering tomorrow’s infrastructure today with lean methodologies and the occasional actual building."
+  },
+  {
+   "name": "EchoSphere Retail",
+   "ticker": "ESR",
+   "industry": "Retail",
+   "profile": "Curating omnichannel experiences that meet customers where they are, which is usually the sale section."
+  },
+  {
+   "name": "OrbitalShift Mining",
+   "ticker": "OSM",
+   "industry": "Resources",
+   "profile": "Responsible resource extraction aligned with ESG principles and the quarterly production target."
+  },
+  {
+   "name": "ClarityWave Analytics",
+   "ticker": "CWA",
+   "industry": "Data",
+   "profile": "Turning big data into actionable intelligence, or at least into another dashboard nobody opens."
+  },
+  {
+   "name": "SummitRise Education",
+   "ticker": "SRE",
+   "industry": "Education",
+   "profile": "Transforming learning paradigms for the future workforce, one subscription model at a time."
+  },
+  {
+   "name": "ForgeLine Manufacturing",
+   "ticker": "FLM",
+   "industry": "Industrial",
+   "profile": "Industry 4.0 excellence delivering operational synergies, which is a robot that sometimes works."
+  },
+  {
+   "name": "VistaBlink Telecom",
+   "ticker": "VLT",
+   "industry": "Telecom",
+   "profile": "Connecting communities with next-generation networks and the same outages as the last generation."
+  },
+  {
+   "name": "AuroraBloom Cosmetics",
+   "ticker": "ABL",
+   "industry": "Consumer",
+   "profile": "Clean beauty powered by science-backed formulations and very expensive packaging."
+  },
+  {
+   "name": "KeystoneVault Insurance",
+   "ticker": "KVI",
+   "industry": "Insurance",
+   "profile": "Protecting what matters most through innovative risk solutions and a 47-page exclusion list."
+  },
+  {
+   "name": "PulsePlank Fitness",
+   "ticker": "PPF",
+   "industry": "Leisure",
+   "profile": "Holistic wellness ecosystems for the aspirational athlete who mainly buys the leggings."
+  },
+  {
+   "name": "Driftwick Hospitality",
+   "ticker": "DWH",
+   "industry": "Tourism",
+   "profile": "Creating memorable guest journeys in unique destinations, subject to dynamic pricing and cleaning fees."
+  },
+  {
+   "name": "NexusGrid Energy",
+   "ticker": "NGE",
+   "industry": "Utilities",
+   "profile": "Smart-grid innovation delivering reliable power, except during the smart-grid software update."
+  },
+  {
+   "name": "BrightPallet Logistics",
+   "ticker": "BPL",
+   "industry": "Transport",
+   "profile": "End-to-end supply-chain visibility that lets you watch your package sit in the same depot."
+  },
+  {
+   "name": "EmberStone Materials",
+   "ticker": "ESM",
+   "industry": "Materials",
+   "profile": "Advanced materials science for a circular economy, circular until the quarterly numbers arrive."
+  },
+  {
+   "name": "HaloRise Biotech",
+   "ticker": "HRB",
+   "industry": "Biotech",
+   "profile": "Pioneering breakthrough therapies in the pipeline, where they have remained for several years."
+  },
+  {
+   "name": "CascadeFlow Software",
+   "ticker": "CFS",
+   "industry": "Software",
+   "profile": "Low-code platforms empowering citizen developers to build the apps IT will later have to fix."
+  },
+  {
+   "name": "TerraNever Agriculture",
+   "ticker": "TNA",
+   "industry": "Agriculture",
+   "profile": "Regenerative farming practices scaled for institutional investors who have never met a cow."
+  },
+  {
+   "name": "VanityEcho Media",
+   "ticker": "VEM",
+   "industry": "Media",
+   "profile": "Authentic storytelling that cuts through the noise by being slightly louder than the noise."
+  },
+  {
+   "name": "Ironhinge Security",
+   "ticker": "IHS",
+   "industry": "Security",
+   "profile": "Next-gen cybersecurity solutions protecting enterprises from threats and from reading the contract."
+  },
+  {
+   "name": "MeadowLane Property",
+   "ticker": "MLP",
+   "industry": "Real Estate",
+   "profile": "Place-making communities designed for liveability and for the capital growth slide in the prospectus."
+  },
+  {
+   "name": "Sparkwhistle Capital",
+   "ticker": "SWC",
+   "industry": "Finance",
+   "profile": "Alternative investment strategies delivering uncorrelated returns, uncorrelated with profits so far."
+  }
+ ],
+ "letters": [
+  {
+   "name": "Margaret Havelock",
+   "place": "Brighton",
+   "text": "I have worked for forty-seven years and now the bank wants me to download an app to check my own money. If I wanted to squint at a glowing rectangle I would have become a radiologist. Kindly print my letter in large type so the young people who run your paper can see it."
+  },
+  {
+   "name": "Crypto Chad",
+   "place": "Southbank",
+   "text": "Fiat is a psyop and anyone still holding dollars is volunteering for the slaughterhouse. I explained this to my landlord using a whiteboard and three different coloured markers. He still asked for rent in actual currency, which proves the system is rigged."
+  },
+  {
+   "name": "Nigel P. Whitstable",
+   "place": "Kew",
+   "text": "Your recent article on depreciation used the straight-line method without noting the residual value assumption. This is the sort of carelessness that, in a properly run ledger, would require a reversing entry and a quiet word with the junior. I have enclosed a corrected schedule."
+  },
+  {
+   "name": "Darren Mullet",
+   "place": "Footscray",
+   "text": "I am not a villain for raising the rent. The hot-water system is from 1998 and the tenants keep leaving the heating on. If they wanted stability they should have bought when I did, which was obviously the correct time."
+  },
+  {
+   "name": "Priya Nair",
+   "place": "Carlton",
+   "text": "I have just read a book on Keynesian economics and everything is suddenly clear. We should simply spend more until the economy notices. My tutorial group agrees, except for the one who still thinks Say’s Law is a person."
+  },
+  {
+   "name": "Barry “Baz” O’Connell",
+   "place": "Frankston",
+   "text": "My super is down again. I checked the statement twice in case the font was playing tricks. It was not. Please advise whether staring at it harder will help or if I should just take up lawn bowls."
+  },
+  {
+   "name": "Dr Helena Voss",
+   "place": "Toorak",
+   "text": "As a behavioural economist I must point out that your readers are not irrational; they are merely predictably foolish. The distinction is important and also billable."
+  },
+  {
+   "name": "Liam “Flipper” Tran",
+   "place": "Richmond",
+   "text": "I flipped three properties before breakfast and still had time to complain about stamp duty. If the government wanted people to stop buying they should have made it less fun."
+  },
+  {
+   "name": "Edith Crane",
+   "place": "Glen Waverley",
+   "text": "The share market is a casino run by people who have never queued for a bus. I bought one share of everything so I could feel involved. It has not helped."
+  },
+  {
+   "name": "Marcus Bellweather",
+   "place": "Docklands",
+   "text": "Your columnist suggested diversification. I have diversified into three different crypto coins and a vintage synth. The synth is currently the best performer."
+  },
+  {
+   "name": "Sandra Quill",
+   "place": "Geelong",
+   "text": "I asked my financial adviser what I should do with my savings. He said “It depends.” I am now considering a career in financial advice."
+  },
+  {
+   "name": "Toby “The Oracle” Finch",
+   "place": "Fitzroy",
+   "text": "Technical analysis is just astrology for people who own calculators. My head-and-shoulders pattern predicted rain and I was right, so the method works."
+  },
+  {
+   "name": "June Hargraves",
+   "place": "Ballarat",
+   "text": "Inflation is when the sausage rolls get smaller but the price stays the same. I have measured them. Your economists may wish to incorporate pastry into their models."
+  },
+  {
+   "name": "Rajiv Mehta",
+   "place": "Box Hill",
+   "text": "I shorted the market because a podcast told me to. The podcast is now behind a paywall. I remain short and increasingly philosophical."
+  },
+  {
+   "name": "Felicity “Flick” Dunn",
+   "place": "St Kilda",
+   "text": "Negative gearing is not a loophole; it is a lifestyle. Anyone who disagrees has clearly never met a depreciation schedule and fallen in love."
+  },
+  {
+   "name": "Old Man Hargreaves",
+   "place": "Mornington",
+   "text": "In my day we saved money in a tin under the bed. The tin is still there. The money has been replaced by a strongly worded letter from the tax office."
+  },
+  {
+   "name": "Chloe “Moonbeam” Park",
+   "place": "Brunswick",
+   "text": "I put my entire portfolio into a coin named after a dog because the community seemed supportive. The community has since moved to a different dog. I am learning resilience."
+  },
+  {
+   "name": "Arthur Pendleton",
+   "place": "Hawthorn",
+   "text": "Your article failed to adjust for seasonality. Christmas is not a surprise. I have prepared a twelve-month moving average of my disappointment."
+  },
+  {
+   "name": "Nikki Sato",
+   "place": "Footscray",
+   "text": "I am an economics student and I have discovered that incentives matter. This explains why my flatmates never do the dishes. Policy implications are obvious."
+  },
+  {
+   "name": "Greg “The Landlord” Walsh",
+   "place": "Altona",
+   "text": "Tenants keep asking for repairs as if the place is supposed to function. I have explained that character and rising damp are part of the authentic inner-west experience. They remain unconvinced and damp."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Bond yield",
+   "text": "The annual return an investor receives for lending money to a government or corporation that has already spent it on something more interesting. Markets treat every basis-point twitch as a revelation from the gods, even though the underlying borrower is usually just promising to pay you back with money it will print or tax later."
+  },
+  {
+   "term": "Quantitative easing",
+   "text": "The polite name for a central bank buying its own government's debt so that interest rates stay low enough for everyone else to pretend the maths still works. It is monetary policy's equivalent of eating the seed corn and then issuing a press release about \"supporting the economy.\""
+  },
+  {
+   "term": "Basis point",
+   "text": "One hundredth of a percentage point, invented so that bond traders can sound precise while arguing about differences smaller than the rounding error on their coffee orders. When someone says \"twenty-five basis points,\" they mean a quarter of a percent and expect you to nod solemnly."
+  },
+  {
+   "term": "Rate cut",
+   "text": "A central bank's announcement that borrowing will be slightly cheaper, delivered with the theatrical gravity of a doctor prescribing a placebo. Markets usually celebrate by immediately pricing in three more cuts that the central bank has not yet promised."
+  },
+  {
+   "term": "Earnings call",
+   "text": "A quarterly ritual in which a company's executives explain, in carefully pre-cleared language, why the numbers are not as bad as they look and why the next quarter will be different. Analysts then ask questions they already know the answers to so that everyone can update their models and go home."
+  },
+  {
+   "term": "Soft landing",
+   "text": "The fond hope that an economy can slow just enough to kill inflation without killing jobs, usually uttered by people who have never successfully landed anything more complicated than a slide deck. History suggests the runway is shorter than the brochure claims."
+  },
+  {
+   "term": "Forward guidance",
+   "text": "A central bank's attempt to manage expectations by telling markets what it thinks it will do later, provided nothing unexpected happens. Markets treat it as a binding contract until the moment it becomes inconvenient, at which point it is reclassified as \"data-dependent.\""
+  },
+  {
+   "term": "Liquidity",
+   "text": "The comforting belief that you will always be able to sell something at a price close to the one you just paid, right up until the moment everyone else has the same idea. Central banks have spent the last decade ensuring there is always more of it, which has made the eventual shortage more interesting."
+  },
+  {
+   "term": "Volatility",
+   "text": "The technical term for prices moving around, which professionals measure with increasingly elaborate formulas so they can charge for the privilege of having noticed. Retail investors simply call it \"the market being mean.\""
+  },
+  {
+   "term": "Risk premium",
+   "text": "The extra return investors demand for holding something that might go wrong, calculated by people who have never met a risk they did not immediately try to sell to someone else. It is larger when people are frightened and smaller when they have forgotten why."
+  },
+  {
+   "term": "Asset bubble",
+   "text": "A sustained period in which prices rise because people believe prices will continue to rise, until the moment they stop believing. Economists can identify them with perfect clarity approximately five years after they have burst."
+  },
+  {
+   "term": "Moral hazard",
+   "text": "The tendency of people to take bigger risks once they suspect someone else will cover the losses. Central banks have spent fifteen years proving that the suspicion is usually correct."
+  },
+  {
+   "term": "Too big to fail",
+   "text": "A doctrine under which certain institutions are so large that their collapse would be inconvenient for everyone else, and are therefore rescued at public expense. The institutions in question tend to grow larger after each rescue."
+  },
+  {
+   "term": "Share buyback",
+   "text": "A company using its cash to purchase its own shares, thereby increasing earnings per share without the inconvenience of selling more products. Executives whose bonuses are tied to the share price regard this as excellent capital allocation."
+  },
+  {
+   "term": "Dividend",
+   "text": "A portion of profits returned to shareholders, often described as a \"return of capital\" by people who would prefer the company simply kept the money and promised better growth instead. Income investors treat the arrival of the cheque as proof that capitalism is working."
+  },
+  {
+   "term": "Market capitalisation",
+   "text": "The current share price multiplied by the number of shares outstanding, a figure that changes every time someone on the other side of the world decides they feel differently. It is frequently cited as evidence of a company's importance, even when the company itself has not changed."
+  },
+  {
+   "term": "Price-to-earnings ratio",
+   "text": "The number of years of current profits an investor is paying for a share, calculated by people who then immediately explain why this particular company deserves a higher number than the average. When the ratio is very high, it is called \"growth\"; when it falls, it is called \"a correction.\""
+  },
+  {
+   "term": "Yield curve",
+   "text": "A graph of interest rates across different maturities, which economists study for signs of impending recession with the same intensity that ancient priests studied entrails. An inverted curve is widely regarded as a reliable signal that something bad will happen eventually."
+  },
+  {
+   "term": "Credit spread",
+   "text": "The extra yield investors demand to hold a corporate bond instead of a government bond, reflecting the possibility that the company might not pay. Spreads widen when fear increases and narrow when everyone has decided that this time is different."
+  },
+  {
+   "term": "Default",
+   "text": "The formal acknowledgement that a borrower will not repay what it owes, usually preceded by several quarters of management insisting that everything is under control. Bondholders then discover the precise meaning of their covenants."
+  },
+  {
+   "term": "Inflation",
+   "text": "A general rise in prices, which central banks claim to target at 2 per cent because that is the rate at which the erosion of purchasing power is considered acceptable rather than alarming. Ordinary people notice it when the same money buys less."
+  },
+  {
+   "term": "Deflation",
+   "text": "A general fall in prices, feared by central bankers because it might encourage people to delay purchases and because it makes existing debts harder to repay. It is rarer than inflation and therefore discussed with greater drama."
+  },
+  {
+   "term": "Real interest rate",
+   "text": "The nominal interest rate adjusted for inflation, which tells you whether you are actually earning anything after prices rise. For much of the last decade it has been negative, a fact that was widely described as \"supportive of asset prices.\""
+  },
+  {
+   "term": "Fiat currency",
+   "text": "Money that has value because a government says it does and because everyone else agrees to pretend. It works until enough people stop pretending at the same time."
+  },
+  {
+   "term": "Quantitative tightening",
+   "text": "The reverse of quantitative easing, in which a central bank allows its bond holdings to mature or sells them, thereby removing some of the money it previously created. Markets treat each announcement as a potential catastrophe until they discover that life continues."
+  },
+  {
+   "term": "Terminal rate",
+   "text": "The interest-rate level at which a central bank decides it has done enough, a number that is revised repeatedly as new data arrive. Forecasters produce precise estimates that are usually wrong by the time they are published."
+  },
+  {
+   "term": "Data-dependent",
+   "text": "A phrase used by central bankers to indicate that they will look at the numbers before deciding what to do, which is to say they have not yet made up their minds. Markets interpret it as a promise of further easing until proven otherwise."
+  },
+  {
+   "term": "Soft data",
+   "text": "Surveys of business and consumer sentiment, which move markets even though they measure opinions rather than transactions. Hard data, by contrast, measures what people actually did, and is therefore less exciting."
+  },
+  {
+   "term": "Recession",
+   "text": "Two consecutive quarters of negative economic growth, a definition that is simple enough for journalists and imprecise enough for economists to argue about. Politicians prefer to call it a \"technical recession\" when it happens under their watch."
+  },
+  {
+   "term": "Stagflation",
+   "text": "The simultaneous occurrence of stagnant growth and high inflation, a combination that was supposed to be impossible until it happened in the 1970s and then again more recently. Central banks dislike it because their usual tools make one problem worse while fixing the other."
+  },
+  {
+   "term": "Fiscal policy",
+   "text": "Government decisions about taxing and spending, which are usually described as \"stimulative\" when spending increases and \"responsible\" when it decreases, depending on who is speaking. Bond markets occasionally notice the difference."
+  },
+  {
+   "term": "Crowding out",
+   "text": "The idea that government borrowing raises interest rates and thereby reduces private investment, a concept that was widely ignored during periods of quantitative easing and rediscovered the moment rates rose. It remains useful for explaining why some investments did not happen."
+  },
+  {
+   "term": "Leverage",
+   "text": "The use of borrowed money to increase the potential return on an investment, which also increases the potential loss. It is popular in good times and quietly reduced in bad ones, usually after the losses have already occurred."
+  },
+  {
+   "term": "Margin call",
+   "text": "A demand from a broker that an investor deposit more money or sell assets because the value of the collateral has fallen. It is the moment when the leverage that looked clever last month becomes someone else's problem."
+  },
+  {
+   "term": "Short selling",
+   "text": "Borrowing a share, selling it, and hoping to buy it back later at a lower price. It is frequently described as unpatriotic by the companies being shorted and as a vital market function by the people doing the shorting."
+  },
+  {
+   "term": "Circuit breaker",
+   "text": "A temporary halt in trading when prices fall too quickly, designed to give investors time to panic more thoughtfully. Markets usually resume and continue in the same direction once the halt ends."
+  },
+  {
+   "term": "Dead cat bounce",
+   "text": "A temporary recovery in prices during a larger decline, named for the observation that even a dead cat will bounce if dropped from a sufficient height. Traders who buy the bounce frequently discover the height was not sufficient."
+  },
+  {
+   "term": "Animal spirits",
+   "text": "An old economist's term for the spontaneous urge to action rather than inaction, which economists invoke when they cannot explain why people are buying or selling. It is a polite way of saying \"feelings.\""
+  },
+  {
+   "term": "Efficient market hypothesis",
+   "text": "The theory that asset prices fully reflect all available information, which is true often enough to be useful and false often enough to make some people very rich. Its strongest adherents tend to work in academia; its weakest tend to work in hedge funds."
+  },
+  {
+   "term": "Black swan",
+   "text": "An event that is extremely rare, has a massive impact, and is explained in hindsight as if it were obvious. After each one, risk models are updated to include the previous black swan and remain surprised by the next."
+  }
+ ]
+}

@@ -349,7 +349,7 @@ function issuePlate(plate, caption = "", beside = false) {
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short
 // illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
-function blocksHTML(blocks, plates = null, mailbag = "") {
+function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
   // The Crown's mailbag (more letters, from data/cedent/letters.json) follows the edition's own letters.
   const lettersAt = mailbag ? blocks.findIndex(block => block.t === "h2" && /Letters to the Crown/i.test(block.x || "")) : -1;
@@ -397,6 +397,8 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
   };
   let html = "", reading = "", stories = 0;
   for (let i = 0; i < groups.length;) {
+    // The Back Pages (Grok's invented sundries) go just before the Colophon.
+    if (backPages && colophon(groups[i][0][1])) { html += backPages; backPages = ""; }
     let j = i;
     while (j < groups.length && member(j)) j++;
     const cards = groups.slice(i, j).filter((_, k) => card(i + k)).length;
@@ -436,7 +438,7 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
       i++;
     }
   }
-  return html + reading;
+  return html + backPages + reading;
 }
 
 // The section that lists the edition's sources: an h2 that starts "Sources", then one line per source.
@@ -574,6 +576,47 @@ function mailbagHTML(pool, seed) {
   return `<section class="ck-mailbag" aria-label="From the Crown’s mailbag"><h3 class="ck-mailbag-title">From the Crown’s mailbag</h3><p class="ck-note ck-mailbag-note">${esc(pool.note || "")}</p>${today.map(one).join("")}<details class="ck-mailbag-more"><summary>${rest.length} more letters</summary>${rest.map(one).join("")}</details></section>`;
 }
 
+// The Back Pages: Grok's invented sundries (data/cedent/extras.json, built by tools/cedent-extras.mjs), a few of
+// each chosen by the edition's date so an edition always shows the same set, set just before the Colophon.
+function backPagesHTML(pool, seed) {
+  if (!pool?.ticker?.length) return "";
+  let hash = 0;
+  for (const ch of String(seed)) hash = (hash * 31 + ch.codePointAt(0)) >>> 0;
+  const pick = (list = [], n, salt) => {
+    const out = [];
+    for (let k = 0; out.length < Math.min(n, list.length) && k < list.length * 2; k++) {
+      const item = list[(hash + salt * 7 + k * 11) % list.length];
+      if (!out.includes(item)) out.push(item);
+    }
+    return out;
+  };
+  // Mock prices and moves come from the same seed, so they stay put for an edition and are plainly made up.
+  const mock = (company, k) => {
+    let h = (hash ^ Math.imul(k + 1, 2654435761)) >>> 0;
+    for (const ch of company.ticker) h = (Math.imul(h, 33) + ch.codePointAt(0)) >>> 0;
+    const price = (0.4 + (h % 4800) / 100).toFixed(2), move = (((h >>> 13) % 199) - 99) / 10;
+    return { price, move: `${move > 0 ? "+" : move < 0 ? "−" : ""}${Math.abs(move).toFixed(1)}%`, tone: move > 0 ? "up" : move < 0 ? "down" : "" };
+  };
+  const box = (cls, title, body) => `<section class="ck-back-box ck-back-${cls}"><h3>${esc(title)}</h3>${body}</section>`;
+  const tape = `<ul class="ck-tape" aria-label="Ticker">${pick(pool.ticker, 4, 1).map(line => `<li>${esc(line)}</li>`).join("")}</ul>`;
+  const board = box("board", "The Mock Board", `<table class="ck-board"><thead><tr><th>Company</th><th>Price</th><th>Move</th></tr></thead><tbody>${pick(pool.companies, 5, 2).map((c, k) => {
+    const m = mock(c, k);
+    return `<tr><td><b>${esc(c.name)}</b> <span class="ck-board-code">${esc(c.ticker)}</span><br><span class="ck-board-line">${esc(c.profile)}</span></td><td>$${m.price}</td><td class="ck-move ${m.tone}">${m.move}</td></tr>`;
+  }).join("")}</tbody></table>`);
+  const obits = box("obits", "Obituaries", pick(pool.obituaries, 1, 3).map(o => `<article><h4>${esc(o.name)} <span class="ck-back-years">${esc(o.years)}</span></h4><p>${esc(o.text)}</p></article>`).join(""));
+  const sections = [...new Set((pool.classifieds || []).map(ad => ad.section))];
+  const ads = sections.map((name, k) => pick(pool.classifieds.filter(ad => ad.section === name), 1, 4 + k)[0]).filter(Boolean);
+  const classifieds = box("ads", "Classifieds", ads.map(ad => `<p><b>${esc(ad.section)}.</b> ${esc(ad.text)}</p>`).join(""));
+  const letters = box("letters", "Letters to the Editor", pick(pool.letters, 2, 5).map(l => `<p>${esc(l.text)} <i>${esc(l.name)}, ${esc(l.place)}.</i></p>`).join(""));
+  const horoscopes = pool.horoscopes || [], signs = pick(horoscopes, 3, 6);
+  const sign = h => `<p><b>${esc(h.sign)}.</b> ${esc(h.text)}</p>`;
+  const stars = box("stars", "Market Stars", `${signs.map(sign).join("")}<details class="ck-back-more"><summary>The other ${horoscopes.length - signs.length} signs</summary>${horoscopes.filter(h => !signs.includes(h)).map(sign).join("")}</details>`);
+  const glossaryPool = pool.glossary || [], terms = pick(glossaryPool, 3, 8);
+  const term = g => `<dt>${esc(g.term)}</dt><dd>${esc(g.text)}</dd>`;
+  const glossary = box("terms", "More Terms", `<dl>${terms.map(term).join("")}</dl><details class="ck-back-more"><summary>${glossaryPool.length - terms.length} more terms</summary><dl>${glossaryPool.filter(g => !terms.includes(g)).map(term).join("")}</dl></details>`);
+  return `<section class="ck-back" id="back-pages" aria-label="The Back Pages"><h2 class="ck-back-title">The Back Pages</h2><p class="ck-note ck-back-note">${esc(pool.note || "")}</p>${tape}<div class="ck-back-grid">${board}${obits}${classifieds}${letters}${stars}${glossary}</div></section>`;
+}
+
 function blockRunHTML(entries, plates, inStory = false) {
   let html = "", list = null, dl = null;
   const close = () => {
@@ -693,10 +736,17 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       const edition = await getJSON(`./data/cedent/${illustrated && metadata.layout !== "blocks" ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
       if (!active()) return;
       if (metadata.layout === "blocks") {
-        const letters = await getJSON("./data/cedent/letters.json").catch(() => null);
+        const [letters, extras] = await Promise.all([
+          getJSON("./data/cedent/letters.json").catch(() => null),
+          getJSON("./data/cedent/extras.json").catch(() => null),
+        ]);
         if (!active()) return;
         const mailbag = mailbagHTML(letters, metadata.dateISO || metadata.id);
-        for (const section of edition.pages) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag)}</div>`;
+        // The Back Pages sit on the page that holds the Colophon, or at the end of the last page.
+        const backPages = backPagesHTML(extras, metadata.dateISO || metadata.id);
+        const backAt = Math.max(0, edition.pages.findIndex(pg => (pg.blocks || []).some(colophon)));
+        const backPage = edition.pages.some(pg => (pg.blocks || []).some(colophon)) ? backAt : edition.pages.length - 1;
+        for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "")}</div>`;
         for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
