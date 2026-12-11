@@ -982,23 +982,3 @@
 .uplink-scope .talk .avatar.hs-av svg.hs {stroke: rgba(25,18,12,.5); stroke-width: .5;}
 .uplink-scope { --tabbar-h: 76px; min-height: 100vh; }
 
-/* Far Shore, the illustrated field dispatches from Intergram. */
-.uplink-scope .far-cover { display: flex; align-items: center; gap: .85rem; margin-top: 1rem; color: var(--ink); font-weight: 700; }
-.uplink-scope .far-cover img { width: 5rem; height: 3.2rem; object-fit: cover; border-radius: .25rem; }
-.uplink-scope .far-shore { max-width: 62rem; margin: 0 auto; padding: 0 clamp(.75rem, 3vw, 2rem) 5rem; color: var(--ink); }
-.uplink-scope .far-shore header { margin-bottom: 1.6rem; }
-.uplink-scope .far-shore h1 { font: 600 clamp(2.4rem, 8vw, 5rem)/1.05 var(--display); margin: .4em 0; }
-.uplink-scope .far-shore nav { display: flex; flex-wrap: wrap; gap: 1.5rem; border-block: 1px solid currentColor; padding: .7rem 0; }
-.uplink-scope .far-shore a { color: inherit; }
-.uplink-scope .far-shore nav [aria-current] { font-weight: 700; text-decoration-thickness: .18em; text-underline-offset: .22em; }
-.uplink-scope .far-shore article { margin: 0 0 2.5rem; }
-.uplink-scope .far-shore h2 { font: 600 clamp(1.4rem, 4vw, 2rem)/1.2 var(--display); margin: 0 0 .65rem; }
-.uplink-scope .far-shore article p { max-width: 65ch; margin: .65rem 0 .15rem; }
-.uplink-scope .far-pictures { display: grid; gap: .5rem; align-items: start; }
-.uplink-scope .far-pictures.sequence { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.uplink-scope .far-pictures img { display: block; width: 100%; height: auto; }
-.uplink-scope .far-pictures:not(.sequence) { max-width: 40rem; }
-@media (max-width: 640px) {
-  .uplink-scope .far-pictures.sequence { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .uplink-scope .far-pictures.sequence a:first-child { grid-column: 1 / -1; }
-}
