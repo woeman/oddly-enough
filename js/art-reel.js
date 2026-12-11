@@ -1,4 +1,4 @@
-// ART REEL: a slim strip of pictures that drifts slowly across the top of the news dashboard.
+// ART REEL: a slim strip of pictures that drifts slowly across the news dashboard and the Today page.
 // It mixes Cedent etchings with Far Shore pictures from Uplink; each picture opens its section.
 // Swipe it by hand at any time. It stops while touched, hovered or focused, when off screen or the
 // tab is hidden, and never moves for people who ask for reduced motion. Pictures are small copies in
@@ -51,7 +51,7 @@ const CSS = `
 .art-reel-track::-webkit-scrollbar { display: none; }
 .art-reel-item { position: relative; flex: 0 0 auto; display: block; height: 116px; margin: 0; border: 1px solid var(--ui-line, #8b927c); overflow: hidden; color: #fff; text-decoration: none; background: var(--ui-raised, #17343e); }
 .art-reel-item img { display: block; height: 100%; width: auto; max-width: none; }
-.art-reel-item span { position: absolute; inset: auto 0 0; padding: 14px 8px 5px; font: 700 10px/1.25 ui-monospace, "Courier New", monospace; letter-spacing: .06em;
+.art-reel-item span { position: absolute; color: #fff; inset: auto 0 0; padding: 14px 8px 5px; font: 700 10px/1.25 ui-monospace, "Courier New", monospace; letter-spacing: .06em;
   background: linear-gradient(transparent, rgba(0, 0, 0, .62)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .art-reel-item:focus-visible { outline: 2px solid var(--ui-accent, #c46a3f); outline-offset: -2px; }
 .art-reel-toggle { position: absolute; top: 6px; right: 6px; z-index: 1; display: grid; place-items: center; width: 32px; height: 32px; padding: 0;

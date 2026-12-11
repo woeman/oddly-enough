@@ -2,6 +2,7 @@
 // the Cedent headline, the FRAMEWORKS verdict and a key figure, each linking into its section.
 // Every card has an art slot (data-art-slot) that stays quiet until a picture is supplied;
 // see editorial/art-slots.md.
+import {artReelHTML, setupArtReel} from "./art-reel.js?v=0";
 import {resolveStories} from "./news-instruments.js?v=164e9f84cc";
 
 const esc = s => String(s ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -96,11 +97,13 @@ export async function showToday(view, {sketches = [], openComic} = {}) {
       <h1>${esc(longDate.format(new Date()))}</h1>
       <p class="today-dek">What’s new across the funny pages, the paper and the shelf.</p>
     </header>
+    ${artReelHTML({cedentHref: edition ? `#news/cedent/${encodeURIComponent(edition.id)}` : "#news"})}
     <div class="today-grid">${cards.join("")}</div>
     <nav class="today-more" aria-label="Sections">
       <a href="#comics">Comics</a><a href="#prototypes">Prototypes</a><a href="#news">News</a><a href="#uplink">Uplink</a>
     </nav>
   </div>`;
+  setupArtReel(view);
   view.onclick = event => {
     const opener = event.target.closest("[data-open-comic]");
     if (opener && typeof openComic === "function") openComic(opener.dataset.openComic, opener);
