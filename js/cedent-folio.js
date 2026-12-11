@@ -20,12 +20,12 @@ class CedentFolio extends HTMLElement {
     const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=d29f2bf350'; // stamp:news-data
+    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=fa986db421'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
     // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
     // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
     const blocks = issue.pages.some(p => p.blocks);
-    const sheet = blocks ? './cedent-blocks.css?v=0' : pressCSS;
+    const sheet = blocks ? './cedent-blocks.css?v=bcb3e2ae75' : pressCSS;
     // A motto written as "Latin Words English words" is set as the Latin, then its translation.
     const motto = String(issue.ribbon || "").split(/\s+·\s+|\s+[—–]\s+/).length > 1 ? String(issue.ribbon).split(/\s+·\s+|\s+[—–]\s+/)
       : (String(issue.ribbon || "").match(/^(.+?)\s+([A-Z][^\s]*\s+[a-z].*)$/)?.slice(1) || [String(issue.ribbon || "")]);
