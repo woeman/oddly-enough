@@ -42,6 +42,7 @@ const SHELL_URLS = [
   "./art/observatory/oddly-enough.webp",
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
+  "./js/posters.js?v=0",
   "./app.js?v=5344e3c236",
   "./modes.js?v=3194a98c35",
   "./news.css?v=581ca8a0ca",

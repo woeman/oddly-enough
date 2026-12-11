@@ -814,6 +814,20 @@ const SKETCHES=[
     "description": "An official adjusts a giant civic clock over an unfinished project. Every project delivered on time. We also supply the clock."
   }
 ];
+// In the Event of Survival posters (js/posters.js) join the catalogue so they can be saved and
+// opened in the reader, but they live under their own chip, in volume order, not in the shuffle.
+const POSTER_VOLUMES = (window.ODDLY_POSTERS?.volumes || []).map(volume => ({
+  ...volume,
+  posters: volume.posters.map(poster => ({
+    ...poster,
+    format: "poster",
+    category: "Poster",
+    volume: volume.volume,
+    source: `In the Event of Survival · Vol. ${volume.volume}`,
+    description: `${poster.title}: a retro 1950s Australian poster, number ${Number(poster.num)} of In the Event of Survival`
+  }))
+}));
+POSTER_VOLUMES.forEach(volume => SKETCHES.push(...volume.posters));
 const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
 // Keep the existing key and strip IDs so earlier saved comics survive the artwork update.
 const FAVORITES_KEY = "oddly-v4-favorites";
@@ -826,15 +840,16 @@ function readFavorites() {
 const favorites = new Set(readFavorites());
 let filter="All";
 // Filters come in two kinds: what sort of entry (format) and where it is set (setting).
-const FORMATS=["All","Comics","Satirical Ads",...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Saved"];
+const FORMATS=["All","Comics","Satirical Ads",...(POSTER_VOLUMES.length ? ["Posters"] : []),...(SKETCHES.some(s => s.format === "sketch") ? ["Sketchbook"] : []),"Saved"];
 const SETTINGS=["Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const categories=[...FORMATS,...SETTINGS];
 const FEED_FIRST_KEY = "oddly-feed-first";
 
 function matchesFilter(strip, category = filter) {
-  if (category === "All") return strip.format !== "sketch";
+  if (category === "All") return strip.format !== "sketch" && strip.format !== "poster";
   if (category === "Saved") return favorites.has(strip.id);
-  if (category === "Comics") return String(strip.art || "").startsWith("./assets/comics/");
+  if (category === "Posters") return strip.format === "poster";
+  if (category === "Comics") return strip.format !== "poster" && String(strip.art || "").startsWith("./assets/comics/");
   if (category === "Sketchbook") return strip.format === "sketch";
   if (category === "Satirical Ads") return strip.format === "ad";
   return strip.category === category;
@@ -880,6 +895,10 @@ function announceFeed(message) {
 }
 
 function reshuffleFeed() {
+  if (filter === "Posters") {
+    announceFeed("The posters stay in volume order.");
+    return;
+  }
   const visible = feedOrder.filter(({s}) => matchesFilter(s));
   if (visible.length > 1) {
     feedOrder = shuffledEntries(feedOrder, visible[0].s.id, ({s}) => matchesFilter(s));
@@ -912,7 +931,7 @@ if(id==="neville"&&beat===2)p+=path("M79 151Q24 101 30 73","none","#af564c",8);
 if(id==="farm"&&beat===2)p+=path("M241 49L267 20","none","#805b49",5);
 return '<svg viewBox="0 0 330 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(strip.title)+' illustration, panel '+(beat+1)+'">'+p+'<rect x="2" y="2" width="326" height="251" fill="none" stroke="#4b443a" stroke-width="2"/><path d="M4 9L26 9M302 245L323 245" stroke="#f2d6a4" stroke-width="2"/></svg>'}
 function content(s, eager = false) {
-  if (s.format === "image" || s.format === "photo" || s.format === "ad") {
+  if (s.format === "image" || s.format === "photo" || s.format === "ad" || s.format === "poster") {
     const dimensions = s.width && s.height ? ` width="${s.width}" height="${s.height}"` : "";
     const description = s.description || `${s.title} — ${s.format === "photo" ? "botanical photograph" : s.format === "ad" ? "fictional advertisement" : "illustrated cartoon"}`;
     const artwork = `<img class="artwork" src="${esc(s.art)}"${dimensions} loading="${eager ? "eager" : "lazy"}" decoding="async"${eager ? ' fetchpriority="high"' : ""} alt="${esc(description)}"><p class="art-fallback" hidden>The artwork could not load. Please try again when connected.</p>`;
@@ -930,7 +949,7 @@ function card(s, i, inReader = false, eager = false) {
     ? `<details class="transcript"><summary>${esc(s.transcriptLabel || "Read dialogue")}</summary><ol>${s.lines.map(line => '<li>' + esc(line) + '</li>').join("")}</ol></details>`
     : "";
   return `<article class="post"${inReader ? "" : ' id="comic-' + esc(s.id) + '"'}>
-    <div class="post-head"><span class="stamp">${esc(s.format === "ad" ? "Advertisement · " + s.category : s.category)}</span><span class="number">ODDLY / ${String(i + 1).padStart(3, "0")}</span></div>
+    <div class="post-head"><span class="stamp">${esc(s.format === "ad" ? "Advertisement · " + s.category : s.format === "poster" ? "Poster No. " + s.num : s.category)}</span><span class="number">ODDLY / ${String(i + 1).padStart(3, "0")}</span></div>
     <h2${inReader ? ' id="readerTitle"' : ""}>${esc(s.title)}</h2>${media}${inReader ? transcript : ""}
     <div class="post-actions">${inReader ? "" : transcript}<span class="source">${esc(s.source)}</span><div class="actions">
       <button type="button" data-save="${esc(s.id)}" class="${saved ? "saved" : ""}" aria-pressed="${saved}" aria-label="${saved ? "Unsave" : "Save"} ${esc(s.title)}">${saved ? "♥" : "♡"}</button>
@@ -941,9 +960,25 @@ function card(s, i, inReader = false, eager = false) {
 function render() {
   const chip = c => `<button type="button" data-filter="${esc(c)}" class="${c === filter ? "active" : ""}" aria-pressed="${c === filter}">${esc(c)}${c === "Saved" && favorites.size ? ` <span class="chip-count">${favorites.size}</span>` : ""}</button>`;
   cats.innerHTML = `<span class="chip-group" role="group" aria-label="Format"><span class="chip-label" aria-hidden="true">Show</span>${FORMATS.map(chip).join("")}</span><span class="chip-group" role="group" aria-label="Setting"><span class="chip-label" aria-hidden="true">Setting</span>${SETTINGS.map(chip).join("")}</span>`;
+  feed.classList.toggle("poster-view", filter === "Posters");
+  if (filter === "Posters") { feed.innerHTML = posterVolumes(); return; }
   const visible = feedOrder.filter(({s}) => matchesFilter(s));
   feed.innerHTML = visible.length ? visible.map(({s, i}, position) => card(s, i, false, position === 0)).join("") : '<div class="empty-art" data-art-slot="comics-saved-empty" data-art-size="600x400" data-art-brief="An empty scrapbook with one paper heart pinned to it, gentle and funny" aria-hidden="true"></div><p class="empty">No saved funnies yet.</p>';
   $("#savedTab")?.classList.toggle("dock-on", filter === "Saved");
+}
+
+// The poster series reads best as a set, so each volume gets its own heading and grid.
+function posterVolumes() {
+  const jump = `<nav class="poster-jump" aria-label="Poster volumes">${POSTER_VOLUMES.map(v => `<a href="#poster-vol-${v.volume}" data-poster-jump="${v.volume}">Vol. ${v.volume}</a>`).join("")}</nav>`;
+  const intro = `<header class="poster-intro"><p class="poster-kicker">IN THE EVENT OF SURVIVAL</p><p class="poster-lede">Retro 1950s Australian posters, ${POSTER_VOLUMES.reduce((n, v) => n + v.posters.length, 0)} in all, in printed order.</p></header>`;
+  const volumes = POSTER_VOLUMES.map(v => {
+    const first = v.posters[0], last = v.posters[v.posters.length - 1];
+    return `<section class="poster-volume" id="poster-vol-${v.volume}" aria-labelledby="poster-vol-${v.volume}-title">
+      <header class="poster-volume-head"><p class="poster-kicker">VOLUME ${v.volume} · NOS ${Number(first.num)}–${Number(last.num)}</p><h2 id="poster-vol-${v.volume}-title">${esc(v.theme)}</h2><p class="poster-count">${v.posters.length} posters</p></header>
+      <div class="poster-grid">${v.posters.map((s, position) => card(s, SKETCHES.indexOf(s), false, v.volume === POSTER_VOLUMES[0].volume && position < 2)).join("")}</div>
+    </section>`;
+  }).join("");
+  return intro + jump + volumes;
 }
 
 function setFilter(category) {
@@ -959,7 +994,7 @@ function random() {
   }
   filter = "All";
   render();
-  const pool = SKETCHES.filter(s => s.format !== "sketch");
+  const pool = SKETCHES.filter(s => s.format !== "sketch" && s.format !== "poster");
   const strip = pool[Math.floor(Math.random() * pool.length)];
   if (!strip) return;
   $("#comic-" + strip.id)?.scrollIntoView({behavior: "smooth", block: "center"});
@@ -1024,6 +1059,12 @@ actualSize.addEventListener("click", () => {
   viewport.scrollTo({left: 0, top: 0});
 });
 
+feed.addEventListener("click", event => {
+  const link = event.target.closest("[data-poster-jump]");
+  if (!link) return;
+  event.preventDefault();
+  $("#poster-vol-" + link.dataset.posterJump)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+});
 cats.addEventListener("click", event => {
   const button = event.target.closest("[data-filter]");
   if (button) setFilter(button.dataset.filter);

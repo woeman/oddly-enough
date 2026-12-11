@@ -872,3 +872,28 @@ body.novel-art-open { overflow: hidden; }
 @media (min-width: 1960px) {
   #main { max-width: 2040px; }
 }
+
+/* In the Event of Survival: the poster series, shown by volume in a grid. */
+#main .feed.poster-view { display: block; }
+.poster-intro { margin: 4px 2px 10px; }
+.poster-kicker { margin: 0; font: 700 11px/1.4 ui-monospace, 'Courier New', monospace; letter-spacing: .14em; opacity: .75; }
+.poster-lede { margin: 4px 0 0; font: italic 16px/1.4 Georgia, serif; opacity: .85; }
+.poster-jump { position: sticky; top: 0; z-index: 2; display: flex; gap: 6px; overflow-x: auto; margin: 0 0 14px; padding: 8px 2px; background: var(--ground, #1d141d); scrollbar-width: none; }
+.poster-jump::-webkit-scrollbar { display: none; }
+.poster-jump a { flex: 0 0 auto; padding: 5px 12px; border: 1px solid currentColor; border-radius: 999px; color: inherit; font-size: 13px; text-decoration: none; opacity: .85; }
+.poster-jump a:is(:hover, :focus-visible) { opacity: 1; }
+.poster-volume { margin: 0 0 34px; scroll-margin-top: 56px; }
+.poster-volume-head { margin: 0 2px 12px; padding-top: 10px; border-top: 1px solid currentColor; border-top-color: color-mix(in srgb, currentColor 30%, transparent); }
+.poster-volume-head h2 { margin: 3px 0 2px; font: 700 clamp(22px, 2.4vw, 30px)/1.15 Georgia, serif; }
+.poster-count { margin: 0; font-size: 13px; opacity: .7; }
+.poster-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; align-items: start; }
+#main .feed .poster-grid .post { min-width: 0; padding: 0; }
+#main .feed .poster-grid .post h2 { margin: 2px 2px 4px; font-size: clamp(14px, 1.4vw, 17px); line-height: 1.2; }
+#main .feed .poster-grid .source { display: none; }
+#main .feed .poster-grid .artwork { width: 100%; height: auto; max-height: none; aspect-ratio: 2 / 3; object-fit: cover; }
+@media (min-width: 700px) { .poster-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 14px; } }
+@media (min-width: 1100px) {
+  #main .feed.poster-view { display: block; }
+  .poster-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 18px; }
+}
+@media (min-width: 1960px) { .poster-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
