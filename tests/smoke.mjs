@@ -88,7 +88,8 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const jump = folio.locator(".ck-contents a", {hasText: "Battler"});
       if (!(await jump.isVisible())) await folio.locator(".ck-contents summary").click();
       await jump.click();
-      await page.waitForTimeout(900);
+      // Wait for the scroll to settle: a long smooth scroll can outlast a fixed pause.
+      for (let last = -1, i = 0; i < 20; i++) { await page.waitForTimeout(300); const y = await page.evaluate(() => scrollY); if (y === last) break; last = y; }
       const top = await folio.locator("h2", {hasText: "Battler"}).evaluate(el => el.getBoundingClientRect().top);
       if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)}, hash ${await page.evaluate(() => location.hash)}, scrollY ${await page.evaluate(() => Math.round(scrollY))})`);
     }

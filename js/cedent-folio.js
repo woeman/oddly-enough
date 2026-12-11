@@ -72,6 +72,9 @@ class CedentFolio extends HTMLElement {
       if (link.dataset.jump === "contents") contents.querySelector("details").open = true;
       else if (!matchMedia("(min-width:900px)").matches) contents?.querySelector("details")?.removeAttribute("open");
       goal.scrollIntoView({block:"start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+      // Pictures loading on the way can move the story; once the scroll settles, finish the jump exactly.
+      const settle = () => { const top = goal.getBoundingClientRect().top; if (Math.abs(top - parseFloat(getComputedStyle(goal).scrollMarginTop || 0)) > 12) goal.scrollIntoView({block:"start", behavior:"instant"}); };
+      if ("onscrollend" in window) addEventListener("scrollend", settle, {once:true}); else setTimeout(settle, 1200);
       history.replaceState(null, "", link.getAttribute("href"));
     });
     const toContents = root.querySelector(".ck-to-contents");
