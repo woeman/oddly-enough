@@ -341,8 +341,16 @@ function issuePlate(plate, caption = "", beside = false) {
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short
 // illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
-function blocksHTML(blocks, plates = null) {
+function blocksHTML(blocks, plates = null, mailbag = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
+  // The Crown's mailbag (more letters, from data/cedent/letters.json) follows the edition's own letters.
+  const lettersAt = mailbag ? blocks.findIndex(block => block.t === "h2" && /Letters to the Crown/i.test(block.x || "")) : -1;
+  let mailed = false;
+  const mail = groupsDone => {
+    if (mailed || lettersAt < 0 || !groupsDone.some(group => group.some(([index]) => index === lettersAt))) return "";
+    mailed = true;
+    return mailbag;
+  };
   const heading = (block, index) => ["k", "h2", "h3", "h4"].includes(block.t) && blocks[index - 1]?.t !== "k";
   const spotNote = (block, index) => block.t === "note" && plates[index] && !plates[index].wide && !plates[index].preview;
   const groups = [];
@@ -392,9 +400,11 @@ function blocksHTML(blocks, plates = null) {
         const ordered = [...set.filter(([, small]) => small), ...set.filter(([, small]) => !small)];
         if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${ordered.map(([group, small]) => briefHTML(group, small)).join("")}</div>`;
       }
+      html += mail(groups.slice(i, j));
       i = j;
     } else {
       html += `<section class="ck-story">${blockRunHTML(groups[i], plates)}</section>`;
+      html += mail([groups[i]]);
       i++;
     }
   }
@@ -457,6 +467,19 @@ const wraps = (plate, next) => {
 const keyMark = x => String(x).replace(/^(\s*<span\b[^>]*?class=")real"/, '$1real real-key"');
 // A table cell that holds a figure ("4.00–4.25%", "2.50%") never breaks across lines.
 const figureCell = cell => /^[\s\d.,%–\-−+$¢¥€£~()/bpnmk×]*$/i.test(plainText(String(cell).replace(/<span\b[^>]*class="real"[^>]*>●<\/span>/g, ""))) && /\d/.test(cell);
+
+// The Crown's mailbag: three letters a day from the pool of reader letters (each with the Crown's plain
+// reply), chosen by the edition's date so an edition always shows the same three, and the rest folded away.
+function mailbagHTML(pool, seed) {
+  const letters = pool?.letters || [];
+  if (!letters.length) return "";
+  let hash = 0;
+  for (const ch of String(seed)) hash = (hash * 31 + ch.codePointAt(0)) >>> 0;
+  const today = [0, 1, 2].map(k => letters[(hash + k * 13) % letters.length]).filter((letter, k, all) => all.indexOf(letter) === k);
+  const one = letter => `<article class="ck-letter"><h4>${esc(letter.title)}</h4><p>${esc(letter.letter)} <i>${esc(letter.mood)}, ${esc(letter.place)}.</i></p><p class="ck-note"><b>The Crown replies:</b> ${esc(letter.reply)}</p></article>`;
+  const rest = letters.filter(letter => !today.includes(letter));
+  return `<section class="ck-mailbag" aria-label="From the Crown’s mailbag"><h3 class="ck-mailbag-title">From the Crown’s mailbag</h3><p class="ck-note ck-mailbag-note">${esc(pool.note || "")}</p>${today.map(one).join("")}<details class="ck-mailbag-more"><summary>${rest.length} more letters</summary>${rest.map(one).join("")}</details></section>`;
+}
 
 function blockRunHTML(entries, plates) {
   let html = "", list = null, dl = null;
@@ -573,7 +596,10 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       const edition = await getJSON(`./data/cedent/${illustrated && metadata.layout !== "blocks" ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
       if (!active()) return;
       if (metadata.layout === "blocks") {
-        for (const section of edition.pages) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
+        const letters = await getJSON("./data/cedent/letters.json").catch(() => null);
+        if (!active()) return;
+        const mailbag = mailbagHTML(letters, metadata.dateISO || metadata.id);
+        for (const section of edition.pages) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag)}</div>`;
         for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
