@@ -68,6 +68,7 @@ const SHELL_URLS = [
   "./js/cedent-folio.js?v=a84e0f5e43",
   "./cedent-folio.css?v=97427a0065",
   "./data/cedent/press/no-3.css?v=ab6be52de8",
+  "./data/cedent/press/no-5.css?v=0",
   "./data/cedent/press/no-4.css?v=ab6be52de8",
   "./data/cedent/press/no-3.json?v=ab6be52de8",
   "./data/cedent/press/no-4.json?v=ab6be52de8",

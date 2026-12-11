@@ -331,18 +331,31 @@ function showDashboard(view, news, ced, satire, desk, extra) {
 
 // Authored Cedent HTML and report paragraphs come from the repository's existing editions.
 // Preserve those paragraphs, inline citations, tables and typographic marks as published.
-function blocksHTML(blocks) {
+function issuePlate(plate, caption = "") {
+  return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+}
+
+function blocksHTML(blocks, plates = null) {
   let html = "", list = null, dl = null;
   const close = () => {
     if (list) { html += `<ul>${list}</ul>`; list = null; }
     if (dl) { html += `<dl>${dl}</dl>`; dl = null; }
   };
   for (const [index, block] of blocks.entries()) {
-    if (block.t === "li") { if (dl) close(); list = (list || "") + `<li>${block.x}</li>`; continue; }
+    const plate = plates?.[index];
+    if (block.t === "li") {
+      if (dl) close();
+      list = (list || "") + `<li>${plate ? issuePlate(plate) : ""}${block.x}</li>`;
+      continue;
+    }
     if (block.t === "dt" || block.t === "dd") { if (list) close(); dl = (dl || "") + `<${block.t}>${block.x}</${block.t}>`; continue; }
     close();
-    if (block.t === "h2") html += `<h2 class="ck-sec" id="block-${index}" tabindex="-1">${block.x}</h2>`;
-    else if (block.t === "h3") html += `<h3 class="ck-title" id="block-${index}" tabindex="-1">${block.x}</h3>`;
+    if (plate && block.t === "art") {
+      html += issuePlate(plate, block.x);
+      continue;
+    }
+    if (block.t === "h2") html += `<h2 ${plates ? `data-block="block-${index}"` : ""} class="ck-sec" id="block-${index}" tabindex="-1">${block.x}</h2>`;
+    else if (block.t === "h3") html += `<h3 ${plates ? `data-block="block-${index}"` : ""} class="ck-title" id="block-${index}" tabindex="-1">${block.x}</h3>`;
     else if (block.t === "h4" || block.t === "h5") html += `<h4>${block.x}</h4>`;
     else if (block.t === "k") html += `<p class="ck-kicker">${block.x}</p>`;
     else if (block.t === "deck") html += `<p class="ck-deck">${block.x}</p>`;
@@ -353,6 +366,7 @@ function blocksHTML(blocks) {
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
     else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
     else html += `<p>${block.x}</p>`;
+    if (plate) html += issuePlate(plate);
   }
   close();
   return html;
@@ -427,8 +441,13 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
         return;
       }
       const illustrated = metadata.format === "illustrated";
-      const edition = await getJSON(`./data/cedent/${illustrated ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
+      const edition = await getJSON(`./data/cedent/${illustrated && metadata.layout !== "blocks" ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
       if (!active()) return;
+      if (metadata.layout === "blocks") {
+        for (const section of edition.pages) {
+          section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
+        }
+      }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
       else readerHTML(view, ced, edition, page, anchor);
       addTabs(view, "cedent");

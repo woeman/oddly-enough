@@ -4,6 +4,8 @@
  "editions": [
   {
    "id": "no-5",
+   "format": "illustrated",
+   "layout": "blocks",
    "no": "No. 5",
    "date": "Friday 11 December 2026",
    "dateISO": "2026-12-11",

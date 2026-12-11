@@ -516,7 +516,135 @@
      "t": "li",
      "x": "<span class=\"pg\">p.4</span> · <a href=\"#news/cedent/no-5/4\">Markets, sources, the Confessional and the Colophon</a>"
     }
-   ]
+   ],
+   "plates": {
+    "1": {
+     "src": "art/cedent/no-5/p1-b1.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An exhausted monarch auctions off the legs of his own throne as courtiers carry the seat away."
+    },
+    "9": {
+     "src": "art/slots/cedent-05-margin-call.webp",
+     "width": 1000,
+     "height": 667,
+     "alt": "A half-built Victorian glasshouse full of server racks stands in a muddy field under a sign reading MONARCH. The scaffolding is roped off with a banner, WORKS PAUSED: AWAITING FINANCE. In the foreground a frock-coated banker walks away with an empty purse held upside down; a chip merchant with a sceptre stands on a crate shouting ‘We shall keep the chips!’; behind him a broker in a top hat hands a small certificate marked GUARANTEE to a customer. A ticker-tape machine on a stand spills tape reading −3%.",
+     "wide": true
+    },
+    "16": {
+     "src": "art/cedent/no-5/p1-b16.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A crowned chip merchant peers through a jeweller’s loupe at a stack of circular promissory notes."
+    },
+    "31": {
+     "src": "art/slots/cedent-05-myefo-couch.webp",
+     "width": 560,
+     "height": 747,
+     "alt": "A Georgian drawing room. A Treasury clerk in shirtsleeves has the cushions off a long chesterfield and is pulling out coins, bus tickets and a tiny toy train marked RAIL, dropping them into a jar labelled SAVINGS. Behind him a grandfather clock is labelled 2028-29 and a large shadow on the wall is shaped like a deficit bar chart rising. A small battery sits on the mantel with a price tag cut in half.",
+     "wide": true
+    },
+    "43": {
+     "src": "art/slots/cedent-05-reinsurers-sale.webp",
+     "width": 860,
+     "height": 645,
+     "alt": "A grand Bermuda counting-house with a shop window. A reinsurer in a frock coat hangs a hand-lettered sign, CAT COVER, 15% OFF, UPPER FLOORS 20% OFF. Outside, an insurer in a bowler hat sits on a bench reading a newspaper, ostentatiously not looking, while a pile of sandbags labelled CAPACITY overflows the doorway.",
+     "wide": true
+    },
+    "53": {
+     "src": "art/slots/cedent-05-cpi-tomato.webp",
+     "width": 720,
+     "height": 720,
+     "alt": "A greengrocer’s scales. On one pan, a petrol can marked −8.6% floats upward; on the other, a single enormous tomato marked +11.5% sinks the pan to the counter. A clerk with a ledger stands between them, scratching his head.",
+     "wide": true
+    },
+    "59": {
+     "src": "art/cedent/no-5/p1-b59.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A Japanese yen coin faints onto a tiny chaise longue while two central bankers crank a giant interest-rate jack."
+    },
+    "66": {
+     "src": "art/slots/cedent-05-ransom-clock.webp",
+     "width": 760,
+     "height": 507,
+     "alt": "A Victorian railway-station clock over a waiting room, its face replaced with a countdown reading SUNDAY 9AM. Beneath it a queue of shop signs (a hardware store, a hotel, a hospital, a government office) wait on a bench with luggage. A cyber underwriter at a ticket window stamps each ticket AGGREGATION.",
+     "wide": true
+    },
+    "70": {
+     "src": "art/cedent/no-5/p1-b70.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A stock index ticker rolls down a steep staircase dragging its operator."
+    },
+    "74": {
+     "src": "art/cedent/no-5/p1-b74.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A trader shelters under his bond desk from a shower of confetti ticker tape."
+    },
+    "78": {
+     "src": "art/cedent/no-5/p1-b78.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An Australian coin rides a US dollar seesaw and finds itself almost on the ground."
+    },
+    "82": {
+     "src": "art/cedent/no-5/p1-b82.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Four stern central bankers operate an organ with four enormous levers at different heights."
+    },
+    "85": {
+     "src": "art/cedent/no-5/p1-b85.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An electrician with empty pockets gazes at a costly trophy-like household battery in a jeweller's window."
+    },
+    "88": {
+     "src": "art/cedent/no-5/p1-b88.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An industrial magnate loses his top hat down the gears of a descending freight lift."
+    },
+    "91": {
+     "src": "art/cedent/no-5/p1-b91.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Before sunrise a sleepy Australian broker peers at a drooping futures windsock."
+    },
+    "94": {
+     "src": "art/cedent/no-5/p1-b94.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A supposedly safe gold ingot goes overboard with a small life ring."
+    },
+    "97": {
+     "src": "art/cedent/no-5/p1-b97.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A bitcoin-shaped alarm bell rings while the fire warden checks his watch."
+    },
+    "100": {
+     "src": "art/cedent/no-5/p1-b100.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A senator emerges from a classified hearing clutching an empty birdcage, as a trail of silicon chips disappears under the committee-room door."
+    },
+    "103": {
+     "src": "art/cedent/no-5/p1-b103.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Two earnest letter writers push envelopes through a palace slot while a small crown dangles from the answering hand."
+    },
+    "106": {
+     "src": "art/cedent/no-5/p1-b106.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A hopeful householder watches the huge umbrella discount shrink to a droplet on its way down from a tall insurance office."
+    }
+   },
+   "shortTitle": "Front page"
   },
   {
    "n": 2,
@@ -884,7 +1012,50 @@
      "t": "note",
      "x": "Thinkers’ ideas are paraphrased, not quoted, except Hobbes’s famous phrase from <i>Leviathan</i>. Their inclusion is not endorsement; the benches that cite them are invented."
     }
-   ]
+   ],
+   "plates": {
+    "0": {
+     "src": "art/slots/cedent-05-four-benches.webp",
+     "width": 1100,
+     "height": 367,
+     "alt": "A parliamentary gallery with four carved benches. Far left, a rowdy figure in a cloth cap waves a red pamphlet and jeers; centre-left, a woman in spectacles takes careful notes beside a pile of reports; centre-right, a man in a waistcoat checks a ledger with a fountain pen; far right, a figure in a tricorn hat thumps the rail and jeers. Below them, on the floor of the chamber, a single sheet of paper labelled THE FACTS lies on a table, untouched.",
+     "wide": true
+    },
+    "3": {
+     "src": "art/cedent/no-5/p2-b3.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Four ideological creditors each tug one leg of a top-heavy mechanical cloud on stilts."
+    },
+    "17": {
+     "src": "art/cedent/no-5/p2-b17.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A treasury seamstress patches the tiny front pocket of a huge torn budget coat while four critics watch."
+    },
+    "31": {
+     "src": "art/cedent/no-5/p2-b31.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Four political disputants under a giant insurance umbrella haggle over rent on its dry upper surface."
+    },
+    "45": {
+     "src": "art/cedent/no-5/p2-b45.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Four committee members each guard a key while hundreds of patient folders slide out of one communal cabinet."
+    },
+    "59": {
+     "src": "art/cedent/no-5/p2-b59.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A row of squabbling economic philosophers peers from behind the spines of their own books."
+    }
+   },
+   "shortTitle": "The Four Benches",
+   "art": {
+    "desk": "art/cedent/no-5/p2-b3.webp"
+   }
   },
   {
    "n": 3,
@@ -1107,7 +1278,80 @@
      "t": "p",
      "x": "The fire alarm rang at 6:30 this morning (Bitcoin, down 5.1%). The members of the club finished their brandy, read the Treasury’s warning about circular financing, and ordered another, on account. The Crown has seen this film. It is longer than you think, and the ending is the bill."
     }
-   ]
+   ],
+   "plates": {
+    "3": {
+     "src": "art/cedent/no-5/p3-b3.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An insurer in a penthouse lowers the price tag on the roof by pulley while the flooded tenant below holds the rope."
+    },
+    "9": {
+     "src": "art/cedent/no-5/p3-b9.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A meticulous actuary slices a coin-shaped pie into claims, expenses and a tiny remaining wedge for himself."
+    },
+    "20": {
+     "src": "art/cedent/no-5/p3-b20.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "Two Bermuda brokers on a ferry wait for the other to pick up the lunch bill between them."
+    },
+    "23": {
+     "src": "art/cedent/no-5/p3-b23.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An overworked clerk pushes a trolley of insurance claims beneath the polished shoes of penthouse residents."
+    },
+    "26": {
+     "src": "art/cedent/no-5/p3-b26.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "One tipped server cabinet topples a line of filing cabinets onto a sleepless underwriter."
+    },
+    "32": {
+     "src": "art/cedent/no-5/p3-b32.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A data-centre board holds back the gigantic front-door key from a bidder offering a handful of small change."
+    },
+    "34": {
+     "src": "art/cedent/no-5/p3-b34.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A pilot at the cockpit door carefully puts down his overtime broom while his passenger plane keeps rolling."
+    },
+    "36": {
+     "src": "art/cedent/no-5/p3-b36.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A grocer cranks a dead cash register backwards as coins spill into the baskets of a queue of shoppers."
+    },
+    "38": {
+     "src": "art/cedent/no-5/p3-b38.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A chip baron in a tiny crown disappears beneath an accordion-folded paper disclosure unrolling from his waistcoat."
+    },
+    "40": {
+     "src": "art/cedent/no-5/p3-b40.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A senator props open the doors of a legislature with a tiny hourglass just before the clock strikes."
+    },
+    "43": {
+     "src": "art/slots/cedent-05-nightcap-fire-alarm.webp",
+     "width": 621,
+     "height": 621,
+     "alt": "A gentlemen’s club at midnight. A brass fire alarm on the wall, shaped like a coin marked ₿, is ringing; beneath it three old men in armchairs raise brandy glasses and do not move.",
+     "wide": true
+    }
+   },
+   "shortTitle": "The Penthouse & The Shop Floor",
+   "art": {
+    "desk": "art/cedent/no-5/p3-b3.webp"
+   }
   },
   {
    "n": 4,
@@ -1436,7 +1680,43 @@
      "t": "note",
      "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The Crown supplied four benches, fourteen dead and living thinkers, and seven notes to the engraver, who is on leave. Old plates from the archive stand in until the new pictures come. The ideologies, the Crown suspects, will still be arguing.</p> <dl> <div><dt>Neocloud</dt><dd>A firm that borrows to buy AI chips and data centres, then rents the computing power out. Think landlord, with a GPU.</dd></div> <div><dt>Retrocession</dt><dd>Reinsurance bought by reinsurers. Risk, handed on again.</dd></div> <div><dt>Rate on line</dt><dd>Premium ÷ cover limit. The lower the number, the less likely the layer is to pay.</dd></div> <div><dt>Loss ratio</dt><dd>Incurred losses ÷ earned premium. The first sum. See page 3.</dd></div> <div><dt>MYEFO</dt><dd>The mid-year economic and fiscal outlook: the budget, revised. Out this morning. You still won’t read it.</dd></div> </dl> <p class=\"colophon\">Cedent is satire, narrated by the Crown. Figures marked ● are real, sourced and timed, and the news reports are sourced on page 4; only the letters, overheard quotes, worked example and Nightcap are sample. The four benches’ opinions are invented. Nothing here is advice. Written, typeset and formatted by itself.</p>"
     }
-   ]
+   ],
+   "plates": {
+    "0": {
+     "src": "art/cedent/no-5/p4-b0.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A stock exchange bell plunges like a diving weight, pulling a bundle of market ribbons and startled bell-ringer after it."
+    },
+    "3": {
+     "src": "art/cedent/no-5/p4-b3.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A bespectacled royal librarian checks citations with two magnifying glasses, surrounded by open newspapers."
+    },
+    "37": {
+     "src": "art/cedent/no-5/p4-b37.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A royal confessor sifts rumours through a giant tea strainer, retaining only a single solid fact."
+    },
+    "42": {
+     "src": "art/cedent/no-5/p4-b42.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "An Australian typesetter adjusts two clocks while a deadline chases him around the desk."
+    },
+    "44": {
+     "src": "art/cedent/no-5/p4-b44.webp",
+     "width": 508,
+     "height": 508,
+     "alt": "A beleaguered engraver asleep at his workbench as four wooden benches wait behind him."
+    }
+   },
+   "shortTitle": "Markets & The Record",
+   "art": {
+    "desk": "art/cedent/no-5/p4-b0.webp"
+   }
   }
  ]
 }
