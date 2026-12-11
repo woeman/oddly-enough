@@ -465,7 +465,7 @@ function ckStoryHTML(group, plates, first) {
   const headHTML = blockRunHTML(group.slice(0, head), headPlates);
   const text = body.filter(([, block]) => ["p", "note", "li", "dd", "s", "q"].includes(block.t) && !sourcesNote(block.x)).map(([, block]) => plainText(block.x)).join(" ").length;
   const wide = body.some(([index]) => plates[index] && (plates[index].wide || plates[index].preview));
-  const cols = !body.some(([, block]) => block.t === "table") && (text > 650 || (wide && text > 250));
+  const cols = !body.some(([, block]) => block.t === "table") && (text > 650 || ((wide || leadAt !== undefined) && text > 250));
   const bodyHTML = (leadAt === undefined ? "" : issuePlate({ ...plates[leadAt], only: "ck-d" })) + spots.map(index => issuePlate({ ...plates[index], only: "ck-d" })).join("") + blockRunHTML(body, plates, true);
   return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div></section>`;
 }
