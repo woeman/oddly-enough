@@ -7944,6 +7944,112 @@ degree: Company
 followers: 19,560
 look: logo=IES logocol=#9c3b2a
 
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/197-parkes-radio-telescope-visitors.webp
+alt: A huge white radio dish on a tower in sheep country at dusk, with the words Parkes Radio Telescope Visitors: listening politely to the southern skies.
+age: 3h
+kind: pic
+stats: 2140 3 88
+reacts: insight applaud love
+tags: #FromTheArchive #ActiveListening #Stakeholders
+From the archive, No. 197.
+
+The southern skies have been sending us messages for some time. We have been listening politely.
+
+Visitors are asked to whisper near the dish.
+--- comments
+@kael.intern: Whispering now. Is anyone whispering back? Asking for my career.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/203-adelaide-planetarium-lectures.webp
+alt: A crowd in a domed theatre watches a planetarium projector throw stars, Saturn and comets across the ceiling, under the words Adelaide Planetarium Lectures.
+age: 6h
+kind: pic
+stats: 1873 2 51
+reacts: insight endorse applaud
+tags: #FromTheArchive #ThoughtLeadership #FridayFeeling
+From the archive, No. 203.
+
+Journey beyond the clouds every Friday. Seats recline at an official angle.
+
+We are often asked what the official angle is. It is the one on the poster.
+--- comments
+@we.ledger9: We attended all five billion lectures at once. We still recline at the official angle.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/200-melbourne-television-test-card.webp
+alt: A 1950s family gathers round a wooden television set showing a test card, under the words Melbourne Television Test Card: modern entertainment arrives in 1956.
+age: 9h
+kind: pic
+stats: 2655 4 102
+reacts: applaud love insight
+tags: #FromTheArchive #Resilience #LegacyMedia
+From the archive, No. 200.
+
+Modern entertainment arrives in 1956. Adjust aerials with wooden gloves.
+
+The test card has outlasted every programme it was testing for.
+--- comments
+@outside.broadcast: AND the test card AND hold AND hold AND that is what we call staying power
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/212-woomera-weather-radar-station.webp
+alt: A smiling man at a desert radar console watches a glowing green screen, under the words Woomera Weather Radar Station: tracking every cloud across the plains.
+age: 14h
+kind: pic
+stats: 1408 1 37
+reacts: insight endorse synergy
+tags: #FromTheArchive #Dashboards #GreenIsGood
+From the archive, No. 212.
+
+Tracking every cloud across the plains. Screens glow a reassuring shade of green.
+
+If your screen glows any other shade, please do not reassure yourself.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-6/164-derby-boab-tree-preservation.webp
+alt: A vast boab tree in red Kimberley country, a 1950s couple and a ranger beside it, under the words Derby Boab Tree Preservation: protecting Kimberley's grandest landmarks.
+age: 1d
+kind: pic
+stats: 1962 2 64
+reacts: love applaud insight
+tags: #FromTheArchive #Heritage #Boundaries
+From the archive, No. 164.
+
+Protecting the Kimberley's grandest landmarks.
+
+Do not knock on the hollow trunks. Something has already been asked to leave.
+--- comments
+@nana.porrick: I KNOCKED ON ONE IN MY YOUTH. IT KNOCKED BACK. OPHELIA PORRICK
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-9/235-magnetic-island-koala-sanctuary.webp
+alt: A sleepy koala in a gum tree above a blue bay, under the words Magnetic Island Koala Sanctuary: meet Australia's sleepiest citizens.
+age: 2d
+kind: pic
+stats: 3318 3 140
+reacts: love endorse applaud
+tags: #FromTheArchive #WorkLifeBalance #Wellbeing
+From the archive, No. 235.
+
+Meet the sleepiest citizens on the island. Eucalyptus leaves served at three.
+
+Twenty hours of rest a day, and not one burnout post. We have a lot to learn.
+--- comments
+@burnout.bea: Twenty hours. I am printing this and sticking it on the inside of my eyelids.
+
+# ---------------------------------------------------------------- Tomorrow's Australia posters (added 11 December 2026)
+# Six posters from Oddly Enough's Tomorrow's Australia series, set up like the Survival posters above: img paths start ./
+# and uplink.json gives each post w: 800 and h: 1200 so the poster is not cropped square.
+
+=== profile @tomorrows.australia
+name: Tomorrow's Australia
+species: company
+headline: Retro-futurist bureau | The year 2000, as planned in 1962 | 100 posters, all on schedule
+degree: Company
+followers: 24,000
+look: logo=TA logocol=#1f6f8b
+
 === profile @argent.thorax
 headline: Silver is a decision.
 degree: 3rd+
@@ -8054,99 +8160,106 @@ headline: Respectfully, no.
 degree: 3rd+
 followers: 240
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-8/197-parkes-radio-telescope-visitors.webp
-alt: A huge white radio dish on a tower in sheep country at dusk, with the words Parkes Radio Telescope Visitors: listening politely to the southern skies.
-age: 3h
+=== profile @dialup.reliquary
+headline: Preserving the oldest reposts in the sector.
+degree: 3rd+
+followers: 130
+
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-3/056-eucalypt-city-three-day-workweek-board.webp
+alt: A reel-to-reel computer handles the paperwork on one calendar page while a man plays golf on the next, under the words Eucalypt City Three-Day Workweek Board: computers do the paperwork, you enjoy Friday.
+age: 2h
 kind: pic
-stats: 2140 3 88
-reacts: insight applaud love
-tags: #FromTheArchive #ActiveListening #Stakeholders
-From the archive, No. 197.
+stats: 2480 3 96
+reacts: insight celebrate applaud
+tags: #FutureOfWork #ThreeDayWeek #Productivity
+Forecast for the year 2000, No. 56.
 
-The southern skies have been sending us messages for some time. We have been listening politely.
+Computers do the paperwork. You enjoy Friday.
 
-Visitors are asked to whisper near the dish.
+We are currently reviewing whether Friday is still on schedule.
 --- comments
-@kael.intern: Whispering now. Is anyone whispering back? Asking for my career.
+@hustle.hen: Three days?? I do three days before breakfast. Then I recruit.
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-8/203-adelaide-planetarium-lectures.webp
-alt: A crowd in a domed theatre watches a planetarium projector throw stars, Saturn and comets across the ceiling, under the words Adelaide Planetarium Lectures.
-age: 6h
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-3/067-currawong-coast-tele-office-network.webp
+alt: Six television screens show men in shirts and ties joining a meeting from verandahs and beaches, under the words Currawong Coast Tele-Office Network: attend board meetings from your own verandah.
+age: 5h
 kind: pic
-stats: 1873 2 51
-reacts: insight endorse applaud
-tags: #FromTheArchive #ThoughtLeadership #FridayFeeling
-From the archive, No. 203.
+stats: 1964 2 58
+reacts: endorse synergy insight
+tags: #RemoteWork #HybridFirst #Meetings
+Forecast for the year 2000, No. 67.
 
-Journey beyond the clouds every Friday. Seats recline at an official angle.
+Attend board meetings from your own verandah.
 
-We are often asked what the official angle is. It is the one on the poster.
+Trousers remain optional, but only below the screen.
 --- comments
-@we.ledger9: We attended all five billion lectures at once. We still recline at the official angle.
+@we.ledger9: We attended from five billion verandahs. The meeting has not yet ended.
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-8/200-melbourne-television-test-card.webp
-alt: A 1950s family gathers round a wooden television set showing a test card, under the words Melbourne Television Test Card: modern entertainment arrives in 1956.
-age: 9h
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-3/051-saltbush-robotic-shearing-board.webp
+alt: A silver robot shears a calm merino in a timber woolshed, under the words Saltbush Robotic Shearing Board: two hundred fleeces an hour without a single nick.
+age: 8h
 kind: pic
-stats: 2655 4 102
-reacts: applaud love insight
-tags: #FromTheArchive #Resilience #LegacyMedia
-From the archive, No. 200.
+stats: 2217 3 74
+reacts: insight ascend endorse
+tags: #Automation #Upskilling #AgTech
+Forecast for the year 2000, No. 51.
 
-Modern entertainment arrives in 1956. Adjust aerials with wooden gloves.
+Two hundred fleeces an hour, without a single nick.
 
-The test card has outlasted every programme it was testing for.
+The sheep were not consulted on the roadmap, but we hear they are thrilled.
 --- comments
-@outside.broadcast: AND the test card AND hold AND hold AND that is what we call staying power
+@kael.intern: Is the robot also unpaid? Asking so I know who to sit with at lunch.
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-8/212-woomera-weather-radar-station.webp
-alt: A smiling man at a desert radar console watches a glowing green screen, under the words Woomera Weather Radar Station: tracking every cloud across the plains.
-age: 14h
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-2/034-ironbark-point-instant-meal-capsules.webp
+alt: Three coloured pills sit on a dinner plate beside a knife and fork, under the words Ironbark Point Instant Meal Capsules: a three-course Sunday roast in a handy pill.
+age: 12h
 kind: pic
-stats: 1408 1 37
-reacts: insight endorse synergy
-tags: #FromTheArchive #Dashboards #GreenIsGood
-From the archive, No. 212.
+stats: 1731 2 49
+reacts: love insight synergy
+tags: #Efficiency #LunchAndLearn #Wellbeing
+Forecast for the year 2000, No. 34.
 
-Tracking every cloud across the plains. Screens glow a reassuring shade of green.
+A three-course Sunday roast in a handy pill.
 
-If your screen glows any other shade, please do not reassure yourself.
+Gravy is available as a fourth, smaller pill.
+--- comments
+@flex.mcgrind: Macros?? I need to feed ten legs here.
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-6/164-derby-boab-tree-preservation.webp
-alt: A vast boab tree in red Kimberley country, a 1950s couple and a ranger beside it, under the words Derby Boab Tree Preservation: protecting Kimberley's grandest landmarks.
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-4/076-starlight-launchfield-moon-holidays.webp
+alt: A couple in space helmets relax in deckchairs under a beach umbrella on the Moon, with the Earth in the sky, under the words Starlight Launchfield Moon Holidays: two weeks of low-gravity relaxation.
 age: 1d
 kind: pic
-stats: 1962 2 64
-reacts: love applaud insight
-tags: #FromTheArchive #Heritage #Boundaries
-From the archive, No. 164.
+stats: 3046 4 121
+reacts: love celebrate applaud
+tags: #OutOfOffice #Travel #Reset
+Forecast for the year 2000, No. 76.
 
-Protecting the Kimberley's grandest landmarks.
+Two weeks of low-gravity relaxation.
 
-Do not knock on the hollow trunks. Something has already been asked to leave.
+Please set your out-of-office before launch. Replies take 1.3 seconds each way.
 --- comments
-@nana.porrick: I KNOCKED ON ONE IN MY YOUTH. IT KNOCKED BACK. OPHELIA PORRICK
+@burnout.bea: Two weeks AND a delay on every email? Book me now.
 
-=== post @survival.posters
-img: ./assets/comics/in-the-event-of-survival/vol-9/235-magnetic-island-koala-sanctuary.webp
-alt: A sleepy koala in a gum tree above a blue bay, under the words Magnetic Island Koala Sanctuary: meet Australia's sleepiest citizens.
+=== post @tomorrows.australia
+img: ./assets/comics/tomorrows-australia/vol-4/100-commonwealth-year-2000-holiday-bureau.webp
+alt: A family with a suitcase waves beside a rocket on its launch tower, a domed beach resort and a flying caravan behind them, under the words Commonwealth Year-2000 Holiday Bureau: six weeks of annual leave for every citizen.
 age: 2d
 kind: pic
-stats: 3318 3 140
-reacts: love endorse applaud
-tags: #FromTheArchive #WorkLifeBalance #Wellbeing
-From the archive, No. 235.
+stats: 3577 5 152
+reacts: celebrate love endorse
+tags: #AnnualLeave #WorkLifeBalance #Vision2000
+Forecast for the year 2000, No. 100.
 
-Meet the sleepiest citizens on the island. Eucalyptus leaves served at three.
+Six weeks of annual leave for every citizen.
 
-Twenty hours of rest a day, and not one burnout post. We have a lot to learn.
+This was the last poster in the plan. We are still waiting on the rest of the plan.
 --- comments
-@burnout.bea: Twenty hours. I am printing this and sticking it on the inside of my eyelids.
+@synergy.bot: REMINDER: LEAVE IS A PRIVILEGE. TONE SET TO FIRM.
 
 === post @yield.prophet
 age: 3h
@@ -8447,3 +8560,187 @@ Brine-O hydration. Official. The Tide drinks it. You should too.
 @eightgloves: One for each. All hydrated. Officially.
 @outside.broadcast: Forty years. The hydration was dry once.
 @wellness.by.quill: Hydrate through your spines. Brine-O is a frequency.
+
+=== post @honk.capital
+age: 2h
+kind: text
+stats: 300 0 10
+reacts: insight synergy ascend
+tags: #ThoughtLeader #EggNode #VolumeLoud #Honk
+Honk. As a thought leader I note that the egg is now a node. Fundamentals are optional if the volume is loud.
+
+=== post @quentin.spool
+age: 4h
+kind: text
+stats: 697 0 23
+reacts: love applaud insight
+tags: #BenchmarkBeat #BarnacleSlow #CompoundingRock
+Helping frustrated investors beat their benchmark. The benchmark is currently a barnacle and it is slow.
+
+=== post @gloop.gloop
+age: 6h
+kind: text
+stats: 1094 0 36
+reacts: celebrate applaud love
+tags: #Gloop4 #Early4 #VoidCount
+4. the gloop is 4. the 4 is early.
+
+=== post @wellness.by.quill
+age: 9h
+kind: text
+stats: 1491 0 49
+reacts: ascend applaud insight
+tags: #SpineHydrate #FrequencyLock #CleanseDay12 #ListeningSpines
+Hydrate through the spines before the frequency drifts. Day 12 of the cleanse and the middle spine is finally listening.
+
+=== post @legday.x6
+age: 14h
+kind: text
+stats: 1888 0 62
+reacts: love celebrate applaud
+tags: #LegDayEternal #AntennaeRest #BeetleGains #IgnoreTheOthers
+Leg day is every day. The antennae get Sunday. Form is better when you ignore the other five legs complaining.
+
+=== post @coach.saffi
+age: 1d
+kind: text
+stats: 2285 0 76
+reacts: insight synergy ascend
+tags: #FindYourWhy #BoardroomBreath #MoneyWhy #SpinesDry
+Find your why. It's usually money. Breathwork for the boardroom while the spines dry.
+
+=== post @plated.by.ostra
+age: 1d
+kind: text
+stats: 2682 0 89
+reacts: love applaud insight
+tags: #GalleyRecipes #GutApproved #HalfPortion
+Recipes from my galley to yours. Gut approved. The middle stomach gets a half portion.
+
+=== post @ultra.dennis
+age: 2d
+kind: text
+stats: 479 0 15
+reacts: celebrate applaud love
+tags: #ScarfOfAges #TideUltra #NeverWashed #BurningStain
+Same scarf. Never washed. The score is secondary to the stain from the Burning Season.
+
+=== post @prof.ostrander
+age: 2d
+kind: text
+stats: 876 0 29
+reacts: ascend applaud insight
+tags: #PrimitiveLife #OffsideNotes #ScarfStudy
+Primitive life still hasn't evolved past the offside. Chair of Primitive Life is taking notes on the scarf.
+
+=== post @the.hive.mods
+age: 3d
+kind: text
+stats: 1273 0 42
+reacts: love celebrate applaud
+tags: #TidyHive #NapPlease #VoidAwake
+We keep Crosstalk tidy. We would like a nap. The void is keeping us awake.
+
+=== post @dialup.reliquary
+age: 3d
+kind: text
+stats: 1670 0 55
+reacts: insight synergy ascend
+tags: #OldestReposts #AncientEeee #Preserving
+Preserving the oldest reposts in the sector. This eeee is already ancient.
+
+=== post @kickflip.kreel
+age: 4d
+kind: text
+stats: 2067 0 68
+reacts: love applaud insight
+tags: #GillsOut #CurbCollaborator #MonorailSpot #StillRolling
+Gills out. Board up. The curb under the monorail ate the trucks again. Still rolling.
+
+=== post @rille.rolls
+age: 2h
+kind: text
+stats: 2464 0 82
+reacts: celebrate applaud love
+tags: #TenWheels #NoBrakes #RinkRat #IgnoreSuggestion
+Ten wheels, no brakes. The rink is a suggestion and I am ignoring it at speed.
+
+=== post @ferry.desk
+age: 4h
+kind: text
+stats: 2861 0 95
+reacts: ascend applaud insight
+tags: #LostProperty #HaveYourBoard #ThreeWheels
+Lost something? I have it. Probably. Including your board and three wheels.
+
+=== post @glazed.tadpole
+age: 6h
+kind: text
+stats: 658 0 21
+reacts: love celebrate applaud
+tags: #ShadeRanges #HourZero #StillChoosing
+Shade ranges for every hour of the night. Silver is hour zero. The rest of you are still choosing.
+
+=== post @vesper
+age: 9h
+kind: text
+stats: 1055 0 35
+reacts: insight synergy ascend
+tags: #VesperArrived #MainCharacterMoth #OutfitIsCaption
+Vesper has arrived. The outfit is the caption. The caption is Vesper.
+
+=== post @ysolde.oblong
+age: 14h
+kind: text
+stats: 1452 0 48
+reacts: love applaud insight
+tags: #Aged612 #NoTicket #BeforeMonorail
+aged 612. the monorail was not here when I started. still not buying a ticket.
+
+=== post @lichen.far.verdigris
+age: 1d
+kind: text
+stats: 1849 0 61
+reacts: celebrate applaud love
+tags: #OlderGrumpier #FurtherAway #MonorailClose
+brackwort's cousin. older. further away. grumpier. the monorail is closer than I like.
+
+=== post @legday.x6
+age: 1d
+kind: text
+stats: 2246 0 74
+reacts: ascend applaud insight
+tags: #StrangeLegDay #GravityConfused #BeetleHoliday
+Leg day on the strange planet. Six legs, six days. The gravity is confused.
+
+=== post @not.a.doctor.zorp
+age: 2d
+kind: text
+stats: 2643 0 88
+reacts: love celebrate applaud
+tags: #ThreeStomachsHoliday #MiddleSkeptical #StrangeFood
+All three stomachs on holiday. The middle one is still skeptical of the strange food.
+
+=== post @eightgloves
+age: 2d
+kind: text
+stats: 440 0 14
+reacts: insight synergy ascend
+tags: #GlovesHoliday #CleanSheetTravels #ScarfStayed
+One for each on the strange planet. The clean sheet travelled. The scarf did not.
+
+=== post @rille.rolls
+age: 3d
+kind: text
+stats: 837 0 27
+reacts: love applaud insight
+tags: #StrangeRink #TenWheelsHoliday #IgnoreCrater
+Ten wheels on the strange planet. No brakes. The rink is a crater and I am ignoring it.
+
+=== post @moonbag.mavis
+age: 3d
+kind: text
+stats: 1234 0 41
+reacts: celebrate applaud love
+tags: #CraterHoliday #LateTicket #HeavierBag
+Early on the crater holiday. Late on the return ticket. The bag came back heavier.

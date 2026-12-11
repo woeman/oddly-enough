@@ -1169,6 +1169,17 @@
     "logocol": "#9c3b2a"
    }
   },
+  "@tomorrows.australia": {
+   "name": "Tomorrow's Australia",
+   "species": "company",
+   "headline": "Retro-futurist bureau | The year 2000, as planned in 1962 | 100 posters, all on schedule",
+   "degree": "Company",
+   "followers": "24,000",
+   "look": {
+    "logo": "TA",
+    "logocol": "#1f6f8b"
+   }
+  },
   "@argent.thorax": {
    "headline": "Silver is a decision.",
    "degree": "3rd+",
@@ -1278,6 +1289,11 @@
    "headline": "Respectfully, no.",
    "degree": "3rd+",
    "followers": "240"
+  },
+  "@dialup.reliquary": {
+   "headline": "Preserving the oldest reposts in the sector.",
+   "degree": "3rd+",
+   "followers": "130"
   }
  },
  "posts": [
@@ -21121,6 +21137,198 @@
   },
   {
    "id": "u297",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@hustle.hen",
+     "text": "Three days?? I do three days before breakfast. Then I recruit."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-3/056-eucalypt-city-three-day-workweek-board.webp",
+   "alt": "A reel-to-reel computer handles the paperwork on one calendar page while a man plays golf on the next, under the words Eucalypt City Three-Day Workweek Board: computers do the paperwork, you enjoy Friday.",
+   "w": 800,
+   "h": 1200,
+   "age": "2h",
+   "kind": "pic",
+   "stats": [
+    2480,
+    3,
+    96
+   ],
+   "reacts": [
+    "insight",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#FutureOfWork",
+    "#ThreeDayWeek",
+    "#Productivity"
+   ],
+   "text": "Forecast for the year 2000, No. 56.\n\nComputers do the paperwork. You enjoy Friday.\n\nWe are currently reviewing whether Friday is still on schedule."
+  },
+  {
+   "id": "u298",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We attended from five billion verandahs. The meeting has not yet ended."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-3/067-currawong-coast-tele-office-network.webp",
+   "alt": "Six television screens show men in shirts and ties joining a meeting from verandahs and beaches, under the words Currawong Coast Tele-Office Network: attend board meetings from your own verandah.",
+   "w": 800,
+   "h": 1200,
+   "age": "5h",
+   "kind": "pic",
+   "stats": [
+    1964,
+    2,
+    58
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "insight"
+   ],
+   "tags": [
+    "#RemoteWork",
+    "#HybridFirst",
+    "#Meetings"
+   ],
+   "text": "Forecast for the year 2000, No. 67.\n\nAttend board meetings from your own verandah.\n\nTrousers remain optional, but only below the screen."
+  },
+  {
+   "id": "u299",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "Is the robot also unpaid? Asking so I know who to sit with at lunch."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-3/051-saltbush-robotic-shearing-board.webp",
+   "alt": "A silver robot shears a calm merino in a timber woolshed, under the words Saltbush Robotic Shearing Board: two hundred fleeces an hour without a single nick.",
+   "w": 800,
+   "h": 1200,
+   "age": "8h",
+   "kind": "pic",
+   "stats": [
+    2217,
+    3,
+    74
+   ],
+   "reacts": [
+    "insight",
+    "ascend",
+    "endorse"
+   ],
+   "tags": [
+    "#Automation",
+    "#Upskilling",
+    "#AgTech"
+   ],
+   "text": "Forecast for the year 2000, No. 51.\n\nTwo hundred fleeces an hour, without a single nick.\n\nThe sheep were not consulted on the roadmap, but we hear they are thrilled."
+  },
+  {
+   "id": "u300",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@flex.mcgrind",
+     "text": "Macros?? I need to feed ten legs here."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-2/034-ironbark-point-instant-meal-capsules.webp",
+   "alt": "Three coloured pills sit on a dinner plate beside a knife and fork, under the words Ironbark Point Instant Meal Capsules: a three-course Sunday roast in a handy pill.",
+   "w": 800,
+   "h": 1200,
+   "age": "12h",
+   "kind": "pic",
+   "stats": [
+    1731,
+    2,
+    49
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "synergy"
+   ],
+   "tags": [
+    "#Efficiency",
+    "#LunchAndLearn",
+    "#Wellbeing"
+   ],
+   "text": "Forecast for the year 2000, No. 34.\n\nA three-course Sunday roast in a handy pill.\n\nGravy is available as a fourth, smaller pill."
+  },
+  {
+   "id": "u301",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@burnout.bea",
+     "text": "Two weeks AND a delay on every email? Book me now."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-4/076-starlight-launchfield-moon-holidays.webp",
+   "alt": "A couple in space helmets relax in deckchairs under a beach umbrella on the Moon, with the Earth in the sky, under the words Starlight Launchfield Moon Holidays: two weeks of low-gravity relaxation.",
+   "w": 800,
+   "h": 1200,
+   "age": "1d",
+   "kind": "pic",
+   "stats": [
+    3046,
+    4,
+    121
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#OutOfOffice",
+    "#Travel",
+    "#Reset"
+   ],
+   "text": "Forecast for the year 2000, No. 76.\n\nTwo weeks of low-gravity relaxation.\n\nPlease set your out-of-office before launch. Replies take 1.3 seconds each way."
+  },
+  {
+   "id": "u302",
+   "by": "@tomorrows.australia",
+   "comments": [
+    {
+     "by": "@synergy.bot",
+     "text": "REMINDER: LEAVE IS A PRIVILEGE. TONE SET TO FIRM."
+    }
+   ],
+   "img": "./assets/comics/tomorrows-australia/vol-4/100-commonwealth-year-2000-holiday-bureau.webp",
+   "alt": "A family with a suitcase waves beside a rocket on its launch tower, a domed beach resort and a flying caravan behind them, under the words Commonwealth Year-2000 Holiday Bureau: six weeks of annual leave for every citizen.",
+   "w": 800,
+   "h": 1200,
+   "age": "2d",
+   "kind": "pic",
+   "stats": [
+    3577,
+    5,
+    152
+   ],
+   "reacts": [
+    "celebrate",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#AnnualLeave",
+    "#WorkLifeBalance",
+    "#Vision2000"
+   ],
+   "text": "Forecast for the year 2000, No. 100.\n\nSix weeks of annual leave for every citizen.\n\nThis was the last poster in the plan. We are still waiting on the rest of the plan."
+  },
+  {
+   "id": "u303",
    "by": "@yield.prophet",
    "comments": [
     {
@@ -21169,7 +21377,7 @@
    "text": "Just secured my first shell sublet. Passive income unlocked. Who's still paying full rent on their own carapace?"
   },
   {
-   "id": "u298",
+   "id": "u304",
    "by": "@moonbag.mavis",
    "comments": [
     {
@@ -21218,7 +21426,7 @@
    "text": "$GLOOP is going to the outer moons. Don't fade the chart. The slime is thick."
   },
   {
-   "id": "u299",
+   "id": "u305",
    "by": "@wellness.by.quill",
    "comments": [
     {
@@ -21267,7 +21475,7 @@
    "text": "Hydrate through your spines or regret it at the next offsite."
   },
   {
-   "id": "u300",
+   "id": "u306",
    "by": "@legday.x6",
    "comments": [
     {
@@ -21316,7 +21524,7 @@
    "text": "Leg day takes me all week. The other legs are jealous."
   },
   {
-   "id": "u301",
+   "id": "u307",
    "by": "@gorrow.dynamo",
    "comments": [
     {
@@ -21365,7 +21573,7 @@
    "text": "Tide 3 – Dust 1. Eight gloves, one clean sheet. The Burning Season scarf is glowing."
   },
   {
-   "id": "u302",
+   "id": "u308",
    "by": "@kickflip.kreel",
    "comments": [
     {
@@ -21414,7 +21622,7 @@
    "text": "Board under the monorail. Kickflip into the third rail. Still alive somehow."
   },
   {
-   "id": "u303",
+   "id": "u309",
    "by": "@argent.thorax",
    "comments": [
     {
@@ -21463,7 +21671,7 @@
    "text": "Silver is a decision. New drop. Cicada sheen only."
   },
   {
-   "id": "u304",
+   "id": "u310",
    "by": "@postpostpost",
    "comments": [
     {
@@ -21512,7 +21720,7 @@
    "text": "My work is about the space where the work was. Opening tonight."
   },
   {
-   "id": "u305",
+   "id": "u311",
    "by": "@krrt.nullvoid",
    "comments": [
     {
@@ -21561,7 +21769,7 @@
    "text": "no thoughts head void the chart is green and I am the chart"
   },
   {
-   "id": "u306",
+   "id": "u312",
    "by": "@tin.ear",
    "comments": [
     {
@@ -21610,7 +21818,7 @@
    "text": "Punk under the monorail. Battery required. Zine optional. Hate mandatory."
   },
   {
-   "id": "u307",
+   "id": "u313",
    "by": "@macro.oracle",
    "comments": [
     {
@@ -21659,7 +21867,7 @@
    "text": "Predicted the tide. Missed the wave. Still calling it."
   },
   {
-   "id": "u308",
+   "id": "u314",
    "by": "@not.a.doctor.zorp",
    "comments": [
     {
@@ -21708,7 +21916,7 @@
    "text": "Gut health for all three of you. First stomach is confused."
   },
   {
-   "id": "u309",
+   "id": "u315",
    "by": "@mr.plumage",
    "comments": [
     {
@@ -21757,7 +21965,7 @@
    "text": "Main character since hatching. Your outfit is a cameo."
   },
   {
-   "id": "u310",
+   "id": "u316",
    "by": "@moonbag.mavis",
    "comments": [
     {
@@ -21806,7 +22014,7 @@
    "text": "$CRAB token just molted. New shell, same bag. Don't fade the molt."
   },
   {
-   "id": "u311",
+   "id": "u317",
    "by": "@channel.eight",
    "comments": [
     {
@@ -21855,7 +22063,7 @@
    "text": "Morning stretch for the antennae. Channel Eight knows."
   },
   {
-   "id": "u312",
+   "id": "u318",
    "by": "@kickflip.kreel",
    "comments": [
     {
@@ -21904,7 +22112,7 @@
    "text": "Kickflip over the lost property desk. Still rolling."
   },
   {
-   "id": "u313",
+   "id": "u319",
    "by": "@len.printroom",
    "comments": [
     {
@@ -21953,7 +22161,7 @@
    "text": "Prints, 9 each. The one with the tea mark is the one that sold."
   },
   {
-   "id": "u314",
+   "id": "u320",
    "by": "@tin.ear",
    "comments": [
     {
@@ -22002,7 +22210,7 @@
    "text": "under the monorail the tea urn is the drum and the drum is the gig"
   },
   {
-   "id": "u315",
+   "id": "u321",
    "by": "@yield.prophet",
    "comments": [
     {
@@ -22051,7 +22259,7 @@
    "text": "Back room billionaire. The course is the shell. The shell is the yield."
   },
   {
-   "id": "u316",
+   "id": "u322",
    "by": "@gorrow.dynamo",
    "comments": [
     {
@@ -22098,6 +22306,542 @@
     "#Hydration"
    ],
    "text": "Brine-O hydration. Official. The Tide drinks it. You should too."
+  },
+  {
+   "id": "u323",
+   "by": "@honk.capital",
+   "comments": [],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    300,
+    0,
+    10
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#ThoughtLeader",
+    "#EggNode",
+    "#VolumeLoud",
+    "#Honk"
+   ],
+   "text": "Honk. As a thought leader I note that the egg is now a node. Fundamentals are optional if the volume is loud."
+  },
+  {
+   "id": "u324",
+   "by": "@quentin.spool",
+   "comments": [],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    697,
+    0,
+    23
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#BenchmarkBeat",
+    "#BarnacleSlow",
+    "#CompoundingRock"
+   ],
+   "text": "Helping frustrated investors beat their benchmark. The benchmark is currently a barnacle and it is slow."
+  },
+  {
+   "id": "u325",
+   "by": "@gloop.gloop",
+   "comments": [],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    1094,
+    0,
+    36
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#Gloop4",
+    "#Early4",
+    "#VoidCount"
+   ],
+   "text": "4. the gloop is 4. the 4 is early."
+  },
+  {
+   "id": "u326",
+   "by": "@wellness.by.quill",
+   "comments": [],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    1491,
+    0,
+    49
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#SpineHydrate",
+    "#FrequencyLock",
+    "#CleanseDay12",
+    "#ListeningSpines"
+   ],
+   "text": "Hydrate through the spines before the frequency drifts. Day 12 of the cleanse and the middle spine is finally listening."
+  },
+  {
+   "id": "u327",
+   "by": "@legday.x6",
+   "comments": [],
+   "age": "14h",
+   "kind": "text",
+   "stats": [
+    1888,
+    0,
+    62
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#LegDayEternal",
+    "#AntennaeRest",
+    "#BeetleGains",
+    "#IgnoreTheOthers"
+   ],
+   "text": "Leg day is every day. The antennae get Sunday. Form is better when you ignore the other five legs complaining."
+  },
+  {
+   "id": "u328",
+   "by": "@coach.saffi",
+   "comments": [],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    2285,
+    0,
+    76
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#FindYourWhy",
+    "#BoardroomBreath",
+    "#MoneyWhy",
+    "#SpinesDry"
+   ],
+   "text": "Find your why. It's usually money. Breathwork for the boardroom while the spines dry."
+  },
+  {
+   "id": "u329",
+   "by": "@plated.by.ostra",
+   "comments": [],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    2682,
+    0,
+    89
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#GalleyRecipes",
+    "#GutApproved",
+    "#HalfPortion"
+   ],
+   "text": "Recipes from my galley to yours. Gut approved. The middle stomach gets a half portion."
+  },
+  {
+   "id": "u330",
+   "by": "@ultra.dennis",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    479,
+    0,
+    15
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#ScarfOfAges",
+    "#TideUltra",
+    "#NeverWashed",
+    "#BurningStain"
+   ],
+   "text": "Same scarf. Never washed. The score is secondary to the stain from the Burning Season."
+  },
+  {
+   "id": "u331",
+   "by": "@prof.ostrander",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    876,
+    0,
+    29
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#PrimitiveLife",
+    "#OffsideNotes",
+    "#ScarfStudy"
+   ],
+   "text": "Primitive life still hasn't evolved past the offside. Chair of Primitive Life is taking notes on the scarf."
+  },
+  {
+   "id": "u332",
+   "by": "@the.hive.mods",
+   "comments": [],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1273,
+    0,
+    42
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#TidyHive",
+    "#NapPlease",
+    "#VoidAwake"
+   ],
+   "text": "We keep Crosstalk tidy. We would like a nap. The void is keeping us awake."
+  },
+  {
+   "id": "u333",
+   "by": "@dialup.reliquary",
+   "comments": [],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1670,
+    0,
+    55
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#OldestReposts",
+    "#AncientEeee",
+    "#Preserving"
+   ],
+   "text": "Preserving the oldest reposts in the sector. This eeee is already ancient."
+  },
+  {
+   "id": "u334",
+   "by": "@kickflip.kreel",
+   "comments": [],
+   "age": "4d",
+   "kind": "text",
+   "stats": [
+    2067,
+    0,
+    68
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#GillsOut",
+    "#CurbCollaborator",
+    "#MonorailSpot",
+    "#StillRolling"
+   ],
+   "text": "Gills out. Board up. The curb under the monorail ate the trucks again. Still rolling."
+  },
+  {
+   "id": "u335",
+   "by": "@rille.rolls",
+   "comments": [],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    2464,
+    0,
+    82
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#TenWheels",
+    "#NoBrakes",
+    "#RinkRat",
+    "#IgnoreSuggestion"
+   ],
+   "text": "Ten wheels, no brakes. The rink is a suggestion and I am ignoring it at speed."
+  },
+  {
+   "id": "u336",
+   "by": "@ferry.desk",
+   "comments": [],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    2861,
+    0,
+    95
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#LostProperty",
+    "#HaveYourBoard",
+    "#ThreeWheels"
+   ],
+   "text": "Lost something? I have it. Probably. Including your board and three wheels."
+  },
+  {
+   "id": "u337",
+   "by": "@glazed.tadpole",
+   "comments": [],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    658,
+    0,
+    21
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#ShadeRanges",
+    "#HourZero",
+    "#StillChoosing"
+   ],
+   "text": "Shade ranges for every hour of the night. Silver is hour zero. The rest of you are still choosing."
+  },
+  {
+   "id": "u338",
+   "by": "@vesper",
+   "comments": [],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    1055,
+    0,
+    35
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#VesperArrived",
+    "#MainCharacterMoth",
+    "#OutfitIsCaption"
+   ],
+   "text": "Vesper has arrived. The outfit is the caption. The caption is Vesper."
+  },
+  {
+   "id": "u339",
+   "by": "@ysolde.oblong",
+   "comments": [],
+   "age": "14h",
+   "kind": "text",
+   "stats": [
+    1452,
+    0,
+    48
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#Aged612",
+    "#NoTicket",
+    "#BeforeMonorail"
+   ],
+   "text": "aged 612. the monorail was not here when I started. still not buying a ticket."
+  },
+  {
+   "id": "u340",
+   "by": "@lichen.far.verdigris",
+   "comments": [],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    1849,
+    0,
+    61
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#OlderGrumpier",
+    "#FurtherAway",
+    "#MonorailClose"
+   ],
+   "text": "brackwort's cousin. older. further away. grumpier. the monorail is closer than I like."
+  },
+  {
+   "id": "u341",
+   "by": "@legday.x6",
+   "comments": [],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    2246,
+    0,
+    74
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#StrangeLegDay",
+    "#GravityConfused",
+    "#BeetleHoliday"
+   ],
+   "text": "Leg day on the strange planet. Six legs, six days. The gravity is confused."
+  },
+  {
+   "id": "u342",
+   "by": "@not.a.doctor.zorp",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    2643,
+    0,
+    88
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#ThreeStomachsHoliday",
+    "#MiddleSkeptical",
+    "#StrangeFood"
+   ],
+   "text": "All three stomachs on holiday. The middle one is still skeptical of the strange food."
+  },
+  {
+   "id": "u343",
+   "by": "@eightgloves",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    440,
+    0,
+    14
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#GlovesHoliday",
+    "#CleanSheetTravels",
+    "#ScarfStayed"
+   ],
+   "text": "One for each on the strange planet. The clean sheet travelled. The scarf did not."
+  },
+  {
+   "id": "u344",
+   "by": "@rille.rolls",
+   "comments": [],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    837,
+    0,
+    27
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#StrangeRink",
+    "#TenWheelsHoliday",
+    "#IgnoreCrater"
+   ],
+   "text": "Ten wheels on the strange planet. No brakes. The rink is a crater and I am ignoring it."
+  },
+  {
+   "id": "u345",
+   "by": "@moonbag.mavis",
+   "comments": [],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1234,
+    0,
+    41
+   ],
+   "reacts": [
+    "celebrate",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#CraterHoliday",
+    "#LateTicket",
+    "#HeavierBag"
+   ],
+   "text": "Early on the crater holiday. Late on the return ticket. The bag came back heavier."
   }
  ],
  "news": [
