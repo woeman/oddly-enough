@@ -191,8 +191,8 @@
  .ck-story .edition-plate figcaption { margin-top: .75rem; }
  /* The first story of a section is its lead: its picture runs the full width of the column, between the
     headline and the summary, framed like a front-page plate. */
- .block-edition > .ck-story:first-child .edition-plate:first-of-type img { --cap: 40rem; width: calc(100% - 12px); }
- .block-edition > .ck-story:first-child .edition-plate:first-of-type { margin: .9rem 0 1.2rem; }
+ .block-edition > .ck-story:first-child .edition-plate.ck-first img { --cap: 40rem; width: calc(100% - 12px); }
+ .block-edition > .ck-story:first-child .edition-plate.ck-first { margin: .9rem 0 1.2rem; }
  .block-edition .ck-story .edition-plate.lead img { --cap: 40rem; width: calc(100% - 12px); }
  .block-edition .ck-story .edition-plate.lead { margin: .9rem 0 1.2rem; }
  /* Tables of figures: a little smaller, so each rate stays on one line. */
@@ -217,3 +217,128 @@
 }
 /* A longer item in a run of cards (a rates table, the letters) spans the whole row. */
 .ck-brief.ck-wide { grid-column: 1 / -1; }
+
+/* The edition's reading list (its Sources section) folds away at the very back of the last page,
+   closed, on every screen. */
+.ck-reading { clear: both; margin: 2.2rem 0 1rem; padding-top: .5rem; border-top: 3px double var(--rule); }
+.ck-reading > summary { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1rem; cursor: pointer; list-style: none; }
+.ck-reading > summary::-webkit-details-marker { display: none; }
+.ck-reading > summary h2 { margin: .3em 0 .2em; font-size: clamp(1.35rem,2vw,1.7rem); }
+.ck-reading-count { font: 700 .72rem/1.4 var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2, #424d62); }
+.ck-reading-count::before { content: "\25B8\00a0"; }
+.ck-reading[open] .ck-reading-count::before { content: "\25BE\00a0"; }
+.ck-reading[open] .ck-reading-count { font-size: 0; }
+.ck-reading[open] .ck-reading-count::before { font-size: .72rem; content: "\25BE\00a0Hide the list"; }
+.ck-reading > .edition-plate img { --cap: 8rem; }
+.ck-reading ul { font-size: .92em; }
+.ck-reading li { margin-bottom: .35em; }
+
+/* ---------------------------------------------------------------------------------------------
+   Desktop (1024px and wider): a compact broadsheet. The phone layout above is untouched; every rule
+   below sits inside this one media query, and the pictures written twice by js/news.js show once:
+   .ck-m below 1024px, .ck-d from 1024px. House rules: editorial/cedent-style.md.
+   --------------------------------------------------------------------------------------------- */
+@media (max-width: 1023.98px) { .block-edition .ck-d { display: none !important; } }
+@media (min-width: 1024px) {
+ .block-edition .ck-m { display: none !important; }
+ .block-edition, .ck-story, .ck-mailbag, .ck-colophon { max-width: none; }
+ .block-edition { font-size: 1.01rem; }
+ .block-edition p { line-height: 1.58; margin-bottom: .9em; }
+
+ /* Stories are divided by a rule, not by a kicker's line. */
+ .ck-story { display: flow-root; margin: 1.6rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--rule); }
+ .block-edition > .ck-story:first-child, .ck-pair > .ck-story { border-top: 0; margin-top: 0; padding-top: 0; }
+ .ck-kicker { border-top: 0; padding-top: 0; margin: 0 0 .35rem; color: var(--rust, #812d3a); text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; }
+ .block-edition :is(h2,h3) { margin: .15em 0 .3em; letter-spacing: -.015em; }
+ .block-edition h3.ck-title { font-size: clamp(1.85rem,2.5vw,2.45rem); line-height: 1.08; }
+ .block-edition .ck-story h2.ck-sec { font-size: clamp(1.75rem,2.4vw,2.3rem); line-height: 1.1; }
+ .ck-head .ck-deck { max-width: 62ch; margin: .2rem 0 .5rem; font-size: 1.16rem; line-height: 1.45; color: var(--ink-2, #424d62); }
+ .ck-head .byline { margin: 0 0 .9rem; }
+ .ck-head > :last-child { margin-bottom: .9rem; }
+
+ /* A section heading's second part is a small subtitle under it. */
+ .block-edition .ck-sub { display: block; margin-top: .3rem; font: italic 400 1.02rem/1.35 var(--serif); letter-spacing: 0; color: var(--ink-2, #424d62); }
+ .block-edition .ck-brief .ck-sub { font-size: .92rem; margin-top: .1rem; }
+ .block-edition .ck-sep { display: none; }
+
+ /* A small picture that belongs to a headline sits to its right, framed, as the story's title picture. */
+ .ck-head-pic { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-rows: repeat(5, auto) 1fr; column-gap: 2rem; }
+ .ck-head-pic > * { grid-column: 1; }
+ .ck-head-pic > .edition-plate { grid-column: 2; grid-row: 1 / -1; margin: .35rem 0 .9rem; }
+ .ck-head-pic > .edition-plate img { width: 9.5rem; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 4px; }
+ .ck-head-pic > .edition-plate figcaption { display: none; }
+
+ /* The body runs in two columns; a story's title picture heads the first one. */
+ .ck-body.ck-cols { columns: 2; column-gap: 2.6rem; column-rule: 1px solid color-mix(in srgb, var(--hair) 70%, transparent); }
+ .ck-body > :first-child { margin-top: 0; }
+ .ck-cols :is(.edition-plate, .ck-figs li, blockquote, dd, .ck-letter) { break-inside: avoid; }
+ .ck-cols dt { break-after: avoid; }
+ .ck-cols > :is(.ck-sources) { column-span: all; margin-top: .3rem; }
+ .ck-body .edition-plate.lead { margin: .2rem 0 1.3rem; }
+ .ck-body:not(.ck-cols) { max-width: 50rem; }
+ .ck-body:not(.ck-cols):has(.ck-table, .ck-figs, .edition-plate.wide) { max-width: none; }
+ .ck-body > ul.ck-figs { columns: 2; column-gap: 2.6rem; }
+ .ck-body .edition-plate.wide { width: auto; margin: .5rem 0 1.2rem; }
+ .ck-body .edition-plate.wide img { width: 100%; }
+ .ck-body:not(.ck-cols) .edition-plate.wide img { width: min(100%, 44rem); }
+ /* Small pictures sit at the right of the paragraph they belong to, and the text wraps round them. */
+ .ck-body .edition-plate.ck-d.spot, .ck-body li .edition-plate.spot { float: right; clear: right; width: 40%; max-width: 15rem; margin: .35rem 0 .7rem 1.3rem; }
+ .ck-body :is(.edition-plate.ck-d.spot, li .edition-plate.spot) img { width: 100%; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 4px; }
+ .ck-body .edition-plate.ck-d.spot figcaption { font-size: .8rem; }
+ .ck-story .edition-plate.wide, .ck-story .edition-plate.wide.beside { margin-inline: 0; }
+
+ /* Short opinion pieces (the Four Benches) sit two to a row. */
+ .ck-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.3rem 2.6rem; margin: 1.3rem 0 .4rem; padding-top: 1rem; border-top: 1px solid var(--hair); }
+ .ck-pair .ck-body { max-width: none; }
+ .ck-pair .ck-body.ck-cols { columns: auto; }
+ .ck-pair h4 { margin: 0 0 .35rem; font-size: 1.2rem; }
+ .ck-pair .ck-head > :last-child { margin-bottom: .4rem; }
+
+ /* Cards: three to a row, each with its small picture at the top left and the text wrapped round it. */
+ .ck-briefs, .ck-briefs-figures { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0 2.4rem; margin: 1.8rem 0 1.4rem; padding-top: 0; }
+ .ck-brief { border-top: 1px solid var(--rule); padding: .85rem 0 1.1rem; }
+ .ck-brief:not(.ck-wide) .ck-brief-head { display: block; margin: 0; }
+ .ck-brief:not(.ck-wide) .ck-brief-head .edition-plate { float: left; margin: .2rem 1.05rem .5rem 0; }
+ .ck-brief-head .edition-plate img, .ck-brief .ck-brief-head .edition-plate.spot img { width: 104px; height: 104px; box-sizing: border-box; padding: 3px; background: var(--paper); border: 1px solid var(--ink); }
+ .ck-brief :is(h2,h3,h4,.ck-kicker) { clear: none; }
+ .ck-brief :is(h2,h4) { font-size: 1.3rem; margin: 0 0 .3rem; }
+ .ck-brief .ck-s { font-size: 1.45rem; font-weight: 700; line-height: 1.2; margin: .1rem 0 .35rem; font-variant-numeric: tabular-nums; }
+ .ck-brief p { line-height: 1.48; }
+ .ck-brief ul { padding-left: 0; list-style: none; }
+ .ck-brief ul li { margin-bottom: .55em; }
+ .ck-brief.ck-wide .ck-brief-head { grid-template-columns: 104px minmax(0,1fr); }
+ .ck-brief.ck-wide .ck-brief-rest:not(:has(.ck-table)) { columns: 2; column-gap: 2.4rem; }
+ .ck-brief.ck-wide .ck-brief-rest .edition-plate.spot { float: right; width: 8rem; margin: .2rem 0 .5rem 1rem; }
+ .ck-brief.ck-wide .ck-brief-rest .edition-plate.spot img { width: 100%; }
+
+ /* The Crown's mailbag: three letters side by side. */
+ .ck-mailbag { margin: 1.6rem 0; padding: 1rem 1.4rem 1.1rem; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 2.2rem; }
+ .ck-mailbag > :is(.ck-mailbag-title, .ck-mailbag-note, .ck-mailbag-more) { grid-column: 1 / -1; }
+ .ck-mailbag-more[open] { columns: 3; column-gap: 2.2rem; }
+ .ck-mailbag-more[open] > summary { column-span: all; }
+ .ck-mailbag-more .ck-letter { break-inside: avoid; }
+
+ /* The Stories menu: every page in one row, a long page in two columns. */
+ .ck-stories-list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); column-gap: 2.2rem; }
+ .ck-stories-list > li:has(> ol > li:nth-child(9)) { grid-column: span 2; }
+ .ck-stories-list > li:has(> ol > li:nth-child(9)) > ol { columns: 2; column-gap: 2.2rem; }
+ .ck-stories-list ol li { break-inside: avoid; }
+ .ck-stories-list ol a { font-size: .9rem; padding-block: .34rem; }
+
+ /* The Colophon: its picture at the right with the words round it, and a glossary you can read. */
+ .ck-colophon { display: flow-root; margin-top: 2.4rem; }
+ .ck-colophon > .edition-plate { float: right; width: min(32%, 19rem); margin: .3rem 0 1rem 2.2rem; }
+ .ck-colophon > .edition-plate img { width: 100%; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 5px; }
+ .ck-colophon h2 { clear: none; }
+ .ck-colophon > p { font-size: 1.08rem; max-width: 62ch; }
+ .ck-colophon dl { clear: both; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 2.6rem; margin: 1.4rem 0; }
+ .ck-colophon dl > div { padding: .7rem 0; }
+ .ck-colophon dt { font-size: 1.2rem; margin-bottom: .15rem; }
+ .ck-colophon dd { font-size: 1.06rem; line-height: 1.55; }
+
+ /* The reading list, opened: two columns. */
+ .ck-reading ul { columns: 2; column-gap: 2.6rem; }
+ .ck-reading > .edition-plate { float: right; width: 8.5rem; margin: .4rem 0 .8rem 1.6rem; }
+ .ck-reading > .edition-plate img { width: 100%; }
+ .ck-reading li { break-inside: avoid; }
+}

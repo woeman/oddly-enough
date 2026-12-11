@@ -337,6 +337,7 @@ function showDashboard(view, news, ced, satire, desk, extra, issue = null) {
 // Authored Cedent HTML and report paragraphs come from the repository's existing editions.
 // Preserve those paragraphs, inline citations, tables and typographic marks as published.
 function issuePlate(plate, caption = "", beside = false) {
+  if (plate.only) return issuePlate({ ...plate, only: null }, caption, beside).replace(/class="edition-plate /, `class="edition-plate ${plate.only} `);
   if (plate.preview) {
     const src = esc(plate.src), preview = esc(plate.preview);
     return `<figure class="edition-plate wide"><a href="${src}" target="_blank" rel="noopener"><img src="${preview}" srcset="${preview} 720w, ${src} ${plate.width}w" sizes="(max-width: 760px) 94vw, 720px" width="${plate.width}" height="${plate.height}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}" loading="lazy" decoding="async"></a></figure>`;
@@ -394,7 +395,7 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
     const top = group.slice(0, Math.max(head, 1)).map(([, block]) => block.x || "").join(" ");
     return (/class="real"|·\s*real\b/.test(top) || group.some(([, block]) => block.t === "table")) && !/quote|letter|overheard|lament/i.test(top);
   };
-  let html = "";
+  let html = "", reading = "", stories = 0;
   for (let i = 0; i < groups.length;) {
     let j = i;
     while (j < groups.length && member(j)) j++;
@@ -409,13 +410,69 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
       }
       html += mail(groups.slice(i, j));
       i = j;
+    } else if (readingList(groups[i])) {
+      // The edition's reading list (the "Sources" section) folds away at the very back of the page.
+      const group = groups[i];
+      let end = 1;
+      while (end < group.length && group[end][1].t === "li") end++;
+      const [[h2Index, h2Block]] = group;
+      const rest = { ...plates, [h2Index]: null };
+      reading = `<details class="ck-reading"><summary>${blockRunHTML([[h2Index, h2Block]], rest)}<span class="ck-reading-count">${end - 1} sources · show the list</span></summary>${plates[h2Index] ? issuePlate(plates[h2Index]) : ""}${blockRunHTML(group.slice(1, end), plates)}</details>`;
+      if (end < group.length) html += ckStoryHTML(group.slice(end), plates, stories++ === 0);
+      i++;
     } else {
-      html += `<section class="ck-story">${blockRunHTML(groups[i], plates)}</section>`;
+      // Short opinion pieces with no pictures (the Four Benches) are set two to a row on a desktop.
+      let j = i;
+      while (j < groups.length && pairable(groups[j])) j++;
+      if (j - i >= 2) {
+        html += `<div class="ck-pair">${groups.slice(i, j).map(group => ckStoryHTML(group, plates, false)).join("")}</div>`;
+        stories += j - i;
+        html += mail(groups.slice(i, j));
+        i = j;
+        continue;
+      }
+      html += ckStoryHTML(groups[i], plates, stories++ === 0);
       html += mail([groups[i]]);
       i++;
     }
   }
-  return html;
+  return html + reading;
+}
+
+// The section that lists the edition's sources: an h2 that starts "Sources", then one line per source.
+const readingList = group => group[0][1].t === "h2" && /^\s*Sources\b/i.test(plainText(group[0][1].x)) && group.filter(([, block]) => block.t === "li").length >= 3;
+const pairable = group => group[0][1].t === "h4" && group.length <= 4 && !group.some(([, block]) => ["table", "art", "dt", "li"].includes(block.t));
+
+// A story: its headline group (kicker, headline, deck, byline, title picture) and then its body. On a desktop
+// (cedent-blocks.css, min-width 1024px) the headline runs the full width, the body is set in two columns with
+// the title picture at the top of the first, and small pictures sit beside the text they belong to. On a phone
+// the two parts are plain blocks, so the story reads exactly as before. Pictures that move on a desktop are
+// written twice: .ck-m shows below 1024px, .ck-d from 1024px.
+function ckStoryHTML(group, plates, first) {
+  let head = 0;
+  while (head < group.length && ["k", "h2", "h3", "h4", "deck", "by"].includes(group[head][1].t)) head++;
+  const body = group.slice(head);
+  if (!head || !body.length || (body.length === 1 && colophon(body[0][1]))) {
+    return `<section class="ck-story">${firstPlate(blockRunHTML(group, plates), first)}</section>`;
+  }
+  const leadAt = group.slice(0, head).find(([index]) => plates[index]?.lead)?.[0];
+  const headPlates = leadAt === undefined ? plates : { ...plates, [leadAt]: { ...plates[leadAt], only: "ck-m" } };
+  const headHTML = blockRunHTML(group.slice(0, head), headPlates);
+  const text = body.filter(([, block]) => ["p", "note", "li", "dd", "s", "q"].includes(block.t) && !sourcesNote(block.x)).map(([, block]) => plainText(block.x)).join(" ").length;
+  const wide = body.some(([index]) => plates[index] && (plates[index].wide || plates[index].preview));
+  const cols = !body.some(([, block]) => block.t === "table") && (text > 650 || (wide && text > 250));
+  const bodyHTML = (leadAt === undefined ? "" : issuePlate({ ...plates[leadAt], only: "ck-d" })) + blockRunHTML(body, plates, true);
+  return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head${plates[group[0][0]] || group.slice(0, head).some(([index]) => plates[index] && !plates[index].lead && !plates[index].wide && !plates[index].preview) ? " ck-head-pic" : ""}">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div></section>`;
+}
+// The first picture a phone shows in a section's first story runs the full column width (cedent-blocks.css).
+function firstPlate(html, first) {
+  if (!first) return html;
+  let done = false;
+  return html.replace(/class="edition-plate ([^"]*)"/g, (match, rest) => {
+    if (done || /\bck-d\b/.test(rest)) return match;
+    done = true;
+    return `class="edition-plate ${rest} ck-first"`;
+  });
 }
 
 // Every story in a block edition, by section, as a drop-down that stays at the top of the screen
@@ -436,6 +493,30 @@ function storiesHTML(pages, section, id) {
       `<li><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
   }).join("");
   return `<nav class="ck-stories" aria-label="Stories in this edition"><details><summary><span class="ck-stories-label">Stories</span><span class="ck-stories-now">${esc(section.shortTitle || section.title)}</span></summary><ol class="ck-stories-list">${groups}</ol></details><a class="ck-resume" hidden></a></nav>`;
+}
+
+// House style (editorial/cedent-style.md): headings carry no "satire" or "voices invented" labels. The
+// Colophon says once what is invented; each overheard speaker keeps their own "invented" tag.
+function cleanHead(x) {
+  const label = /\s*·\s*(?:satire\b[^·<]*|(?:the\s+)?voices\s+(?:are\s+)?invented[^·<]*|invented)\s*(?=·|<|$)/gi;
+  return String(x)
+    .replace(/<span class="sample">([^<]*)<\/span>/g, (match, inner) => {
+      const kept = inner.replace(label, "").trim();
+      return kept && kept !== "·" ? `<span class="sample">${kept}</span>` : "";
+    })
+    .replace(label, "")
+    .trim();
+}
+// A section heading's second part ("The Closing Bell · every row real") becomes a subtitle line on a desktop;
+// on a phone it reads on as before, after its " · ".
+function subtitled(x) {
+  const html = String(x);
+  const span = html.match(/^(.*?\S)\s*<span class="sample">\s*·\s*([\s\S]+)<\/span>\s*$/);
+  const [main, sub] = span ? [span[1], span[2]] : (() => {
+    const at = html.indexOf(" · ");
+    return at > 0 && !/<[^>]*$/.test(html.slice(0, at)) ? [html.slice(0, at), html.slice(at + 3)] : [html, ""];
+  })();
+  return sub ? `${main}<span class="ck-sub"><span class="ck-sep"> · </span>${sub}</span>` : html;
 }
 
 // A bold label that opens a paragraph ("Chaser", "Sources") gets a line of its own.
@@ -488,7 +569,7 @@ function mailbagHTML(pool, seed) {
   return `<section class="ck-mailbag" aria-label="From the Crown’s mailbag"><h3 class="ck-mailbag-title">From the Crown’s mailbag</h3><p class="ck-note ck-mailbag-note">${esc(pool.note || "")}</p>${today.map(one).join("")}<details class="ck-mailbag-more"><summary>${rest.length} more letters</summary>${rest.map(one).join("")}</details></section>`;
 }
 
-function blockRunHTML(entries, plates) {
+function blockRunHTML(entries, plates, inStory = false) {
   let html = "", list = null, dl = null;
   const close = () => {
     if (list) { html += listHTML(list); list = null; }
@@ -504,14 +585,18 @@ function blockRunHTML(entries, plates) {
     }
     if (block.t === "dt" || block.t === "dd") { if (list) close(); dl = (dl || "") + `<${block.t}>${block.x}</${block.t}>`; continue; }
     close();
+    // In a story's body, a small picture is also written before its paragraph, so on a desktop it can sit
+    // beside the text it belongs to (.ck-d); the phone keeps it on its own line after the text (.ck-m).
+    const spot = inStory && plate && !plate.wide && !plate.preview && !plate.lead && !colophon(block) && ["p", "note", "s", "q", "deck"].includes(block.t);
+    if (spot) html += issuePlate({ ...plate, only: "ck-d" });
     if (plate && block.t === "art") {
       html += issuePlate(plate, block.x, wraps(plate, next));
       continue;
     }
-    if (block.t === "h2") html += `<h2 ${plates ? `data-block="block-${index}"` : ""} class="ck-sec" id="block-${index}" tabindex="-1">${block.x}</h2>`;
-    else if (block.t === "h3") html += `<h3 ${plates ? `data-block="block-${index}"` : ""} class="ck-title" id="block-${index}" tabindex="-1">${block.x}</h3>`;
-    else if (block.t === "h4" || block.t === "h5") html += `<h4>${block.x}</h4>`;
-    else if (block.t === "k") html += `<p class="ck-kicker">${block.x}</p>`;
+    if (block.t === "h2") html += `<h2 ${plates ? `data-block="block-${index}"` : ""} class="ck-sec" id="block-${index}" tabindex="-1">${subtitled(cleanHead(block.x))}</h2>`;
+    else if (block.t === "h3") html += `<h3 ${plates ? `data-block="block-${index}"` : ""} class="ck-title" id="block-${index}" tabindex="-1">${cleanHead(block.x)}</h3>`;
+    else if (block.t === "h4" || block.t === "h5") html += `<h4>${cleanHead(block.x)}</h4>`;
+    else if (block.t === "k") html += `<p class="ck-kicker">${cleanHead(block.x)}</p>`;
     else if (block.t === "deck") html += `<p class="ck-deck">${block.x}</p>`;
     else if (block.t === "by") html += `<p class="byline">${block.x}</p>`;
     else if (block.t === "q") html += `<blockquote>${block.x}</blockquote>`;
@@ -525,7 +610,7 @@ function blockRunHTML(entries, plates) {
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
     else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td${figureCell(cell) ? ' class="ck-num"' : ""}>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
     else html += `<p>${labelled(block.x)}</p>`;
-    if (plate) html += issuePlate(plate, "", wraps(plate, next));
+    if (plate) html += issuePlate(spot ? { ...plate, only: "ck-m" } : plate, "", wraps(plate, next));
   }
   close();
   return html;
