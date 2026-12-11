@@ -447,9 +447,8 @@ function listHTML(items) {
 const colophon = block => block.t === "colophon" || (block.t === "note" && /^\s*<h2>\s*The Colophon/i.test(block.x || ""));
 const sourcesNote = x => /^<b>Sources?<\/b>/.test(String(x));
 
-// A picture that is squarer than the column (portraits, squares) can sit beside the text that follows it
-// on a phone, so the page doesn't go wide, narrow, wide. Wide pictures, and pictures before figures or
-// tables, stay on their own line.
+// Marks a squarer picture (portrait or square) that is followed by text. Pictures no longer float beside
+// text anywhere (cedent-blocks.css sets them on their own line, framed), but the mark is kept for styling.
 const wraps = (plate, next) => {
   const ratio = (Number(plate?.width) || 4) / (Number(plate?.height) || 3);
   return !plate.preview && ratio < 1.3 && ["p", "deck", "by", "q", "s"].includes(next?.t);
