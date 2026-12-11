@@ -2,6 +2,33 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 11 December 2026 (afternoon): Cedent No. 5 frameworks written to full depth; issue audit
+
+Done by Ceded Designer, at Will Turton’s request (“ensure everything in the cedent 5 is on oddly enough app … extremely high quality and applied to the frameworks properly”). Straight to `main`, on top of `a00d391`.
+
+**Audit of `data/cedent/no-5.json` against the source** (`woeman/sunday-papers` `site/library/cedent/no-5.html`, blob `d1eb574`, unchanged since `1776b9b`): 729 text runs compared sentence by sentence; every one is present except two, both in the AUD/USD box on page 1, which had lost its label and value. All 7 `cedent-05-*` art blocks and every outbound source link are present.
+
+**What changed**
+
+- `data/cedent/no-5.json`: the AUD/USD box restored (label, ● 65.12¢ ▼1.4%, “about 6:30am AEDT, 11 Dec”), in the same h2/figure/note shape as the Dow and Gold boxes. The three “Inside Today” links pointed at `#p2`–`#p4` in a new tab, which is a dead route in the app; they now go to `#news/cedent/no-5/2`–`4`, as No. 4 does. Briefing anchors (`block-6/28/40/64`) are unchanged.
+- `data/news/desk.json`: the missing layer is written. Every lens of all four stories now has a `deep` read for every position (128 deep reads, 2–4 paragraphs each, about 14,800 words), Prism `cards` (verdict, watch, sparring partner) for all seven thinkers, and `sources` on Spectrum, Signal and, where they add something, Macro and Geopol. The far-end Spectrum deep reads end with “the tell”, as the rule book asks. The validator now reports 0 warnings (it reported a warning for every missing deep read before).
+- Corrections to the short layer, where the earlier pass misapplied a framework:
+  - Cyber › Prism named Coase and Hobbes, who are not Prism thinkers. The summary and ⚡ line now use North (focus) and Smith; Coase stays where he belongs, on the Centre-right bench.
+  - Cyber › Game: the payoffs make leaking (gang) and refusing (victim) dominant, so “Both defect” is the ringed equilibrium, but the readings called it the victims’ worst outcome and the summary described a victims’ coordination game. Summary, ⚡ line, “Both cooperate”, “Both defect” and takeaway now agree with the matrix.
+  - MYEFO › Game: Treasury’s move labels (“Spare the sectors” / “Cut and hold firm”) contradicted the readings. Now “Negotiate, share the pain” / “Impose cuts, hold firm”; summary says plainly it is a prisoner’s dilemma.
+  - MYEFO › Prism › Hayek used Smith’s “projectors” concept; now the knowledge problem.
+- `data/news/concepts.json`: 16 concepts added for ideas the readings cite, each with a named origin: fictitious capital (Marx, 1894), financial instability hypothesis (Minsky, 1986), creative destruction (Schumpeter, 1942), reflexivity (Soros, 1987), paradox of thrift (Keynes, 1936), Burke’s partnership between generations (1790), the assignment problem (Mundell, 1962), countervailing power (Galbraith, 1952), war of attrition (Maynard Smith, 1974), disaster myopia (Guttentag and Herring, 1986), surveillance capitalism (Zuboff, 2019), governing the commons (Ostrom, 1990), externality (Pigou, 1920), the problem of social cost (Coase, 1960), Leviathan (Hobbes, 1651), interdependent security (Kunreuther and Heal, 2003).
+
+**Sources and fact rules.** Deep reads use the issue’s own facts plus the Newsroom Analyst’s pack (`analysis-2026-12-11.md`, not in this repo), cited by outlet in the text and linked in `sources`. Where the pack and the issue differ (Nebius −5.9% vs −9.8%, Broadcom +2% vs +3%), the issue’s figure is used. Items the pack marks X-only or unverified (Kress pay, Blanche remarks, Bloomberg’s $8.5bn headline, “KrimCo”) are not used. Single-source items are attributed (Readassay counts; Kyodo on the BoJ). Nobody is described as having been charged; the breaches are not attributed to any state; no firm’s insurance is asserted.
+
+**Checks run:** `node tests/news-frameworks-check.mjs` (OK, 0 warnings), `node tests/doomer-check.mjs` (OK), `node tools/stamp.mjs --refs` (OK), `node tests/smoke.mjs` (passed, 8 routes × 2 sizes), plus a browser pass over all 256 position views (4 stories × 32 positions at 390px and 1024px): every deep read opens with 2+ paragraphs, no raw `{{concept}}` markers, no horizontal overflow, the far-end “tell” box present, and the No. 5 reader shows all seven art slots across its four pages.
+
+**Not done / to know**
+
+- No pictures: the seven `cedent-05-*` slots still wait for `art/slots/<id>.webp` (images are with Codex/ChatGPT).
+- No. 3 and No. 4 here still predate their 10 December revisions in `sunday-papers` (see the note below). Not touched.
+- Cache stamps left to the “Stamp cache versions” action.
+
 ## 11 December 2026: Cedent No. 5 added to the News desk
 
 Done by Yohaku Editor, at Will Turton’s request ("push latest to oddly enough app"). Straight to `main`.

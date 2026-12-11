@@ -355,8 +355,16 @@
      "x": "<q>Thirteen point two billion over four years. Over the same four years I’ll lose that on Nvidia by lunch.</q><span>a super fund trustee, horizontal · invented</span>"
     },
     {
+     "t": "h2",
+     "x": "AUD / USD · The Cross <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
      "t": "s",
-     "x": "<span class=\"down\">▼ 1.4%</span> · ABC markets blog snapshot"
+     "x": "65.12¢ <span class=\"down\">▼ 1.4%</span>"
+    },
+    {
+     "t": "p",
+     "x": "About 6:30am AEDT, 11 Dec. ABC markets blog snapshot."
     },
     {
      "t": "p",
@@ -498,15 +506,15 @@
     },
     {
      "t": "li",
-     "x": "<span class=\"pg\">p.2</span> · <a href=\"#p2\" rel=\"noopener noreferrer\" target=\"_blank\">The Four Benches: every story, four ideologies, with the reading list</a>"
+     "x": "<span class=\"pg\">p.2</span> · <a href=\"#news/cedent/no-5/2\">The Four Benches: every story, four ideologies, with the reading list</a>"
     },
     {
      "t": "li",
-     "x": "<span class=\"pg\">p.3</span> · <a href=\"#p3\" rel=\"noopener noreferrer\" target=\"_blank\">The Penthouse: 1/1 by layer, the loss ratio sum, cyber, the briefs</a>"
+     "x": "<span class=\"pg\">p.3</span> · <a href=\"#news/cedent/no-5/3\">The Penthouse: 1/1 by layer, the loss ratio sum, cyber, the briefs</a>"
     },
     {
      "t": "li",
-     "x": "<span class=\"pg\">p.4</span> · <a href=\"#p4\" rel=\"noopener noreferrer\" target=\"_blank\">Markets, sources, the Confessional and the Colophon</a>"
+     "x": "<span class=\"pg\">p.4</span> · <a href=\"#news/cedent/no-5/4\">Markets, sources, the Confessional and the Colophon</a>"
     }
    ]
   },
