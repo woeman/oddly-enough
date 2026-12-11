@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}3034b4cc83`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}272adb0aa3`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -45,9 +45,9 @@ const SHELL_URLS = [
   "./js/posters.js?v=59cbcab94c",
   "./js/posters-tomorrows-australia.js?v=f54216b5f6",
   "./app.js?v=1523bafb84",
-  "./modes.js?v=6354b0c876",
+  "./modes.js?v=e3848527c4",
   "./news.css?v=e6677b7349",
-  "./js/news.js?v=4f240f65cd",
+  "./js/news.js?v=5cabca99e4",
   "./js/news-instruments.js?v=164e9f84cc",
   "./js/framework-objects.js?v=2bcd1698fc",
   "./data/news/frameworks.json?v=4ddfd34f51",
@@ -70,10 +70,10 @@ const SHELL_URLS = [
   "./art/pressman/pressman-180.png",
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
-  "./js/cedent-folio.js?v=4b5a00b07b",
+  "./js/cedent-folio.js?v=45fcfcebca",
   "./cedent-folio.css?v=ab625d2cd5",
   "./data/cedent/press/no-3.css?v=4ddfd34f51",
-  "./cedent-blocks.css?v=1d0d08ea95",
+  "./cedent-blocks.css?v=e019455915",
   "./data/cedent/press/no-4.css?v=4ddfd34f51",
   "./data/cedent/press/no-3.json?v=4ddfd34f51",
   "./data/cedent/press/no-4.json?v=4ddfd34f51",
