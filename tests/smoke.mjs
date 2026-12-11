@@ -88,11 +88,11 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await kicker.waitFor();
   const [cutBy, share] = await kicker.evaluate(el => [el.scrollWidth - el.clientWidth, el.getBoundingClientRect().width / el.closest(".today-card").getBoundingClientRect().width]);
   if (cutBy > 1 || share < .8) problems.push(`${size} ${route}: Cedent label is cut off or squeezed (${cutBy}px hidden, ${Math.round(share * 100)}% of the card)`);
-  for (const [pageNo, expected] of [[1, 2], [2, 2], [3, 1], [4, 1]]) {
+  for (const [pageNo, expected] of [[1, 2], [2, 1], [3, 1]]) {
     route = "#news/cedent/no-5/" + pageNo;
     await page.goto(base + route);
     const folio = page.locator("cedent-folio");
-    await folio.locator(".folio-pager span").filter({hasText: pageNo + " / 4"}).waitFor();
+    await folio.locator(".folio-pager span").filter({hasText: pageNo + " / 3"}).waitFor();
     const plates = folio.locator(".edition-plate.wide a img[srcset]");
     if (await plates.count() !== expected) throw Error(size + " " + route + ": missing new plate");
     for (const img of await plates.all()) {
@@ -175,7 +175,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       await back.waitFor();
       if (!/\/block-\d+$/.test(await back.getAttribute("href") || "")) problems.push(`${size}: Dashboard tab does not lead back to the Cedent story (${await back.getAttribute("href")})`);
       await back.click();
-      await folio.locator(".folio-pager span").filter({hasText: "1 / 4"}).waitFor();
+      await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
       await settle();
       top = await battler();
       if (!(top > -80 && top < 260)) problems.push(`${size}: Dashboard tab did not return to the story being read (top ${Math.round(top)})`);
@@ -186,7 +186,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
         bag.querySelectorAll(".ck-mailbag-more .ck-letter").length, /not financial advice/.test(bag.textContent)]));
       if (bag.length !== 1 || bag[0][0] !== 3 || bag[0][1] !== 37 || !bag[0][2]) problems.push(`${size} ${route}: the Crown's mailbag is missing or incomplete (${JSON.stringify(bag)})`);
     }
-    if (pageNo === 4) {
+    if (pageNo === 3) {
       const colophon = await folio.locator(".ck-colophon h2").count();
       const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();
       if (!colophon || !listed) problems.push(`${size} ${route}: the colophon is missing or not in the Stories list`);
@@ -197,7 +197,10 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       });
       if (!reading || !reading[0] || reading[1] || reading[2] < 20) problems.push(`${size} ${route}: the Sources list is not folded at the back of the edition (${JSON.stringify(reading)})`);
     }
-    if (pageNo === 1 || pageNo === 2) {
+    if (pageNo === 1) {
+      // Each main story ends with a link to its eight readings in Frameworks (the Four Benches page is gone).
+      const fw = await folio.locator(".ck-fw a").evaluateAll(links => links.map(a => a.getAttribute("href")));
+      if (fw.join() !== ["margin-call", "myefo", "renewals", "cyber"].map(id => "#news/frameworks/" + id).join()) problems.push(`${size} ${route}: Frameworks links on the main stories are wrong: ${JSON.stringify(fw)}`);
       // House style: no "satire" or "voices invented" labels in headings.
       const labelled = await folio.locator("h2, h3, h4, .ck-kicker").evaluateAll(heads => heads.filter(head => /satire|voices (are )?invented|·\s*invented/i.test(head.textContent)).map(head => head.textContent.trim()));
       if (labelled.length) problems.push(`${size} ${route}: headings still carry satire labels: ${labelled.join(" | ")}`);
@@ -237,13 +240,13 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (pageNo === 1 && leads.length !== 6) problems.push(`${size} ${route}: expected 6 lead pictures on the front page, found ${leads.length}`);
     const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.querySelector(":scope > .ck-brief-head > .edition-plate")).length);
     if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
-    // The Back Pages (Grok's invented sundries) sit on page 4, just before the Colophon, and nowhere else.
+    // The Back Pages (Grok's invented sundries) sit on page 3, just before the Colophon, and nowhere else.
     const back = await folio.locator(".ck-back").evaluateAll(els => els.map(el => {
       const colophon = el.getRootNode().querySelector(".ck-colophon");
       return [el.querySelectorAll(".ck-back-box").length, !!colophon && !!(el.compareDocumentPosition(colophon) & Node.DOCUMENT_POSITION_FOLLOWING)];
     }));
-    if (pageNo === 4 && (back.length !== 1 || back[0][0] !== 6 || !back[0][1])) problems.push(`${size} ${route}: expected the Back Pages (6 boxes) before the Colophon, found ${JSON.stringify(back)}`);
-    if (pageNo !== 4 && back.length) problems.push(`${size} ${route}: the Back Pages appear on page ${pageNo}`);
+    if (pageNo === 3 && (back.length !== 1 || back[0][0] !== 6 || !back[0][1])) problems.push(`${size} ${route}: expected the Back Pages (6 boxes) before the Colophon, found ${JSON.stringify(back)}`);
+    if (pageNo !== 3 && back.length) problems.push(`${size} ${route}: the Back Pages appear on page ${pageNo}`);
     await folio.locator("img").evaluateAll(async images => {
       for (const image of images) image.loading = "eager";
       await Promise.all(images.map(image => image.decode().catch(() => {})));

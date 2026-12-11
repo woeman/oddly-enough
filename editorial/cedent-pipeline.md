@@ -8,13 +8,18 @@ of the three has to deliver in the shape below.
 ## 1. Grok: the text
 
 **Deliver:** one HTML file, `site/library/cedent/no-N.html` in `woeman/sunday-papers`, laid out
-like No. 5. Plain structure only: no inline styles, no floats, no layout tables.
+like No. 5, minus its Four Benches page. Plain structure only: no inline styles, no floats, no layout tables.
 
-**Sections.** Four pages, in this order, each opening with its title:
+**Sections.** Three pages, in this order, each opening with its title:
 1. Front page
-2. The Four Benches
-3. The Penthouse & The Shop Floor
-4. Markets & The Record (ends with the Colophon)
+2. The Penthouse & The Shop Floor
+3. Markets & The Record (ends with the Colophon)
+
+There is no Four Benches page any more (dropped 11 Dec 2026, Will's call): it repeated the
+Spectrum lens in Frameworks. Grok still writes the four takes per main story, in a hidden "For
+Frameworks" section after the Colophon; they go into `data/news/desk.json` (Spectrum), not into
+Cedent. On import, each main story's `h3` block gets `"fw": "<desk story id>"`, and the template
+ends that story with a link to its eight Frameworks readings.
 
 **Each story**, in this order:
 - Kicker: one short line, e.g. `The AI Margin Call · Wall Street · The Neoclouds`
@@ -44,7 +49,7 @@ and the front page and Colophon say once what is invented (see `editorial/cedent
 **Real figures.** Put ● (`<span class="real" title="Real figure, sourced">●</span>`) after a real,
 sourced figure. Anything invented is labelled as satire or sample.
 
-**Colophon (required, last thing on page 4):** a heading exactly `The Colophon`, a one-paragraph
+**Colophon (required, last thing on page 3):** a heading exactly `The Colophon`, a one-paragraph
 word from the Crown, a glossary of five to eight terms (`<dl>` of `<dt>` term and `<dd>`
 definition: accurate first, then super derisive), and the closing disclaimer paragraph. It is set as the edition's closing section
 and listed in the Stories menu.
@@ -114,7 +119,7 @@ and `docs/cedent-morning-chatgpt-prompt.md`; the ChatGPT one is made by
 ### Short versions
 
 **Grok:** "Write Cedent No. N for today in `site/library/cedent/no-N.html`, following
-`editorial/cedent-pipeline.md` in woeman/oddly-enough section 1 exactly: four pages, every story
+`editorial/cedent-pipeline.md` in woeman/oddly-enough section 1 exactly: three pages, every story
 with kicker, headline, deck, ART note, paragraphs and a Sources paragraph; figure lists as
 `Name · value` with names of at most 24 characters and values of at most 22; ● on real figures;
 end with The Colophon."

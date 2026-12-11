@@ -9,7 +9,7 @@ template (`cedent-blocks.css`, `js/news.js`) enforces the layout ones by itself.
 - A satirical Australian finance paper, written as the Crown addressing its subjects. Dry, wry and
   quick; the joke sits on top of facts that are real, sourced and timed.
 - Every real figure carries ● and a source. Anything invented (letters, overheard quotes, the
-  Four Benches, the worked example, Nightcap) is invented in full, never half-true.
+  worked example, Nightcap) is invented in full, never half-true.
 - Short sentences. No hedging filler, no "it remains to be seen".
 
 ## Headings
@@ -24,17 +24,18 @@ template (`cedent-blocks.css`, `js/news.js`) enforces the layout ones by itself.
 
 Kicker, headline, deck, byline, picture, paragraphs, Chaser, Sources. Sources are one paragraph
 starting `<b>Sources</b>`; the template folds them shut. The full source list sits at the back of
-page 4, folded.
+page 3, folded.
 
 ## Sections
+
+Cedent is pure satire. Left-right opinion takes belong in Frameworks (the Spectrum lens), never on a
+Cedent page: no Four Benches.
 
 1. Front page: the Crown's proclamation, the lead story, then the other main stories, the market
    cards (prices first), the Rate Decisions table, Overheard, the Battler's Lament, Quote of the Day,
    Letters.
-2. The Four Benches: each story's facts, then four takes (The Barricade, The Commons, The Counting
-   House, The Ramparts) with one reading each, then "Who are these people?".
-3. The Penthouse & The Shop Floor: reinsurance by layer, the loss ratio worked example, briefs.
-4. Markets & The Record: The Closing Bell (prices first, the picture beside them), the Crown's
+2. The Penthouse & The Shop Floor: reinsurance by layer, the loss ratio worked example, briefs.
+3. Markets & The Record: The Closing Bell (prices first, the picture beside them), the Crown's
    Confessional, The Colophon, and Sources, folded, at the very back (the template moves them there).
 
 ## The Back Pages
@@ -86,9 +87,9 @@ More Terms (the rest of the glossary folded). The picks change with the edition'
 - 1024 px and wider: a compact broadsheet. Long stories, and any story with a title picture, set in
   two columns with a hairline rule; short pieces stay one column.
 - Small pictures float right and the text wraps; title pictures span the column above the text.
-- The four benches sit two by two; their reading notes line up.
+- Each main story ends with a small link to its eight readings in Frameworks.
 - Market cards sit in a three-column grid with the price first.
-- Sources are folded everywhere, at the end of each story and at the back of page 4.
+- Sources are folded everywhere, at the end of each story and at the back of page 3.
 
 ## Phone layout
 
