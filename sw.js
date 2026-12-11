@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}0e48e97680`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}6a63cd31e2`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -41,11 +41,11 @@ const SHELL_URLS = [
   "./art/observatory/ring-sea-small.webp",
   "./art/observatory/star-atlas-small.webp",
   "./app.js?v=5344e3c236",
-  "./modes.js?v=6b7551a7b1",
+  "./modes.js?v=569da9e1da",
   "./news.css?v=581ca8a0ca",
-  "./js/news.js?v=04c937461d",
-  "./js/news-instruments.js?v=5174887d1a",
-  "./js/framework-objects.js?v=c12d756c9a",
+  "./js/news.js?v=98b7ceca03",
+  "./js/news-instruments.js?v=0a94a62455",
+  "./js/framework-objects.js?v=2bcd1698fc",
   "./data/news/frameworks.json?v=9ea8a5cc0e",
   "./data/news/concepts.json?v=9ea8a5cc0e",
   "./data/news/desk.json?v=9ea8a5cc0e",
@@ -56,9 +56,9 @@ const SHELL_URLS = [
   "./js/doomer.js?v=f0f899463f",
   "./shell.css?v=ecee65cedd",
   "./mobile.css?v=29f21c9984",
-  "./frameworks-phone.css?v=0",
-  "./js/phone-frameworks.js?v=0",
-  "./js/phone.js?v=473fed6585",
+  "./frameworks-phone.css?v=f5a654911e",
+  "./js/phone-frameworks.js?v=6c51ce34f5",
+  "./js/phone.js?v=8a6de76487",
   "./js/disclaimer.js?v=04a6dbbad4",
   "./js/feed-columns.js?v=93e90b50bc",
   "./proprietors-note.html",

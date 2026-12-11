@@ -2,7 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=a84e0f5e43";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=5174887d1a";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=0a94a62455";
 
 const cache = new Map();
 const requests = new WeakMap();
