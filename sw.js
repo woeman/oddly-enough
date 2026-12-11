@@ -63,6 +63,8 @@ const SHELL_URLS = [
   "./js/phone-frameworks.js?v=6c51ce34f5",
   "./js/phone.js?v=8a6de76487",
   "./js/disclaimer.js?v=04a6dbbad4",
+  "./js/ai-line.js?v=0",
+  "./data/ai-lines.json?v=0",
   "./js/feed-columns.js?v=93e90b50bc",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
