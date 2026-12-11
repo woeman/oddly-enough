@@ -154,10 +154,17 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();
       if (!colophon || !listed) problems.push(`${size} ${route}: the colophon is missing or not in the Stories list`);
     }
-    // On a desktop no picture floats; on a phone only square or tall story pictures do, at under half the column.
-    const floated = await folio.locator(".edition-plate").evaluateAll((figs, phone) => figs.filter(fig => getComputedStyle(fig).float !== "none" &&
-      !(phone && fig.classList.contains("beside") && fig.getBoundingClientRect().width <= fig.parentElement.getBoundingClientRect().width * .5)).length, size === "phone");
-    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) float where they should not`);
+    // No picture floats beside text, on a desktop or a phone, so every line of a story ends at the same margin.
+    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
+    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) float beside the text`);
+    // On a phone the lead story's picture runs the width of the column, in its frame.
+    if (size === "phone") {
+      const lead = await folio.locator(".block-edition > .ck-story:first-child").evaluate(story => {
+        const img = story.querySelector(".edition-plate img");
+        return img ? [img.getBoundingClientRect().width, story.getBoundingClientRect().width, getComputedStyle(img).outlineStyle] : null;
+      }).catch(() => null);
+      if (lead && (lead[0] < lead[1] * .9 || lead[2] !== "solid")) problems.push(`${size} ${route}: the lead picture is not a full-width framed plate (${Math.round(lead[0])} of ${Math.round(lead[1])}px, outline ${lead[2]})`);
+    }
     const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.querySelector(":scope > .ck-brief-head > .edition-plate")).length);
     if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {
