@@ -30,8 +30,9 @@ like No. 5. Plain structure only: no inline styles, no floats, no layout tables.
 **Short items** (market figures, Overheard, Letters, the Battler's Lament, Quote of the Day,
 Briefs from the Floor): a heading, at most 700 characters of text, and one ART note. They are
 set as compact cards with a small picture beside the heading, market items together first and
-the satire after. Mark market items with ● (real, sourced figure) in the heading; mark satire
-with `<span class="sample">· satire</span>`.
+the satire after. Mark market items with ● (real, sourced figure) in the heading. Never put a
+satire or "invented" label in a heading: invented speakers end their own line with `· invented`,
+and the front page and Colophon say once what is invented (see `editorial/cedent-style.md`).
 
 **Figure lists** (the Margin Ledger and anything like it): one `<li>` per figure, written
 `Name · value`.
@@ -44,8 +45,8 @@ with `<span class="sample">· satire</span>`.
 sourced figure. Anything invented is labelled as satire or sample.
 
 **Colophon (required, last thing on page 4):** a heading exactly `The Colophon`, a one-paragraph
-word from the Crown, a glossary of three to six terms (`<dl>` of `<dt>` term and `<dd>`
-definition), and the closing disclaimer paragraph. It is set as the edition's closing section
+word from the Crown, a glossary of five to eight terms (`<dl>` of `<dt>` term and `<dd>`
+definition: accurate first, then super derisive), and the closing disclaimer paragraph. It is set as the edition's closing section
 and listed in the Stories menu.
 
 **Pictures in the text.** Where a picture goes, write an ART note:
@@ -94,12 +95,19 @@ that id: the page leaves the space out rather than showing a stand-in.
   the story you are in and opens to every story in the edition, by section.
 - Your **reading place** is kept on the device: Frameworks and back via the Dashboard tab, or a
   reload, returns you to the same line.
-- Pictures always sit above or beside text, never wrapped by it; every picture keeps its shape
-  while loading.
+- On a phone, pictures sit above text, never wrapped by it. On desktop (1024 px and wider) small
+  pictures float right and the text wraps round them; title pictures span the column. Every
+  picture keeps its shape while loading.
 - Figure lists as name-left, value-right rows; Sources folded; the Colophon as the closing
   section.
 
-## Standing prompts (draft)
+## Standing prompts
+
+The full morning prompts, with every house rule in them, are `docs/cedent-morning-grok-prompt.md`
+and `docs/cedent-morning-chatgpt-prompt.md`; the ChatGPT one is made by
+`node tools/cedent-art-brief.mjs N`. The short versions below are kept for reference.
+
+### Short versions
 
 **Grok:** "Write Cedent No. N for today in `site/library/cedent/no-N.html`, following
 `editorial/cedent-pipeline.md` in woeman/oddly-enough section 1 exactly: four pages, every story
