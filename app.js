@@ -1069,4 +1069,4 @@ $("#shuffleTab")?.addEventListener("click", random);
 $("#savedTab")?.addEventListener("click", () => setFilter("Saved"));
 $("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=335fc3a3fe").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=a3e77ccbd3").catch(() => {});
