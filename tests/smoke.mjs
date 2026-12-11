@@ -149,6 +149,12 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       top = await battler();
       if (!(top > -80 && top < 260)) problems.push(`${size}: Dashboard tab did not return to the story being read (top ${Math.round(top)})`);
     }
+    if (pageNo === 1) {
+      // The Crown's mailbag follows the edition's own letters: three letters, the rest folded, with the not-advice note.
+      const bag = await folio.locator(".ck-mailbag").evaluateAll(bags => bags.map(bag => [bag.querySelectorAll(":scope > .ck-letter").length,
+        bag.querySelectorAll(".ck-mailbag-more .ck-letter").length, /not financial advice/.test(bag.textContent)]));
+      if (bag.length !== 1 || bag[0][0] !== 3 || bag[0][1] !== 37 || !bag[0][2]) problems.push(`${size} ${route}: the Crown's mailbag is missing or incomplete (${JSON.stringify(bag)})`);
+    }
     if (pageNo === 4) {
       const colophon = await folio.locator(".ck-colophon h2").count();
       const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();

@@ -109,6 +109,16 @@
 .ck-fig-name { min-width: 0; font-size: .86em; overflow-wrap: normal; }
 .ck-fig-val { flex: none; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
+/* The Crown's mailbag: three reader letters a day with the Crown's plain reply, the rest folded away. */
+.ck-mailbag { clear: both; max-width: 76ch; margin: 1.2rem auto 1.8rem; padding: .9rem 1.1rem 1rem; border: 1px solid var(--rule); outline: 1px solid var(--rule); outline-offset: 3px; background: color-mix(in srgb, var(--paper) 88%, var(--ink) 4%); }
+.ck-mailbag-title { margin: 0 0 .2em; font-size: 1.25rem; }
+.ck-mailbag-note { margin: 0 0 .8em; font-style: italic; }
+.ck-letter { border-top: 1px solid var(--hair); padding-top: .6rem; margin-top: .6rem; }
+.ck-letter h4 { margin: 0 0 .25em; font-size: 1rem; }
+.ck-letter p { margin: 0 0 .45em; }
+.ck-mailbag-more { margin-top: .8rem; }
+.ck-mailbag-more > summary { cursor: pointer; min-height: 32px; display: inline-flex; align-items: center; font: 700 .72rem/1 var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2, #424d62); }
+
 /* Sources fold away behind a small toggle. */
 .ck-sources { margin: -.3em 0 1.1em; font-size: .9em; }
 .ck-sources summary { display: inline-flex; align-items: center; gap: .35em; min-height: 32px; cursor: pointer; list-style: none; font: 700 .72rem/1 var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2, #424d62); }
