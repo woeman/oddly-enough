@@ -187,10 +187,30 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const colophon = await folio.locator(".ck-colophon h2").count();
       const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();
       if (!colophon || !listed) problems.push(`${size} ${route}: the colophon is missing or not in the Stories list`);
+      // The reading list is the last thing in the edition, folded and closed.
+      const reading = await folio.locator(".block-edition").evaluate(edition => {
+        const list = edition.querySelector(".ck-reading");
+        return list ? [list === edition.lastElementChild, list.open, list.querySelectorAll("li").length] : null;
+      });
+      if (!reading || !reading[0] || reading[1] || reading[2] < 20) problems.push(`${size} ${route}: the Sources list is not folded at the back of the edition (${JSON.stringify(reading)})`);
     }
-    // No picture floats beside text, on a desktop or a phone, so every line of a story ends at the same margin.
-    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
-    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) float beside the text`);
+    if (pageNo === 1 || pageNo === 2) {
+      // House style: no "satire" or "voices invented" labels in headings.
+      const labelled = await folio.locator("h2, h3, h4, .ck-kicker").evaluateAll(heads => heads.filter(head => /satire|voices (are )?invented|·\s*invented/i.test(head.textContent)).map(head => head.textContent.trim()));
+      if (labelled.length) problems.push(`${size} ${route}: headings still carry satire labels: ${labelled.join(" | ")}`);
+    }
+    // On a phone no picture floats beside text, so every line of a story ends at the same margin. On a desktop
+    // small pictures sit beside their paragraph with the text wrapped round them, but never past the page's edge.
+    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => fig.getClientRects().length && getComputedStyle(fig).float !== "none").length);
+    if (size === "phone" && floated) problems.push(`${size} ${route}: ${floated} picture(s) float beside the text`);
+    const outside = await folio.locator(".block-edition").evaluate(edition => {
+      const box = edition.getBoundingClientRect();
+      return [...edition.querySelectorAll("p, figure, table, h2, h3, ul")].filter(el => el.getClientRects().length && !el.closest(".ck-table")).filter(el => {
+        const rect = el.getBoundingClientRect();
+        return rect.width && (rect.right > box.right + 2 || rect.left < box.left - 2);
+      }).map(el => el.tagName + ":" + el.textContent.trim().slice(0, 30));
+    });
+    if (outside.length) problems.push(`${size} ${route}: ${outside.length} block(s) run past the edge of the page: ${outside.slice(0, 4).join(" | ")}`);
     // On a phone the lead story's picture runs the width of the column, in its frame.
     if (size === "phone") {
       const lead = await folio.locator(".block-edition > .ck-story:first-child").evaluate(story => {
@@ -202,9 +222,12 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       if (lead && (lead[0] < lead[1] * .9 || lead[2] !== "solid")) problems.push(`${size} ${route}: the lead picture is not a full-width framed plate (${Math.round(lead[0])} of ${Math.round(lead[1])}px, outline ${lead[2]})`);
     }
     // Each story's lead (title) picture runs the width of its story, framed, on a desktop and a phone.
-    const leads = await folio.locator(".edition-plate.lead").evaluateAll(figs => figs.map(fig => {
+    // On a desktop the title picture heads the first of the story's two columns.
+    const leads = await folio.locator(".edition-plate.lead").evaluateAll(figs => figs.filter(fig => fig.getClientRects().length).map(fig => {
       const img = fig.querySelector("img"), story = fig.closest(".ck-story") || fig.parentElement;
-      return [img.getBoundingClientRect().width, story.getBoundingClientRect().width, getComputedStyle(img).outlineStyle, img.getAttribute("src")];
+      const body = fig.closest(".ck-cols"), gap = body ? parseFloat(getComputedStyle(body).columnGap) || 0 : 0;
+      const room = body ? (body.getBoundingClientRect().width - gap) / 2 : story.getBoundingClientRect().width;
+      return [img.getBoundingClientRect().width, room, getComputedStyle(img).outlineStyle, img.getAttribute("src")];
     }));
     for (const [w, of, outline, src] of leads)
       if (w < of * .9 || outline !== "solid") problems.push(`${size} ${route}: lead picture ${src} is not full width in its frame (${Math.round(w)} of ${Math.round(of)}px, outline ${outline})`);
