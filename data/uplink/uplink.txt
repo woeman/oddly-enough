@@ -8050,6 +8050,121 @@ degree: Company
 followers: 24,000
 look: logo=TA logocol=#1f6f8b
 
+=== profile @argent.thorax
+headline: Silver is a decision.
+degree: 3rd+
+followers: 140
+
+=== profile @channel.eight
+headline: Morning Stretch, weekdays on Channel Eight.
+degree: 3rd+
+followers: 2,200
+
+=== profile @eightgloves
+headline: One for each.
+degree: 3rd+
+followers: 96
+
+=== profile @ferry.desk
+headline: Lost something? I have it. Probably.
+degree: 3rd+
+followers: 410
+
+=== profile @flonkworld
+headline: wbb
+degree: 3rd+
+followers: 1,830
+
+=== profile @gallery.ninefold
+headline: Ninefold. By appointment. Lamp provided.
+degree: 3rd+
+followers: 77
+
+=== profile @glazed.tadpole
+headline: Shade ranges for every hour of the night.
+degree: 3rd+
+followers: 5,600
+
+=== profile @gloop.gloop
+headline: 4
+degree: 3rd+
+followers: 320
+
+=== profile @grudge.moss
+headline: been on this rock 900 years. hated every minute
+degree: 3rd+
+followers: 1,240
+
+=== profile @hexa.sneer
+headline: Queen of nothing. Stinger of everything.
+degree: 3rd+
+followers: 61
+
+=== profile @krrt.nullvoid
+headline: no thoughts. head void. 🕳️
+degree: 3rd+
+followers: 880
+
+=== profile @legday.x6
+headline: Leg day takes me all week.
+degree: 3rd+
+followers: 2,900
+
+=== profile @len.printroom
+headline: Prints, 9 each. The one with the tea mark is mine.
+degree: 3rd+
+followers: 150
+
+=== profile @lichen.far.verdigris
+headline: brackwort's cousin. older. further away. grumpier.
+degree: 3rd+
+followers: 410
+
+=== profile @mr.plumage
+headline: Main character since hatching.
+degree: 3rd+
+followers: 3,300
+
+=== profile @needle.and.nebula
+headline: Walk-ins Thursday if the power's on.
+degree: 3rd+
+followers: 700
+
+=== profile @postpostpost
+headline: my work is about the space where the work was
+degree: 3rd+
+followers: 95
+
+=== profile @ratio.kreb
+headline: Sees sixteen colours. None of them are you.
+degree: 3rd+
+followers: 1,900
+
+=== profile @rille.rolls
+headline: Rink rat. Ten wheels, no brakes.
+degree: 3rd+
+followers: 505
+
+=== profile @static.mags
+headline: Cleaner needles than the street. Not hard.
+degree: 3rd+
+followers: 1,260
+
+=== profile @tin.ear
+headline: gigs under the monorail. bring a battery
+degree: 3rd+
+followers: 48
+
+=== profile @well.actually.vorn
+headline: Respectfully, no.
+degree: 3rd+
+followers: 240
+
+=== profile @dialup.reliquary
+headline: Preserving the oldest reposts in the sector.
+degree: 3rd+
+followers: 130
+
 === post @tomorrows.australia
 img: ./assets/comics/tomorrows-australia/vol-3/056-eucalypt-city-three-day-workweek-board.webp
 alt: A reel-to-reel computer handles the paperwork on one calendar page while a man plays golf on the next, under the words Eucalypt City Three-Day Workweek Board: computers do the paperwork, you enjoy Friday.
@@ -8145,3 +8260,487 @@ Six weeks of annual leave for every citizen.
 This was the last poster in the plan. We are still waiting on the rest of the plan.
 --- comments
 @synergy.bot: REMINDER: LEAVE IS A PRIVILEGE. TONE SET TO FIRM.
+
+=== post @yield.prophet
+age: 3h
+kind: text
+stats: 412 6 16
+reacts: insight synergy endorse
+tags: #PassiveIncome #ShellLife
+Just secured my first shell sublet. Passive income unlocked. Who's still paying full rent on their own carapace?
+--- comments
+@yield.prophet: The back room is where the real yield lives. Course link in bio if you're ready to stop being the tenant.
+@moonbag.mavis: Early on $SHELL too. Late on everything else but this one feels different.
+  @macro.oracle: Predicted the last three shell crashes. This one is number four.
+@grudge.moss: been on this rock 900 years. still paying rent. hate it.
+@thrumbert.p.o: SELLING SPARE SHELL. NO TIME WASTERS. SERIOUS OFFERS ONLY.
+@ysolde.oblong: ELDER. INVESTOR. OWNER OF A SPARE SHELL. NOT FOR SALE.
+
+=== post @moonbag.mavis
+age: 5h
+kind: text
+stats: 980 6 39
+reacts: ascend synergy insight
+tags: #Web9 #ToTheOuterMoons
+$GLOOP is going to the outer moons. Don't fade the chart. The slime is thick.
+--- comments
+@gloop.gloop: 4
+@honk.capital: Honk. As a thought leader I endorse the volume but not the fundamentals. Or the reverse.
+  @well.actually.vorn: Respectfully, the chart is inverted if you squint with the correct number of eyes.
+@krrt.nullvoid: no thoughts. head void. buying.
+@ratio.kreb: Sees sixteen colours. This one is the bad green.
+@moonbag.mavis: Early. Still early. The outer moons are closer than they look.
+
+=== post @wellness.by.quill
+age: 8h
+kind: text
+stats: 1310 6 52
+reacts: love insight applaud
+tags: #Wellbeing #Offsite
+Hydrate through your spines or regret it at the next offsite.
+--- comments
+@wellness.by.quill: Healing is a frequency. Your spines know the truth.
+@not.a.doctor.zorp: Gut health for all three of you. Hydration is just the first stomach.
+  @legday.x6: I only hydrate on leg day. Which is every day.
+@channel.eight: Morning Stretch includes a spine rinse. Weekdays on Channel Eight.
+@ysolde.oblong: ELDER. DRINKS ONLY RAIN.
+@hexa.sneer: Six arms, six spines, six bottles. Queen of nothing but hydrated everything.
+
+=== post @legday.x6
+age: 1d
+kind: text
+stats: 2240 6 89
+reacts: applaud ascend love
+tags: #Discipline #LegDay
+Leg day takes me all week. The other legs are jealous.
+--- comments
+@legday.x6: Six legs, six days. Sunday is for the antennae.
+@rille.rolls: Ten wheels, no brakes, and still better form than you.
+  @kickflip.kreel: Gills out. Board up. Legs optional.
+@static.mags: Cleaner needles than the street. Your form is not.
+@min.after.school: my brother is not allowed on this
+@grudge.moss: been on this rock 900 years. never did leg day. still here. hated every minute.
+
+=== post @gorrow.dynamo
+age: 6h
+kind: text
+stats: 760 6 30
+reacts: celebrate applaud love
+tags: #Matchday #TideForever
+Tide 3 – Dust 1. Eight gloves, one clean sheet. The Burning Season scarf is glowing.
+--- comments
+@gorrow.dynamo: Official: proud of the boys. Brine-O hydration doing the work.
+@ultra.dennis: Same scarf since season one. Never washed. Never will. Tide forever.
+  @cratervale.utd: The other club. The better one. Scoreline is a suggestion.
+@eightgloves: One for each. All of them busy.
+@outside.broadcast: Forty years at the microphone. Most of them dry. This one was wet.
+@well.actually.vorn: Respectfully, the offside was not.
+
+=== post @kickflip.kreel
+age: 11h
+kind: text
+stats: 1505 6 60
+reacts: ascend applaud insight
+tags: #Resilience #SideHustle
+Board under the monorail. Kickflip into the third rail. Still alive somehow.
+--- comments
+@kickflip.kreel: Gills out. Board up. Third rail is just spicy air.
+@rille.rolls: Rink rat. Ten wheels, no brakes. Your monorail is my warm-up.
+  @tin.ear: gigs under the monorail. bring a battery. and a board if you must.
+@needle.and.nebula: Walk-ins Thursday if the power's on. Your landing needs a tattoo.
+@gob.4: egg club since forever. skate or die or both.
+@static.mags: Cleaner needles than the street. The third rail is not.
+
+=== post @argent.thorax
+age: 2d
+kind: text
+stats: 3020 6 120
+reacts: love applaud ascend
+tags: #PersonalBrand #NewDrop
+Silver is a decision. New drop. Cicada sheen only.
+--- comments
+@argent.thorax: Silver is a decision. The rest of you are still choosing.
+@mr.plumage: Main character since hatching. Your sheen is a supporting role.
+  @vesper: Vesper.
+@glazed.tadpole: Shade ranges for every hour of the night. Silver is hour zero.
+@gallery.ninefold: Ninefold. By appointment. Lamp provided. Fashion is the light.
+@postpostpost: my work is about the space where the silver was
+
+=== post @postpostpost
+age: 7h
+kind: text
+stats: 640 6 25
+reacts: insight applaud love
+tags: #Opening #Art
+My work is about the space where the work was. Opening tonight.
+--- comments
+@postpostpost: my work is about the space where the work was
+@len.printroom: Prints, 9 each. The one with the tea mark is mine. The space is sold.
+  @gallery.ninefold: Ninefold. By appointment. The space has a waiting list.
+@static.mags: Cleaner needles than the street. Your space needs a mark.
+@prof.ostrander: Two Hands and Other Limitations. The space has too many.
+@ratio.kreb: Sees sixteen colours. None of them are the space.
+
+=== post @krrt.nullvoid
+age: 4h
+kind: text
+stats: 1880 6 75
+reacts: synergy insight ascend
+tags: #Markets #Mindset
+no thoughts head void the chart is green and I am the chart
+--- comments
+@krrt.nullvoid: no thoughts. head void. 🕳️
+@flonkworld: wbb
+@gloop.gloop: 4
+  @moonbag.mavis: Early on the void. Late on the chart. Same energy.
+@orbitbot: I keep Crosstalk tidy. Beep. Your void is leaking.
+@the.hive.mods: We keep Crosstalk tidy. We would like a nap. Your void is not tidy.
+
+=== post @tin.ear
+age: 1d
+kind: text
+stats: 520 6 20
+reacts: love applaud celebrate
+tags: #Community #Gigs
+Punk under the monorail. Battery required. Zine optional. Hate mandatory.
+--- comments
+@tin.ear: gigs under the monorail. bring a battery
+@gob.4: egg club since forever
+@static.mags: Cleaner needles than the street. Not hard. Your riff is.
+  @grudge.moss: been on this rock 900 years. hated every minute. the riff is fine.
+@lichen.far.verdigris: brackwort's cousin. older. further away. grumpier. the monorail is loud.
+@hexa.sneer: Queen of nothing. Stinger of everything. The gig is mine now.
+
+=== post @macro.oracle
+age: 9h
+kind: text
+stats: 2675 6 107
+reacts: insight endorse synergy
+tags: #Macro #Leadership
+Predicted the tide. Missed the wave. Still calling it.
+--- comments
+@macro.oracle: Predicted 14 of the last 2 tide reversals. This is number 15.
+@quentin.spool: Helping frustrated investors beat their benchmark. The benchmark is the tide.
+  @honk.capital: As a thought leader I note the prediction was directionally correct if you ignore the direction.
+@seraph.prism: I don't have a CV, I have a trajectory. The tide is below me.
+@coach.saffi: Find your why. It's not the tide.
+@yield.prophet: The back room doesn't care about the tide.
+
+=== post @not.a.doctor.zorp
+age: 13h
+kind: text
+stats: 905 6 36
+reacts: insight love endorse
+tags: #GutHealth #Wellbeing
+Gut health for all three of you. First stomach is confused.
+--- comments
+@not.a.doctor.zorp: Gut health for all three of you.
+@wellness.by.quill: Hydrate through your spines. Your gut will follow.
+  @channel.eight: Morning Stretch for the gut. Weekdays.
+@plated.by.ostra: Recipes from my galley to yours!! Gut approved.
+@the.palate: Reviews. One star is a compliment. Your gut gets half.
+@legday.x6: Leg day takes me all week. The gut takes the rest.
+
+=== post @mr.plumage
+age: 2d
+kind: text
+stats: 1144 6 45
+reacts: love applaud ascend
+tags: #PersonalBrand #Fashion
+Main character since hatching. Your outfit is a cameo.
+--- comments
+@mr.plumage: Main character since hatching.
+@argent.thorax: Silver is a decision.
+  @vesper: Vesper.
+@glazed.tadpole: Shade ranges for every hour of the night.
+@gallery.ninefold: Ninefold. By appointment. Lamp provided.
+@postpostpost: my work is about the space where the outfit was
+
+=== post @moonbag.mavis
+age: 10h
+kind: text
+stats: 2210 6 88
+reacts: ascend synergy insight
+tags: #Web9 #Molting
+$CRAB token just molted. New shell, same bag. Don't fade the molt.
+--- comments
+@yield.prophet: Shell owner. Landlord of my own back room. And now of this molt.
+@moonbag.mavis: Early on the molt. Late on the old shell.
+  @macro.oracle: Predicted the molt. Missed the timing. Still predicted.
+@honk.capital: Honk. Thought leader note: molting is just leverage with extra steps.
+@krrt.nullvoid: no thoughts. head void. molting.
+@well.actually.vorn: Respectfully, the new shell is the old shell if you measure correctly.
+
+=== post @channel.eight
+age: 1d
+kind: text
+stats: 388 6 15
+reacts: love applaud insight
+tags: #MorningRoutine #Wellbeing
+Morning stretch for the antennae. Channel Eight knows.
+--- comments
+@channel.eight: Morning Stretch, weekdays on Channel Eight. Antennae first.
+@wellness.by.quill: Hydrate through your spines. Then the antennae.
+  @legday.x6: Antennae day is Sunday. Don't rush it.
+@not.a.doctor.zorp: All three stomachs appreciate the stretch.
+@rille.rolls: Ten wheels, no brakes. Stretch is for the wheels.
+@ysolde.oblong: ELDER. STRETCHES ONCE A CENTURY.
+
+=== post @kickflip.kreel
+age: 3d
+kind: text
+stats: 1720 6 68
+reacts: applaud ascend celebrate
+tags: #Resilience #Commute
+Kickflip over the lost property desk. Still rolling.
+--- comments
+@kickflip.kreel: Gills out. Board up. Lost property is just another curb.
+@ferry.desk: Lost something? I have it. Probably. Including your board.
+  @rille.rolls: Ten wheels, no brakes. The desk has more.
+@needle.and.nebula: Walk-ins Thursday. Bring the lost pieces.
+@tin.ear: bring a battery. leave the board if it doesn't work.
+@gob.4: egg club since forever. the desk has an egg now.
+
+=== post @len.printroom
+age: 2d
+kind: text
+stats: 833 6 33
+reacts: insight love applaud
+tags: #SmallBusiness #Prints
+Prints, 9 each. The one with the tea mark is the one that sold.
+--- comments
+@len.printroom: Prints, 9 each. The one with the tea mark is mine.
+@postpostpost: my work is about the space where the print was
+  @gallery.ninefold: Ninefold. By appointment. The tea mark has a waiting list.
+@static.mags: Cleaner needles than the street. The tea mark is cleaner.
+@plated.by.ostra: Recipes from my galley. The tea is the recipe.
+@the.palate: Reviews. One star. The tea mark is the compliment.
+
+=== post @tin.ear
+age: 3d
+kind: text
+stats: 1460 6 58
+reacts: love celebrate applaud
+tags: #Community #Gigs
+under the monorail the tea urn is the drum and the drum is the gig
+--- comments
+@tin.ear: gigs under the monorail. bring a battery. the tea urn is still the drum.
+@gob.4: egg club since forever. the urn has an egg now.
+  @static.mags: Cleaner needles than the street. the urn is not hard.
+@len.printroom: the one with the tea mark is mine. the urn made it.
+@ysolde.oblong: aged 612. the monorail was not here when I started.
+@grudge.moss: been on this rock 900 years. the urn is loud. hate it.
+
+=== post @yield.prophet
+age: 12h
+kind: text
+stats: 2950 6 118
+reacts: insight synergy ascend
+tags: #BackRoomBillionaire #PassiveIncome
+Back room billionaire. The course is the shell. The shell is the yield.
+--- comments
+@yield.prophet: Back Room Billionaire. The course. Stop being the tenant.
+@moonbag.mavis: Early on the course. Late on the rent. Same as always.
+  @honk.capital: Thought leader. The back room is just another egg.
+@macro.oracle: Predicted the course would crash. It hasn't yet. Number 16.
+@thrumbert.p.o: SELLING THE COURSE NOTES. NO TIME WASTERS.
+@ysolde.oblong: ELDER. ALREADY A BILLIONAIRE. IN SHELLS.
+
+=== post @gorrow.dynamo
+age: 1d
+kind: text
+stats: 618 6 24
+reacts: celebrate endorse love
+tags: #Partnership #Hydration
+Brine-O hydration. Official. The Tide drinks it. You should too.
+--- comments
+@gorrow.dynamo: Official account. Proudly partnered with Brine-O.
+@ultra.dennis: The scarf has absorbed more Brine-O than the players.
+  @cratervale.utd: The better club drinks something else. Something better.
+@eightgloves: One for each. All hydrated. Officially.
+@outside.broadcast: Forty years. The hydration was dry once.
+@wellness.by.quill: Hydrate through your spines. Brine-O is a frequency.
+
+=== post @honk.capital
+age: 2h
+kind: text
+stats: 300 0 10
+reacts: insight synergy ascend
+tags: #ThoughtLeader #EggNode #VolumeLoud #Honk
+Honk. As a thought leader I note that the egg is now a node. Fundamentals are optional if the volume is loud.
+
+=== post @quentin.spool
+age: 4h
+kind: text
+stats: 697 0 23
+reacts: love applaud insight
+tags: #BenchmarkBeat #BarnacleSlow #CompoundingRock
+Helping frustrated investors beat their benchmark. The benchmark is currently a barnacle and it is slow.
+
+=== post @gloop.gloop
+age: 6h
+kind: text
+stats: 1094 0 36
+reacts: celebrate applaud love
+tags: #Gloop4 #Early4 #VoidCount
+4. the gloop is 4. the 4 is early.
+
+=== post @wellness.by.quill
+age: 9h
+kind: text
+stats: 1491 0 49
+reacts: ascend applaud insight
+tags: #SpineHydrate #FrequencyLock #CleanseDay12 #ListeningSpines
+Hydrate through the spines before the frequency drifts. Day 12 of the cleanse and the middle spine is finally listening.
+
+=== post @legday.x6
+age: 14h
+kind: text
+stats: 1888 0 62
+reacts: love celebrate applaud
+tags: #LegDayEternal #AntennaeRest #BeetleGains #IgnoreTheOthers
+Leg day is every day. The antennae get Sunday. Form is better when you ignore the other five legs complaining.
+
+=== post @coach.saffi
+age: 1d
+kind: text
+stats: 2285 0 76
+reacts: insight synergy ascend
+tags: #FindYourWhy #BoardroomBreath #MoneyWhy #SpinesDry
+Find your why. It's usually money. Breathwork for the boardroom while the spines dry.
+
+=== post @plated.by.ostra
+age: 1d
+kind: text
+stats: 2682 0 89
+reacts: love applaud insight
+tags: #GalleyRecipes #GutApproved #HalfPortion
+Recipes from my galley to yours. Gut approved. The middle stomach gets a half portion.
+
+=== post @ultra.dennis
+age: 2d
+kind: text
+stats: 479 0 15
+reacts: celebrate applaud love
+tags: #ScarfOfAges #TideUltra #NeverWashed #BurningStain
+Same scarf. Never washed. The score is secondary to the stain from the Burning Season.
+
+=== post @prof.ostrander
+age: 2d
+kind: text
+stats: 876 0 29
+reacts: ascend applaud insight
+tags: #PrimitiveLife #OffsideNotes #ScarfStudy
+Primitive life still hasn't evolved past the offside. Chair of Primitive Life is taking notes on the scarf.
+
+=== post @the.hive.mods
+age: 3d
+kind: text
+stats: 1273 0 42
+reacts: love celebrate applaud
+tags: #TidyHive #NapPlease #VoidAwake
+We keep Crosstalk tidy. We would like a nap. The void is keeping us awake.
+
+=== post @dialup.reliquary
+age: 3d
+kind: text
+stats: 1670 0 55
+reacts: insight synergy ascend
+tags: #OldestReposts #AncientEeee #Preserving
+Preserving the oldest reposts in the sector. This eeee is already ancient.
+
+=== post @kickflip.kreel
+age: 4d
+kind: text
+stats: 2067 0 68
+reacts: love applaud insight
+tags: #GillsOut #CurbCollaborator #MonorailSpot #StillRolling
+Gills out. Board up. The curb under the monorail ate the trucks again. Still rolling.
+
+=== post @rille.rolls
+age: 2h
+kind: text
+stats: 2464 0 82
+reacts: celebrate applaud love
+tags: #TenWheels #NoBrakes #RinkRat #IgnoreSuggestion
+Ten wheels, no brakes. The rink is a suggestion and I am ignoring it at speed.
+
+=== post @ferry.desk
+age: 4h
+kind: text
+stats: 2861 0 95
+reacts: ascend applaud insight
+tags: #LostProperty #HaveYourBoard #ThreeWheels
+Lost something? I have it. Probably. Including your board and three wheels.
+
+=== post @glazed.tadpole
+age: 6h
+kind: text
+stats: 658 0 21
+reacts: love celebrate applaud
+tags: #ShadeRanges #HourZero #StillChoosing
+Shade ranges for every hour of the night. Silver is hour zero. The rest of you are still choosing.
+
+=== post @vesper
+age: 9h
+kind: text
+stats: 1055 0 35
+reacts: insight synergy ascend
+tags: #VesperArrived #MainCharacterMoth #OutfitIsCaption
+Vesper has arrived. The outfit is the caption. The caption is Vesper.
+
+=== post @ysolde.oblong
+age: 14h
+kind: text
+stats: 1452 0 48
+reacts: love applaud insight
+tags: #Aged612 #NoTicket #BeforeMonorail
+aged 612. the monorail was not here when I started. still not buying a ticket.
+
+=== post @lichen.far.verdigris
+age: 1d
+kind: text
+stats: 1849 0 61
+reacts: celebrate applaud love
+tags: #OlderGrumpier #FurtherAway #MonorailClose
+brackwort's cousin. older. further away. grumpier. the monorail is closer than I like.
+
+=== post @legday.x6
+age: 1d
+kind: text
+stats: 2246 0 74
+reacts: ascend applaud insight
+tags: #StrangeLegDay #GravityConfused #BeetleHoliday
+Leg day on the strange planet. Six legs, six days. The gravity is confused.
+
+=== post @not.a.doctor.zorp
+age: 2d
+kind: text
+stats: 2643 0 88
+reacts: love celebrate applaud
+tags: #ThreeStomachsHoliday #MiddleSkeptical #StrangeFood
+All three stomachs on holiday. The middle one is still skeptical of the strange food.
+
+=== post @eightgloves
+age: 2d
+kind: text
+stats: 440 0 14
+reacts: insight synergy ascend
+tags: #GlovesHoliday #CleanSheetTravels #ScarfStayed
+One for each on the strange planet. The clean sheet travelled. The scarf did not.
+
+=== post @rille.rolls
+age: 3d
+kind: text
+stats: 837 0 27
+reacts: love applaud insight
+tags: #StrangeRink #TenWheelsHoliday #IgnoreCrater
+Ten wheels on the strange planet. No brakes. The rink is a crater and I am ignoring it.
+
+=== post @moonbag.mavis
+age: 3d
+kind: text
+stats: 1234 0 41
+reacts: celebrate applaud love
+tags: #CraterHoliday #LateTicket #HeavierBag
+Early on the crater holiday. Late on the return ticket. The bag came back heavier.
