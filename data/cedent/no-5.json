@@ -531,6 +531,14 @@
      "alt": "A half-built Victorian glasshouse full of server racks stands in a muddy field under a sign reading MONARCH. The scaffolding is roped off with a banner, WORKS PAUSED: AWAITING FINANCE. In the foreground a frock-coated banker walks away with an empty purse held upside down; a chip merchant with a sceptre stands on a crate shouting ‘We shall keep the chips!’; behind him a broker in a top hat hands a small certificate marked GUARANTEE to a customer. A ticker-tape machine on a stand spills tape reading −3%.",
      "wide": true
     },
+    "12": {
+     "src": "art/cedent/no-5/the-neocloud-landlord.webp",
+     "preview": "art/cedent/no-5/the-neocloud-landlord-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "A foreman holds a rolled blueprint in an empty data centre as a banker slips the financing papers back into his case.",
+     "wide": true
+    },
     "16": {
      "src": "art/cedent/no-5/p1-b16.webp",
      "width": 508,
@@ -542,6 +550,14 @@
      "width": 560,
      "height": 747,
      "alt": "A Georgian drawing room. A Treasury clerk in shirtsleeves has the cushions off a long chesterfield and is pulling out coins, bus tickets and a tiny toy train marked RAIL, dropping them into a jar labelled SAVINGS. Behind him a grandfather clock is labelled 2028-29 and a large shadow on the wall is shaped like a deficit bar chart rising. A small battery sits on the mantel with a price tag cut in half.",
+     "wide": true
+    },
+    "36": {
+     "src": "art/cedent/no-5/the-household-renewal.webp",
+     "preview": "art/cedent/no-5/the-household-renewal-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "A tradeswoman studies her renewal letter on a suburban verandah. Across the solar-panelled roofs, a neighbour is up a ladder fixing his gutter.",
      "wide": true
     },
     "43": {
@@ -1033,6 +1049,14 @@
      "height": 508,
      "alt": "A treasury seamstress patches the tiny front pocket of a huge torn budget coat while four critics watch."
     },
+    "24": {
+     "src": "art/cedent/no-5/the-unbuilt-line.webp",
+     "preview": "art/cedent/no-5/the-unbuilt-line-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "A clerk rolls up the plans for a railway viaduct while two passengers look across the still-empty reserve.",
+     "wide": true
+    },
     "31": {
      "src": "art/cedent/no-5/p2-b31.webp",
      "width": 508,
@@ -1044,6 +1068,14 @@
      "width": 508,
      "height": 508,
      "alt": "Four committee members each guard a key while hundreds of patient folders slide out of one communal cabinet."
+    },
+    "52": {
+     "src": "art/cedent/no-5/the-village-well.webp",
+     "preview": "art/cedent/no-5/the-village-well-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "Four neighbours repair a shared pump by lamplight. Pipes run from the pump to each house around the courtyard.",
+     "wide": true
     },
     "59": {
      "src": "art/cedent/no-5/p2-b59.webp",
@@ -1291,6 +1323,14 @@
      "width": 508,
      "height": 508,
      "alt": "A meticulous actuary slices a coin-shaped pie into claims, expenses and a tiny remaining wedge for himself."
+    },
+    "19": {
+     "src": "art/cedent/no-5/the-reserve-drawer.webp",
+     "preview": "art/cedent/no-5/the-reserve-drawer-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "A claims clerk draws unsettled files from a deep drawer while a colleague sorts the day’s bills into trays beside the wharf.",
+     "wide": true
     },
     "20": {
      "src": "art/cedent/no-5/p3-b20.webp",
@@ -1693,6 +1733,14 @@
      "width": 508,
      "height": 508,
      "alt": "A bespectacled royal librarian checks citations with two magnifying glasses, surrounded by open newspapers."
+    },
+    "36": {
+     "src": "art/cedent/no-5/two-closing-times.webp",
+     "preview": "art/cedent/no-5/two-closing-times-720.webp",
+     "width": 1440,
+     "height": 960,
+     "alt": "A compositor sets two clocks over the market ledger. One window looks onto New York at dusk, the other onto a Sydney ferry in morning light.",
+     "wide": true
     },
     "37": {
      "src": "art/cedent/no-5/p4-b37.webp",

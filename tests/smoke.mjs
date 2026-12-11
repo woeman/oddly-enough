@@ -50,6 +50,46 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  for (const [pageNo, expected] of [[1, 2], [2, 2], [3, 1], [4, 1]]) {
+    route = "#news/cedent/no-5/" + pageNo;
+    await page.goto(base + route);
+    const folio = page.locator("cedent-folio");
+    await folio.locator(".folio-pager span").filter({hasText: pageNo + " / 4"}).waitFor();
+    const plates = folio.locator(".edition-plate.wide a img[srcset]");
+    if (await plates.count() !== expected) throw Error(size + " " + route + ": missing new plate");
+    for (const img of await plates.all()) {
+      await img.scrollIntoViewIfNeeded();
+      const fits = await img.evaluate(async el => {
+        await el.decode();
+        const rect = el.getBoundingClientRect();
+        return el.alt && el.naturalWidth > 0 && el.currentSrc.includes('/art/cedent/no-5/') && rect.left >= 0 && rect.right <= innerWidth + 1;
+      });
+      if (!fits) problems.push(size + " " + route + ": plate does not fit or has no description");
+    }
+  }
+  route = "#uplink";
+  await page.goto(base + route);
+  await page.getByRole("link", {name: "Far Shore · 80 illustrations"}).click();
+  const gallery = page.locator(".far-shore");
+  for (const [section, count] of [["Signal", 48], ["Swap Orbit", 16], ["Drift", 16]]) {
+    await gallery.getByRole("link", {name: section, exact: true}).click();
+    const group = gallery.locator(".far-stories").and(gallery.locator('[aria-label="' + section + '"]'));
+    await group.waitFor();
+    const pictures = group.locator(".far-pictures img");
+    if (await group.locator("article").count() !== 16 || await pictures.count() !== count)
+      throw Error(size + " Far Shore: incomplete " + section);
+    const imagesReady = await pictures.evaluateAll(async images => {
+      for (const image of images) image.loading = "eager";
+      await Promise.all(images.map(image => image.decode()));
+      return images.every(image => image.alt && image.naturalWidth && image.closest("a")?.href);
+    });
+    if (!imagesReady) problems.push(size + " Far Shore: missing image or description in " + section);
+    if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2))
+      problems.push(size + " Far Shore: horizontal overflow in " + section);
+  }
+  await gallery.getByRole("link", {name: "← Uplink"}).click();
+  await page.locator(".far-cover").waitFor();
+
   route = "#today";
   await page.goto(base + route);
   const prefKey = "oddly-enough-background-v1";
