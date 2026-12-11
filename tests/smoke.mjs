@@ -66,6 +66,16 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       });
       if (!fits) problems.push(size + " " + route + ": plate does not fit or has no description");
     }
+    // Short illustrated items sit side by side as cards on desktop, one under another on a phone.
+    if (pageNo === 1) {
+      const tops = await folio.locator(".ck-briefs").first().locator(".ck-brief").evaluateAll(cards => cards.slice(0, 2).map(card => Math.round(card.getBoundingClientRect().top)));
+      if (tops.length < 2 || (size === "desktop") !== (tops[0] === tops[1])) problems.push(size + " " + route + ": brief cards are not laid out for this screen");
+    }
+    await folio.locator("img").evaluateAll(async images => {
+      for (const image of images) image.loading = "eager";
+      await Promise.all(images.map(image => image.decode().catch(() => {})));
+    });
+    await folio.screenshot({path: join(SHOTS, size + "-cedent-no-5-" + pageNo + ".png")});
   }
   route = "#uplink";
   await page.goto(base + route);

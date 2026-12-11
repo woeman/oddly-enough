@@ -339,13 +339,47 @@ function issuePlate(plate, caption = "") {
   return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
 }
 
+// Illustrated block editions: group the flat block list into stories, and set runs of short
+// illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
 function blocksHTML(blocks, plates = null) {
+  if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
+  const heading = (block, index) => ["k", "h2", "h3", "h4"].includes(block.t) && blocks[index - 1]?.t !== "k";
+  const spotNote = (block, index) => block.t === "note" && plates[index] && !plates[index].wide && !plates[index].preview;
+  const groups = [];
+  for (const [index, block] of blocks.entries()) {
+    if (!groups.length || heading(block, index) || spotNote(block, index)) groups.push([]);
+    groups[groups.length - 1].push([index, block]);
+  }
+  const brief = group => {
+    const art = group.filter(([index]) => plates[index]);
+    const text = group.map(([, block]) => block.x || "").join(" ").replace(/<[^>]+>/g, "");
+    return art.length === 1 && !plates[art[0][0]].wide && !plates[art[0][0]].preview && text.length <= 700 &&
+      !group.some(([, block]) => ["h3", "table", "art"].includes(block.t));
+  };
+  // A section banner (an h2 that introduces the next kicker or headline) stays in the reading column.
+  const card = i => brief(groups[i]) && !(groups[i][0][1].t === "h2" && ["k", "h3"].includes(groups[i + 1]?.[0][1].t));
+  let html = "";
+  for (let i = 0; i < groups.length;) {
+    let j = i;
+    while (j < groups.length && card(j)) j++;
+    if (j - i >= 2) {
+      html += `<div class="ck-briefs">${groups.slice(i, j).map(group => `<section class="ck-brief">${blockRunHTML(group, plates)}</section>`).join("")}</div>`;
+      i = j;
+    } else {
+      html += `<section class="ck-story">${blockRunHTML(groups[i], plates)}</section>`;
+      i++;
+    }
+  }
+  return html;
+}
+
+function blockRunHTML(entries, plates) {
   let html = "", list = null, dl = null;
   const close = () => {
     if (list) { html += `<ul>${list}</ul>`; list = null; }
     if (dl) { html += `<dl>${dl}</dl>`; dl = null; }
   };
-  for (const [index, block] of blocks.entries()) {
+  for (const [index, block] of entries) {
     const plate = plates?.[index];
     if (block.t === "li") {
       if (dl) close();
