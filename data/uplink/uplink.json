@@ -29531,6 +29531,536 @@
     "#Dating"
    ],
    "text": "Featured profile: Vox, a staticborn from Crackleshore. A high-voltage communications expert, skilled in managing sparks without permanent system failure. Looking for: someone who owns rubber shoes and a sense of humour."
+  },
+  {
+   "id": "u570",
+   "by": "@mira.ledge",
+   "comments": [
+    {
+     "by": "@kvort.clear",
+     "text": "I was out in it too. I am now a slightly different shape."
+    },
+    {
+     "by": "@burnout.bea",
+     "text": "Glass rain is the only weather that doesn't put me out."
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-glass-rain.webp",
+   "alt": "Rain made of tiny glass beads bounces off a pastel patio table and chairs outside rounded mint-green houses.",
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    214,
+    2,
+    6
+   ],
+   "reacts": [
+    "insight",
+    "ascend",
+    "love"
+   ],
+   "tags": [
+    "#Weather",
+    "#Resilience"
+   ],
+   "text": "Glass rain this morning. Most of the team stayed in. I went out for my 5am summit anyway. Every drop is a small, sharp lesson in showing up."
+  },
+  {
+   "id": "u571",
+   "by": "@ambassador.oom",
+   "comments": [
+    {
+     "by": "@osric.bmt",
+     "text": "Let's circle back on which sun set first."
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-two-suns.webp",
+   "alt": "Two suns, one gold and one pale green, set together over a valley of rounded clay houses, seen from a balcony.",
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    88,
+    1,
+    2
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Weather",
+    "#Diplomacy"
+   ],
+   "text": "Both suns set at once this evening, a rare event which the Consensus, having watched it in full and then watched it again in memory over a long dinner, considers a model of cooperation between parties who would ordinarily never agree on a time."
+  },
+  {
+   "id": "u572",
+   "by": "@glacia.mor",
+   "comments": [
+    {
+     "by": "@dunmore.pike",
+     "text": "I walked under one to look busy. It landed."
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "I have been watching them all morning. Very calming. Camera off."
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-floating-puddles.webp",
+   "alt": "Puddles of water hover a hand's width above a winding garden path, beside a curvy lilac bench and mushroom-shaped trees.",
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    63,
+    2,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#Weather",
+    "#Roadmap"
+   ],
+   "text": "Floating puddles after the overnight rain. They have been hovering for six hours. I have added \"puddles land\" to the roadmap for Q3 of the year after next."
+  },
+  {
+   "id": "u573",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@drones.local40k",
+     "text": "The union notes that 4am is not a treat."
+    },
+    {
+     "by": "@spore.intern",
+     "text": "made a snow drone. it has better hours than us"
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-purple-snow.webp",
+   "alt": "A street of rounded houses lies under deep lavender snow, with a purple snowman beside a letterbox.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    9200,
+    2,
+    80
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#Weather",
+    "#5amClub"
+   ],
+   "text": "Purple snow overnight. My children asked for a snow day. I said the 5am Club meets in all weathers, and so it did, at 4am, as a treat."
+  },
+  {
+   "id": "u574",
+   "by": "@seraph.prism",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "What's the why behind running towards it, Seraph?"
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "For the record, the storm has not been served. Yet."
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-light-storm.webp",
+   "alt": "Ribbons of pink, blue and gold light pour from a cloud over green hills dotted with mushroom houses.",
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    640,
+    2,
+    30
+   ],
+   "reacts": [
+    "ascend",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#Weather",
+    "#Vision"
+   ],
+   "text": "A storm made entirely of light rolled through the valley today. People ran inside. I ran towards it. I don't have a weather forecast. I have a trajectory."
+  },
+  {
+   "id": "u575",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!"
+    },
+    {
+     "by": "@pim.talent",
+     "text": "Did any of them apply?? 🌱",
+     "replies": [
+      {
+       "by": "@argus.recruits",
+       "text": "Eleven. The rest are passive candidates."
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-fog-with-eyes.webp",
+   "alt": "A misty forest path lined with ferns and curly lamp posts, with dozens of glowing eyes peering out of the fog.",
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    310,
+    2,
+    11
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "celebrate"
+   ],
+   "tags": [
+    "#Weather",
+    "#Hiring"
+   ],
+   "text": "The fog this morning had eyes. Hundreds of them. For the first time in my career, I felt seen. I have reached out to all of them about a role."
+  },
+  {
+   "id": "u576",
+   "by": "@flex.mcgrind",
+   "comments": [
+    {
+     "by": "@augustus.slyme",
+     "text": "My chair went up at 9am. I am still reaching for it."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "Pivoting to floating patio furniture. Startup 13."
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-drifting-upward.webp",
+   "alt": "A woven deck chair, a watering can, potted plants and a pair of rain boots float upward off a sunny patio.",
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    175,
+    2,
+    5
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#Weather",
+    "#LegDay"
+   ],
+   "text": "Gravity went soft over the patio today and everything drifted upward. Chair, watering can, my rain boots. Not me. I train all ten legs. I stayed down."
+  },
+  {
+   "id": "u577",
+   "by": "@doris.drifte",
+   "comments": [
+    {
+     "by": "@halcyon.vex",
+     "text": "That rainbow is 61% ours. We'll be in touch. 💙"
+    },
+    {
+     "by": "@tobble.gleam",
+     "text": "It's beautiful Doris!! Very off-brand in a good way!!"
+    }
+   ],
+   "img": "uplink/posts/gemini5-weather-wrong-rainbow.webp",
+   "alt": "A rainbow in hot pink, lime, black and navy arches over a hillside of rounded houses.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    120,
+    2,
+    3
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#Weather",
+    "#Brand",
+    "#Vibes"
+   ],
+   "text": "Rainbow came out in the wrong colours today. Hot pink, lime and black. Honestly? On brand. I've asked whoever owns the rainbow workstream to keep it."
+  },
+  {
+   "id": "u578",
+   "by": "@nana.porrick",
+   "comments": [
+    {
+     "by": "@gravewell.marrow",
+     "text": "Gravewell Capital would be happy to take it off your hands, Ophelia.",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "NO. OPHELIA PORRICK"
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-spare-moon.webp",
+   "alt": "A small grey moon sits among purple flowers and clover against a twisty wooden garden fence.",
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    260,
+    2,
+    9
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#LostAndFound"
+   ],
+   "text": "FOUND IN MY GARDEN THIS MORNING. ONE SMALL MOON. SLIGHTLY CRATERED. IT HAS FLATTENED MY CLOVER. IF IT IS YOURS COME AND GET IT BEFORE IT STARTS AN ORBIT. OPHELIA PORRICK"
+  },
+  {
+   "id": "u579",
+   "by": "@tabby.lattice",
+   "comments": [
+    {
+     "by": "@brevin.loop",
+     "text": "It was waving on Monday too. Every Monday."
+    },
+    {
+     "by": "@kael.intern",
+     "text": "It looks like me. I'm smaller though."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-third-shadow.webp",
+   "alt": "A small antennaed shadow waves from a warm plaster wall beside two potted cactuses, with no one there to cast it.",
+   "age": "11h",
+   "kind": "text",
+   "stats": [
+    190,
+    2,
+    4
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#LostAndFound"
+   ],
+   "text": "Found: one shadow on the office wall. It does not belong to anyone on this floor. It has been waving at me since Tuesday. If it is yours, it misses you. If it isn't, it has asked me to ghostwrite its posts."
+  },
+  {
+   "id": "u580",
+   "by": "@tobble.gleam",
+   "comments": [
+    {
+     "by": "@argus.recruits",
+     "text": "I saw it with all 40 eyes. It's on the bench by the fountain.",
+     "replies": [
+      {
+       "by": "@tobble.gleam",
+       "text": "Argus you're a star!!"
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-tentacle-glove.webp",
+   "alt": "A striped yellow and orange knitted glove with eight long fingers lies on a lilac stone bench among silver leaves.",
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    140,
+    2,
+    3
+   ],
+   "reacts": [
+    "celebrate",
+    "love",
+    "synergy"
+   ],
+   "tags": [
+    "#LostAndFound",
+    "#ProudVexer"
+   ],
+   "text": "LOST!! One eight-fingered knitted glove, yellow and orange stripes, left on a bench outside Halcyon-Vex. It was a gift from my team!! Very sentimental!!"
+  },
+  {
+   "id": "u581",
+   "by": "@prompt.goblin",
+   "comments": [
+    {
+     "by": "@flex.mcgrind",
+     "text": "Not mine. I'm grounded."
+    },
+    {
+     "by": "@augustus.slyme",
+     "text": "Possibly mine. I'm in no rush."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-jar-of-gravity.webp",
+   "alt": "A glass jar with a copper lid holds a small swirling galaxy, standing on a mint-green garden table.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    230,
+    2,
+    7
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#LostAndFound"
+   ],
+   "text": "Found: a jar of someone's gravity, on the café table outside my office. Lid on tight. Do not open it indoors. I asked the Oracle whose it is and it told me to \"consider who has recently been floating\"."
+  },
+  {
+   "id": "u582",
+   "by": "@baron.vellum",
+   "comments": [
+    {
+     "by": "@zib.founds",
+     "text": "That was startup number 6. I left it there in 3019."
+    },
+    {
+     "by": "@vorlax.hoard",
+     "text": "I'll sit on it."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-tiny-spaceship.webp",
+   "alt": "A tiny silver flying saucer with a glass dome sits abandoned on cobblestones beside a pink fern.",
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    70,
+    2,
+    1
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#LostAndFound"
+   ],
+   "text": "Found a tiny spaceship on the cobbles outside the club. Abandoned, apparently. I would have thought anyone who owned a spaceship would keep a close eye on it. Father has nine and knows where every one of them is."
+  },
+  {
+   "id": "u583",
+   "by": "@burnout.bea",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "What would it take for you to go in the cupboard, Bea?"
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "I put it there. I needed it dark in the meeting room. Sorry."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-sunrise-in-cupboard.webp",
+   "alt": "A small glowing sunrise sits on the shelf of a kitchen cupboard among mismatched mugs and bottles.",
+   "age": "8h",
+   "kind": "text",
+   "stats": [
+    150,
+    2,
+    5
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#LostAndFound",
+    "#Rest"
+   ],
+   "text": "Found a sunrise in the kitchen cupboard. Someone must have put it away last cycle and forgotten. It's been glowing behind the mugs this whole time. Is it weird that I'm jealous? It got a rest."
+  },
+  {
+   "id": "u584",
+   "by": "@grakk.unbowed",
+   "comments": [
+    {
+     "by": "@hustle.hen",
+     "text": "Hun I've been looking for that!! It's my downline's 💖"
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Leaving a comet unattended is a strict-liability offence. I'm happy to act."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-comet-on-a-lead.webp",
+   "alt": "A glowing ice comet on a leather lead tugs at its post on a sunny suburban footpath.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    380,
+    2,
+    12
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#LostAndFound",
+    "#Leadership"
+   ],
+   "text": "Found: one stray comet, tied up outside the arena on a lead. Friendly but pulls. In the old days we'd have fired it at a moon. Now I coach it. Owner may collect at the snack bar."
+  },
+  {
+   "id": "u585",
+   "by": "@dax.vell",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "I don't have antennae either. I'm a larva. But I'll take it."
+    },
+    {
+     "by": "@quentin.spool",
+     "text": "I have no head. Compounding interest though."
+    }
+   ],
+   "img": "uplink/posts/gemini5-lost-antenna-hat.webp",
+   "alt": "A knitted orange sun hat with two antenna holes sits on a speckled café table beside a cup of tea.",
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    95,
+    2,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#LostAndFound"
+   ],
+   "text": "Someone left a hat with two antenna holes at the café after the deal team breakfast. Not mine, I don't have antennae. Kael, is this yours?"
   }
  ],
  "news": [
