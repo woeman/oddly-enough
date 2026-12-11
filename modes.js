@@ -352,9 +352,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=5aec941161";
+      css.href = "./uplink/uplink.css?v=26e3940453";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=eec59cb2c9").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=42f0a1b6b7").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);

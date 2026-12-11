@@ -3,7 +3,7 @@
 import { setAccounts } from './js/ui.js';
 import { setMediaBase, url } from './js/media.js';
 import { initTalk } from './js/talk.js';
-import { initUplink, showUplink, stopUplink } from './js/uplink.js?v=1efa84a7a6';
+import { initUplink, showUplink, stopUplink } from './js/uplink.js?v=32ca086e7d';
 
 // Pictures are served from Intergram's own published media folder on the same GitHub Pages site.
 // If they are later committed here under uplink/media/, change this one line to 'uplink/media/'.
@@ -18,7 +18,7 @@ const IDENTITY = `<dialog id="identity" class="sheet paper" aria-labelledby="ide
     <button class="text-btn" type="submit">Save</button></form></dialog>`;
 
 async function get(file, fallback) {
-  try { const r = await fetch('./data/uplink/' + file + '?v=a028b196fc'); // stamp:uplink-data
+  try { const r = await fetch('./data/uplink/' + file + '?v=47f13374b6'); // stamp:uplink-data
     if (!r.ok) throw new Error(file); return await r.json(); }
   catch (error) { console.warn('Uplink data', file, error); return fallback; }
 }
