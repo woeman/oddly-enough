@@ -303,6 +303,10 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if ((await mast.boundingBox()).height <= compactHeight) problems.push(size + ": masthead did not expand");
   } else await toggle.evaluate(el => el.click());
   await openThemes();
+  // Backdrop starts folded away; the reading palettes include a charcoal dark mode.
+  if (await picker.locator("details.appearance-group").first().evaluate(el => el.open)) problems.push(size + ": Backdrop should start closed");
+  if (!(await picker.locator('[name="palette"] option').allTextContents()).includes("Charcoal (dark mode)")) problems.push(size + ": no charcoal palette");
+  await picker.getByText("Backdrop", {exact:true}).click();
   await picker.getByText("Masthead", {exact:true}).click();
   const backdropSelect = picker.locator('[name="backdrop"]');
   const coverSelect = picker.locator('[name="cover"]');

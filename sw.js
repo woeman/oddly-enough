@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}87f7b3457a`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}81ac941091`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -10,8 +10,8 @@ const SHELL_URLS = [
   "./index.html",
   "./style.css?v=18b75adb2b",
   "./observatory.css?v=ae9e14a9fc",
-  "./themes.css?v=ecb6de64e1",
-  "./js/themes.js?v=5a1eb61df4",
+  "./themes.css?v=70a1dbdb19",
+  "./js/themes.js?v=4c7732e698",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",
@@ -43,10 +43,10 @@ const SHELL_URLS = [
   "./js/posters.js?v=59cbcab94c",
   "./js/posters-tomorrows-australia.js?v=f54216b5f6",
   "./app.js?v=b6ec0e2de9",
-  "./modes.js?v=a21fcfd68b",
-  "./news.css?v=e6677b7349",
-  "./js/news.js?v=9672706f03",
-  "./js/news-instruments.js?v=4b47739a59",
+  "./modes.js?v=c345be80f5",
+  "./news.css?v=227e59b64c",
+  "./js/news.js?v=210eb230d5",
+  "./js/news-instruments.js?v=778a3c53a4",
   "./js/cedent-pictures.js?v=b8268fa5bd",
   "./js/framework-objects.js?v=250f546ecd",
   "./data/news/frameworks.json?v=0001d228ef",

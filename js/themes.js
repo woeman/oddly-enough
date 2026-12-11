@@ -3,7 +3,7 @@
   'use strict';
   const covers = {cedent:'Cedent Blue', fire:'Matchbox'};
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};
-  const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', plum:'Midnight plum'};
+  const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', plum:'Midnight plum', charcoal:'Charcoal (dark mode)'};
   const sectionPalettes = {today:'brass', comics:'terracotta', news:'cedent', uplink:'signal', yohaku:'teal', doomer:'plum', 'thicker-papers':'archive'};
   const chartRoles = {primary:'First series', secondary:'Second series', paper:'Chart paper', labels:'Labels', grid:'Gridlines'};
   const scopes = {
@@ -201,7 +201,7 @@
     ).join('');
     dialog.innerHTML = '<div class="theme-title"><h2 id="theme-heading">Appearance</h2><button type="button" class="scene-preview" aria-pressed="false">View backdrop</button><button type="button" class="theme-done" autofocus>Done</button></div>'+
       '<form><label class="palette-choice">Reading palette<select name="palette">'+options(palettes)+'</select></label>'+
-      '<details class="appearance-group" open><summary>Backdrop</summary>'+
+      '<details class="appearance-group"><summary>Backdrop</summary>'+
       '<label class="cover-choice">Paper or motion<select name="backdrop">'+options(backdrops)+'</select></label>'+
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
       rangeControl('brightness')+'</details>'+
