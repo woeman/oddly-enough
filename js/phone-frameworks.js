@@ -3,7 +3,7 @@
 // Prism keeps its own approved instrument; every other lens gets a phone instrument here.
 // Each selectable part carries class "fo-part" and data-point="<position index>", so the
 // page's own select handler drives it exactly like the desktop drawings.
-import {nash} from "./framework-objects.js?v=2bcd1698fc";
+import {nash} from "./framework-objects.js?v=250f546ecd";
 
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",

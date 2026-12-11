@@ -1,8 +1,8 @@
 // Dated desk figures, the news tabs and the FRAMEWORKS page.
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
-import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=2bcd1698fc";
-import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} from "./phone-frameworks.js?v=6c51ce34f5";
+import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=250f546ecd";
+import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} from "./phone-frameworks.js?v=ac1afd9f0d";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
