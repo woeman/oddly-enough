@@ -378,6 +378,9 @@ function blocksHTML(blocks, plates = null) {
   return html;
 }
 
+// A bold label that opens a paragraph ("Chaser", "Sources") gets a line of its own.
+const labelled = text => String(text).replace(/^<b>([^<]{1,30})<\/b>\s*/, '<b class="ck-label">$1</b> ');
+
 function blockRunHTML(entries, plates) {
   let html = "", list = null, dl = null;
   const close = () => {
@@ -404,11 +407,11 @@ function blockRunHTML(entries, plates) {
     else if (block.t === "deck") html += `<p class="ck-deck">${block.x}</p>`;
     else if (block.t === "by") html += `<p class="byline">${block.x}</p>`;
     else if (block.t === "q") html += `<blockquote>${block.x}</blockquote>`;
-    else if (block.t === "note") html += `<p class="ck-note">${block.x}</p>`;
+    else if (block.t === "note") html += `<p class="ck-note">${labelled(block.x)}</p>`;
     else if (block.t === "s") html += `<p class="ck-s">${block.x}</p>`;
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
     else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
-    else html += `<p>${block.x}</p>`;
+    else html += `<p>${labelled(block.x)}</p>`;
     if (plate) html += issuePlate(plate);
   }
   close();
