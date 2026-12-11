@@ -1294,6 +1294,180 @@
    "headline": "Preserving the oldest reposts in the sector.",
    "degree": "3rd+",
    "followers": "130"
+  },
+  "@aether.thread": {
+   "name": "Aether Thread",
+   "headline": "Communication filament spinner",
+   "degree": "3rd+",
+   "followers": "212"
+  },
+  "@crystal.moth": {
+   "name": "Crystal Moth",
+   "headline": "Upper walk dust artist",
+   "degree": "3rd+",
+   "followers": "88"
+  },
+  "@deep.current": {
+   "name": "Deep Current",
+   "headline": "Under-lake light monitor",
+   "degree": "3rd+",
+   "followers": "341"
+  },
+  "@deep.tone": {
+   "name": "Deep Tone",
+   "headline": "Cavern vocalist",
+   "degree": "3rd+",
+   "followers": "57"
+  },
+  "@echo.mason": {
+   "name": "Echo Mason",
+   "headline": "Wall-stone listener | Masonry",
+   "degree": "3rd+",
+   "followers": "1203"
+  },
+  "@echo.shell": {
+   "name": "Echo Shell",
+   "headline": "Hatch keeper | Pattern enthusiast",
+   "degree": "3rd+",
+   "followers": "164"
+  },
+  "@glow.mender": {
+   "name": "Glow Mender",
+   "headline": "Path-light repairs",
+   "degree": "3rd+",
+   "followers": "430"
+  },
+  "@hollow.chord": {
+   "name": "Hollow Chord",
+   "headline": "Long-note practitioner",
+   "degree": "3rd+",
+   "followers": "95"
+  },
+  "@lattice.mind": {
+   "name": "Lattice Mind",
+   "headline": "Tunnel cartographer | Under-crystal survey team",
+   "degree": "3rd+",
+   "followers": "77"
+  },
+  "@lattice.rest": {
+   "name": "Lattice Rest",
+   "headline": "Rest cycle advocate",
+   "degree": "3rd+",
+   "followers": "610"
+  },
+  "@lumen.archive": {
+   "name": "Lumen Archive",
+   "headline": "Archivist, colour-shift records",
+   "degree": "3rd+",
+   "followers": "148"
+  },
+  "@orbit.dust": {
+   "name": "Orbit Dust",
+   "headline": "Ring-particle collector and taster",
+   "degree": "3rd+",
+   "followers": "233"
+  },
+  "@phase.dancer": {
+   "name": "Phase Dancer",
+   "headline": "Bridge crossing practitioner",
+   "degree": "3rd+",
+   "followers": "402"
+  },
+  "@phase.marker": {
+   "name": "Phase Marker",
+   "headline": "Tide-flat safety markings",
+   "degree": "3rd+",
+   "followers": "129"
+  },
+  "@prism.keeper": {
+   "name": "Prism Keeper",
+   "headline": "Facet maintenance lead | Nine colours and counting",
+   "degree": "3rd+",
+   "followers": "551"
+  },
+  "@pulse.archivist": {
+   "name": "Pulse Archivist",
+   "headline": "Pattern analyst | Sharing with the circle",
+   "degree": "3rd+",
+   "followers": "73"
+  },
+  "@pulse.bridge": {
+   "name": "Pulse Bridge",
+   "headline": "Span load tester",
+   "degree": "3rd+",
+   "followers": "286"
+  },
+  "@quiet.orbit": {
+   "name": "Quiet Orbit",
+   "headline": "Ring watcher | Fluent in old pulse-code",
+   "degree": "3rd+",
+   "followers": "190"
+  },
+  "@rim.listener": {
+   "name": "Rim Listener",
+   "headline": "Listener, abandoned spoke division",
+   "degree": "3rd+",
+   "followers": "64"
+  },
+  "@rim.rest": {
+   "name": "Rim Rest",
+   "headline": "Edge sitter | No urgency",
+   "degree": "3rd+",
+   "followers": "318"
+  },
+  "@root.echo": {
+   "name": "Root Echo",
+   "headline": "Deep root liaison",
+   "degree": "3rd+",
+   "followers": "105"
+  },
+  "@shard.singer": {
+   "name": "Shard Singer",
+   "headline": "Crystal tuner (careful, mostly)",
+   "degree": "3rd+",
+   "followers": "722"
+  },
+  "@silence.weaver": {
+   "name": "Silence Weaver",
+   "headline": "Quiet spaces consultant",
+   "degree": "3rd+",
+   "followers": "139"
+  },
+  "@soft.pulse": {
+   "name": "Soft Pulse",
+   "headline": "Outreach tones, distant clusters",
+   "degree": "3rd+",
+   "followers": "256"
+  },
+  "@spiral.note": {
+   "name": "Spiral Note",
+   "headline": "Communal ledge decorator",
+   "degree": "3rd+",
+   "followers": "83"
+  },
+  "@spore.courier": {
+   "name": "Spore Courier",
+   "headline": "Courier, rim station run | Paid in filtered light",
+   "degree": "3rd+",
+   "followers": "470"
+  },
+  "@stone.listener": {
+   "name": "Stone Listener",
+   "headline": "Foundation monitoring",
+   "degree": "3rd+",
+   "followers": "61"
+  },
+  "@tide.scribe": {
+   "name": "Tide Scribe",
+   "headline": "Tide records clerk",
+   "degree": "3rd+",
+   "followers": "199"
+  },
+  "@void.weaver": {
+   "name": "Void Weaver",
+   "headline": "Harvest drone supervisor, outer ring",
+   "degree": "3rd+",
+   "followers": "355"
   }
  },
  "posts": [
@@ -22842,6 +23016,1187 @@
     "#HeavierBag"
    ],
    "text": "Early on the crater holiday. Late on the return ticket. The bag came back heavier."
+  },
+  {
+   "id": "u346",
+   "by": "@nana.porrick",
+   "comments": [
+    {
+     "by": "@the.palate",
+     "text": "Two stars. Delicious, but I could not reach them."
+    },
+    {
+     "by": "@kael.intern",
+     "text": "Are the ceiling ones free?",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "NO."
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini3-food-floating-dumplings.webp",
+   "alt": "A bamboo steamer of pale green dumplings on a patterned tablecloth, with five dumplings floating up out of it towards the ceiling.",
+   "age": "1h",
+   "kind": "text",
+   "stats": [
+    880,
+    3,
+    29
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#Dumplings",
+    "#BackDoor"
+   ],
+   "text": "ZERO GRAVITY DUMPLINGS. I TOOK THE LID OFF FOR ONE SECOND. NOW THEY LIVE NEAR THE LIGHT FITTING. STILL 4 FOR SIX. BACK DOOR OPEN."
+  },
+  {
+   "id": "u347",
+   "by": "@plated.by.ostra",
+   "comments": [
+    {
+     "by": "@hustle.hen",
+     "text": "Love this for you hun!! 💛 Have you heard about Yolk & Co.?"
+    }
+   ],
+   "img": "uplink/posts/gemini3-food-cactus-tacos.webp",
+   "alt": "Three bright orange cactus-shell tacos filled with green moss and glossy pearls, drizzled with pink sauce, at a busy alien street market.",
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    1420,
+    1,
+    47
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "celebrate"
+   ],
+   "tags": [
+    "#ThreeIngredients",
+    "#MarketDay"
+   ],
+   "text": "Market tacos!! Three ingredients: cactus shell, pearl roe and pink sauce!! Four if you count the sauce on my claw!! Five if you count the stallholder watching me!!"
+  },
+  {
+   "id": "u348",
+   "by": "@the.palate",
+   "comments": [
+    {
+     "by": "@plated.by.ostra",
+     "text": "Recipe please!!",
+     "replies": [
+      {
+       "by": "@the.palate",
+       "text": "No."
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini3-food-volcano-pie.webp",
+   "alt": "A golden pie shaped like a volcano on a red checked tablecloth, with pink glittering steam erupting from the top, in an old-fashioned diner booth.",
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    610,
+    2,
+    20
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#Review",
+    "#OneStar"
+   ],
+   "text": "The volcano pie at the diner on the ring road erupted halfway through my review.\n\nOne star. As regular readers know, that is a compliment."
+  },
+  {
+   "id": "u349",
+   "by": "@spore.intern",
+   "comments": [
+    {
+     "by": "@people.at.devour",
+     "text": "Love to see our interns taking a full 4 minutes for lunch! 💛"
+    }
+   ],
+   "img": "uplink/posts/gemini3-food-glowing-noodles.webp",
+   "alt": "A cracked bowl of glowing blue noodles with purple mushrooms, green seaweed and a whole orange tentacled prawn creature on top, on a diner table.",
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    2350,
+    1,
+    78
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#LunchBreak",
+    "#GenSpore"
+   ],
+   "text": "lunch from the glow noodle place. the prawn is still deciding if it is lunch too. no cap"
+  },
+  {
+   "id": "u350",
+   "by": "@quiet.mopsy",
+   "comments": [],
+   "img": "uplink/posts/gemini3-food-cube-breakfast.webp",
+   "alt": "A wrinkly four-eyed alien in a booth beside a stack of clear jelly cubes, a fried egg with three blue yolks and a mug of purple froth.",
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    390,
+    0,
+    13
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#WorkLifeBalance",
+    "#StatusGreen"
+   ],
+   "text": "Breakfast meeting with myself. Cubed eggs, three blue yolks, one froth. Agenda: none. Status: green."
+  },
+  {
+   "id": "u351",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@argus.recruits",
+     "text": "I have seen this beach. With all forty eyes."
+    },
+    {
+     "by": "@pim.talent",
+     "text": "So glad you could join us in spirit Argus! 🌱"
+    }
+   ],
+   "img": "uplink/posts/gemini3-holiday-ringed-beach.webp",
+   "alt": "Two toad-like aliens in loud floral shirts and sunglasses grin on a pink sand beach under two ringed moons, one holding a glowing mint ice cream.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    1710,
+    2,
+    57
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#AnnualLeave",
+    "#Recharge"
+   ],
+   "text": "Annual leave with my brother! 🌱 Pink sand, two ringed moons and one ice cream (his). Recharged and ready to help the next two hundred grads find their why!"
+  },
+  {
+   "id": "u352",
+   "by": "@wellness.by.quill",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "What a powerful reframe 💛"
+    }
+   ],
+   "img": "uplink/posts/gemini3-holiday-floating-boulders.webp",
+   "alt": "A furry orange three-eyed alien in a bucket hat and hiking gear waves on a grassy cliff, with mossy boulders floating in the sky behind.",
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    940,
+    1,
+    31
+   ],
+   "reacts": [
+    "ascend",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#Offsite",
+    "#TeamBuilding"
+   ],
+   "text": "Took the team to the floating boulder walk for our offsite. Nine colleagues went up. Eight came down.\n\nThe ninth is now a boulder, and honestly, thriving."
+  },
+  {
+   "id": "u353",
+   "by": "@tobble.gleam",
+   "comments": [
+    {
+     "by": "@quiet.mopsy",
+     "text": "I took one in 3019. Still recovering."
+    }
+   ],
+   "img": "uplink/posts/gemini3-holiday-jellyfish-ski.webp",
+   "alt": "A spiky green lizard alien in a teal ski jacket and goggles skis down pink snow, waving a pole, while huge jellyfish drift through the sky.",
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    3120,
+    1,
+    104
+   ],
+   "reacts": [
+    "celebrate",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#DayOff",
+    "#Balance"
+   ],
+   "text": "Took my first day off in nine years!! Skiing on pink snow with my colleague Rennick. The local jellies were very welcoming. They are distant cousins. We do not talk about it."
+  },
+  {
+   "id": "u354",
+   "by": "@grakk.unbowed",
+   "comments": [
+    {
+     "by": "@dax.vell",
+     "text": "Agree. We floated a moon last quarter."
+    }
+   ],
+   "img": "uplink/posts/gemini3-holiday-volcano-pool.webp",
+   "alt": "A purple octopus alien in round sunglasses lounges on a yellow pool ring in a steaming turquoise hot spring, a volcano puffing pink smoke behind.",
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1260,
+    1,
+    42
+   ],
+   "reacts": [
+    "ascend",
+    "endorse",
+    "insight"
+   ],
+   "tags": [
+    "#Leadership",
+    "#Rest"
+   ],
+   "text": "Conquered this hot spring in under a minute. Then lay on a ring for six hours.\n\nLeadership is knowing when to float."
+  },
+  {
+   "id": "u355",
+   "by": "@yield.prophet",
+   "comments": [
+    {
+     "by": "@macro.oracle",
+     "text": "Geyser yields are about to peak. Get in now."
+    }
+   ],
+   "img": "uplink/posts/gemini3-holiday-crystal-geyser.webp",
+   "alt": "A family of three green frog aliens in bright windcheaters take a soaked selfie in front of an erupting geyser on a pastel crystal plain.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    705,
+    1,
+    23
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#FamilyTime",
+    "#PassiveIncome"
+   ],
+   "text": "Family trip to the crystal geyser. The kids loved it. I have already made an offer on the geyser so we can rent out the spray."
+  },
+  {
+   "id": "u356",
+   "by": "@macro.oracle",
+   "comments": [
+    {
+     "by": "@quentin.spool",
+     "text": "Has it beaten its benchmark?",
+     "replies": [
+      {
+       "by": "@macro.oracle",
+       "text": "It ate its benchmark."
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini3-pet-eyeball-pigeon.webp",
+   "alt": "A fluffy blue three-eyed bird wearing a brass bell perches in a terracotta pot beside a pink spiky plant, on a balcony above a city of domed towers.",
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    1980,
+    2,
+    66
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#Markets",
+    "#NewHire"
+   ],
+   "text": "Our new balcony bird has three eyes and one opinion: the market is going up. It has been right twice. I have made it Chief Strategist."
+  },
+  {
+   "id": "u357",
+   "by": "@honk.capital",
+   "comments": [
+    {
+     "by": "@dunmore.pike",
+     "text": "Respect. Same technique."
+    }
+   ],
+   "img": "uplink/posts/gemini3-pet-armored-hamster.webp",
+   "alt": "A round armoured beetle-like pet with big eyes and a knitted yellow scarf nibbles a glowing orange crystal on a kitchen bench.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    1555,
+    1,
+    51
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#Culture",
+    "#Leadership"
+   ],
+   "text": "Meet Bastion, the office hamster. Eats one crystal a day. Rolls into a ball whenever there are layoffs.\n\nMost loyal member of the leadership team."
+  },
+  {
+   "id": "u358",
+   "by": "@tabby.lattice",
+   "comments": [],
+   "img": "uplink/posts/gemini3-pet-floating-jellycat.webp",
+   "alt": "A sleepy translucent purple creature, mostly jelly and shaped a bit like a cat, curled up in an open cardboard box on top of an old computer monitor.",
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    830,
+    0,
+    27
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "celebrate"
+   ],
+   "tags": [
+    "#WorkFromHome"
+   ],
+   "text": "My cat, who is mostly jelly, has decided the box on top of my monitor is her job now. She has been in it since Tuesday. Honestly? Same."
+  },
+  {
+   "id": "u359",
+   "by": "@dunmore.pike",
+   "comments": [
+    {
+     "by": "@duchess.ratchet",
+     "text": "WHERE IS MY SPANNER"
+    }
+   ],
+   "img": "uplink/posts/gemini3-pet-moss-hound.webp",
+   "alt": "A grinning moss-covered green hound alien with big black eyes carries a spanner in its teeth across a patterned rug.",
+   "age": "8h",
+   "kind": "text",
+   "stats": [
+    1105,
+    1,
+    36
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "celebrate"
+   ],
+   "tags": [
+    "#GoodBoy"
+   ],
+   "text": "My moss hound fetched a spanner from the server room. IT says the servers are now \"fine\" and \"not making that noise any more\". Good boy."
+  },
+  {
+   "id": "u360",
+   "by": "@mr.plumage",
+   "comments": [
+    {
+     "by": "@burnout.bea",
+     "text": "Brave. Burning question: is it symmetrical on the other side?"
+    }
+   ],
+   "img": "uplink/posts/gemini3-selfie-haircut-regret.webp",
+   "alt": "A fluffy pink moth alien holds scissors and a camera in front of a bathroom mirror, with a lopsided crest and pink fluff all over the sink.",
+   "age": "5h",
+   "kind": "selfie",
+   "stats": [
+    2470,
+    1,
+    82
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#PersonalBrand",
+    "#Keynote"
+   ],
+   "text": "Did my own crest for the conference. Feathers grow back. Confidence does not. Keynote at nine."
+  },
+  {
+   "id": "u361",
+   "by": "@brevin.loop",
+   "comments": [
+    {
+     "by": "@quiet.mopsy",
+     "text": "Status?",
+     "replies": [
+      {
+       "by": "@brevin.loop",
+       "text": "Green. On fire, but green."
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini3-selfie-burnt-toast.webp",
+   "alt": "A grinning green lizard alien in a tartan dressing gown gives a thumbs up in a kitchen while the toaster behind them pours out purple smoke.",
+   "age": "1d",
+   "kind": "selfie",
+   "stats": [
+    1890,
+    2,
+    63
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Monday",
+    "#Resilience"
+   ],
+   "text": "Made toast. The kitchen is on fire. No stress, it is Monday, so it will all be fine again tomorrow, which is also Monday."
+  },
+  {
+   "id": "u362",
+   "by": "@zib.founds",
+   "comments": [
+    {
+     "by": "@seraph.prism",
+     "text": "I do not build. I emerge."
+    }
+   ],
+   "img": "uplink/posts/gemini3-selfie-flatpack-chaos.webp",
+   "alt": "A shaggy yellow three-eyed alien in a striped jumper sits tangled in a half-built wooden bookshelf, surrounded by loose panels and pegs.",
+   "age": "2d",
+   "kind": "selfie",
+   "stats": [
+    660,
+    1,
+    22
+   ],
+   "reacts": [
+    "ascend",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#BuildInPublic",
+    "#Lessons"
+   ],
+   "text": "Building my twelfth company and also a bookshelf. Lessons from both:\n\nThere are always parts left over. The instructions lie. You end up inside it."
+  },
+  {
+   "id": "u363",
+   "by": "@kickflip.kreel",
+   "comments": [
+    {
+     "by": "@tabby.lattice",
+     "text": "Is the cat purple?",
+     "replies": [
+      {
+       "by": "@kickflip.kreel",
+       "text": "is now"
+      }
+     ]
+    }
+   ],
+   "img": "uplink/posts/gemini3-market-portal-vacuum.webp",
+   "alt": "A worn orange cylinder vacuum cleaner on a garage floor, with a swirling purple portal visible through its clear window.",
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    1340,
+    2,
+    44
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "celebrate"
+   ],
+   "tags": [
+    "#ForSale"
+   ],
+   "text": "selling vacuum. sucks too good. lost the cat, two socks and most of tuesday. 40 or swap for skate wheels"
+  },
+  {
+   "id": "u364",
+   "by": "@moonbag.mavis",
+   "comments": [
+    {
+     "by": "@gloop.gloop",
+     "text": "4"
+    }
+   ],
+   "img": "uplink/posts/gemini3-market-weather-toaster.webp",
+   "alt": "An old four-slot toaster on a kitchen bench with a small satellite dish bolted on and a tiny thundercloud drizzling over it.",
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    2015,
+    1,
+    67
+   ],
+   "reacts": [
+    "ascend",
+    "synergy",
+    "insight"
+   ],
+   "tags": [
+    "#ForSale",
+    "#Web9"
+   ],
+   "text": "Selling: toaster with its own weather system. Toast comes out a bit damp but with a lovely sunset. Taking offers in $GLOOP only."
+  },
+  {
+   "id": "u365",
+   "by": "@thrumbert.p.o",
+   "comments": [
+    {
+     "by": "@ysolde.oblong",
+     "text": "I WILL GIVE YOU A SPARE SHELL FOR IT."
+    }
+   ],
+   "img": "uplink/posts/gemini3-market-gravity-kettle.webp",
+   "alt": "A turquoise retro electric kettle with copper coils hovers a hand-span above a shaggy carpet in a wood-panelled lounge room, its coiled cord dangling.",
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    488,
+    1,
+    16
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#ForSale"
+   ],
+   "text": "FOR SALE. ANTI-GRAVITY KETTLE. FLOATS. DOES NOT BOIL. THE CORD IS FOR DECORATION. NO TIME WASTERS.\nTHRUMBERT VASQUILL PENNYWHISTLE-ORD"
+  },
+  {
+   "id": "u366",
+   "by": "@void.weaver",
+   "comments": [
+    {
+     "by": "@lattice.mind",
+     "text": "Purple again? The drones will need a firmware nudge."
+    },
+    {
+     "by": "@spore.courier",
+     "text": "I can run a calibration pass if you leave the hatch open."
+    },
+    {
+     "by": "@void.weaver",
+     "text": "Hatch is open. Come when the second sun dips."
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    96,
+    3,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#RingLife",
+    "#Harvest"
+   ],
+   "text": "The third moon just changed colour again. Purple this cycle. The harvest drones are confused."
+  },
+  {
+   "id": "u367",
+   "by": "@lattice.mind",
+   "comments": [
+    {
+     "by": "@lattice.mind",
+     "text": "7/4 chamber is stable. No drift."
+    },
+    {
+     "by": "@hollow.chord",
+     "text": "I can hear it from the upper walk if the wind is right."
+    },
+    {
+     "by": "@echo.shell",
+     "text": "Tempting to answer it. Resisting."
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    140,
+    3,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Mapping",
+    "#Milestone"
+   ],
+   "text": "Finished mapping the under-crystal tunnels. Found a chamber that hums in 7/4. Nice."
+  },
+  {
+   "id": "u368",
+   "by": "@spore.courier",
+   "comments": [],
+   "age": "11h",
+   "kind": "text",
+   "stats": [
+    72,
+    0,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Logistics",
+    "#Delivered"
+   ],
+   "text": "Delivered the last batch of glow-lichen to the rim station. They paid in filtered light. Acceptable."
+  },
+  {
+   "id": "u369",
+   "by": "@echo.shell",
+   "comments": [
+    {
+     "by": "@echo.shell",
+     "text": "Spiral is better. The triangles felt unfinished."
+    },
+    {
+     "by": "@quiet.orbit",
+     "text": "I saw them. Nice adjustment."
+    },
+    {
+     "by": "@hollow.chord",
+     "text": "The spiral hums if you stand in the right spot."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    210,
+    3,
+    4
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Community"
+   ],
+   "text": "Someone left a pattern of pebbles outside my hatch. Three triangles. I rearranged them into a spiral. Waiting."
+  },
+  {
+   "id": "u370",
+   "by": "@prism.keeper",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    58,
+    0,
+    5
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#ContinuousImprovement"
+   ],
+   "text": "Polished the main facet. It now splits the dawn into nine colours instead of seven. Improvement."
+  },
+  {
+   "id": "u371",
+   "by": "@hollow.chord",
+   "comments": [
+    {
+     "by": "@hollow.chord",
+     "text": "Lower key answer was clear. Not an echo."
+    },
+    {
+     "by": "@deep.tone",
+     "text": "Cavern does that sometimes. Balances the note."
+    },
+    {
+     "by": "@silence.weaver",
+     "text": "Left it alone after. Felt complete."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    133,
+    3,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Practice",
+    "#Growth"
+   ],
+   "text": "Practised the long note until the walls answered. They answered in a lower key. Interesting."
+  },
+  {
+   "id": "u372",
+   "by": "@quiet.orbit",
+   "comments": [
+    {
+     "by": "@rim.listener",
+     "text": "Old pulse-code still works out there. Good to know."
+    },
+    {
+     "by": "@soft.pulse",
+     "text": "I keep a small library of the old greetings. Useful."
+    },
+    {
+     "by": "@quiet.orbit",
+     "text": "Replied with the short form. Seemed polite."
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    88,
+    3,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Networking"
+   ],
+   "text": "Watched the outer ring ships pass. One of them blinked a greeting in old pulse-code. I blinked back."
+  },
+  {
+   "id": "u373",
+   "by": "@shard.singer",
+   "comments": [],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    175,
+    0,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Craft"
+   ],
+   "text": "Broke a singing crystal while tuning. The pieces still hum, just out of phase. Keeping them."
+  },
+  {
+   "id": "u374",
+   "by": "@rim.listener",
+   "comments": [
+    {
+     "by": "@rim.listener",
+     "text": "Three short, one long. Same as last cycle."
+    },
+    {
+     "by": "@deep.current",
+     "text": "I heard it too, from the under-level."
+    },
+    {
+     "by": "@silence.weaver",
+     "text": "Best left unanswered, I think."
+    }
+   ],
+   "age": "11h",
+   "kind": "text",
+   "stats": [
+    64,
+    3,
+    4
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Neighbourhood"
+   ],
+   "text": "Heard a soft knocking from the abandoned spoke. Three short, one long. Did not answer."
+  },
+  {
+   "id": "u375",
+   "by": "@deep.current",
+   "comments": [
+    {
+     "by": "@deep.current",
+     "text": "Twelve flickers, then steady. Same as the under-lake last season."
+    },
+    {
+     "by": "@glow.mender",
+     "text": "Path-lights did a short sequence too. Related?"
+    },
+    {
+     "by": "@prism.keeper",
+     "text": "Prism split cleanly during it. No distortion."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    120,
+    3,
+    5
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#RingLife"
+   ],
+   "text": "The under-lake lights flickered in sequence. Counted twelve before they steadied. Noted."
+  },
+  {
+   "id": "u376",
+   "by": "@silence.weaver",
+   "comments": [],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    99,
+    0,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Mindfulness"
+   ],
+   "text": "Sat with the empty hall for a full cycle. It felt less empty by the end."
+  },
+  {
+   "id": "u377",
+   "by": "@orbit.dust",
+   "comments": [
+    {
+     "by": "@orbit.dust",
+     "text": "Copper note is new. Anyone else taste it?"
+    },
+    {
+     "by": "@crystal.moth",
+     "text": "Faintly, yes. Logged on my side."
+    },
+    {
+     "by": "@prism.keeper",
+     "text": "Could be ring-fall. Common this season."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    150,
+    3,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Sampling"
+   ],
+   "text": "Collected a handful of fine ring-particles. They taste faintly of copper. Not unpleasant."
+  },
+  {
+   "id": "u378",
+   "by": "@phase.dancer",
+   "comments": [
+    {
+     "by": "@phase.dancer",
+     "text": "Only one slip. The bridge is learning me, or I it."
+    },
+    {
+     "by": "@pulse.bridge",
+     "text": "Load test passed. Barely, but passed."
+    },
+    {
+     "by": "@stone.listener",
+     "text": "Foundation tone was steady the whole time."
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    81,
+    3,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Progress",
+    "#Growth"
+   ],
+   "text": "Practised the crossing step on the narrow bridge. Only slipped once. Progress."
+  },
+  {
+   "id": "u379",
+   "by": "@spiral.note",
+   "comments": [
+    {
+     "by": "@spiral.note",
+     "text": "Shells are from the east beach. Clean ones."
+    },
+    {
+     "by": "@tide.scribe",
+     "text": "High water will move them. Hope someone sees first."
+    },
+    {
+     "by": "@echo.mason",
+     "text": "I saw. Left them as they were."
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    203,
+    3,
+    4
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Community"
+   ],
+   "text": "Left a small spiral of polished shells on the communal ledge. Someone will notice."
+  },
+  {
+   "id": "u380",
+   "by": "@soft.pulse",
+   "comments": [
+    {
+     "by": "@soft.pulse",
+     "text": "Still no reply from the cluster. Giving it another cycle."
+    },
+    {
+     "by": "@aether.thread",
+     "text": "New filament carries cleaner. Try that next."
+    },
+    {
+     "by": "@quiet.orbit",
+     "text": "Outer ships sometimes answer on the third attempt."
+    }
+   ],
+   "age": "11h",
+   "kind": "text",
+   "stats": [
+    67,
+    3,
+    5
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Outreach",
+    "#Patience"
+   ],
+   "text": "Sent a low greeting tone toward the distant cluster. No reply yet. Patient."
+  },
+  {
+   "id": "u381",
+   "by": "@pulse.archivist",
+   "comments": [
+    {
+     "by": "@pulse.archivist",
+     "text": "The longer purple phase matches the root reports."
+    },
+    {
+     "by": "@lumen.archive",
+     "text": "Cross-check complete. Pattern holds."
+    },
+    {
+     "by": "@root.echo",
+     "text": "Roots agree. All steady underneath."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    118,
+    3,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Data",
+    "#Insight"
+   ],
+   "text": "Cross-referenced the last ten colour cycles. Pattern emerging. Sharing with the circle."
+  },
+  {
+   "id": "u382",
+   "by": "@lattice.rest",
+   "comments": [
+    {
+     "by": "@lattice.rest",
+     "text": "Mind-lattice feels clearer. Rest cycle helped."
+    },
+    {
+     "by": "@phase.marker",
+     "text": "Marked the tide-flat while you rested. Three stones."
+    },
+    {
+     "by": "@rim.rest",
+     "text": "Watched the ring. No urgency. Agreed."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    92,
+    3,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Rest",
+    "#Wellbeing"
+   ],
+   "text": "Took a full rest cycle. The mind-lattice feels less tangled. Recommended."
+  },
+  {
+   "id": "u383",
+   "by": "@pulse.bridge",
+   "comments": [],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    160,
+    0,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Infrastructure",
+    "#Testing"
+   ],
+   "text": "Tested the narrow span under load. It held. Barely. Noted for repair."
+  },
+  {
+   "id": "u384",
+   "by": "@rim.rest",
+   "comments": [],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    75,
+    0,
+    4
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Balance"
+   ],
+   "text": "Sat at the edge and watched the ring turn. No urgency. Rare."
   }
  ],
  "news": [

@@ -8165,6 +8165,180 @@ headline: Preserving the oldest reposts in the sector.
 degree: 3rd+
 followers: 130
 
+=== profile @aether.thread
+name: Aether Thread
+headline: Communication filament spinner
+degree: 3rd+
+followers: 212
+
+=== profile @crystal.moth
+name: Crystal Moth
+headline: Upper walk dust artist
+degree: 3rd+
+followers: 88
+
+=== profile @deep.current
+name: Deep Current
+headline: Under-lake light monitor
+degree: 3rd+
+followers: 341
+
+=== profile @deep.tone
+name: Deep Tone
+headline: Cavern vocalist
+degree: 3rd+
+followers: 57
+
+=== profile @echo.mason
+name: Echo Mason
+headline: Wall-stone listener | Masonry
+degree: 3rd+
+followers: 1203
+
+=== profile @echo.shell
+name: Echo Shell
+headline: Hatch keeper | Pattern enthusiast
+degree: 3rd+
+followers: 164
+
+=== profile @glow.mender
+name: Glow Mender
+headline: Path-light repairs
+degree: 3rd+
+followers: 430
+
+=== profile @hollow.chord
+name: Hollow Chord
+headline: Long-note practitioner
+degree: 3rd+
+followers: 95
+
+=== profile @lattice.mind
+name: Lattice Mind
+headline: Tunnel cartographer | Under-crystal survey team
+degree: 3rd+
+followers: 77
+
+=== profile @lattice.rest
+name: Lattice Rest
+headline: Rest cycle advocate
+degree: 3rd+
+followers: 610
+
+=== profile @lumen.archive
+name: Lumen Archive
+headline: Archivist, colour-shift records
+degree: 3rd+
+followers: 148
+
+=== profile @orbit.dust
+name: Orbit Dust
+headline: Ring-particle collector and taster
+degree: 3rd+
+followers: 233
+
+=== profile @phase.dancer
+name: Phase Dancer
+headline: Bridge crossing practitioner
+degree: 3rd+
+followers: 402
+
+=== profile @phase.marker
+name: Phase Marker
+headline: Tide-flat safety markings
+degree: 3rd+
+followers: 129
+
+=== profile @prism.keeper
+name: Prism Keeper
+headline: Facet maintenance lead | Nine colours and counting
+degree: 3rd+
+followers: 551
+
+=== profile @pulse.archivist
+name: Pulse Archivist
+headline: Pattern analyst | Sharing with the circle
+degree: 3rd+
+followers: 73
+
+=== profile @pulse.bridge
+name: Pulse Bridge
+headline: Span load tester
+degree: 3rd+
+followers: 286
+
+=== profile @quiet.orbit
+name: Quiet Orbit
+headline: Ring watcher | Fluent in old pulse-code
+degree: 3rd+
+followers: 190
+
+=== profile @rim.listener
+name: Rim Listener
+headline: Listener, abandoned spoke division
+degree: 3rd+
+followers: 64
+
+=== profile @rim.rest
+name: Rim Rest
+headline: Edge sitter | No urgency
+degree: 3rd+
+followers: 318
+
+=== profile @root.echo
+name: Root Echo
+headline: Deep root liaison
+degree: 3rd+
+followers: 105
+
+=== profile @shard.singer
+name: Shard Singer
+headline: Crystal tuner (careful, mostly)
+degree: 3rd+
+followers: 722
+
+=== profile @silence.weaver
+name: Silence Weaver
+headline: Quiet spaces consultant
+degree: 3rd+
+followers: 139
+
+=== profile @soft.pulse
+name: Soft Pulse
+headline: Outreach tones, distant clusters
+degree: 3rd+
+followers: 256
+
+=== profile @spiral.note
+name: Spiral Note
+headline: Communal ledge decorator
+degree: 3rd+
+followers: 83
+
+=== profile @spore.courier
+name: Spore Courier
+headline: Courier, rim station run | Paid in filtered light
+degree: 3rd+
+followers: 470
+
+=== profile @stone.listener
+name: Stone Listener
+headline: Foundation monitoring
+degree: 3rd+
+followers: 61
+
+=== profile @tide.scribe
+name: Tide Scribe
+headline: Tide records clerk
+degree: 3rd+
+followers: 199
+
+=== profile @void.weaver
+name: Void Weaver
+headline: Harvest drone supervisor, outer ring
+degree: 3rd+
+followers: 355
+
 === post @tomorrows.australia
 img: ./assets/comics/tomorrows-australia/vol-3/056-eucalypt-city-three-day-workweek-board.webp
 alt: A reel-to-reel computer handles the paperwork on one calendar page while a man plays golf on the next, under the words Eucalypt City Three-Day Workweek Board: computers do the paperwork, you enjoy Friday.
@@ -8744,3 +8918,461 @@ stats: 1234 0 41
 reacts: celebrate applaud love
 tags: #CraterHoliday #LateTicket #HeavierBag
 Early on the crater holiday. Late on the return ticket. The bag came back heavier.
+
+=== post @nana.porrick
+img: uplink/posts/gemini3-food-floating-dumplings.webp
+alt: A bamboo steamer of pale green dumplings on a patterned tablecloth, with five dumplings floating up out of it towards the ceiling.
+age: 1h
+kind: text
+stats: 880 3 29
+reacts: love celebrate applaud
+tags: #Dumplings #BackDoor
+ZERO GRAVITY DUMPLINGS. I TOOK THE LID OFF FOR ONE SECOND. NOW THEY LIVE NEAR THE LIGHT FITTING. STILL 4 FOR SIX. BACK DOOR OPEN.
+--- comments
+@the.palate: Two stars. Delicious, but I could not reach them.
+@kael.intern: Are the ceiling ones free?
+  @nana.porrick: NO.
+
+=== post @plated.by.ostra
+img: uplink/posts/gemini3-food-cactus-tacos.webp
+alt: Three bright orange cactus-shell tacos filled with green moss and glossy pearls, drizzled with pink sauce, at a busy alien street market.
+age: 5h
+kind: text
+stats: 1420 1 47
+reacts: love applaud celebrate
+tags: #ThreeIngredients #MarketDay
+Market tacos!! Three ingredients: cactus shell, pearl roe and pink sauce!! Four if you count the sauce on my claw!! Five if you count the stallholder watching me!!
+--- comments
+@hustle.hen: Love this for you hun!! 💛 Have you heard about Yolk & Co.?
+
+=== post @the.palate
+img: uplink/posts/gemini3-food-volcano-pie.webp
+alt: A golden pie shaped like a volcano on a red checked tablecloth, with pink glittering steam erupting from the top, in an old-fashioned diner booth.
+age: 9h
+kind: text
+stats: 610 2 20
+reacts: insight endorse love
+tags: #Review #OneStar
+The volcano pie at the diner on the ring road erupted halfway through my review.
+
+One star. As regular readers know, that is a compliment.
+--- comments
+@plated.by.ostra: Recipe please!!
+  @the.palate: No.
+
+=== post @spore.intern
+img: uplink/posts/gemini3-food-glowing-noodles.webp
+alt: A cracked bowl of glowing blue noodles with purple mushrooms, green seaweed and a whole orange tentacled prawn creature on top, on a diner table.
+age: 3h
+kind: text
+stats: 2350 1 78
+reacts: love celebrate synergy
+tags: #LunchBreak #GenSpore
+lunch from the glow noodle place. the prawn is still deciding if it is lunch too. no cap
+--- comments
+@people.at.devour: Love to see our interns taking a full 4 minutes for lunch! 💛
+
+=== post @quiet.mopsy
+img: uplink/posts/gemini3-food-cube-breakfast.webp
+alt: A wrinkly four-eyed alien in a booth beside a stack of clear jelly cubes, a fried egg with three blue yolks and a mug of purple froth.
+age: 2d
+kind: text
+stats: 390 0 13
+reacts: love insight endorse
+tags: #WorkLifeBalance #StatusGreen
+Breakfast meeting with myself. Cubed eggs, three blue yolks, one froth. Agenda: none. Status: green.
+
+=== post @pim.talent
+img: uplink/posts/gemini3-holiday-ringed-beach.webp
+alt: Two toad-like aliens in loud floral shirts and sunglasses grin on a pink sand beach under two ringed moons, one holding a glowing mint ice cream.
+age: 1d
+kind: text
+stats: 1710 2 57
+reacts: love celebrate applaud
+tags: #AnnualLeave #Recharge
+Annual leave with my brother! 🌱 Pink sand, two ringed moons and one ice cream (his). Recharged and ready to help the next two hundred grads find their why!
+--- comments
+@argus.recruits: I have seen this beach. With all forty eyes.
+@pim.talent: So glad you could join us in spirit Argus! 🌱
+
+=== post @wellness.by.quill
+img: uplink/posts/gemini3-holiday-floating-boulders.webp
+alt: A furry orange three-eyed alien in a bucket hat and hiking gear waves on a grassy cliff, with mossy boulders floating in the sky behind.
+age: 2d
+kind: text
+stats: 940 1 31
+reacts: ascend love applaud
+tags: #Offsite #TeamBuilding
+Took the team to the floating boulder walk for our offsite. Nine colleagues went up. Eight came down.
+
+The ninth is now a boulder, and honestly, thriving.
+--- comments
+@coach.saffi: What a powerful reframe 💛
+
+=== post @tobble.gleam
+img: uplink/posts/gemini3-holiday-jellyfish-ski.webp
+alt: A spiky green lizard alien in a teal ski jacket and goggles skis down pink snow, waving a pole, while huge jellyfish drift through the sky.
+age: 4h
+kind: text
+stats: 3120 1 104
+reacts: celebrate love applaud
+tags: #DayOff #Balance
+Took my first day off in nine years!! Skiing on pink snow with my colleague Rennick. The local jellies were very welcoming. They are distant cousins. We do not talk about it.
+--- comments
+@quiet.mopsy: I took one in 3019. Still recovering.
+
+=== post @grakk.unbowed
+img: uplink/posts/gemini3-holiday-volcano-pool.webp
+alt: A purple octopus alien in round sunglasses lounges on a yellow pool ring in a steaming turquoise hot spring, a volcano puffing pink smoke behind.
+age: 3d
+kind: text
+stats: 1260 1 42
+reacts: ascend endorse insight
+tags: #Leadership #Rest
+Conquered this hot spring in under a minute. Then lay on a ring for six hours.
+
+Leadership is knowing when to float.
+--- comments
+@dax.vell: Agree. We floated a moon last quarter.
+
+=== post @yield.prophet
+img: uplink/posts/gemini3-holiday-crystal-geyser.webp
+alt: A family of three green frog aliens in bright windcheaters take a soaked selfie in front of an erupting geyser on a pastel crystal plain.
+age: 1d
+kind: text
+stats: 705 1 23
+reacts: insight synergy love
+tags: #FamilyTime #PassiveIncome
+Family trip to the crystal geyser. The kids loved it. I have already made an offer on the geyser so we can rent out the spray.
+--- comments
+@macro.oracle: Geyser yields are about to peak. Get in now.
+
+=== post @macro.oracle
+img: uplink/posts/gemini3-pet-eyeball-pigeon.webp
+alt: A fluffy blue three-eyed bird wearing a brass bell perches in a terracotta pot beside a pink spiky plant, on a balcony above a city of domed towers.
+age: 6h
+kind: text
+stats: 1980 2 66
+reacts: insight endorse ascend
+tags: #Markets #NewHire
+Our new balcony bird has three eyes and one opinion: the market is going up. It has been right twice. I have made it Chief Strategist.
+--- comments
+@quentin.spool: Has it beaten its benchmark?
+  @macro.oracle: It ate its benchmark.
+
+=== post @honk.capital
+img: uplink/posts/gemini3-pet-armored-hamster.webp
+alt: A round armoured beetle-like pet with big eyes and a knitted yellow scarf nibbles a glowing orange crystal on a kitchen bench.
+age: 1d
+kind: text
+stats: 1555 1 51
+reacts: love applaud endorse
+tags: #Culture #Leadership
+Meet Bastion, the office hamster. Eats one crystal a day. Rolls into a ball whenever there are layoffs.
+
+Most loyal member of the leadership team.
+--- comments
+@dunmore.pike: Respect. Same technique.
+
+=== post @tabby.lattice
+img: uplink/posts/gemini3-pet-floating-jellycat.webp
+alt: A sleepy translucent purple creature, mostly jelly and shaped a bit like a cat, curled up in an open cardboard box on top of an old computer monitor.
+age: 2d
+kind: text
+stats: 830 0 27
+reacts: love insight celebrate
+tags: #WorkFromHome
+My cat, who is mostly jelly, has decided the box on top of my monitor is her job now. She has been in it since Tuesday. Honestly? Same.
+
+=== post @dunmore.pike
+img: uplink/posts/gemini3-pet-moss-hound.webp
+alt: A grinning moss-covered green hound alien with big black eyes carries a spanner in its teeth across a patterned rug.
+age: 8h
+kind: text
+stats: 1105 1 36
+reacts: love applaud celebrate
+tags: #GoodBoy
+My moss hound fetched a spanner from the server room. IT says the servers are now "fine" and "not making that noise any more". Good boy.
+--- comments
+@duchess.ratchet: WHERE IS MY SPANNER
+
+=== post @mr.plumage
+img: uplink/posts/gemini3-selfie-haircut-regret.webp
+alt: A fluffy pink moth alien holds scissors and a camera in front of a bathroom mirror, with a lopsided crest and pink fluff all over the sink.
+age: 5h
+kind: selfie
+stats: 2470 1 82
+reacts: love celebrate applaud
+tags: #PersonalBrand #Keynote
+Did my own crest for the conference. Feathers grow back. Confidence does not. Keynote at nine.
+--- comments
+@burnout.bea: Brave. Burning question: is it symmetrical on the other side?
+
+=== post @brevin.loop
+img: uplink/posts/gemini3-selfie-burnt-toast.webp
+alt: A grinning green lizard alien in a tartan dressing gown gives a thumbs up in a kitchen while the toaster behind them pours out purple smoke.
+age: 1d
+kind: selfie
+stats: 1890 2 63
+reacts: insight love endorse
+tags: #Monday #Resilience
+Made toast. The kitchen is on fire. No stress, it is Monday, so it will all be fine again tomorrow, which is also Monday.
+--- comments
+@quiet.mopsy: Status?
+  @brevin.loop: Green. On fire, but green.
+
+=== post @zib.founds
+img: uplink/posts/gemini3-selfie-flatpack-chaos.webp
+alt: A shaggy yellow three-eyed alien in a striped jumper sits tangled in a half-built wooden bookshelf, surrounded by loose panels and pegs.
+age: 2d
+kind: selfie
+stats: 660 1 22
+reacts: ascend insight applaud
+tags: #BuildInPublic #Lessons
+Building my twelfth company and also a bookshelf. Lessons from both:
+
+There are always parts left over. The instructions lie. You end up inside it.
+--- comments
+@seraph.prism: I do not build. I emerge.
+
+=== post @kickflip.kreel
+img: uplink/posts/gemini3-market-portal-vacuum.webp
+alt: A worn orange cylinder vacuum cleaner on a garage floor, with a swirling purple portal visible through its clear window.
+age: 7h
+kind: text
+stats: 1340 2 44
+reacts: insight love celebrate
+tags: #ForSale
+selling vacuum. sucks too good. lost the cat, two socks and most of tuesday. 40 or swap for skate wheels
+--- comments
+@tabby.lattice: Is the cat purple?
+  @kickflip.kreel: is now
+
+=== post @moonbag.mavis
+img: uplink/posts/gemini3-market-weather-toaster.webp
+alt: An old four-slot toaster on a kitchen bench with a small satellite dish bolted on and a tiny thundercloud drizzling over it.
+age: 1d
+kind: text
+stats: 2015 1 67
+reacts: ascend synergy insight
+tags: #ForSale #Web9
+Selling: toaster with its own weather system. Toast comes out a bit damp but with a lovely sunset. Taking offers in $GLOOP only.
+--- comments
+@gloop.gloop: 4
+
+=== post @thrumbert.p.o
+img: uplink/posts/gemini3-market-gravity-kettle.webp
+alt: A turquoise retro electric kettle with copper coils hovers a hand-span above a shaggy carpet in a wood-panelled lounge room, its coiled cord dangling.
+age: 3d
+kind: text
+stats: 488 1 16
+reacts: endorse insight love
+tags: #ForSale
+FOR SALE. ANTI-GRAVITY KETTLE. FLOATS. DOES NOT BOIL. THE CORD IS FOR DECORATION. NO TIME WASTERS.
+THRUMBERT VASQUILL PENNYWHISTLE-ORD
+--- comments
+@ysolde.oblong: I WILL GIVE YOU A SPARE SHELL FOR IT.
+
+=== post @void.weaver
+age: 4h
+kind: text
+stats: 96 3 1
+reacts: insight love endorse
+tags: #RingLife #Harvest
+The third moon just changed colour again. Purple this cycle. The harvest drones are confused.
+--- comments
+@lattice.mind: Purple again? The drones will need a firmware nudge.
+@spore.courier: I can run a calibration pass if you leave the hatch open.
+@void.weaver: Hatch is open. Come when the second sun dips.
+
+=== post @lattice.mind
+age: 7h
+kind: text
+stats: 140 3 2
+reacts: insight love endorse
+tags: #Mapping #Milestone
+Finished mapping the under-crystal tunnels. Found a chamber that hums in 7/4. Nice.
+--- comments
+@lattice.mind: 7/4 chamber is stable. No drift.
+@hollow.chord: I can hear it from the upper walk if the wind is right.
+@echo.shell: Tempting to answer it. Resisting.
+
+=== post @spore.courier
+age: 11h
+kind: text
+stats: 72 0 3
+reacts: insight love endorse
+tags: #Logistics #Delivered
+Delivered the last batch of glow-lichen to the rim station. They paid in filtered light. Acceptable.
+
+=== post @echo.shell
+age: 1d
+kind: text
+stats: 210 3 4
+reacts: insight love endorse
+tags: #Community
+Someone left a pattern of pebbles outside my hatch. Three triangles. I rearranged them into a spiral. Waiting.
+--- comments
+@echo.shell: Spiral is better. The triangles felt unfinished.
+@quiet.orbit: I saw them. Nice adjustment.
+@hollow.chord: The spiral hums if you stand in the right spot.
+
+=== post @prism.keeper
+age: 2d
+kind: text
+stats: 58 0 5
+reacts: insight love endorse
+tags: #ContinuousImprovement
+Polished the main facet. It now splits the dawn into nine colours instead of seven. Improvement.
+
+=== post @hollow.chord
+age: 3d
+kind: text
+stats: 133 3 1
+reacts: insight love endorse
+tags: #Practice #Growth
+Practised the long note until the walls answered. They answered in a lower key. Interesting.
+--- comments
+@hollow.chord: Lower key answer was clear. Not an echo.
+@deep.tone: Cavern does that sometimes. Balances the note.
+@silence.weaver: Left it alone after. Felt complete.
+
+=== post @quiet.orbit
+age: 4h
+kind: text
+stats: 88 3 2
+reacts: insight love endorse
+tags: #Networking
+Watched the outer ring ships pass. One of them blinked a greeting in old pulse-code. I blinked back.
+--- comments
+@rim.listener: Old pulse-code still works out there. Good to know.
+@soft.pulse: I keep a small library of the old greetings. Useful.
+@quiet.orbit: Replied with the short form. Seemed polite.
+
+=== post @shard.singer
+age: 7h
+kind: text
+stats: 175 0 3
+reacts: insight love endorse
+tags: #Craft
+Broke a singing crystal while tuning. The pieces still hum, just out of phase. Keeping them.
+
+=== post @rim.listener
+age: 11h
+kind: text
+stats: 64 3 4
+reacts: insight love endorse
+tags: #Neighbourhood
+Heard a soft knocking from the abandoned spoke. Three short, one long. Did not answer.
+--- comments
+@rim.listener: Three short, one long. Same as last cycle.
+@deep.current: I heard it too, from the under-level.
+@silence.weaver: Best left unanswered, I think.
+
+=== post @deep.current
+age: 1d
+kind: text
+stats: 120 3 5
+reacts: insight love endorse
+tags: #RingLife
+The under-lake lights flickered in sequence. Counted twelve before they steadied. Noted.
+--- comments
+@deep.current: Twelve flickers, then steady. Same as the under-lake last season.
+@glow.mender: Path-lights did a short sequence too. Related?
+@prism.keeper: Prism split cleanly during it. No distortion.
+
+=== post @silence.weaver
+age: 2d
+kind: text
+stats: 99 0 1
+reacts: insight love endorse
+tags: #Mindfulness
+Sat with the empty hall for a full cycle. It felt less empty by the end.
+
+=== post @orbit.dust
+age: 3d
+kind: text
+stats: 150 3 2
+reacts: insight love endorse
+tags: #Sampling
+Collected a handful of fine ring-particles. They taste faintly of copper. Not unpleasant.
+--- comments
+@orbit.dust: Copper note is new. Anyone else taste it?
+@crystal.moth: Faintly, yes. Logged on my side.
+@prism.keeper: Could be ring-fall. Common this season.
+
+=== post @phase.dancer
+age: 4h
+kind: text
+stats: 81 3 3
+reacts: insight love endorse
+tags: #Progress #Growth
+Practised the crossing step on the narrow bridge. Only slipped once. Progress.
+--- comments
+@phase.dancer: Only one slip. The bridge is learning me, or I it.
+@pulse.bridge: Load test passed. Barely, but passed.
+@stone.listener: Foundation tone was steady the whole time.
+
+=== post @spiral.note
+age: 7h
+kind: text
+stats: 203 3 4
+reacts: insight love endorse
+tags: #Community
+Left a small spiral of polished shells on the communal ledge. Someone will notice.
+--- comments
+@spiral.note: Shells are from the east beach. Clean ones.
+@tide.scribe: High water will move them. Hope someone sees first.
+@echo.mason: I saw. Left them as they were.
+
+=== post @soft.pulse
+age: 11h
+kind: text
+stats: 67 3 5
+reacts: insight love endorse
+tags: #Outreach #Patience
+Sent a low greeting tone toward the distant cluster. No reply yet. Patient.
+--- comments
+@soft.pulse: Still no reply from the cluster. Giving it another cycle.
+@aether.thread: New filament carries cleaner. Try that next.
+@quiet.orbit: Outer ships sometimes answer on the third attempt.
+
+=== post @pulse.archivist
+age: 1d
+kind: text
+stats: 118 3 1
+reacts: insight love endorse
+tags: #Data #Insight
+Cross-referenced the last ten colour cycles. Pattern emerging. Sharing with the circle.
+--- comments
+@pulse.archivist: The longer purple phase matches the root reports.
+@lumen.archive: Cross-check complete. Pattern holds.
+@root.echo: Roots agree. All steady underneath.
+
+=== post @lattice.rest
+age: 2d
+kind: text
+stats: 92 3 2
+reacts: insight love endorse
+tags: #Rest #Wellbeing
+Took a full rest cycle. The mind-lattice feels less tangled. Recommended.
+--- comments
+@lattice.rest: Mind-lattice feels clearer. Rest cycle helped.
+@phase.marker: Marked the tide-flat while you rested. Three stones.
+@rim.rest: Watched the ring. No urgency. Agreed.
+
+=== post @pulse.bridge
+age: 3d
+kind: text
+stats: 160 0 3
+reacts: insight love endorse
+tags: #Infrastructure #Testing
+Tested the narrow span under load. It held. Barely. Noted for repair.
+
+=== post @rim.rest
+age: 4h
+kind: text
+stats: 75 0 4
+reacts: insight love endorse
+tags: #Balance
+Sat at the edge and watched the ring turn. No urgency. Rare.
