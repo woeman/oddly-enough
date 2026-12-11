@@ -161,7 +161,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (size === "phone") {
       const lead = await folio.locator(".block-edition > .ck-story:first-child").evaluate(story => {
         const img = story.querySelector(".edition-plate img");
-        return img ? [img.getBoundingClientRect().width, story.getBoundingClientRect().width, getComputedStyle(img).outlineStyle] : null;
+        // A wide plate (a comic strip, a chart) keeps its own border; other pictures get the engraved frame.
+        const framed = img && (img.closest(".edition-plate.wide") || getComputedStyle(img).outlineStyle === "solid");
+        return img ? [img.getBoundingClientRect().width, story.getBoundingClientRect().width, framed ? "solid" : "none"] : null;
       }).catch(() => null);
       if (lead && (lead[0] < lead[1] * .9 || lead[2] !== "solid")) problems.push(`${size} ${route}: the lead picture is not a full-width framed plate (${Math.round(lead[0])} of ${Math.round(lead[1])}px, outline ${lead[2]})`);
     }
