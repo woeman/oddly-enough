@@ -29,11 +29,21 @@ const TABS = [
   ["dashboard", "#news", "Dashboard", "Headlines & key figures"],
   ["frameworks", "#news/frameworks", "Frameworks", "Eight lenses on a story"],
 ];
+// The Cedent belongs under Dashboard. If you were reading it before opening Frameworks, the Dashboard
+// tab takes you back to the story and line you had reached (the Cedent page keeps that place up to date).
 export function newsTabs(current) {
-  return `<nav class="news-tabs" aria-label="News sections"><div class="news-tabs-track">${TABS.map(([id, href, name, sub]) =>
-    `<a href="${href}"${id === current ? ' aria-current="page"' : ""}><strong>${name}</strong><span>${sub}</span></a>`).join("")}</div></nav>`;
+  let back = "";
+  try { back = current === "frameworks" && sessionStorage.getItem("news-last") === "cedent" ? sessionStorage.getItem("news-cedent-href") || "" : ""; } catch {}
+  if (!/^#news\/cedent\/[\w-]+(\/\d+(\/block-\d+)?)?$/.test(back)) back = "";
+  return `<nav class="news-tabs" aria-label="News sections"><div class="news-tabs-track">${TABS.map(([id, href, name, sub]) => {
+    const here = id === current || (id === "dashboard" && current === "cedent");
+    const link = id === "dashboard" && back ? back : href;
+    const note = id === "dashboard" && back ? "Back to your place in Cedent" : sub;
+    return `<a href="${link}"${here ? ' aria-current="page"' : ""}><strong>${name}</strong><span>${note}</span></a>`;
+  }).join("")}</div></nav>`;
 }
 export function addTabs(view, current) {
+  try { if (current === "dashboard" || current === "cedent") sessionStorage.setItem("news-last", current); } catch {}
   view.querySelector(":scope > .news-tabs")?.remove();
   view.insertAdjacentHTML("afterbegin", newsTabs(current));
   view.querySelector(".news-tabs [aria-current]")?.scrollIntoView({block: "nearest", inline: "center"});

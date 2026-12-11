@@ -50,6 +50,13 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  // Home: the Cedent label runs across the card, uncut, above the headline.
+  route = "#today";
+  await page.goto(base + route);
+  const kicker = page.locator(".today-cedent .today-kicker");
+  await kicker.waitFor();
+  const [cutBy, share] = await kicker.evaluate(el => [el.scrollWidth - el.clientWidth, el.getBoundingClientRect().width / el.closest(".today-card").getBoundingClientRect().width]);
+  if (cutBy > 1 || share < .8) problems.push(`${size} ${route}: Cedent label is cut off or squeezed (${cutBy}px hidden, ${Math.round(share * 100)}% of the card)`);
   for (const [pageNo, expected] of [[1, 2], [2, 2], [3, 1], [4, 1]]) {
     route = "#news/cedent/no-5/" + pageNo;
     await page.goto(base + route);
@@ -84,19 +91,59 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
         return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1;
       }).map(cell => cell.textContent.trim()));
       if (broken.length) problems.push(`${size} ${route}: table name(s) break across lines: ${broken.join(", ")}`);
-      // The contents list jumps straight to a story further down.
-      const jump = folio.locator(".ck-contents a", {hasText: "Battler"});
-      if (!(await jump.isVisible())) await folio.locator(".ck-contents summary").click();
-      await jump.click();
+      // Figures sit one to a line, name left and value right, with nothing cut off or pushed past the edge.
+      const figs = await folio.locator(".ck-figs li").evaluateAll(rows => rows.filter(row => {
+        const [name, value] = row.children;
+        const range = document.createRange(); range.selectNodeContents(row);
+        const rects = [...range.getClientRects()].filter(r => r.width > 1);
+        // A second line starts below the bottom of the first (the name and the value differ a little in size).
+        return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1 || row.scrollWidth > row.clientWidth + 1 || name.scrollWidth > name.clientWidth + 1 || value.getBoundingClientRect().right > row.getBoundingClientRect().right + 1;
+      }).map(row => row.textContent.trim()));
+      if (!(await folio.locator(".ck-figs li").count())) problems.push(`${size} ${route}: market figures are not set as a figures list`);
+      if (figs.length) problems.push(`${size} ${route}: figure row(s) wrap or are cut off: ${figs.join(" | ")}`);
+      // Sources fold away, closed.
+      const sources = await folio.locator(".ck-sources").evaluateAll(els => [els.length, els.filter(el => el.open).length]);
+      if (!sources[0] || sources[1]) problems.push(`${size} ${route}: sources are not folded into a closed toggle`);
+      // Cards show a small picture beside the heading, so several fit on a screen.
+      const thumbs = await folio.locator(".ck-brief-head img").evaluateAll(imgs => imgs.filter(img => img.getBoundingClientRect().width > 130).length);
+      if (thumbs) problems.push(`${size} ${route}: ${thumbs} card picture(s) are not small thumbnails`);
+      // The Stories strip jumps straight to a story further down, and stays under the news tabs.
+      await folio.locator(".ck-stories summary").click();
+      await folio.locator(".ck-stories-list a", {hasText: "Battler"}).click();
       // Wait for the scroll to settle: a long smooth scroll can outlast a fixed pause.
-      for (let last = -1, i = 0; i < 20; i++) { await page.waitForTimeout(300); const y = await page.evaluate(() => scrollY); if (y === last) break; last = y; }
-      const top = await folio.locator("h2", {hasText: "Battler"}).evaluate(el => el.getBoundingClientRect().top);
-      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)}, hash ${await page.evaluate(() => location.hash)}, scrollY ${await page.evaluate(() => Math.round(scrollY))})`);
+      const settle = async () => { for (let last = -1, i = 0; i < 20; i++) { await page.waitForTimeout(300); const y = await page.evaluate(() => scrollY); if (y === last) break; last = y; } };
+      await settle();
+      const battler = () => folio.locator("h2", {hasText: "Battler"}).evaluate(el => (el.closest(".ck-brief") || el).getBoundingClientRect().top);
+      let top = await battler();
+      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: Stories link did not reach the story (top ${Math.round(top)}, hash ${await page.evaluate(() => location.hash)}, scrollY ${await page.evaluate(() => Math.round(scrollY))})`);
+      const stuck = await page.evaluate(() => {
+        const tabs = document.querySelector("#newsView > .news-tabs").getBoundingClientRect();
+        const strip = document.querySelector("cedent-folio").shadowRoot.querySelector(".ck-stories").getBoundingClientRect();
+        return [Math.round(tabs.bottom), Math.round(strip.top), document.querySelector("cedent-folio").shadowRoot.querySelector(".ck-stories-now").textContent];
+      });
+      if (Math.abs(stuck[0] - stuck[1]) > 2) problems.push(`${size} ${route}: Stories strip is not held under the news tabs (tabs end ${stuck[0]}, strip starts ${stuck[1]})`);
+      if (!/Battler/.test(stuck[2])) problems.push(`${size} ${route}: Stories strip does not name the story on screen (${stuck[2]})`);
+      // Frameworks and back: the Dashboard tab returns to the same story.
+      await page.waitForTimeout(700);
+      await page.goto(base + "#news/frameworks");
+      const back = page.locator("#newsView > .news-tabs a", {hasText: "Dashboard"});
+      await back.waitFor();
+      if (!/\/block-\d+$/.test(await back.getAttribute("href") || "")) problems.push(`${size}: Dashboard tab does not lead back to the Cedent story (${await back.getAttribute("href")})`);
+      await back.click();
+      await folio.locator(".folio-pager span").filter({hasText: "1 / 4"}).waitFor();
+      await settle();
+      top = await battler();
+      if (!(top > -80 && top < 260)) problems.push(`${size}: Dashboard tab did not return to the story being read (top ${Math.round(top)})`);
+    }
+    if (pageNo === 4) {
+      const colophon = await folio.locator(".ck-colophon h2").count();
+      const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();
+      if (!colophon || !listed) problems.push(`${size} ${route}: the colophon is missing or not in the Stories list`);
     }
     // No picture sits beside text: none floats, and a card's picture comes before its text.
     const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
     if (floated) problems.push(`${size} ${route}: ${floated} picture(s) still float beside text`);
-    const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.firstElementChild?.matches(".edition-plate")).length);
+    const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.querySelector(":scope > .ck-brief-head > .edition-plate")).length);
     if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {
       for (const image of images) image.loading = "eager";

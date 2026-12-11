@@ -1,8 +1,8 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=72b3fc5888";
+import {renderFolio} from "./cedent-folio.js?v=df4dec9c24";
 
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=0161eb8a56";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=164e9f84cc";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -49,7 +49,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=fa986db421`, {cache: "no-cache"}).then(response => { // stamp:news-data
+    cache.set(path, fetch(`${path}?v=4ddfd34f51`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -347,7 +347,7 @@ function blocksHTML(blocks, plates = null) {
   const spotNote = (block, index) => block.t === "note" && plates[index] && !plates[index].wide && !plates[index].preview;
   const groups = [];
   for (const [index, block] of blocks.entries()) {
-    if (!groups.length || heading(block, index) || spotNote(block, index)) groups.push([]);
+    if (!groups.length || heading(block, index) || spotNote(block, index) || colophon(block)) groups.push([]);
     groups[groups.length - 1].push([index, block]);
   }
   const brief = group => {
@@ -358,17 +358,37 @@ function blocksHTML(blocks, plates = null) {
   };
   // A section banner (an h2 that introduces the next kicker or headline) stays in the reading column.
   const card = i => brief(groups[i]) && !(groups[i][0][1].t === "h2" && ["k", "h3"].includes(groups[i + 1]?.[0][1].t));
-  // A card shows its one picture first, across the top, and its text underneath.
-  const briefHTML = group => {
+  // A card shows a small picture beside its heading (tap it for the full picture), then its text,
+  // so several cards fit on a phone screen.
+  const briefHTML = (group, small = true) => {
     const [artIndex] = group.find(([index]) => plates[index]);
-    return `<section class="ck-brief">${issuePlate(plates[artIndex])}${blockRunHTML(group, { ...plates, [artIndex]: null })}</section>`;
+    let head = 0;
+    while (head < group.length && ["k", "h2", "h4"].includes(group[head][1].t)) head++;
+    if (!head) head = 1;
+    const rest = { ...plates, [artIndex]: null };
+    return `<section class="ck-brief${small ? "" : " ck-wide"}"><div class="ck-brief-head">${issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${blockRunHTML(group.slice(head), rest)}</section>`;
+  };
+  // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
+  const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview) &&
+    !groups[i].some(([, block]) => ["h3", "art"].includes(block.t) || colophon(block)) && groups[i][0][1].t !== "k");
+  // Market figures first, then the satire (overheard quotes, letters, laments), each as its own set of cards.
+  const market = group => {
+    let head = 0;
+    while (head < group.length && ["k", "h2", "h4", "note"].includes(group[head][1].t) && head < 2) head++;
+    const top = group.slice(0, Math.max(head, 1)).map(([, block]) => block.x || "").join(" ");
+    return (/class="real"|·\s*real\b/.test(top) || group.some(([, block]) => block.t === "table")) && !/quote|letter|overheard|lament/i.test(top);
   };
   let html = "";
   for (let i = 0; i < groups.length;) {
     let j = i;
-    while (j < groups.length && card(j)) j++;
-    if (j - i >= 2) {
-      html += `<div class="ck-briefs">${groups.slice(i, j).map(briefHTML).join("")}</div>`;
+    while (j < groups.length && member(j)) j++;
+    const cards = groups.slice(i, j).filter((_, k) => card(i + k)).length;
+    if (cards >= 2) {
+      const run = groups.slice(i, j).map((group, k) => [group, card(i + k)]);
+      const figures = run.filter(([group]) => market(group)), others = run.filter(([group]) => !market(group));
+      for (const [set, kind] of [[figures, "figures"], [others, "notes"]]) {
+        if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${set.map(([group, small]) => briefHTML(group, small)).join("")}</div>`;
+      }
       i = j;
     } else {
       html += `<section class="ck-story">${blockRunHTML(groups[i], plates)}</section>`;
@@ -378,32 +398,59 @@ function blocksHTML(blocks, plates = null) {
   return html;
 }
 
-// Every story on a page of a block edition, as a list that jumps straight to it.
-function contentsHTML(section, id) {
+// Every story in a block edition, by section, as a drop-down that stays at the top of the screen
+// under the news tabs. Stories on this page jump in place; the rest open their own page.
+function storiesHTML(pages, section, id) {
   const plain = text => String(text).replace(/<[^>]+>/g, "").replace(/\s+·\s.*$/, "").replace(/\s*●\s*/g, " ").trim();
   const cut = text => text.length > 72 ? text.slice(0, 70).replace(/\s+\S*$/, "") + "…" : text;
-  const items = section.blocks.map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3");
-  if (items.length < 3) return "";
-  const href = index => `#news/cedent/${encodeURIComponent(id)}/${section.n}/block-${index}`;
-  const list = items.map(([index, block]) => `<li><a href="${href(index)}" data-jump="block-${index}">${esc(cut(plain(block.x)))}</a></li>`).join("");
-  return `<nav class="ck-contents" aria-label="Stories in this section"><details><summary>In this section <span>${items.length} stories</span></summary><ol>${list}</ol></details></nav>` +
-    `<a class="ck-to-contents" href="#news/cedent/${encodeURIComponent(id)}/${section.n}" data-jump="contents" hidden>Contents</a>`;
+  const href = (n, index) => `#news/cedent/${encodeURIComponent(id)}/${n}/block-${index}`;
+  const groups = pages.map(pg => {
+    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || colophon(block));
+    if (!items.length) return "";
+    const here = pg.n === section.n;
+    return `<li${here ? ' class="here"' : ""}><a class="ck-stories-page" href="#news/cedent/${encodeURIComponent(id)}/${pg.n}"${here ? ' aria-current="page"' : ""}>${esc(pg.shortTitle || pg.title)}</a><ol>${items.map(([index, block]) =>
+      `<li><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
+  }).join("");
+  return `<nav class="ck-stories" aria-label="Stories in this edition"><details><summary><span class="ck-stories-label">Stories</span><span class="ck-stories-now">${esc(section.shortTitle || section.title)}</span></summary><ol class="ck-stories-list">${groups}</ol></details><a class="ck-resume" hidden></a></nav>`;
 }
 
 // A bold label that opens a paragraph ("Chaser", "Sources") gets a line of its own.
 const labelled = text => String(text).replace(/^<b>([^<]{1,30})<\/b>\s*/, '<b class="ck-label">$1</b> ');
 
+// A list whose every line reads "Name · value" (market figures, rates, dates) is set as a table of
+// figures: the name on the left, the value on the right, each row on one line.
+const plainText = html => String(html).replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/gi, "x").trim();
+function figureLine(x) {
+  const at = String(x).indexOf(" · ");
+  if (at < 0) return null;
+  const name = x.slice(0, at), value = x.slice(at + 3);
+  if (/<(q|a)\b|class="pg"/.test(name) || /<a\b/.test(value) || plainText(value).length > 22 || plainText(name).length > 34) return null;
+  return [name, value];
+}
+function listHTML(items) {
+  const figures = items.every(item => !item.plate) && items.map(item => figureLine(item.x));
+  if (figures && figures.every(Boolean)) {
+    return `<ul class="ck-figs">${figures.map(([name, value]) => `<li><span class="ck-fig-name">${name}</span><span class="ck-fig-val">${value}</span></li>`).join("")}</ul>`;
+  }
+  return `<ul>${items.map(item => `<li>${item.plate ? issuePlate(item.plate) : ""}${item.x}</li>`).join("")}</ul>`;
+}
+
+// A note that opens with "Sources" folds away behind a small toggle, so the links don't crowd the story.
+// The colophon closes the edition: its own section, with its heading, glossary and sign-off.
+const colophon = block => block.t === "colophon" || (block.t === "note" && /^\s*<h2>\s*The Colophon/i.test(block.x || ""));
+const sourcesNote = x => /^<b>Sources?<\/b>/.test(String(x));
+
 function blockRunHTML(entries, plates) {
   let html = "", list = null, dl = null;
   const close = () => {
-    if (list) { html += `<ul>${list}</ul>`; list = null; }
+    if (list) { html += listHTML(list); list = null; }
     if (dl) { html += `<dl>${dl}</dl>`; dl = null; }
   };
   for (const [index, block] of entries) {
     const plate = plates?.[index];
     if (block.t === "li") {
       if (dl) close();
-      list = (list || "") + `<li>${plate ? issuePlate(plate) : ""}${block.x}</li>`;
+      (list ||= []).push({x: block.x, plate});
       continue;
     }
     if (block.t === "dt" || block.t === "dd") { if (list) close(); dl = (dl || "") + `<${block.t}>${block.x}</${block.t}>`; continue; }
@@ -419,6 +466,11 @@ function blockRunHTML(entries, plates) {
     else if (block.t === "deck") html += `<p class="ck-deck">${block.x}</p>`;
     else if (block.t === "by") html += `<p class="byline">${block.x}</p>`;
     else if (block.t === "q") html += `<blockquote>${block.x}</blockquote>`;
+    else if (colophon(block)) {
+      html += `<section class="ck-colophon" data-block="block-${index}" id="block-${index}" tabindex="-1">${plate ? issuePlate(plate) : ""}${block.x}</section>`;
+      continue;
+    }
+    else if (block.t === "note" && sourcesNote(block.x)) html += `<details class="ck-sources"><summary>Sources</summary><p class="ck-note">${String(block.x).replace(/^<b>Sources?<\/b>\s*/, "")}</p></details>`;
     else if (block.t === "note") html += `<p class="ck-note">${labelled(block.x)}</p>`;
     else if (block.t === "s") html += `<p class="ck-s">${block.x}</p>`;
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
@@ -503,7 +555,8 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       if (!active()) return;
       if (metadata.layout === "blocks") {
         for (const section of edition.pages) {
-          section.html = `${contentsHTML(section, metadata.id)}<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
+          section.stories = storiesHTML(edition.pages, section, metadata.id);
+          section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
         }
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
