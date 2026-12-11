@@ -814,19 +814,30 @@ const SKETCHES=[
     "description": "An official adjusts a giant civic clock over an unfinished project. Every project delivered on time. We also supply the clock."
   }
 ];
-// In the Event of Survival posters (js/posters.js) join the catalogue so they can be saved and
-// opened in the reader, but they live under their own chip, in volume order, not in the shuffle.
-const POSTER_VOLUMES = (window.ODDLY_POSTERS?.volumes || []).map(volume => ({
-  ...volume,
-  posters: volume.posters.map(poster => ({
-    ...poster,
-    format: "poster",
-    category: "Poster",
-    volume: volume.volume,
-    source: `In the Event of Survival · Vol. ${volume.volume}`,
-    description: `${poster.title}: a retro 1950s Australian poster, number ${Number(poster.num)} of In the Event of Survival`
+// Poster series (js/posters.js for In the Event of Survival, js/posters-tomorrows-australia.js for
+// Tomorrow's Australia) join the catalogue so they can be saved and opened in the reader, but they
+// live under their own chip, series by series in volume order, not in the shuffle.
+const POSTER_SERIES = [
+  {key: "survival", data: window.ODDLY_POSTERS, lede: "Retro 1950s Australian posters", kind: "a retro 1950s Australian poster"},
+  {key: "tomorrow", data: window.ODDLY_POSTERS_TOMORROW, lede: "Retro-futurist posters from 1962's idea of the year 2000", kind: "a retro-futurist Australian poster"}
+].filter(series => series.data?.volumes?.length).map(series => ({
+  ...series,
+  name: series.data.series,
+  volumes: series.data.volumes.map(volume => ({
+    ...volume,
+    series: series.key,
+    posters: volume.posters.map(poster => ({
+      ...poster,
+      format: "poster",
+      category: "Poster",
+      volume: volume.volume,
+      series: series.key,
+      source: `${series.data.series} · Vol. ${volume.volume}`,
+      description: `${poster.title}: ${series.kind}, number ${Number(poster.num)} of ${series.data.series}`
+    }))
   }))
 }));
+const POSTER_VOLUMES = POSTER_SERIES.flatMap(series => series.volumes);
 POSTER_VOLUMES.forEach(volume => SKETCHES.push(...volume.posters));
 const $=s=>document.querySelector(s), feed=$("#feed"), cats=$("#categories");
 // Keep the existing key and strip IDs so earlier saved comics survive the artwork update.
@@ -967,18 +978,24 @@ function render() {
   $("#savedTab")?.classList.toggle("dock-on", filter === "Saved");
 }
 
-// The poster series reads best as a set, so each volume gets its own heading and grid.
+// Each poster series reads best as a set, so it gets its own intro, volume links, headings and grids.
 function posterVolumes() {
-  const jump = `<nav class="poster-jump" aria-label="Poster volumes">${POSTER_VOLUMES.map(v => `<a href="#poster-vol-${v.volume}" data-poster-jump="${v.volume}">Vol. ${v.volume}</a>`).join("")}</nav>`;
-  const intro = `<header class="poster-intro"><p class="poster-kicker">IN THE EVENT OF SURVIVAL</p><p class="poster-lede">Retro 1950s Australian posters, ${POSTER_VOLUMES.reduce((n, v) => n + v.posters.length, 0)} in all, in printed order.</p></header>`;
-  const volumes = POSTER_VOLUMES.map(v => {
-    const first = v.posters[0], last = v.posters[v.posters.length - 1];
-    return `<section class="poster-volume" id="poster-vol-${v.volume}" aria-labelledby="poster-vol-${v.volume}-title">
-      <header class="poster-volume-head"><p class="poster-kicker">VOLUME ${v.volume} · NOS ${Number(first.num)}–${Number(last.num)}</p><h2 id="poster-vol-${v.volume}-title">${esc(v.theme)}</h2><p class="poster-count">${v.posters.length} posters</p></header>
-      <div class="poster-grid">${v.posters.map((s, position) => card(s, SKETCHES.indexOf(s), false, v.volume === POSTER_VOLUMES[0].volume && position < 2)).join("")}</div>
+  const count = volumes => volumes.reduce((n, v) => n + v.posters.length, 0);
+  const firstVolume = POSTER_VOLUMES[0];
+  const seriesNav = POSTER_SERIES.length > 1 ? `<nav class="poster-series-nav" aria-label="Poster series">${POSTER_SERIES.map(series => `<a href="#poster-series-${series.key}" data-poster-jump="series-${series.key}">${esc(series.name)} <span>${count(series.volumes)}</span></a>`).join("")}</nav>` : "";
+  const sections = POSTER_SERIES.map(series => {
+    const intro = `<header class="poster-intro"><p class="poster-kicker">${esc(series.name.toUpperCase())}</p><p class="poster-lede">${esc(series.lede)}, ${count(series.volumes)} in all, in printed order.</p></header>`;
+    const jump = `<nav class="poster-jump" aria-label="${esc(series.name)} volumes">${series.volumes.map(v => `<a href="#poster-vol-${series.key}-${v.volume}" data-poster-jump="vol-${series.key}-${v.volume}">Vol. ${v.volume}</a>`).join("")}</nav>`;
+    const volumes = series.volumes.map(v => {
+      const first = v.posters[0], last = v.posters[v.posters.length - 1], id = `poster-vol-${series.key}-${v.volume}`;
+      return `<section class="poster-volume" id="${id}" aria-labelledby="${id}-title">
+      <header class="poster-volume-head"><p class="poster-kicker">VOLUME ${v.volume} · NOS ${Number(first.num)}–${Number(last.num)}</p><h2 id="${id}-title">${esc(v.theme)}</h2><p class="poster-count">${v.posters.length} posters</p></header>
+      <div class="poster-grid">${v.posters.map((s, position) => card(s, SKETCHES.indexOf(s), false, v === firstVolume && position < 2)).join("")}</div>
     </section>`;
+    }).join("");
+    return `<section class="poster-series" id="poster-series-${series.key}" aria-label="${esc(series.name)}">${intro}${jump}${volumes}</section>`;
   }).join("");
-  return intro + jump + volumes;
+  return seriesNav + sections;
 }
 
 function setFilter(category) {
@@ -1063,7 +1080,7 @@ feed.addEventListener("click", event => {
   const link = event.target.closest("[data-poster-jump]");
   if (!link) return;
   event.preventDefault();
-  $("#poster-vol-" + link.dataset.posterJump)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+  $("#poster-" + link.dataset.posterJump)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
 });
 cats.addEventListener("click", event => {
   const button = event.target.closest("[data-filter]");
