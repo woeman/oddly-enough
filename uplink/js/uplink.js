@@ -117,9 +117,18 @@ function postPicHTML(post) {
   return `<figure class="up-photo"${sized ? ` style="aspect-ratio:${+post.w}/${+post.h}"` : ''}><img src="${esc(url(post.img))}" alt="${esc(post.alt || '')}" loading="lazy" decoding="async" width="${sized ? +post.w : 720}" height="${sized ? +post.h : 720}"></figure>`;
 }
 
+// On a card post (quote, cert, poll, job and so on) Uplink's own picture sits under the card instead of replacing it.
+const CARD_KINDS = new Set(['quote', 'cert', 'poll', 'job', 'chart', 'doc', 'promo']);
+
 function mediaHTML(post, p) {
   const k = post.kind || 'text';
-  if (post.img && k !== 'video' && k !== 'milestone') return postPicHTML(post);
+  if (post.img && CARD_KINDS.has(k)) return cardHTML(post, p) + postPicHTML(post);
+  return cardHTML(post, p);
+}
+
+function cardHTML(post, p) {
+  const k = post.kind || 'text';
+  if (post.img && k !== 'video' && k !== 'milestone' && !CARD_KINDS.has(k)) return postPicHTML(post);
   if (k === 'pic' && post.pic) {
     const sp = signalPic(post.pic);
     if (!sp) return '';
@@ -439,7 +448,7 @@ function onClick(e) {
     votes[pollEl.dataset.poll] = Number(b.dataset.opt);
     save('upVotes', votes);
     const p = data.posts.find(x => x.id === pollEl.dataset.poll);
-    pollEl.outerHTML = mediaHTML(p, profile(p.by));
+    pollEl.outerHTML = cardHTML(p, profile(p.by));
     return;
   }
   if (t.closest('[data-mute]')) return toast(tr('There is no sound. Nobody on Uplink has ever turned the sound on.'));

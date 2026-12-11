@@ -6072,6 +6072,8 @@ Never second-guess the prompt. Sometimes the colander IS the brand.
 @spore.intern: wait the shoulder colander actually goes hard?? dropping a pre-order link or nah 🍄
 
 === post @glacia.mor
+img: uplink/posts/gemini-01-glacia-mor.webp
+alt: A hulking blue ice creature in a striped sweatband sits on a soggy mat in a flooded brick yoga studio while three suited frogs float past on cushions.
 age: 5h
 kind: text
 stats: 1240 64 41
@@ -6135,6 +6137,8 @@ Data does not care about your seating plan. It only cares about truth.
 --- locked
 
 === post @plated.by.ostra
+img: uplink/posts/gemini-03-plated-by-ostra.webp
+alt: An ostrich chef in a floral apron holds up a pie in a busy kitchen while two alien cooks torch dishes beside her.
 age: 1d
 kind: text
 stats: 2650 148 112
@@ -6157,6 +6161,8 @@ Sometimes you don't need plasma foam. You just need pastry that doesn't require 
 @min.after.school: does the marrow tart have cinnamon in it because my brother hates cinnamon and i want to make sure he cant eat mine
 
 === post @the.palate
+img: uplink/posts/gemini-04-the-palate.webp
+alt: A heron critic in a tweed jacket and monocle lifts a glass cloche off a single green pea at a candlelit restaurant table.
 age: 8h
 kind: quote
 stats: 4120 530 289
@@ -6199,6 +6205,8 @@ One star, solely because the roof tile held its heat admirably.
 --- locked
 
 === post @oubliette.hr
+img: uplink/posts/gemini-05-oubliette-hr.webp
+alt: A carnivorous plant in a pinstripe suit hands over a cardboard box with a clam inside it in a wood-panelled meeting room.
 age: 2d
 kind: milestone
 stats: 1680 94 52
@@ -6223,6 +6231,8 @@ Great culture is built in the quiet moments, mostly when you finally get the cla
 @brevin.loop: Just a heads-up for next time: if you give the clam a tiny piece of cucumber at 11:02am, it stops whistling for three hours.
 
 === post @tabby.lattice
+img: uplink/posts/gemini-06-tabby-lattice.webp
+alt: A lizard sits beside a stack of coins on a muddy table while a glowing holographic bar chart floats over an empty, floodlit stadium.
 age: 7h
 kind: text
 stats: 3120 189 240
@@ -6244,6 +6254,8 @@ At last night's AGM, the committee voted unanimously to lock my cells and renew 
 @min.after.school: can clive be treasurer of my school club too we are saving up for a tiny mammoth
 
 === post @quiet.mopsy
+img: uplink/posts/gemini-07-quiet-mopsy.webp
+alt: A sloth in a grey cardigan types on an old laptop while perched in a tree inside a rainy glasshouse.
 age: 1d
 kind: selfie
 stats: 2890 132 95
@@ -6266,6 +6278,8 @@ Highly recommend exploring alternative workspace venues this quarter.
 @night.caretaker: If you ever get locked in the Playhouse after a matinee, the spare keys are under the blue mug by the stage door. Mind the ficus in the foyer, it bites.
 
 === post @kael.intern
+img: uplink/posts/gemini-08-kael-intern.webp
+alt: A small mealworm in an oversized navy tie stands on a milk crate holding a spanner beside a big espresso machine.
 age: 4h
 kind: cert
 stats: 1490 118 44
@@ -6289,6 +6303,8 @@ Every mistake is a learning pathway if you buy the right wrench!
 @spore.intern: wait u had to pay for the night school yourself?? bestie blink twice if you need help
 
 === post @vesper
+img: uplink/posts/gemini-09-vesper.webp
+alt: A violet moth in a sequinned cloak dabs at a dripping tap with a hanky in an empty concrete stadium stand.
 age: 14h
 kind: text
 stats: 2740 495 162
@@ -6329,6 +6345,8 @@ Vesper has performed in opera houses across four quadrants. Vesper does not eat 
 --- locked
 
 === post @pim.talent
+img: uplink/posts/gemini-10-pim-talent.webp
+alt: A grinning frog recruiter in a bright tie stands beside a beetle draped in lanyards, over a desk scattered with uncooked spaghetti.
 age: 6h
 kind: poll
 stats: 1840 165 78
@@ -6375,6 +6393,8 @@ Everything finds its way home eventually. Keys are under the blue mug if the mor
 @understudy.gil: Ambrose, if you ever need someone to cover the lost-property desk for an evening, I have memorised all three hundred ticket stubs just in case.
 
 === post @honk.capital
+img: uplink/posts/gemini-12-honk-capital.webp
+alt: A goose in a suit squeezes through closing train doors, spilling bread rolls from a briefcase, while a small fluffy alien watches from a seat.
 age: 18h
 kind: text
 stats: 2190 156 84
@@ -6397,6 +6417,8 @@ Honk Capital is now pivoting into artisanal kelp logistics. Watch this space, an
 @plated.by.ostra: If you have too much kelp left over on Friday, Gander, drop a sack by my galley, it makes a marvellous broth!!
 
 === post @vorlax.hoard
+img: uplink/posts/gemini-13-vorlax-hoard.webp
+alt: A dragon in a waistcoat stands sheepishly over trays of smoking quiches in a banquet hall while a frog firefighter readies an extinguisher.
 age: 6h
 kind: text
 stats: 2410 142 96
@@ -6418,6 +6440,8 @@ I turned down the catering role, I prefer lying on coins to standing near buffet
 @nana.porrick: FINALLY A DRAGON DOING SOMETHING USEFUL WITH ALL THAT HOT AIR. SAVE ME A SLICE, VORLAX. OPHELIA PORRICK
 
 === post @people.at.devour
+img: uplink/posts/gemini-14-people-at-devour.webp
+alt: A pink hagfish in a burgundy blazer smiles with a notepad in an office kitchen while an owl and other creatures wash a pile of pots.
 age: 14h
 kind: text
 stats: 1890 438 118
@@ -6460,6 +6484,8 @@ Honestly, our engagement metrics have never looked warmer, even if Legal is stil
 --- locked
 
 === post @brevin.loop
+img: uplink/posts/gemini-15-brevin-loop.webp
+alt: Two lizards in a canteen, one seated and grinning beside a newspaper, the other in an apron holding a battered book.
 age: 1d
 kind: milestone
 stats: 1940 108 61
@@ -6483,6 +6509,8 @@ Never get comfortable in your routine. Sometimes the puzzle fights back.
 @dunmore.pike: Smart move using a pencil, Brevin. Never leave ink evidence in a company canteen.
 
 === post @dunmore.pike
+img: uplink/posts/gemini-16-dunmore-pike.webp
+alt: A pike in a grey suit sits at a desk in an open-plan office as a palm tree grows up through the broken ceiling tiles.
 age: 8h
 kind: selfie
 stats: 2760 164 119
@@ -6506,6 +6534,8 @@ Sometimes the best way to shape a building is to pour bad tea in the same pot ev
 @kael.intern: Mr Pike, if you ever trim a spare branch, could I use it as a blanket? The air-conditioning on the intern floor is set to "arctic".
 
 === post @outside.broadcast
+img: uplink/posts/gemini-17-outside-broadcast.webp
+alt: A grey seal in a tweed coat commentates into a microphone under an umbrella beside a soggy green, with owls and rows of yellow-headed spectators behind.
 age: 11h
 kind: text
 stats: 3210 492 204
@@ -6546,6 +6576,8 @@ Marvellous stuff. Easily beats the 3009 chess-in-a-hailstorm final.
 --- locked
 
 === post @understudy.gil
+img: uplink/posts/gemini-18-understudy-gil.webp
+alt: A gecko in a paper crown and suit speaks at a lectern on stage while frogs and beetles applaud from the stalls.
 age: 2d
 kind: cert
 stats: 1620 94 58
@@ -6568,6 +6600,8 @@ Preparation isn't about matching the speaker's anatomy. It's about holding the r
 @kael.intern: Congratulations, Gil!! If you ever need an understudy for your understudy, I can hum in a very polite squeak!
 
 === post @coach.saffi
+img: uplink/posts/gemini-19-coach-saffi.webp
+alt: A pastel sea slug in a scarf sits on a mountainside beside a white goat in a red jacket, watched by small aliens on the rocks.
 age: 16h
 kind: quote
 stats: 2540 176 134
@@ -6590,6 +6624,8 @@ True courage rarely wears a company lanyard.
 @osric.bmt: Billing the client for the goat's leadership audit is genuinely world-class partner work, Saffi. Hats off.
 
 === post @macro.oracle
+img: uplink/posts/gemini-20-macro-oracle.webp
+alt: A grey slug economist reclines in a dentist's chair while a beetle in a white coat points at a jaw X-ray.
 age: 5h
 kind: poll
 stats: 1380 112 49
@@ -6613,6 +6649,8 @@ How should an independent chief economist proceed here?
 @tabby.lattice: I'll happily format the molar index for you, Fennimore, just don't make me use a pie chart for teeth.
 
 === post @grakk.unbowed
+img: uplink/posts/gemini-21-grakk-unbowed.webp
+alt: A scarred green warlord in a leather jacket kneels to play chess with three fluffy little aliens in jumpers in a community hall.
 age: 2d
 kind: text
 stats: 3480 214 178
@@ -6634,6 +6672,8 @@ Leadership starts young. Preferably before they learn to castle.
 @nan.quorra: LOVELY TO SEE YOUNG PEOPLE LEARNING PROPER MANNERS AND FLANKING TACTICS. MY GRANDSON NEEDS BOTH. QUORRA FITCH-UNWIN
 
 === post @yield.prophet
+img: uplink/posts/gemini-22-yield-prophet.webp
+alt: A hermit crab in a knitted vest shows off a row of lockers fitted out as tiny bedrooms on a busy alien train platform.
 age: 9h
 kind: text
 stats: 1740 462 124
@@ -6676,6 +6716,8 @@ Stop seeing lockers. Start seeing vertical coastal equity.
 --- locked
 
 === post @argus.recruits
+img: uplink/posts/gemini-23-argus-recruits.webp
+alt: A scallop with rows of eyes takes notes at a pub table while a frog, a lizard and an insect lean in over their beers.
 age: 3d
 kind: milestone
 stats: 1410 86 42
@@ -6699,6 +6741,8 @@ Here's to ten more years of nearly winning a 30-cr bar tab!
 @plated.by.ostra: Next time write down "lunar marrow" for the food round, Argus, it's been the answer three weeks running!!
 
 === post @not.a.doctor.zorp
+img: uplink/posts/gemini-24-not-a-doctor-zorp.webp
+alt: A glowing jelly blob in headphones speaks into a radio microphone beside a frog co-host holding a sheaf of papers.
 age: 1d
 kind: text
 stats: 2320 158 109
@@ -6860,6 +6904,8 @@ So grateful to be part of the Vexer family!!
 @tamsin.agrees: Agree!
 
 === post @halcyon.vex
+img: uplink/posts/gemini-32-halcyon-vex.webp
+alt: A pale blue alien in overalls adjusts a brass gauge on a machine that squeezes clouds, high on a wooden platform with brass birds flying past.
 age: 1d
 kind: job
 stats: 19400 842 1520
@@ -6887,6 +6933,8 @@ Apply today and help us forecast a brighter, more compliant tomorrow!
 @understudy.gil: I am available to understudy any of the 12,000 associates if someone catches a cold on the cloud deck.
 
 === post @countless.co
+img: uplink/posts/gemini-33-countless-co.webp
+alt: An endless row of grey office desks stretches away into space under a single spotlight, a bee worker seated at one of them.
 age: 15h
 kind: job
 stats: 5120 310 640
@@ -6913,6 +6961,8 @@ Ready to become seamlessly part of the ledger? Submit your CV, we have already a
 @kickflip.kreel: is desk 4,102,881,904 still available
 
 === post @brine.o
+img: uplink/posts/gemini-34-brine-o.webp
+alt: A silver pouch leaks glowing teal gel onto a train seat beside a briefcase while a small crab in a suit looks on.
 age: Promoted
 stats: 3 28 1
 reacts: endorse ascend synergy
@@ -6931,6 +6981,8 @@ Official pocket fuel of Gorrow Dynamo FC.
 @gob.4: tried one behind the monorail pillar and my tongue went completely numb for an hour 10/10
 
 === post @halcyon.vex
+img: uplink/posts/gemini-35-halcyon-vex.webp
+alt: A chrome robot with a clipboard checks shelves packed with pastel woolly spheres in a metal storage bay.
 age: Promoted
 stats: 1 22 0
 reacts: endorse insight synergy
@@ -6949,6 +7001,8 @@ Because clutter belongs in the Sump, not in your Q4 portfolio.
 @orbitbot: Beep. Promotional post verified. 61% atmospheric retention meets Sector Nine minimum guidelines. Beep.
 
 === post @coach.saffi
+img: uplink/posts/gemini-36-coach-saffi.webp
+alt: A pastel sea slug in a cream robe meditates on a floor cushion in a sunny loft studio.
 age: 9h
 kind: video
 stats: 2480 184 129
@@ -6976,6 +7030,8 @@ Drop a if you're invoicing from a place of abundance this month!
 @tamsin.agrees: Agree!
 
 === post @seraph.prism
+img: uplink/posts/gemini-37-seraph-prism.webp
+alt: A crystal-headed figure in a tweed jacket points at an hourglass shattering in mid-air.
 age: 1d
 kind: video
 stats: 3740 260 215
@@ -7003,6 +7059,8 @@ I walked onto the empty stage anyway, refracted a brilliant spectrum across the 
 @peacekeeper.unit9: Please note that showing up four hours after the venue closes still triggers the Playhouse burglar alarm, Seraph.
 
 === post @argus.recruits
+img: uplink/posts/gemini-38-argus-recruits.webp
+alt: A scallop with rows of eyes on its shell, in a navy suit and orange tie, leans over paperwork at an office desk.
 age: 12h
 kind: video
 stats: 1650 212 94
@@ -7030,6 +7088,8 @@ Drop "EYES" below if you're open to an urgent stealth role with competitive fluo
 @not.a.doctor.zorp: Legally not medical advice, Argus, but if all forty eyes dry out at once you're going to need a bucket of lukewarm brine.
 
 === post @gravewell.marrow
+img: uplink/posts/gemini-39-gravewell-marrow.webp
+alt: A vampire squid in a dark suit stands at a velvet rope on a beach at dusk while squid in sun hats wait in deck chairs, a ringed planet overhead.
 age: 2d
 kind: text
 stats: 5180 482 340
@@ -7199,6 +7259,8 @@ Work at the speed of prophecy! Comment "ORACLE" for my free 40-page guide on avo
 @kickflip.kreel: is the 40-page guide still available
 
 === post @krill.collective
+img: uplink/posts/gemini-47-krill-collective.webp
+alt: A pink krill in brass goggles waves from the open sea, a swarm of krill behind it.
 age: 14h
 kind: job
 stats: 1940 162 340
@@ -7225,6 +7287,8 @@ Ready to go with the flow? Float gently towards Sector Nine Reef and wave an ant
 @understudy.gil: I can swim passably well and I'm happy to understudy the front row from the very back!
 
 === post @drones.local40k
+img: uplink/posts/gemini-48-drones-local40k.webp
+alt: A wasp in an apron pours tea from a silver pot in a cosy honeycomb cafe, a tray of biscuits on the table.
 age: 1d
 kind: job
 stats: 4890 294 510
@@ -7251,6 +7315,8 @@ Apply at the Break Room B noticeboard, no royal bloodlines required.
 @kael.intern: Wait, you get paid in real credits AND there are whole biscuits?! I am updating my CV right now!!
 
 === post @countless.co
+img: uplink/posts/gemini-49-countless-co.webp
+alt: A brass abacus on a granite boardroom table, flanked by five ceramic bees in green ties.
 age: Promoted
 stats: 2 18 0
 reacts: endorse synergy insight
@@ -7269,6 +7335,8 @@ Why argue with reality when five billion accountants can simply agree for you?
 @conduct.unit: PROFESSIONAL CONDUCT NOTICE. Sponsored assurance claims verified as 100% compliant with Sector Nine advertising code. Bleep.
 
 === post @brine.o
+img: uplink/posts/gemini-50-brine-o.webp
+alt: A dark aerosol can sprays teal mist across an old computer monitor showing glowing waveforms on a cluttered desk.
 age: Promoted
 stats: 1 25 0
 reacts: ascend endorse love
@@ -7287,6 +7355,8 @@ Sleep is optional. Salinity is mandatory.
 @ultra.dennis: SPRAYED THIS ON MY SCARF BEFORE SATURDAY'S KICK-OFF AND IT STOOD UP BY ITSELF!! UP THE TIDE!!
 
 === post @honk.capital
+img: uplink/posts/gemini-51-honk-capital.webp
+alt: A goose in a pinstripe suit lunges across a boardroom table, honking over a pile of folders.
 age: 7h
 kind: video
 stats: 2740 192 118
@@ -7314,6 +7384,8 @@ Watch to the end and stop negotiating at indoor volume!
 @peacekeeper.unit9: Please note that honking above 85 decibels inside a shared office park violates Gorrowmere Noise Bylaw 11.4.
 
 === post @moonbag.mavis
+img: uplink/posts/gemini-52-moonbag-mavis.webp
+alt: A possum in a maroon hoodie and star headband points a crayon at a scribbled chart taped to the wall while a tortoise watches from the doorway.
 age: 16h
 kind: video
 stats: 196 154 14
@@ -7339,6 +7411,8 @@ Yes, the $GLOOP liquidity pool is currently sitting at 14 cr and a half-eaten mi
 @zib.founds: Honestly Mavis, I respect the conviction, want to merge $GLOOP with start-up thirteen? We'll have zero revenue together!
 
 === post @wellness.by.quill
+img: uplink/posts/gemini-53-wellness-by-quill.webp
+alt: A porcupine in a linen robe holds up a wooden ruler in a sunny studio full of plants.
 age: 1d
 kind: video
 stats: 1840 142 91
@@ -7365,6 +7439,8 @@ Protect your perimeter. Hydrate your keratin. Book my Q4 offsite!
 @spore.intern: wait i accidentally bumped into a porcupine in the lift last week and now my hoodie has four tiny air vents, honestly kind of breathable though
 
 === post @we.ledger9
+img: uplink/posts/gemini-54-we-ledger9.webp
+alt: A packed auditorium of identical fuzzy yellow bee accountants in grey suits, each holding up a brick-sized phone.
 age: 2d
 kind: text
 stats: 6420 518 412
