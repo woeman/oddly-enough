@@ -41,6 +41,15 @@ export async function showToday(view, {sketches = [], openComic} = {}) {
   const lead = stories.find(s => s.tldr) || null;
   const figure = desk?.metrics?.[0];
   const comic = comicOfTheDay(sketches);
+  // The Cedent card's picture: the desk's lead art for this issue, or else the issue's first front-page plate,
+  // so every new edition has a picture here with nothing set by hand.
+  let leadArt = desk?.leadArt && edition && desk.edition === edition.id ? {src: desk.leadArt, width: 1250, height: 833} : null;
+  if (!leadArt && edition?.layout === "blocks") {
+    const issue = await getJSON(`./data/cedent/${encodeURIComponent(edition.id)}.json`).catch(() => null);
+    const plates = issue?.pages?.[0]?.plates || {};
+    const first = Object.keys(plates).map(Number).filter(Number.isFinite).sort((a, b) => a - b).map(n => plates[n]).find(p => p?.src);
+    if (first) leadArt = first;
+  }
 
   const cards = [];
   if (comic) cards.push(`<article class="today-card today-comic">
@@ -51,7 +60,7 @@ export async function showToday(view, {sketches = [], openComic} = {}) {
       <p class="today-links"><button type="button" class="today-link" data-open-comic="${esc(comic.id)}">Read it</button> <a class="today-link" href="#comics">The whole feed →</a></p>
     </article>`);
   if (edition) cards.push(`<article class="today-card today-cedent">
-      ${desk?.leadArt && desk.edition === edition.id ? `<a class="today-plate" href="#news/cedent/${esc(edition.id)}" tabindex="-1" aria-hidden="true"><img src="${esc(desk.leadArt)}" alt="" width="1250" height="833" loading="lazy"></a>` : slot("today-cedent", "1250x833", "Cedent front-page engraving for the newest issue")}
+      ${leadArt ? `<a class="today-plate" href="#news/cedent/${esc(edition.id)}" tabindex="-1" aria-hidden="true"><img src="${esc(leadArt.src)}" alt="" width="${esc(leadArt.width || 1250)}" height="${esc(leadArt.height || 833)}" loading="lazy"></a>` : slot("today-cedent", "1250x833", "Cedent front-page engraving for the newest issue")}
       <p class="today-kicker">Cedent ${esc(edition.no)} · ${esc(edition.date)}</p>
       <h2><a href="#news/cedent/${esc(edition.id)}">${esc(edition.lead)}</a></h2>
       <p class="today-links"><a class="today-link" href="#news">Dashboard →</a></p>

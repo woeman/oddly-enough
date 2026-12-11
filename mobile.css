@@ -213,9 +213,15 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
   /* Today: pictures, titles and one link each. */
   #todayView :is(.today-head,.today-dek,.today-call,.today-doomer > p:not([class]),.today-figure > p:not([class]),.today-more) { display:none !important; }
   #todayView .today-card { padding:10px 0; }
-  #todayView .today-cedent { display:grid; grid-template-columns:110px 1fr; gap:0 10px; align-items:start; }
-  #todayView .today-cedent .today-plate { grid-row:1 / span 3; margin:0; }
-  #todayView .today-cedent .today-plate img { aspect-ratio:1; }
+  /* Cedent: the label across the top, then a small square picture beside the headline. */
+  #todayView .today-cedent { display:grid; grid-template-columns:96px minmax(0,1fr); grid-template-areas:"kick kick" "art head" "art links"; gap:4px 12px; align-items:start; }
+  #todayView .today-cedent .today-kicker { grid-area:kick; margin:0 0 2px; }
+  #todayView .today-cedent :is(.today-plate,.today-art.has-art) { grid-area:art; margin:0; }
+  #todayView .today-cedent h2 { grid-area:head; margin:0; }
+  #todayView .today-cedent .today-links { grid-area:links; margin:0; }
+  #todayView .today-cedent:not(:has(.today-plate,.today-art.has-art)) { grid-template-columns:minmax(0,1fr); grid-template-areas:"kick" "head" "links"; }
+  #todayView .today-cedent .today-plate img, #todayView .today-cedent .today-art.has-art { aspect-ratio:1; width:96px; height:auto; object-fit:cover; }
+  html[data-theme] #todayView .today-cedent .today-kicker { white-space:normal; }
   #todayView .today-cedent h2 { font-size:16px; line-height:1.3; }
   #todayView .today-line { font-size:16px !important; line-height:1.35 !important; }
   #todayView .today-figure { display:grid; grid-template-columns:auto 1fr; gap:0 12px; align-items:baseline; }
