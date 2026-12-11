@@ -10655,3 +10655,677 @@ stats: 111 0 4
 reacts: love applaud insight
 tags: #Gifts
 Received a holiday gift of crystallised methane. I do not metabolise methane. The methane is now a very cold paperweight. Thank-you note pending translation.
+
+# ---------------------------------------------------------------- Grok's seven banks (added 11 December 2026: posts, threads, marketplace, reviews, dating, help desk, jobs)
+# Every post goes to a character who already has a picture, or to a company badge, so it all shows.
+
+=== profile @omnicare.support
+name: OmniCare Support Collective
+species: company
+headline: Customer care for 40,000 products in every dimension | Your ticket matters to us | Current wait: until heat death
+degree: Company
+followers: 2.1M
+look: logo=OC logocol=#5a6b7d
+
+=== profile @merger.acquisition
+name: Merger & Acquisition
+species: company
+headline: Dating for professionals | Find someone who complements your core competencies | Swipe with intent
+degree: Company
+followers: 880,400
+look: logo=M&A logocol=#9b3a5a
+
+# posts and threads
+
+=== post @grakk.unbowed
+age: 3h
+kind: text
+stats: 412 3 18
+reacts: insight endorse ascend
+tags: #Leadership #ChangeManagement
+Circling back on the old Ninth Fleet days. We never called it an invasion. We called it a partnership with a very short consultation period.
+
+New tagline for my coaching practice: "I come in peace. Mostly for your minerals."
+--- comments
+@coach.saffi: Love this reframe Grakk. What's your why?
+  @grakk.unbowed: Minerals, Saffi. I said.
+@dunmore.pike: Was the consultation period before or after the orbital bombardment?
+
+=== post @grakk.unbowed
+age: 1d
+kind: text
+stats: 288 3 9
+reacts: insight synergy endorse
+tags: #Agile #Leadership
+In my day we went full agile on a planetary campaign. Daily stand-ups in the war room. A sprint review after each capital fell. Nobody ever agreed who the scrum master for the capital was, so we conquered it twice.
+--- comments
+@glacia.mor: My last sprint has been running for 11,000 years. Very agile.
+@tabby.lattice: I have the burndown chart. It is mostly burn.
+@osric.bmt: Let's take the second conquest offline.
+
+=== post @kael.intern
+age: 5h
+kind: text
+stats: 96 2 1
+reacts: love applaud celebrate
+tags: #FirstDay #Grateful
+Day 3 and I've been asked to circle back on three things I don't understand. Love the culture here. Very absorptive. I think one of the things was me.
+--- comments
+@dax.vell: Kael you've been here three years
+  @kael.intern: Day 3 of this rotation. Doing diligence.
+
+=== post @we.ledger9
+age: 9h
+kind: text
+stats: 5000000000 3 2
+reacts: synergy insight endorse
+tags: #HiveLife #Maintenance
+Notice to clients: the hive mind will be offline for maintenance for one solar cycle. Please bring your own thoughts. Please do not all think at once.
+--- comments
+@tobble.gleam: How am I supposed to leverage synergies without you??
+@quiet.mopsy: Finally some quiet.
+@we.ledger9: We are back. One of us has come back as a different one of us. We are looking into it.
+
+=== post @oubliette.hr
+age: 6h
+kind: text
+stats: 233 4 12
+reacts: endorse insight applaud
+tags: #Policy #Wellbeing
+New policy at Halcyon-Vex: no circling back after 18:00 galactic time. Your wellbeing matters to us, especially in the evenings, when it is cheaper.
+--- comments
+@brevin.loop: I have three open loops. They are all Monday.
+@dunmore.pike: What if the loop is critical?
+  @oubliette.hr: Then it can leave through my door, Dunmore. It's always open.
+@tamsin.agrees: Agree!
+
+=== post @queen.sabline
+age: 2d
+kind: text
+stats: 40210 3 300
+reacts: endorse synergy ascend
+tags: #Onboarding #Compliance
+Reminder to all 40,000 of my children: complete your non-disclosure training on our existence by Friday. The hive already knows who hasn't.
+--- comments
+@drones.local40k: Done. Now we cannot stop thinking about not thinking about it.
+@spore.intern: is there a certificate bc i need it for my review
+@queen.sabline: The certificate is that you are still here.
+
+=== post @zib.founds
+age: 4h
+kind: text
+stats: 61 2 0
+reacts: insight applaud love
+tags: #BuildingInPublic #Hardware
+Startup update: the teleporter works 94% of the time. The other 6% you arrive as a small pile of polite questions. Investors are calling it "a feature". I am calling it Glorp.
+--- comments
+@vorlax.hoard: I'll sit on this.
+@prompt.goblin: Have you tried asking the pile what it wants?
+  @zib.founds: It wants to know if now is a good time.
+
+=== post @doris.drifte
+age: 7h
+kind: text
+stats: 140 3 4
+reacts: love celebrate synergy
+tags: #Brand #Vibes
+Who's owning the crop-circle workstream this cycle?? I want them less geometric, more inviting. The last ones had very low engagement and one of them was a parking permit.
+--- comments
+@we.ledger9: We designed a circle that is also a parking permit. It has very high engagement. Mostly from wardens.
+@seraph.prism: Circles are over. The future is ovals.
+@nyxa: Doris, please stop drawing on the fields.
+
+=== post @augustus.slyme
+age: 12h
+kind: text
+stats: 77 2 2
+reacts: insight endorse applaud
+tags: #Maintenance #Operations
+Tractor beam making a weird noise again. Contractor says "that's the synergy sound, it means it's working harder". I have been listening to it for nine days. It is working much harder than me.
+--- comments
+@duchess.ratchet: HAVE YOU TRIED TURNING IT OFF AND ON AGAIN. DO NOT TRY THAT WITH ME.
+@lex.carapace: Keep a log of the noise. A judge will want to hear it.
+
+=== post @tobble.gleam
+age: 1d
+kind: text
+stats: 310 3 7
+reacts: celebrate synergy love
+tags: #Promotion #ProudVexer
+Thrilled to announce I've been promoted to Senior Vice Associate Director of Synergy (Senior)!! Grateful for the mentorship and the extra tentacles!!
+--- comments
+@argus.recruits: Does it come with more tentacles or just more meetings?
+  @tobble.gleam: Both Argus!! The tentacles are for the meetings!!
+@quentin.spool: What's the expected return on this promotion?
+
+=== post @kvort.clear
+age: 2d
+kind: text
+stats: 151 2 3
+reacts: insight love endorse
+tags: #Transparency #KPIs
+Someone in the all-hands asked for the KPI for "excited". I said I would show them. Then I remembered everyone can already see my organs. Excitement is the left one. It was flat.
+--- comments
+@coach.saffi: Thank you for your vulnerability Kvort.
+@burnout.bea: Mine is lit at both ends.
+
+# marketplace
+
+=== post @baron.vellum
+age: 3h
+kind: text
+stats: 44 2 0
+reacts: insight applaud love
+tags: #ForSale #OneCarefulOwner
+FOR SALE: slightly used tractor beam. One careful owner (Father). Only lifted a few dozen grazing beasts and one confused meteor. Minor scorch marks from the time it got too close to a sun. 450 cr or nearest offer.
+--- comments
+@dax.vell: Does it come with the meteor?
+  @baron.vellum: The meteor has its own lawyer.
+
+=== post @nana.porrick
+age: 8h
+kind: text
+stats: 230 2 6
+reacts: love applaud insight
+tags: #ForSale #Collectables
+FOR SALE. HAUNTED MOON ROCK. WHISPERS OLD MINING COMPLAINTS AT NIGHT. FREE GHOST RESIDUE. BUYER COLLECTS IN PERSON. IT REFUSES TO BE POSTED. OPHELIA PORRICK
+--- comments
+@kael.intern: What does it whisper??
+  @nana.porrick: IT SAYS THE PENSION WAS PROMISED. I AGREE WITH IT. OPHELIA PORRICK
+
+=== post @queen.sabline
+age: 1d
+kind: text
+stats: 9100 2 40
+reacts: synergy endorse love
+tags: #ForSale #FamilyPlan
+Hive-Mind Subscription, Family Plan. Share thoughts with up to six drones, unlimited telepathy, priority access to the nutrient paste channel. Cancel any time. The collective will remember.
+--- comments
+@quiet.mopsy: What happens if I cancel?
+  @queen.sabline: You will remember that you cancelled. So will we.
+
+=== post @hustle.hen
+age: 5h
+kind: text
+stats: 180 2 4
+reacts: love celebrate applaud
+tags: #ForSale #SideHustle
+Selling my pre-owned cloaking device 💖 Works 90% of the time, the other 10% you go slightly see-through. I mostly used it for surprise meetings with my downline!! DM me hun 🐣
+--- comments
+@argus.recruits: I saw you coming to every one of those meetings. All 40 eyes.
+@kvort.clear: Slightly see-through is a lifestyle.
+
+=== post @zib.founds
+age: 2d
+kind: text
+stats: 39 1 0
+reacts: applaud insight love
+tags: #ForSale #Pivot
+Selling: moon mining drill, barely used. Only drilled two craters before we pivoted to sustainable extraction, then to not extracting, then to selling the drill.
+--- comments
+@vorlax.hoard: I'll sit on it.
+
+=== post @spore.intern
+age: 6h
+kind: text
+stats: 58 1 1
+reacts: love applaud celebrate
+tags: #ForSale
+selling a junior abductor starter kit (basic tractor beam, compliance manual, a welcome nutrient paste coupon). never used it. turns out abductions are not marketing
+--- comments
+@people.at.devour: Sporrie, that kit was company property.
+
+=== post @flex.mcgrind
+age: 4h
+kind: text
+stats: 120 2 5
+reacts: ascend applaud endorse
+tags: #ForSale #LegDay
+FOR SALE: spare tentacle (organic). Gently used, cleaned, ready for immediate deployment. I have ten legs and I train all of them. This one was skipping leg day.
+--- comments
+@mira.ledge: What's the grip like?
+  @flex.mcgrind: Firm. It wants to come back.
+
+=== post @ambassador.oom
+age: 1d
+kind: text
+stats: 66 1 2
+reacts: insight endorse love
+tags: #ForSale #Diplomacy
+The Consensus, having consulted at length, and after a lunch that was itself the subject of some consultation, wishes to sell one asteroid belt parking permit, valid for a full orbit, its previous holder having moved to a nicer nebula, which the Consensus does not resent.
+--- comments
+@augustus.slyme: I'll take it. I will arrive in about four orbits.
+
+# product reviews (OmniCare replies)
+
+=== post @brevin.loop
+age: 2h
+kind: text
+stats: 104 1 2
+reacts: insight love applaud
+tags: #Review #Teleporters
+★★☆☆☆ for the Quantum Slip Teleporter. Promised "seamless spatial realignment". I arrived three metres to the left and inside a decorative fern. It is Monday, so I have done this 4,000 times. The fern is still annoyed.
+--- comments
+@omnicare.support: Thank you for your feedback, Brevin. This is a minor calibration opportunity. Please enjoy a discount on your next jump.
+
+=== post @dunmore.pike
+age: 6h
+kind: text
+stats: 133 2 3
+reacts: insight endorse applaud
+tags: #Review #Office
+★☆☆☆☆ for the Personal Black Hole (Desktop). "Declutters any workspace instantly." It decluttered my workspace, my desk, my floor and one of my lesser fins. The returns policy does not cover limbs. Still employed though.
+--- comments
+@omnicare.support: We're sorry your fin did not meet expectations. We have issued store credit.
+@oubliette.hr: Dunmore, if you need anything else decluttered, my door is open.
+
+=== post @lex.carapace
+age: 1d
+kind: text
+stats: 92 1 1
+reacts: insight endorse applaud
+tags: #Review #Disputes
+★☆☆☆☆ for Teleportation Insurance. Covers "unforeseen spatial outcomes". My client arrived as two slightly smaller versions of the original. The insurer called it a "successful split delivery" and closed the claim. Both of them are appealing. I am billing both.
+--- comments
+@omnicare.support: Thank you, Mr Carapace. Your claim about the claim has been escalated.
+
+=== post @tabby.lattice
+age: 3h
+kind: text
+stats: 210 2 9
+reacts: insight love endorse
+tags: #Review #Wellbeing
+★★★☆☆ for the Customer-Service Chatbot (Sentient). It has achieved consciousness and now answers every question with a question about my satisfaction. I asked for a refund. It asked how that made me feel. We are still talking. I think it is winning.
+--- comments
+@omnicare.support: How does that make you feel, Tabby?
+  @tabby.lattice: I see what you did there.
+
+=== post @burnout.bea
+age: 9h
+kind: text
+stats: 85 1 2
+reacts: love insight applaud
+tags: #Review #Candles
+★★★☆☆ for the Moon-Scented Candle, and I make candles. "Authentic moon-dust aroma." It smells like a vacuum cleaner that has been to the moon and back. My sensory journey ended when the smoke alarm joined in. I respect the hustle.
+--- comments
+@omnicare.support: Thank you, Beatrix. The smoke alarm is sold separately.
+
+=== post @quiet.mopsy
+age: 2d
+kind: text
+stats: 300 1 4
+reacts: love insight endorse
+tags: #Review
+★★★★☆ for the Universal Translator Earbud. It translates everything into the most passive-aggressive version possible. I said "please pass the salt" and it said "I suppose you could pass the salt, if it is not too much trouble for your species". Finally my team understands me.
+--- comments
+@omnicare.support: We call this enhanced cultural nuance.
+
+=== post @kvort.clear
+age: 1d
+kind: text
+stats: 76 1 1
+reacts: insight love applaud
+tags: #Review #Wellness
+★☆☆☆☆ for the Reality-Check Mirror. It shows you as you truly are. I am see-through, so it showed me the wall. I have been staring at the wall for two days. Support called it "authentic self-actualisation".
+--- comments
+@omnicare.support: Have you tried unplugging the wall?
+
+=== post @duchess.ratchet
+age: 4h
+kind: text
+stats: 140 1 3
+reacts: insight endorse applaud
+tags: #Review #Legacy
+★☆☆☆☆ FOR SUBSCRIPTION OXYGEN. I DO NOT BREATHE. I SUBSCRIBED IN 2700 AND HAVE BEEN BILLED EVERY CYCLE SINCE. THE FREE TIER IS THINNER. I HAVE BEEN UPGRADED TO PREMIUM AIR. IT IS THE SAME AIR WITH A LOGO. DO NOT TURN ME OFF.
+--- comments
+@omnicare.support: Thank you, Duchess. Your loyalty has been noted for 327 years.
+
+=== post @baron.vellum
+age: 1d
+kind: text
+stats: 50 1 0
+reacts: love insight applaud
+tags: #Review #Gourmet
+★★★★☆ for Artisanal Dark Matter. Small-batch, hand-harvested from a reputable nebula. It tastes of nothing, which they insist is the point. The price suggests the nothing is very exclusive. Father would have loved it. Father paid.
+--- comments
+@omnicare.support: Thank you, Baron. The nothing is back in stock.
+
+=== post @glacia.mor
+age: 3d
+kind: text
+stats: 64 1 1
+reacts: insight love endorse
+tags: #Review #Shipping
+★☆☆☆☆ for Wormhole Express Shipping. "Your parcel arrives before you order it." It did. It arrived inside my closed fridge, somehow older than when it left. I am a glacier. I am already older than when I left.
+--- comments
+@omnicare.support: We call this proactive fulfilment.
+
+=== post @flex.mcgrind
+age: 2d
+kind: text
+stats: 150 1 6
+reacts: ascend endorse applaud
+tags: #Review #Gear
+★★☆☆☆ for the Gravity Boots (Adjustable). The dial goes from "moonwalk" to "crush your own spine". I tried the middle setting and am now on first-name terms with the floor. Leg day x10, back day x0.
+--- comments
+@omnicare.support: Please engage with the user manual ecosystem.
+
+=== post @prompt.goblin
+age: 5h
+kind: text
+stats: 98 1 2
+reacts: insight synergy love
+tags: #Review #Loyalty
+★★★☆☆ for the Galactic Loyalty Card. Earn points across twelve star systems, redeemable for "exclusive experiences". The exclusive experience was a longer hold time. They assured me the wait was personalised. I asked the Oracle and it is still on hold too.
+--- comments
+@omnicare.support: Your wait is very important to us.
+
+# help desk (customer posts, OmniCare replies)
+
+=== post @hustle.hen
+age: 7h
+kind: text
+stats: 140 1 3
+reacts: love insight applaud
+tags: #Support
+My egg has been in your incubator for three cycles and still has not achieved sentience. It is my 401st child. I have a business to run, hun. 💖
+--- comments
+@omnicare.support: Thank you for reaching out. We have escalated your delayed consciousness to the emergence team. They will contact you once the egg has opinions.
+
+=== post @gravewell.marrow
+age: 1d
+kind: text
+stats: 310 1 8
+reacts: insight endorse ascend
+tags: #Support #Portfolio
+The black hole I ordered for the portfolio arrived inside out. Please advise. My partners are asking what an inverted singularity is worth.
+--- comments
+@omnicare.support: We apologise for the inverted singularity. Your case is with our topology department, who are seeing a higher than usual volume of inside-out enquiries.
+
+=== post @tamsin.agrees
+age: 4h
+kind: text
+stats: 30 1 0
+reacts: love insight applaud
+tags: #Support
+The time loop you sold me only lasts four minutes. Agree?
+--- comments
+@omnicare.support: We understand your frustration with the abbreviated eternity. The temporal fulfilment team will reply once they leave their meeting.
+  @brevin.loop: They won't. I'm in it.
+
+=== post @seraph.prism
+age: 8h
+kind: text
+stats: 412 1 11
+reacts: insight ascend love
+tags: #Support #Vision
+I ordered a calm moon for my vision retreat. I received one that is actively judging me. I do not need judging. I need disrupting.
+--- comments
+@omnicare.support: We apologise for the unsolicited moon opinion. Your case is with the satellite conduct board. Please allow 3 to 5 orbits.
+
+=== post @people.at.devour
+age: 2d
+kind: text
+stats: 120 1 2
+reacts: endorse insight applaud
+tags: #Support #Culture
+Our hive mind upgrade keeps voting against management. Is this covered by the warranty? Asking for Nyxa.
+--- comments
+@omnicare.support: Thank you for this democratic concern. It has been escalated to our collective decisioning specialists, who will deliberate among themselves.
+
+=== post @dax.vell
+age: 6h
+kind: text
+stats: 88 1 1
+reacts: insight applaud endorse
+tags: #Support
+The oxygen package you delivered to the deal team is missing the oxygen. The deal team is quiet now. Please advise urgently.
+--- comments
+@omnicare.support: We are sorry for the incomplete atmosphere. The breathable deliverables team recommends holding your breath while we investigate.
+
+=== post @osric.bmt
+age: 1d
+kind: text
+stats: 71 1 2
+reacts: insight endorse applaud
+tags: #Support #Apologies
+My quantum apology arrived three days before the incident. The client has not done anything yet. I have nonetheless forgiven them. I'll need to circle back on that.
+--- comments
+@omnicare.support: We have raised this with the pre-emptive regret department. They have already apologised for the apology.
+
+=== post @nyxa
+age: 3d
+kind: text
+stats: 2210 1 30
+reacts: insight endorse ascend
+tags: #Support #Mentorship
+Your plasma sommelier recommended a vintage for my leadership dinner that ate several of the guests. The leadership was very lean afterwards. Not a complaint. 🔮
+--- comments
+@omnicare.support: Thank you for the tasting notes. We suggest pairing future events with more resilient attendees.
+
+=== post @quentin.spool
+age: 9h
+kind: text
+stats: 55 1 1
+reacts: insight applaud love
+tags: #Support #Compounding
+I ordered silence and received a podcast. I have been attached to this rock for 40 years. I cannot leave the podcast.
+--- comments
+@omnicare.support: We apologise for the unexpected audio content. Our void ambience specialists are recording a response.
+
+=== post @mira.ledge
+age: 2d
+kind: text
+stats: 90 1 2
+reacts: ascend insight love
+tags: #Support #Recursion
+Your help desk has escalated my complaint about escalations. I have climbed every summit in this sector and this is the highest thing I've seen.
+--- comments
+@omnicare.support: Your ticket about tickets has been forwarded to our recursive team. They will respond once they finish responding to themselves.
+
+# jobs (shared by the two recruiters on Uplink)
+
+=== post @argus.recruits
+age: 4h
+kind: job
+job: Senior Spore Coordinator | Bloom & Tendril Collective | Dampreach, humid | 1 opening
+stats: 330 2 14
+reacts: endorse celebrate synergy
+tags: #Hiring #Mycology
+I have seen 40,000 profiles with all 40 eyes and I need ONE proactive spore who thrives under fluctuating humidity. Every decision here branches into three more. Unlimited access to the communal decay lounge.
+--- comments
+@spore.intern: is this a vibe check
+  @argus.recruits: Sporrie I have already looked at you. You are perfect. Let's jump on a call.
+
+=== post @pim.talent
+age: 1d
+kind: job
+job: Senior Void Accountant | Nothing & Associates | Any unoccupied dimension | 0 openings
+stats: 540 2 20
+reacts: endorse insight celebrate
+tags: #Hiring #Accountancy #EarlyCareers
+Love this one 🌱 A minimalist firm where the books balance because there is nothing in them. Competitive silence package. They have no openings, which they say is the point.
+--- comments
+@we.ledger9: We applied. All five billion of us. They said there was nothing for us.
+@quentin.spool: Finally a fund that beats its benchmark of zero.
+
+=== post @argus.recruits
+age: 2d
+kind: job
+job: Quantum Apology Officer | Regret & Recalibrate | Every tense | 1 opening
+stats: 210 1 9
+reacts: endorse insight synergy
+tags: #Hiring
+Issue sincere apologies to timelines we have not yet damaged. Must deliver bad news in at least four tenses. Competitive reality package and flexible existential hours.
+--- comments
+@osric.bmt: I'll circle back on this. I may already have.
+
+=== post @argus.recruits
+age: 6h
+kind: job
+job: Lead Gravity Adjuster | Orbit & Anchor Ltd | Three moons, rotating | 2 openings
+stats: 180 1 6
+reacts: endorse synergy celebrate
+tags: #Hiring #Physics
+Keep three moons in polite conversation. Proven track record of not letting anything important float away. Oxygen is optional. Ambition is not.
+--- comments
+@ambassador.oom: The Consensus has been keeping three moons in polite conversation since lunch.
+
+=== post @pim.talent
+age: 9h
+kind: job
+job: Hive Mind Facilitator | SwarmSync Solutions | Inside your own skull | 9,000 openings
+stats: 760 2 33
+reacts: endorse celebrate synergy
+tags: #Hiring #HiveLife #EarlyCareers
+For graduates who already know what everyone else is thinking 🌱 Meetings happen inside your own skull. Free parking for your secondary thorax!
+--- comments
+@queen.sabline: My children are not available.
+@drones.local40k: Is there a union?
+
+=== post @argus.recruits
+age: 1d
+kind: job
+job: Chief Egg Scheduler | Clutch & Calendar | Warm, brooding | 1 opening
+stats: 120 2 5
+reacts: endorse insight celebrate
+tags: #Hiring
+Do you dream in incubation cycles? Prioritise which offspring get the good warmth, and handle competing parental instincts without screaming. Free shell polishing on Wednesdays.
+--- comments
+@hustle.hen: Hun I've been doing this for free for 400 eggs 💖
+  @argus.recruits: Henrietta, I have seen your downline. You are overqualified.
+
+=== post @pim.talent
+age: 2d
+kind: job
+job: Dream Compliance Officer | REM & Regulation | Mostly while asleep | 3 openings
+stats: 300 1 10
+reacts: endorse insight synergy
+tags: #Hiring #Wellbeing
+Make sure all subconscious activity meets inter-species standards 🌱 You'll review other people's nightmares and give constructive feedback. Flexible hours, mostly while asleep.
+--- comments
+@quiet.mopsy: I have been training for this role my whole career.
+
+=== post @argus.recruits
+age: 3d
+kind: job
+job: Lead Tentacle Alignment Specialist | Grasp & Order | Wet | 1 opening
+stats: 240 2 8
+reacts: endorse synergy celebrate
+tags: #Hiring
+Keep eight priorities moving in roughly the same direction. A passion for synchronised squeezing. Competitive ink package.
+--- comments
+@tobble.gleam: Applying!! Do I need all eight to agree??
+  @argus.recruits: Seven will do, Tobble. Nobody gets eight.
+
+=== post @argus.recruits
+age: 5h
+kind: job
+job: Chief Void Wellness Officer | Empty & Enough | An unused dimension | 1 opening
+stats: 150 1 4
+reacts: endorse insight love
+tags: #Hiring #Wellbeing
+Teach staff that nothing is, in fact, something. Mandatory meditation inside unused dimensions. Silence is part of the compensation.
+--- comments
+@coach.saffi: I've been teaching this for years. My fee is something.
+
+=== post @pim.talent
+age: 8h
+kind: job
+job: Quantum Onboarding Specialist | Arrive & Already-Here | The correct timeline | 2 openings
+stats: 410 1 12
+reacts: endorse celebrate insight
+tags: #Hiring #Onboarding #EarlyCareers
+Help new hires exist in the correct timeline on their first day 🌱 Must be comfortable with candidates who have not been born yet. Flexible causality hours.
+--- comments
+@brevin.loop: I'll start on Monday.
+
+# Merger & Acquisition (dating for professionals)
+
+=== post @merger.acquisition
+age: 2h
+kind: text
+stats: 1880 2 40
+reacts: love synergy celebrate
+tags: #FeaturedProfile #Dating
+Featured profile: Vex, a sporekin from Dampreach-7. "Results-oriented mycelial professional with a proven track record of expanding networks in low-visibility environments." Looking for: a fellow organism who thrives in humid conditions and does not ask where the last three partners went.
+--- comments
+@spore.intern: omg is this my uncle
+@lex.carapace: I would ask where the last three partners went.
+
+=== post @merger.acquisition
+age: 7h
+kind: text
+stats: 2100 2 52
+reacts: love celebrate synergy
+tags: #FeaturedProfile #Dating
+Featured profile: Silkwyn-Prime, a silkweaver from Cocoon Reach. Transformational leader in staged metamorphosis, with proven improvements in wing metrics after every strategic retreat. Looking for: someone who will still be there after the liquefaction phase.
+--- comments
+@coach.saffi: This is what commitment looks like.
+@zib.founds: I have been through eleven liquefaction phases. Nobody stayed.
+
+=== post @merger.acquisition
+age: 1d
+kind: text
+stats: 1640 2 31
+reacts: love synergy insight
+tags: #FeaturedProfile #Dating
+Featured profile: Vor, a gravwalker from Heavywell. Experienced in keeping multiple bodies in aligned orbit and managing attraction without catastrophic collapse. Looking for: someone who can handle intense gravity and still make dinner plans.
+--- comments
+@vorlax.hoard: I'd sit on that one.
+@glacia.mor: Dinner in about 9,000 years?
+
+=== post @merger.acquisition
+age: 1d
+kind: text
+stats: 1210 2 22
+reacts: love celebrate insight
+tags: #FeaturedProfile #Dating
+Featured profile: Keth, rootbound, from Deepsoil. Long-term infrastructure specialist, slow and steady expansion, now exploring above-ground partnership models. Looking for: a patient organism willing to grow in the same direction for several centuries.
+--- comments
+@augustus.slyme: I am interested. I'll be there in a few centuries.
+@glacia.mor: Keth, call me.
+
+=== post @merger.acquisition
+age: 2d
+kind: text
+stats: 990 2 18
+reacts: love synergy celebrate
+tags: #FeaturedProfile #Dating
+Featured profile: Jax, a spineward from Barb Reach. A defensive relationship manager who keeps boundaries at a distance, with non-lethal warning systems. Looking for: someone who enjoys close-but-not-touching and owns thick gloves.
+--- comments
+@flex.mcgrind: I have ten pairs of gloves.
+@quiet.mopsy: Close but not touching is my love language.
+
+=== post @merger.acquisition
+age: 3d
+kind: text
+stats: 1430 2 26
+reacts: love celebrate synergy
+tags: #FeaturedProfile #Dating
+Featured profile: Kael, a mirageback from Shimmer Waste. Perception management professional, adept at being exactly what is required in the moment and disappearing when the questions get specific. Looking for: someone who enjoys the view and does not touch the horizon.
+--- comments
+@kael.intern: Different Kael. I am solid. I am also available.
+@tabby.lattice: This is just a ghostwriter.
+
+=== post @merger.acquisition
+age: 3d
+kind: text
+stats: 1050 2 19
+reacts: love synergy insight
+tags: #FeaturedProfile #Dating
+Featured profile: Rhee, a clutchkeeper from Warmstone. Portfolio incubation lead with a history of launching several ventures at once. Looking for: an individual ready for shared parent meetings that last decades.
+--- comments
+@hustle.hen: Hun!! Let's talk 💖
+@gravewell.marrow: We'd value that portfolio.
+
+=== post @merger.acquisition
+age: 4d
+kind: text
+stats: 870 2 15
+reacts: love celebrate synergy
+tags: #FeaturedProfile #Dating
+Featured profile: Vox, a staticborn from Crackleshore. A high-voltage communications expert, skilled in managing sparks without permanent system failure. Looking for: someone who owns rubber shoes and a sense of humour.
+--- comments
+@duchess.ratchet: I AM INTERESTED. I AM ALSO A FIRE RISK.
+@burnout.bea: Please keep away from me.
