@@ -19,7 +19,7 @@ class CedentFolio extends HTMLElement {
     const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=34af7b67bd'; // stamp:news-data
+    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=d29f2bf350'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
     root.innerHTML = '<link rel="stylesheet" href="'+pressCSS+'"><link rel="stylesheet" href="./cedent-folio.css?v=97427a0065">'+
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
