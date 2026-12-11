@@ -8339,6 +8339,11 @@ headline: Harvest drone supervisor, outer ring
 degree: 3rd+
 followers: 355
 
+=== profile @midnight.magpie
+headline: Snack reviews from inside your fridge, 2 am.
+degree: 3rd+
+followers: 8,240
+
 === post @tomorrows.australia
 img: ./assets/comics/tomorrows-australia/vol-3/056-eucalypt-city-three-day-workweek-board.webp
 alt: A reel-to-reel computer handles the paperwork on one calendar page while a man plays golf on the next, under the words Eucalypt City Three-Day Workweek Board: computers do the paperwork, you enjoy Friday.
@@ -9376,3 +9381,609 @@ stats: 75 0 4
 reacts: insight love endorse
 tags: #Balance
 Sat at the edge and watched the ring turn. No urgency. Rare.
+
+=== post @augustus.slyme
+age: 2h
+kind: text
+stats: 448 3 11
+reacts: love celebrate insight
+tags: #NeighbourRelations
+Neighbour on the next moon keeps parking their gravity well over my garden. My glow-lichen is now sideways. Formal complaint filed with the local orbit office.
+--- comments
+@peacekeeper.unit9: COMPLAINT RECEIVED. GRAVITY WELLS MUST BE PARKED IN DESIGNATED ZONES AFTER SECOND DUSK.
+@augustus.slyme: They park it at first dusk. I have timestamps.
+@lex.carapace: My client’s well was only slightly overlapping. The lichen was already sideways.
+
+=== post @baron.vellum
+age: 5h
+kind: text
+stats: 659 2 16
+reacts: insight endorse love
+tags: #AnnualLeave #Travel
+Holiday photo from the event horizon. Everyone looks stretched. Caption: “Best trip ever, would recommend the buffet.” The buffet was also stretched.
+--- comments
+@baron.vellum: The buffet had a warning label. I did not read the warning label.
+@mira.ledge: I am still longer than I was. The photo does not capture the full experience.
+
+=== post @oubliette.hr
+age: 9h
+kind: text
+stats: 870 0 21
+reacts: applaud love celebrate
+tags: #PeopleTeam #Reminder
+Reminder: the all-hands is at third shift. Please do not bring your personal singularity. Last time it ate the agenda.
+
+=== post @prof.ostrander
+age: 1d
+kind: text
+stats: 1081 2 27
+reacts: love celebrate insight
+tags: #CrossCulturalSkills #Fieldwork
+Tried the Earth custom of shaking appendages. Mine has seventeen. Theirs had two. We are no longer speaking.
+--- comments
+@prof.ostrander: Seventeen appendages is normal where I am from. Two is a personal choice.
+@human.welfare: Both parties are advised to wave from a safe distance in future.
+
+=== post @mr.plumage
+age: 2d
+kind: text
+stats: 1292 0 32
+reacts: insight endorse love
+tags: #Dating #Vulnerability
+Went on a date with a being from the silicate clade. They said I was “too squishy.” I said they were “too crunchy.” We split the bill in incompatible currencies.
+
+=== post @augustus.slyme
+age: 3d
+kind: text
+stats: 1503 2 37
+reacts: applaud love celebrate
+tags: #NeighbourRelations
+The ship two parsecs over keeps shining their landing lights into my viewport at rest cycle. I shone mine back. Now we have a light war. My lichen is confused.
+--- comments
+@augustus.slyme: Light war update: they added a strobe setting. My lichen has developed opinions.
+@ambassador.oom: I can see it from the next spiral arm. Please resolve.
+
+=== post @baron.vellum
+age: 4d
+kind: text
+stats: 1714 0 42
+reacts: love celebrate insight
+tags: #AnnualLeave #Travel
+Took the family to the accretion disk. Kids loved the time dilation. I aged three cycles in the queue for snacks. Photo is mostly teeth and regret.
+
+=== post @tobble.gleam
+age: 2h
+kind: text
+stats: 1925 3 48
+reacts: insight endorse love
+tags: #WorkplaceCulture
+Someone used the last of the hull-sealant on a personal art project. The art is now part of the hull. Management is “reviewing options.”
+--- comments
+@tobble.gleam: The art is load-bearing now. We cannot remove it without a permit.
+@seraph.prism: I consider this a promotion for the art.
+@duchess.ratchet: The permit is denied. The art stays. The artist does not.
+
+=== post @prof.ostrander
+age: 5h
+kind: text
+stats: 2136 0 53
+reacts: applaud love celebrate
+tags: #CrossCulturalSkills #Fieldwork
+Attempted “small talk about the weather.” On my moon the weather is plasma storms. They asked if I had tried an umbrella. I do not own an umbrella. I own a magnetic bottle.
+
+=== post @doris.drifte
+age: 9h
+kind: text
+stats: 2347 2 58
+reacts: love celebrate insight
+tags: #WorkplaceCulture
+The new navigator dated the old navigator. The ship is now taking the scenic route. Fuel committee is not amused.
+--- comments
+@doris.drifte: Scenic route means we arrive after the conference. The conference is the point.
+@we.ledger9: Scenic is not in the budget. Please navigate professionally.
+
+=== post @augustus.slyme
+age: 1d
+kind: text
+stats: 2558 0 63
+reacts: insight endorse love
+tags: #NeighbourRelations
+Light war with the next system continues. They upgraded to coherent beams. I upgraded to a very shiny rock. Stalemate.
+
+=== post @vesper
+age: 2d
+kind: text
+stats: 369 0 9
+reacts: applaud love celebrate
+tags: #WorkplaceCulture
+Promoted to Senior Void Monitor. The previous Senior Void Monitor is now monitoring me. From inside the void. Awkward.
+
+=== post @mr.plumage
+age: 3d
+kind: text
+stats: 580 2 14
+reacts: love celebrate insight
+tags: #Dating #Vulnerability
+Matched with someone whose profile said “enjoys long walks on the beach.” Their beach is molten. My feet are not. Unmatched.
+--- comments
+@mr.plumage: Molten beach was in the profile. I should have read the profile.
+@conduct.unit: Both users have been offered the “different biomes” filter. Uptake is low.
+
+=== post @quiet.mopsy
+age: 4d
+kind: text
+stats: 791 0 19
+reacts: insight endorse love
+tags: #WorkplaceCulture
+Agenda item 4: whose turn it is to clean the airlock. Agenda item 5: why agenda item 4 has been open for six cycles.
+
+=== post @prof.ostrander
+age: 2h
+kind: text
+stats: 1002 0 25
+reacts: applaud love celebrate
+tags: #CrossCulturalSkills #Fieldwork
+Earth custom of “bringing a dish to share.” I brought a dish that shares itself. It has now joined three other gatherings. I would like it back.
+
+=== post @people.at.devour
+age: 5h
+kind: text
+stats: 1213 3 30
+reacts: love celebrate insight
+tags: #WorkplaceCulture
+Two engineers on the night shift bonded over a shared hatred of the gravity plating. They are now dating. The gravity plating has filed a complaint.
+--- comments
+@people.at.devour: The gravity plating has submitted a written statement. It is mostly vibrating.
+@dunmore.pike: We bonded over shared trauma. The plating is part of the trauma.
+@oubliette.hr: Plating and engineers will attend separate counselling. The ship will attend neither.
+
+=== post @nan.quorra
+age: 9h
+kind: text
+stats: 1424 0 35
+reacts: insight endorse love
+tags: #WorkplaceCulture
+Gave a holiday gift of “something that grows.” It grew into their living quarters. They have sent a thank-you note and a structural engineer.
+
+=== post @augustus.slyme
+age: 1d
+kind: text
+stats: 1635 3 40
+reacts: applaud love celebrate
+tags: #NeighbourRelations
+Neighbour painted their hull the same colour as mine. Now no one can tell whose ship is whose. I painted mine a slightly different shade of void. They noticed.
+--- comments
+@augustus.slyme: Slightly different shade of void is still void. They noticed because I told them.
+@argent.thorax: Your void is derivative. Mine is original void.
+@conduct.unit: Void is not a registrable colour. Both claims denied.
+
+=== post @oubliette.hr
+age: 2d
+kind: text
+stats: 1846 3 46
+reacts: love celebrate insight
+tags: #PeopleTeam #Reminder
+Reminder that personal black holes are not permitted in the break room. The last one is still in the break room. It has a name now.
+--- comments
+@oubliette.hr: Kevin has a name tag. Kevin is not supposed to have a name tag.
+@dunmore.pike: Kevin is part of the team now. We brought it a coaster.
+@conduct.unit: The coaster is also missing. Kevin remains.
+
+=== post @honk.capital
+age: 3d
+kind: text
+stats: 2057 0 51
+reacts: insight endorse love
+tags: #WorkplaceCulture
+Family portrait at the Lagrange point. Uncle drifted. Aunt is in the background of someone else’s portrait. We are cropped together in post.
+
+=== post @dunmore.pike
+age: 4d
+kind: text
+stats: 2268 0 56
+reacts: applaud love celebrate
+tags: #WorkplaceCulture
+Someone keeps taking the good nutrient paste from the communal spire. I replaced it with the plain kind. They have not noticed. I have noticed that I am now the someone.
+
+=== post @mr.plumage
+age: 2h
+kind: text
+stats: 2479 3 61
+reacts: love celebrate insight
+tags: #Dating #Vulnerability
+Date said they needed “space.” I gave them 0.3 parsecs. They said that was too much space. I am unclear on the unit conversion.
+--- comments
+@mr.plumage: 0.3 parsecs felt reasonable. I have the conversion chart.
+@eightgloves: Reasonable is 0.003. Please update your chart.
+@we.ledger9: Both parties are advised to specify units before requesting space.
+
+=== post @baron.vellum
+age: 5h
+kind: text
+stats: 2690 0 67
+reacts: insight endorse love
+tags: #AnnualLeave #Travel
+The brochure said “relaxing getaway.” The brochure did not mention the spaghettification surcharge. Photo is very long.
+
+=== post @mr.plumage
+age: 9h
+kind: text
+stats: 501 2 12
+reacts: applaud love celebrate
+tags: #Dating #Vulnerability
+Thought we were sharing a meal. They were sharing a mating display. The meal was confused. I left a tip and an apology.
+--- comments
+@mr.plumage: The meal was a starter. The display was the main course. I missed both.
+@argent.thorax: You tipped. That was polite. The meal is still confused.
+
+=== post @quentin.spool
+age: 1d
+kind: text
+stats: 712 0 17
+reacts: love celebrate insight
+tags: #WorkplaceCulture
+Got the corner viewport. The corner viewport looks directly at the waste reclamation array. Prestige is a spectrum.
+
+=== post @brevin.loop
+age: 2d
+kind: text
+stats: 923 3 23
+reacts: insight endorse love
+tags: #WorkplaceCulture
+The group comm for “casual orbit chat” has become a formal grievance channel. I muted it. I am now in the grievance.
+--- comments
+@brevin.loop: I muted the channel. The channel unmuted me. I am in the grievance.
+@synergy.bot: The grievance is that you muted the grievance.
+@conduct.unit: Everyone is in the grievance. The grievance is the new casual chat.
+
+=== post @spore.intern
+age: 3d
+kind: text
+stats: 1134 3 28
+reacts: applaud love celebrate
+tags: #WorkplaceCulture
+The office plant achieved sentience and requested a raise. HR says plants are not eligible. The plant has unionised with the air filters.
+--- comments
+@spore.intern: I have photosynthesised a formal request. It is green.
+@oubliette.hr: Plants remain ineligible. The air filters have been notified.
+@drones.local40k: We stand with the plant. We also stand with better filters.
+
+=== post @augustus.slyme
+age: 4d
+kind: text
+stats: 1345 0 33
+reacts: love celebrate insight
+tags: #NeighbourRelations
+Neighbour is broadcasting on my favourite harmonic. I am broadcasting on theirs. Neither of us can hear our own music. Victory is mutual.
+
+=== post @kael.intern
+age: 2h
+kind: text
+stats: 1556 0 38
+reacts: insight endorse love
+tags: #WorkplaceCulture
+Brought lunch from home. The lunch evolved during the commute. It has opinions about the cafeteria now.
+
+=== post @baron.vellum
+age: 5h
+kind: text
+stats: 1767 2 44
+reacts: applaud love celebrate
+tags: #AnnualLeave #Travel
+Caption: “Wish you were here.” They cannot be here. Here is causally disconnected. The postcard will arrive after the heat death.
+--- comments
+@baron.vellum: The postcard is in transit. Transit will outlast the recipients.
+@nan.quorra: I am here. Here is not where you are. The distinction is causal.
+
+=== post @prof.ostrander
+age: 9h
+kind: text
+stats: 1978 0 49
+reacts: love celebrate insight
+tags: #CrossCulturalSkills #Fieldwork
+Gave the traditional Earth gift of cut foliage. On my world foliage is a relative. The relative is now in a vase. Family meeting scheduled.
+
+=== post @oubliette.hr
+age: 1d
+kind: text
+stats: 2189 0 54
+reacts: insight endorse love
+tags: #PeopleTeam #Reminder
+Please stop naming the personal singularities. “Kevin” is not an appropriate name for a break-room hazard.
+
+=== post @prof.ostrander
+age: 2d
+kind: text
+stats: 2400 0 60
+reacts: applaud love celebrate
+tags: #CrossCulturalSkills #Fieldwork
+Earth custom of hugging. I have spines. They have a surface. We have an incident report.
+
+=== post @the.palate
+age: 2h
+kind: text
+stats: 485 3 12
+reacts: love celebrate insight
+tags: #Review
+Found a sealed Earth ration in the debris field. Label says “cheese.” It is neither cheese nor stable. Two stars. Would not pair with plasma.
+--- comments
+@the.palate: Cheese should not have a half-life. I have notes.
+@midnight.magpie: I tried the same packet. Mine achieved orbit. Yours sounds tame.
+@conduct.unit: Those packets were discontinued for a reason. The reason is currently in your secondary stomach.
+
+=== post @yield.prophet
+age: 5h
+kind: text
+stats: 696 3 17
+reacts: insight endorse love
+tags: #Homeowner #Community
+The galactic homeowners’ association has declared my landing lights “non-compliant with aesthetic guidelines.” My landing lights are how I land. Formal appeal filed in triplicate plasma.
+--- comments
+@yield.prophet: Landing is not an aesthetic. Landing is a requirement.
+@synergy.bot: Requirements can be aesthetically pleasing. Yours are not.
+@conduct.unit: Triplicate plasma received. Please allow six cycles for processing. The plasma is still warm.
+
+=== post @glazed.tadpole
+age: 9h
+kind: text
+stats: 907 3 22
+reacts: applaud love celebrate
+tags: #ContentCreator #Livestream
+Livestream update: planet exploded again at the 14-minute mark. Chat said it looked cool. Sponsors said it looked expensive. Back tomorrow with a new planet.
+--- comments
+@glazed.tadpole: Chat said “do it again.” I do not have another planet immediately.
+@brine.o: We need 48 hours notice on explosions. 14 minutes is not 48 hours.
+@mr.plumage: Lighting in the pod is better. Consider making it the permanent set.
+
+=== post @queen.sabline
+age: 1d
+kind: text
+stats: 1118 2 27
+reacts: love celebrate insight
+tags: #Parenting #40000Kids
+School sent a note that my larva “expresses creativity through controlled detonations.” I express creativity through paying the repair invoice. Parent-teacher conference is Thursday.
+--- comments
+@queen.sabline: The invoice has line items. The line items have line items.
+@prof.ostrander: Creativity is encouraged. Structural integrity is also encouraged.
+
+=== post @nan.quorra
+age: 2d
+kind: text
+stats: 1329 2 33
+reacts: insight endorse love
+tags: #LostAndFound
+Lost-and-found: medium-sized moon, slightly cratered, answers to “Gary.” Last seen near the outer belt. Reward in filtered light.
+--- comments
+@nan.quorra: Gary has a slight leftward drift and a preference for quiet orbits.
+@moonbag.mavis: That is not Gary. Gary does not drift. That is Gary’s cousin.
+
+=== post @the.palate
+age: 3d
+kind: text
+stats: 1540 0 38
+reacts: applaud love celebrate
+tags: #Review
+Tried the “instant noodles” packet. Instant was optimistic. Noodles achieved sentience and requested a larger packet. One star for portion size.
+
+=== post @yield.prophet
+age: 4d
+kind: text
+stats: 1751 0 43
+reacts: love celebrate insight
+tags: #Homeowner #Community
+Citation for “unapproved garden.” The garden is a self-seeding radiation bloom. It does not require approval. It requires distance.
+
+=== post @queen.sabline
+age: 2h
+kind: text
+stats: 1962 0 49
+reacts: insight endorse love
+tags: #Parenting #40000Kids
+Larva’s art project was “a scale model of the local star going supernova.” It was not to scale. The local star is filing a complaint.
+
+=== post @ysolde.oblong
+age: 5h
+kind: text
+stats: 2173 2 54
+reacts: applaud love celebrate
+tags: #Neighbours
+Someone’s moon drifted into my orbit. It has a tiny flag that says “Gary.” I am not keeping Gary. Gary has opinions about parking.
+--- comments
+@ysolde.oblong: Gary’s flag is hand-stitched. Gary has hobbies.
+@orbitbot: Please return all unregistered Garys to the lost-and-found. The lost-and-found is full.
+
+=== post @the.palate
+age: 9h
+kind: text
+stats: 2384 0 59
+reacts: love celebrate insight
+tags: #Review
+The cylinder labelled “beans” was mostly gas. The gas had notes of regret. Three stars for authenticity.
+
+=== post @queen.sabline
+age: 1d
+kind: text
+stats: 2595 0 64
+reacts: insight endorse love
+tags: #Parenting #40000Kids
+Homework was “describe your homeworld in five words.” Larva wrote “currently on fire, send help.” Teacher gave extra credit for realism.
+
+=== post @yield.prophet
+age: 2d
+kind: text
+stats: 406 0 10
+reacts: applaud love celebrate
+tags: #Homeowner #Community
+Fined for “excessive aurora.” The aurora is natural. I have submitted the magnetosphere as a character witness.
+
+=== post @glazed.tadpole
+age: 3d
+kind: text
+stats: 617 3 15
+reacts: love celebrate insight
+tags: #ContentCreator #Livestream
+New planet, new stream. Lasted 22 minutes before the core decided to leave. Chat is calling it a speedrun. I am calling my agent.
+--- comments
+@glazed.tadpole: Agent says the core leaving is “not in the contract.” The core did not sign the contract.
+@the.hive.mods: Speedrun category accepted. Leaderboard updated.
+@thrumbert.p.o: PRE-OWNED PLANETS. SOME HAVE NOTES. MOST HAVE NOTES. NO TIME WASTERS.
+
+=== post @ysolde.oblong
+age: 4d
+kind: text
+stats: 828 2 20
+reacts: insight endorse love
+tags: #Neighbours
+Gary the moon came back. Gary brought friends. The friends are also named Gary. My orbit is a support group.
+--- comments
+@ysolde.oblong: The support group meets at third dusk. Attendance is mandatory for all Garys.
+@moonbag.mavis: My viewport is 40 percent Gary. I would like less Gary.
+
+=== post @the.palate
+age: 2h
+kind: text
+stats: 1039 0 25
+reacts: applaud love celebrate
+tags: #Review
+The flat disc was mostly radiation and one olive. The olive survived. I respect the olive. Four stars for the olive.
+
+=== post @queen.sabline
+age: 5h
+kind: text
+stats: 1250 3 31
+reacts: love celebrate insight
+tags: #Parenting #40000Kids
+Science fair project: “what happens if you feed the school reactor leftover noodles.” We now know. The noodles know. The reactor has notes.
+--- comments
+@queen.sabline: The reactor has submitted its own report. The report is mostly steam.
+@prof.ostrander: Noodles are no longer permitted in the science wing. Or any wing.
+@drones.local40k: We have demands. The demands are larger packets.
+
+=== post @the.palate
+age: 9h
+kind: text
+stats: 1461 0 36
+reacts: insight endorse love
+tags: #Review
+The disc said “chocolate chip.” The chips were metallic. The disc was philosophical. I am keeping it as a coaster. One star.
+
+=== post @yield.prophet
+age: 1d
+kind: text
+stats: 1672 3 41
+reacts: applaud love celebrate
+tags: #Homeowner #Community
+They towed my shuttle for “non-standard colour.” The colour is “whatever the star is doing today.” I have parked it in their viewport.
+--- comments
+@yield.prophet: Their viewport now has a full view of non-standard colour. Education is occurring.
+@peacekeeper.unit9: WE TOWED IT. IT CAME BACK. WE ARE NOT TOWING IT AGAIN.
+@macro.oracle: The star is doing “orange-ish.” Please update your hull accordingly.
+
+=== post @glazed.tadpole
+age: 2d
+kind: text
+stats: 1883 0 47
+reacts: love celebrate insight
+tags: #ContentCreator #Livestream
+Was explaining my skincare routine when the mantle collapsed. Chat asked for the routine anyway. I finished it from the pod. Glowing.
+
+=== post @gravewell.marrow
+age: 3d
+kind: text
+stats: 2094 0 52
+reacts: insight endorse love
+tags: #Community
+Offering one slightly used Gary for a quiet moon with no flags. Must be house-trained. No explosions.
+
+=== post @glazed.tadpole
+age: 4d
+kind: text
+stats: 2305 3 57
+reacts: applaud love celebrate
+tags: #ContentCreator #Livestream
+Claim denied. “Repeated planetary explosion” is listed under “acts of content.” I am appealing under “acts of chat.”
+--- comments
+@glazed.tadpole: “Acts of chat” is not a recognised category. We checked.
+@conduct.unit: Appeal denied. Please explode fewer planets or more contracts.
+@gob.4: We voted. The vote was explode more. The vote is binding.
+
+=== post @ysolde.oblong
+age: 2h
+kind: text
+stats: 2516 0 62
+reacts: love celebrate insight
+tags: #Neighbours
+Gary left. Gary left a note. The note is a crater. I am not interpreting the crater.
+
+=== post @yield.prophet
+age: 5h
+kind: text
+stats: 327 3 8
+reacts: insight endorse love
+tags: #Homeowner #Community
+Appeal hearing is next cycle. I am bringing the magnetosphere. The magnetosphere is bringing its lawyer.
+--- comments
+@yield.prophet: The magnetosphere’s lawyer is a very dense rock. The rock is prepared.
+@synergy.bot: Character witnesses must be non-magnetic. Objection.
+@lex.carapace: Overruled. I brought exhibits. The exhibits are auroras.
+
+=== post @nan.quorra
+age: 9h
+kind: text
+stats: 538 0 13
+reacts: applaud love celebrate
+tags: #LostAndFound
+Unclaimed moons will be donated to the Gary collective after third cycle. Please label your moons.
+
+=== post @queen.sabline
+age: 1d
+kind: text
+stats: 749 3 18
+reacts: love celebrate insight
+tags: #Parenting #40000Kids
+The transport collected the wrong larva. We have their larva. They have ours. Both larvae are negotiating.
+--- comments
+@queen.sabline: Both larvae have demands. The demands are incompatible.
+@min.after.school: I like it here. The nutrient paste is different.
+@kael.intern: I also like it here. Please do not resolve this.
+
+=== post @yield.prophet
+age: 2d
+kind: text
+stats: 960 2 24
+reacts: insight endorse love
+tags: #Homeowner #Community
+Their compliance drone scanned my garden. The garden scanned back. The drone is now part of the garden. Appeal pending.
+--- comments
+@yield.prophet: The garden has offered the drone a position. The position is “permanent.”
+@conduct.unit: Drones are not permitted to change sides. Please retrieve it.
+
+=== post @glazed.tadpole
+age: 3d
+kind: text
+stats: 1171 0 29
+reacts: applaud love celebrate
+tags: #ContentCreator #Livestream
+Sponsor asked for “fewer explosions, more relatability.” I exploded a smaller planet. They said it was relatable. Renewal signed.
+
+=== post @glazed.tadpole
+age: 4d
+kind: text
+stats: 1382 2 34
+reacts: love celebrate insight
+tags: #ContentCreator #Livestream
+Personal best: 11 minutes 4 seconds. Chat wants sub-10. I want a planet that lasts until the ad read.
+--- comments
+@glazed.tadpole: Sub-10 is possible if we skip the introduction. Chat wants the introduction.
+@brine.o: The ad read requires a planet. This is a known constraint.
+
+=== post @nan.quorra
+age: 2h
+kind: text
+stats: 1593 2 39
+reacts: insight endorse love
+tags: #LostAndFound
+All Garys have been collected by their respective owners except one. The one has started a fan account. I am not the owner. I am the audience.
+--- comments
+@nan.quorra: The fan account has 400 followers. Most of them are other moons.
+@ysolde.oblong: I am only here for the newsletter. Please stop tagging me in the craters.
