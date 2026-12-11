@@ -77,7 +77,7 @@
 .ck-contents ol { margin: 0 0 .9rem; padding-left: 1.4rem; columns: 2 18rem; column-gap: 2.5rem; }
 .ck-contents li { break-inside: avoid; margin: 0 0 .45rem; line-height: 1.35; }
 .ck-contents a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.block-edition [data-block] { scroll-margin-top: 5.5rem; }
+.block-edition :is([data-block], .ck-brief) { scroll-margin-top: 5.5rem; }
 .ck-to-contents { position: fixed; z-index: 30; right: 14px; bottom: calc(78px + env(safe-area-inset-bottom)); padding: .55rem .95rem; border-radius: 999px; background: var(--ink); color: var(--paper, #f6f0e2) !important; font: 700 .78rem/1 var(--label); letter-spacing: .04em; text-decoration: none; box-shadow: 0 3px 12px #0004; }
 .ck-to-contents[hidden] { display: none; }
 @media(min-width:701px) { .ck-to-contents { bottom: 24px; right: 24px; } }

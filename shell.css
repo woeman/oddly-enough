@@ -80,6 +80,8 @@ html.show-art-slots [data-art-slot]::after {
   html[data-theme] #main .feed-heading, html[data-theme] #newsView :is(.desk-dateline,.news-tabs) {
     background:var(--reading-stock); border:0; border-radius:0; border-bottom:1px solid var(--panel-rule); box-shadow:none;
   }
+  /* The news tab bar stays put as the story scrolls under it, so it needs a solid surface, not the see-through reading stock. */
+  html[data-theme] #newsView .news-tabs { background:var(--ui-panel); -webkit-backdrop-filter:none; backdrop-filter:none; }
   html[data-theme] #main .chips { background:var(--reading-stock); }
   html[data-theme] #main .chips button:not(.active):not(:hover),
   html[data-theme] #todayView .today-more a { background:transparent; border-color:transparent; box-shadow:none; }

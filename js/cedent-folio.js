@@ -66,7 +66,9 @@ class CedentFolio extends HTMLElement {
     root.addEventListener("click", event => {
       const link = event.target.closest?.("a[data-jump]");
       if (!link) return;
-      const goal = link.dataset.jump === "contents" ? contents : root.querySelector('[data-block="'+link.dataset.jump+'"]');
+      const block = link.dataset.jump === "contents" ? null : root.querySelector('[data-block="'+link.dataset.jump+'"]');
+      // A card's picture sits above its heading, so land on the card to show the picture too.
+      const goal = link.dataset.jump === "contents" ? contents : block?.closest(".ck-brief") || block;
       if (!goal) return;
       event.preventDefault();
       if (link.dataset.jump === "contents") contents.querySelector("details").open = true;
