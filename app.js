@@ -906,13 +906,22 @@ function mixPosters(order) {
   }
   const rest = order.filter(({s}) => s.format !== "poster");
   const strips = rest.filter(isStrip), others = rest.filter(entry => !isStrip(entry));
+  // Posters go among the comics first, then the ads among both, so the Comics view and the All view
+  // each open on a comic.
+  const comics = strips.filter(isComic), ads = strips.filter(entry => !isComic(entry));
+  return [...spread(spread(comics, posters), ads), ...others];
+}
+
+// Spreads `extra` evenly through `base`, keeping the order of each and starting with `base`.
+function spread(base, extra) {
+  if (!base.length) return [...extra];
   const mixed = [];
   let a = 0, b = 0;
-  while (a < strips.length || b < posters.length) {
-    const takeStrip = a < strips.length && (b >= posters.length || a / strips.length <= b / posters.length);
-    mixed.push(takeStrip ? strips[a++] : posters[b++]);
+  while (a < base.length || b < extra.length) {
+    const takeBase = a < base.length && (b >= extra.length || a / base.length <= b / extra.length);
+    mixed.push(takeBase ? base[a++] : extra[b++]);
   }
-  return [...mixed, ...others];
+  return mixed;
 }
 
 // Original indices keep each printed ODDLY number stable across every shuffle.
@@ -1152,4 +1161,4 @@ $("#shuffleTab")?.addEventListener("click", random);
 $("#savedTab")?.addEventListener("click", () => setFilter("Saved"));
 $("#reshuffleFeed")?.addEventListener("click", reshuffleFeed);
 render();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=bddebc3c11").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=998a536609").catch(() => {});
