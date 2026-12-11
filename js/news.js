@@ -334,9 +334,9 @@ function showDashboard(view, news, ced, satire, desk, extra) {
 function issuePlate(plate, caption = "") {
   if (plate.preview) {
     const src = esc(plate.src), preview = esc(plate.preview);
-    return `<figure class="edition-plate wide"><a href="${src}" target="_blank" rel="noopener"><img src="${preview}" srcset="${preview} 720w, ${src} ${plate.width}w" sizes="(max-width: 760px) 94vw, 720px" width="${plate.width}" height="${plate.height}" alt="${esc(plate.alt)}" loading="lazy" decoding="async"></a></figure>`;
+    return `<figure class="edition-plate wide"><a href="${src}" target="_blank" rel="noopener"><img src="${preview}" srcset="${preview} 720w, ${src} ${plate.width}w" sizes="(max-width: 760px) 94vw, 720px" width="${plate.width}" height="${plate.height}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}" loading="lazy" decoding="async"></a></figure>`;
   }
-  return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+  return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
 }
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short

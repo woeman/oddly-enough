@@ -79,8 +79,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       // A name on one line is no taller than one line of its row's other cells would allow.
       const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => {
         const range = document.createRange(); range.selectNodeContents(cell);
-        const lines = new Set([...range.getClientRects()].filter(r => r.width > 1).map(r => Math.round(r.bottom / 4)));
-        return lines.size > 1;
+        const rects = [...range.getClientRects()].filter(r => r.width > 1);
+        // A second line starts below the bottom of the first; the raised ● sits within the first.
+        return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1;
       }).map(cell => cell.textContent.trim()));
       if (broken.length) problems.push(`${size} ${route}: table name(s) break across lines: ${broken.join(", ")}`);
       // The contents list jumps straight to a story further down.
