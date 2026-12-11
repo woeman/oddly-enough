@@ -35,7 +35,7 @@ page 4, folded.
    House, The Ramparts) with one reading each, then "Who are these people?".
 3. The Penthouse & The Shop Floor: reinsurance by layer, the loss ratio worked example, briefs.
 4. Markets & The Record: The Closing Bell (prices first, the picture beside them), the Crown's
-   Confessional, then Sources (folded), then The Colophon, last.
+   Confessional, The Colophon, and Sources, folded, at the very back (the template moves them there).
 
 ## The Colophon glossary
 
