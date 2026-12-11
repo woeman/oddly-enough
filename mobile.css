@@ -1,6 +1,6 @@
 /* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
    phone query so the desktop layout is untouched. */
-body.observatory .dock.modes .dock-more { display:none; }
+body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #newsView .fw-bar .fw-lens-more { display:none; }
 
 @media screen and (max-width:700px) {
   /* ---------- Colour: one even paper ---------- */
@@ -229,8 +229,9 @@ body.observatory .dock.modes .dock-more { display:none; }
   #newsView[data-news-view="dashboard"]:not([data-phone-more="open"]) :is(.fig-chart,.fig-chart-caption,.fig-table,.figure-source,.fig-links,.fig-gauge-note,.news-glossary-wrap,.news-desk ~ section,.news-desk ~ *:not(.phone-more):not(.news-tabs)) { display:none; }
 
   /* Frameworks: the gist and the first paragraph. The rest is one tap away. */
-  #newsView[data-news-view="frameworks"]:not([data-phone-more="open"]) :is(.fw-verdict-call,.lens-summary,.lens-fit,.lens-object,.fw-calibration,.thinker-idea,.thinker-quote,.thinker-facts,.fw-parody ~ x,.lens-reading > p:not(:first-of-type),.fw-deep) { display:none; }
-  #newsView[data-news-view="frameworks"] .fw-verdict-start > span { display:none; }
+  #newsView[data-news-view="frameworks"]:not([data-phone-more="open"]) :is(.fw-verdict-call,.lens-summary,.lens-fit,.fw-calibration,.thinker-idea,.thinker-quote,.thinker-facts,.fw-parody ~ x,.lens-reading > p:not(:first-of-type),.fw-deep) { display:none; }
+  /* Lenses appear once, in the bar, best fit first; "Start with" is gone. */
+  #newsView[data-news-view="frameworks"] .fw-verdict-start { display:none; }
   #newsView[data-news-view="frameworks"] .lens-reading > h3 { display:none; }
 
   /* The opt-in button */
@@ -242,6 +243,50 @@ body.observatory .dock.modes .dock-more { display:none; }
   .phone-more i::before { content:"＋"; font-style:normal; font-size:18px; }
   .phone-more[aria-expanded="true"] i::before { content:"－"; }
   .phone-more[aria-expanded="true"] span::after { content:" (hide)"; font-weight:400; opacity:.75; }
+}
+
+/* ---------- Phones: Frameworks, prism in the first view ---------- */
+@media screen and (max-width:700px) {
+  /* Story pills: one word and the bolt. */
+  #newsView .fw-bar .fw-stories .fw-story-full { display:none; }
+  #newsView .fw-bar .fw-stories a span.fw-story-short { display:inline; color:inherit; font:inherit; }
+  #newsView .fw-bar .fw-stories { gap:6px; }
+  #newsView .fw-bar .fw-story-chip a { min-height:30px; padding:.15rem .65rem; font-size:.88rem; }
+  #newsView .fw-bar .fw-story-chip .tldr-bolt { min-width:30px; min-height:30px; }
+
+  /* Lens row: best fit on the left, and More pinned on the right like the bottom bar. */
+  #newsView .fw-lens-row { display:flex; align-items:center; gap:6px; margin-top:.35rem; }
+  #newsView .fw-lens-row .fw-lenses { flex:1; min-width:0; margin:0; }
+  #newsView .fw-lenses a.lens-blazing { order:0; }
+  #newsView .fw-lenses a.lens-smouldering { order:1; }
+  #newsView .fw-lenses a.lens-frosted { order:2; }
+  #newsView .fw-bar .fw-lens-more {
+    display:flex; flex:none; flex-direction:column; align-items:center; justify-content:center; gap:0;
+    min-width:46px; min-height:36px; padding:0 4px; border:0; border-left:1px solid var(--news-line); border-radius:0;
+    color:var(--news-amber); background:none; font:600 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif; text-decoration:none; cursor:pointer;
+  }
+  #newsView .fw-bar .fw-lens-more svg { width:20px; height:14px; fill:currentColor; stroke:none; }
+
+  /* The short version: just the line. */
+  #newsView[data-news-view="frameworks"] .fw-verdict { padding:0 0 .5rem; }
+  #newsView[data-news-view="frameworks"] .fw-verdict .news-eyebrow { font-size:10px; }
+  #newsView .fw-verdict-line { margin:.15rem 0 0; font-size:1rem; }
+  #newsView[data-news-view="frameworks"] .fw-verdict-art { display:none; }
+
+  /* Lens name and i on one tight line, then the diagram, then the thinkers in two rows. */
+  #newsView .fw-eyebrow-row { justify-content:flex-start; gap:6px; }
+  #newsView .fw-info summary span { width:17px; height:17px; font-size:.68rem; }
+  #newsView .lens-object { order:2; }
+  #newsView .lens-left .lens-object { padding:.25rem .35rem; }
+  #newsView .lens-object svg { max-height:190px; }
+  #newsView .lens-object .fo-sharpest, #newsView .lens-object [data-readout] ~ * { font-size:11px; }
+  #newsView .lens-points {
+    order:6; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:5px; overflow:visible;
+  }
+  #newsView .lens-points:is(:has(> :nth-child(3):last-child),:has(> :nth-child(5):last-child),:has(> :nth-child(6):last-child)) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #newsView .lens-points:has(> :nth-child(4):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #newsView .lens-points button { width:100%; min-width:0; min-height:32px; padding:.15rem .25rem; justify-content:center; font-size:.78rem; letter-spacing:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #newsView .lens-points button .fit-icon { width:13px; height:13px; }
 }
 
 /* The tab names are written in sentence case. Desktop keeps its capitals. */

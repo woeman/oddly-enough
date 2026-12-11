@@ -233,6 +233,8 @@ const fitIcon = level => ({
   frosted: '<svg class="fit-icon fit-frosted" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/><path d="M9.6 3.9 12 6.2l2.4-2.3M9.6 20.1l2.4-2.3 2.4 2.3M3.6 10.5l3.2-.9-.8-3.2M20.4 13.5l-3.2.9.8 3.2M6 17.6l.8-3.2-3.2-.9M18 6.4l-.8 3.2 3.2.9"/></svg>',
 }[level] || "");
 const fitRank = {blazing: 0, smouldering: 1, frosted: 2};
+// One word for a story pill on phones: desk.json stories[].short, else the title's first word.
+const shortName = s => s.short || String(s.title || s.id).replace(/^(The|A|An)\s+/i, "").split(/[\s,:’']+/)[0];
 
 // Turns {{concept-id|shown text}} or {{concept-id}} into a marked, tappable concept.
 function withConcepts(text, concepts, used) {
@@ -302,11 +304,11 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const sharp = sharpestKey(def, entry);
     view.innerHTML = `<section class="desk-work frameworks-page">
       <div class="fw-bar">
-        <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}>${escape(s.title)}</a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
-        <nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
+        <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}" title="${escape(s.title)}"${s.id === story.id ? ' aria-current="page"' : ""}><span class="fw-story-full">${escape(s.title)}</span><span class="fw-story-short" aria-hidden="true">${escape(shortName(s))}</span></a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
+        <div class="fw-lens-row"><nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
           return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
-        }).join("")}</nav>
+        }).join("")}</nav>${story.tldr ? `<button type="button" class="tldr-bolt fw-lens-more" data-tldr="${escape(story.id)}" aria-label="Every lens in brief"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button>` : ""}</div>
         <p class="fw-legend"><span>${fitIcon("blazing")}<b>Blazing</b> goes to the heart of the story</span> <span>${fitIcon("smouldering")}<b>Smouldering</b> useful but secondary</span> <span>${fitIcon("frosted")}<b>Frosted</b> a stretch</span></p>
       </div>
       ${story.tldr ? verdictStrip(story, def) : ""}
