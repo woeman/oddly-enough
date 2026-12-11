@@ -40,3 +40,50 @@
   window.addEventListener('hashchange', mark);
   mark();
 })();
+
+// Fewer words by default on phones: each view shows its gist, and one button opens the rest.
+// mobile.css hides the extras while the view has no data-phone-more="open".
+(() => {
+  'use strict';
+  const phone = matchMedia('(max-width: 700px)');
+  const spots = [
+    // [view, which sub-view (or null), where the button goes, its label]
+    ['#newsView', 'dashboard', '.desk-figures', 'Charts, glossary and the archive', '.desk-figures'],
+    ['#newsView', 'frameworks', '.lens-reading', 'Read the full take', '.lens-stage'],
+  ];
+  const open = new Set();
+  function place() {
+    for (const [selector, sub, anchor, label, reveal] of spots) {
+      const view = document.querySelector(selector);
+      if (!view || (sub && view.dataset.newsView !== sub)) continue;
+      const key = selector + sub;
+      if (open.has(key)) view.dataset.phoneMore = 'open'; else delete view.dataset.phoneMore;
+      const spot = view.querySelector(anchor);
+      if (!spot || !phone.matches) { view.querySelector('.phone-more')?.remove(); continue; }
+      let button = view.querySelector('.phone-more');
+      if (button && button.previousElementSibling === spot) { button.setAttribute('aria-expanded', String(open.has(key))); continue; }
+      button?.remove();
+      button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'phone-more';
+      button.innerHTML = '<span></span><i aria-hidden="true"></i>';
+      button.querySelector('span').textContent = label;
+      button.setAttribute('aria-expanded', String(open.has(key)));
+      button.addEventListener('click', () => {
+        const opening = !open.has(key);
+        opening ? open.add(key) : open.delete(key);
+        place();
+        // Start the reader at the top of what just appeared.
+        const target = view.querySelector(opening ? reveal : anchor);
+        if (target) scrollTo({top: target.getBoundingClientRect().top + scrollY - 90, behavior: 'auto'});
+      });
+      spot.after(button);
+    }
+  }
+  let queued = false;
+  const later = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; place(); }); } };
+  const news = document.getElementById('newsView');
+  if (news) new MutationObserver(later).observe(news, {childList: true, subtree: true});
+  phone.addEventListener('change', later);
+  later();
+})();

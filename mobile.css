@@ -187,6 +187,63 @@ body.observatory .dock.modes .dock-more { display:none; }
   #newsView .fw-concepts, #newsView .fw-sources { font-size:.86rem; }
 }
 
+/* ---------- Phones: fewer words, the rest one tap away ---------- */
+@media screen and (max-width:700px) {
+  /* A one-line "what is this" above each section. */
+  :is(#todayView,#main,#protoView,#newsView,#uplinkView)::before {
+    display:block; margin:0 -12px; padding:7px 12px; color:var(--ui-ink);
+    background:color-mix(in srgb,var(--ui-accent) 10%,var(--ui-panel)); border-bottom:1px solid var(--ui-line);
+    font:600 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  #todayView::before { content:"Today’s picks from every part of the app."; }
+  #main::before { content:"Comic strips about work and money. Tap one to read."; }
+  #newsView::before { content:"Real business news: the gist first, then the jokes."; }
+  #newsView[data-news-view="frameworks"]::before { content:"One story, seen eight ways. Pick a lens, read the gist."; }
+  #newsView[data-news-view="interim"]::before { content:"Short news updates between editions."; }
+  #newsView[data-news-view="reader"]::before { content:none; }
+  #uplinkView::before { content:"A spoof LinkedIn for other planets. Just scroll."; }
+  #protoView::before { content:"Experiments: new stories and comics."; }
+  html[data-stock="illustrated"] :is(#todayView,#main,#protoView,#newsView,#uplinkView)::before { margin:0 -6px 6px; }
+
+  #uplinkView::before { margin:0 0 6px; }
+  #main .feed-heading .edition-label, #newsView .desk-dateline { display:none; }
+  html[data-theme] #main .feed-heading { justify-content:flex-end; padding:6px 0 0; border:0; }
+
+  /* Today: pictures, titles and one link each. */
+  #todayView :is(.today-head,.today-dek,.today-call,.today-doomer > p:not([class]),.today-figure > p:not([class]),.today-more) { display:none !important; }
+  #todayView .today-card { padding:10px 0; }
+  #todayView .today-cedent { display:grid; grid-template-columns:110px 1fr; gap:0 10px; align-items:start; }
+  #todayView .today-cedent .today-plate { grid-row:1 / span 3; margin:0; }
+  #todayView .today-cedent .today-plate img { aspect-ratio:1; }
+  #todayView .today-cedent h2 { font-size:16px; line-height:1.3; }
+  #todayView .today-line { font-size:16px !important; line-height:1.35 !important; }
+  #todayView .today-figure { display:grid; grid-template-columns:auto 1fr; gap:0 12px; align-items:baseline; }
+  #todayView .today-figure .today-kicker { grid-column:1 / -1; }
+  #todayView .today-kicker { font-size:12px !important; }
+
+  /* News dashboard: picture, headline, the paper, headline list and the figures. */
+  #newsView :is(.lead-rotator figcaption,.news-teaser > .news-eyebrow,.news-cedent-cta-kicker,.news-cedent-cta-meta,.news-rail-desc,.news-rail-item .news-eyebrow) { display:none; }
+  #newsView .news-teaser h2 { font-size:19px !important; line-height:1.25; margin:.5rem 0; }
+  #newsView .news-cedent-cta { padding:.6rem .9rem; }
+  #newsView .news-rail-item { padding-block:.45rem; }
+  #newsView[data-news-view="dashboard"]:not([data-phone-more="open"]) :is(.fig-chart,.fig-chart-caption,.fig-table,.figure-source,.fig-links,.fig-gauge-note,.news-glossary-wrap,.news-desk ~ section,.news-desk ~ *:not(.phone-more):not(.news-tabs)) { display:none; }
+
+  /* Frameworks: the gist and the first paragraph. The rest is one tap away. */
+  #newsView[data-news-view="frameworks"]:not([data-phone-more="open"]) :is(.fw-verdict-call,.lens-summary,.lens-fit,.lens-object,.fw-calibration,.thinker-idea,.thinker-quote,.thinker-facts,.fw-parody ~ x,.lens-reading > p:not(:first-of-type),.fw-deep) { display:none; }
+  #newsView[data-news-view="frameworks"] .fw-verdict-start > span { display:none; }
+  #newsView[data-news-view="frameworks"] .lens-reading > h3 { display:none; }
+
+  /* The opt-in button */
+  .phone-more {
+    order:9; display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-height:46px;
+    margin:10px 0 4px; padding:0 14px; cursor:pointer; color:var(--ui-accent); background:color-mix(in srgb,var(--ui-accent) 8%,transparent);
+    border:1px solid var(--ui-line); border-radius:8px; font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; text-align:left;
+  }
+  .phone-more i::before { content:"＋"; font-style:normal; font-size:18px; }
+  .phone-more[aria-expanded="true"] i::before { content:"－"; }
+  .phone-more[aria-expanded="true"] span::after { content:" (hide)"; font-weight:400; opacity:.75; }
+}
+
 /* The tab names are written in sentence case. Desktop keeps its capitals. */
 body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
 @media screen and (max-width:700px) { body.observatory .dock.modes a[data-mode] { text-transform:none; } }
