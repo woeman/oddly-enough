@@ -23,9 +23,9 @@ const route = id => "#news/frameworks/" + encodeURIComponent(id);
 const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // ---------- Tabs shared by every news page ----------
+// Interim updates show on the dashboard ("Since the paper"); #news/interim still opens the full feed.
 const TABS = [
   ["dashboard", "#news", "Dashboard", "Headlines & key figures"],
-  ["interim", "#news/interim", "Interim", "Intraday updates"],
   ["frameworks", "#news/frameworks", "Frameworks", "Eight lenses on a story"],
 ];
 export function newsTabs(current) {
