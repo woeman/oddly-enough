@@ -815,8 +815,8 @@ const SKETCHES=[
   }
 ];
 // Poster series (js/posters.js for In the Event of Survival, js/posters-tomorrows-australia.js for
-// Tomorrow's Australia) join the catalogue so they can be saved and opened in the reader, but they
-// live under their own chip, series by series in volume order, not in the shuffle.
+// Tomorrow's Australia) join the catalogue so they can be saved and opened in the reader. They live
+// in full under their own chip, series by series in volume order; the Comics and All feeds mix a fresh handful in.
 const POSTER_SERIES = [
   {key: "survival", data: window.ODDLY_POSTERS, lede: "Retro 1950s Australian posters", kind: "a retro 1950s Australian poster"},
   {key: "tomorrow", data: window.ODDLY_POSTERS_TOMORROW, lede: "Retro-futurist posters from 1962's idea of the year 2000", kind: "a retro-futurist Australian poster"}
@@ -855,12 +855,19 @@ const FORMATS=["All","Comics","Satirical Ads",...(POSTER_VOLUMES.length ? ["Post
 const SETTINGS=["Wasteland","Undersea","Outer Space","PEEVED","Outback","Fantasy","Current Affairs"];
 const categories=[...FORMATS,...SETTINGS];
 const FEED_FIRST_KEY = "oddly-feed-first";
+// The Comics feed (the default on #comics) and the All feed slip one poster in after every
+// POSTERS_EVERY comics, taking turns between the series and drawing a fresh sample with each
+// shuffle, so the posters show without the Posters chip.
+const POSTERS_EVERY = 2;
+let feedPosters = new Set();
+const isStrip = ({s}) => s.format !== "sketch" && s.format !== "poster";
+const isComic = ({s}) => s.format !== "poster" && String(s.art || "").startsWith("./assets/comics/");
 
 function matchesFilter(strip, category = filter) {
-  if (category === "All") return strip.format !== "sketch" && strip.format !== "poster";
+  if (category === "All") return strip.format !== "sketch" && (strip.format !== "poster" || feedPosters.has(strip.id));
   if (category === "Saved") return favorites.has(strip.id);
   if (category === "Posters") return strip.format === "poster";
-  if (category === "Comics") return strip.format !== "poster" && String(strip.art || "").startsWith("./assets/comics/");
+  if (category === "Comics") return isComic({s: strip}) || feedPosters.has(strip.id);
   if (category === "Sketchbook") return strip.format === "sketch";
   if (category === "Satirical Ads") return strip.format === "ad";
   return strip.category === category;
@@ -890,8 +897,25 @@ function shuffledEntries(entries, previousFirstId, isVisible = () => true) {
   return order;
 }
 
+// Takes an already shuffled order, so the first posters of each series in it are a random sample.
+function mixPosters(order) {
+  const pools = POSTER_SERIES.map(series => order.filter(({s}) => s.format === "poster" && s.series === series.key));
+  const picks = [];
+  for (let turn = 0; picks.length < Math.floor(order.filter(isComic).length / POSTERS_EVERY) && pools.some(pool => pool.length); turn++) {
+    const pool = pools[turn % pools.length];
+    if (pool.length) picks.push(pool.shift());
+  }
+  const picked = new Set(picks);
+  feedPosters = new Set(picks.map(({s}) => s.id));
+  let comics = 0;
+  return order.filter(entry => !picked.has(entry)).flatMap(entry => {
+    const poster = isComic(entry) && ++comics % POSTERS_EVERY === 0 ? picks[comics / POSTERS_EVERY - 1] : null;
+    return poster ? [entry, poster] : [entry];
+  });
+}
+
 // Original indices keep each printed ODDLY number stable across every shuffle.
-let feedOrder = shuffledEntries(SKETCHES.map((s, i) => ({s, i})), readPreviousFirst(), ({s}) => matchesFilter(s, "All"));
+let feedOrder = mixPosters(shuffledEntries(SKETCHES.map((s, i) => ({s, i})), readPreviousFirst(), isStrip));
 
 function rememberFeedFirst() {
   const first = feedOrder.find(({s}) => matchesFilter(s, "All"));
@@ -912,7 +936,7 @@ function reshuffleFeed() {
   }
   const visible = feedOrder.filter(({s}) => matchesFilter(s));
   if (visible.length > 1) {
-    feedOrder = shuffledEntries(feedOrder, visible[0].s.id, ({s}) => matchesFilter(s));
+    feedOrder = mixPosters(shuffledEntries(feedOrder, visible[0].s.id, ({s}) => matchesFilter(s) && (s.format !== "poster" || filter === "Saved")));
     rememberFeedFirst();
     render();
     const first = feedOrder.find(({s}) => matchesFilter(s));
