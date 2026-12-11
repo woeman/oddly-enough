@@ -26,16 +26,16 @@ class CedentFolio extends HTMLElement {
     const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=fa986db421'; // stamp:news-data
+    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=4ddfd34f51'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
     // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
     // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
     const blocks = issue.pages.some(p => p.blocks);
-    const sheet = blocks ? './cedent-blocks.css?v=bcb3e2ae75' : pressCSS;
+    const sheet = blocks ? './cedent-blocks.css?v=84f3ef7bbc' : pressCSS;
     // A motto written as "Latin Words English words" is set as the Latin, then its translation.
     const motto = String(issue.ribbon || "").split(/\s+·\s+|\s+[—–]\s+/).length > 1 ? String(issue.ribbon).split(/\s+·\s+|\s+[—–]\s+/)
       : (String(issue.ribbon || "").match(/^(.+?)\s+([A-Z][^\s]*\s+[a-z].*)$/)?.slice(1) || [String(issue.ribbon || "")]);
-    root.innerHTML = '<link rel="stylesheet" href="'+sheet+'"><link rel="stylesheet" href="./cedent-folio.css?v=97427a0065">'+
+    root.innerHTML = '<link rel="stylesheet" href="'+sheet+'"><link rel="stylesheet" href="./cedent-folio.css?v=ab625d2cd5">'+
       '<div class="folio'+(page.stories?' has-stories':'')+'"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><time datetime="'+esc(issue.dateISO)+'">'+esc(issue.date)+'</time></div>'+
