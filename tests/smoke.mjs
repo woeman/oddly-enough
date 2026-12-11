@@ -95,8 +95,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const figs = await folio.locator(".ck-figs li").evaluateAll(rows => rows.filter(row => {
         const [name, value] = row.children;
         const range = document.createRange(); range.selectNodeContents(row);
-        const tops = new Set([...range.getClientRects()].filter(r => r.width > 1).map(r => Math.round(r.top / 4)));
-        return tops.size > 1 || row.scrollWidth > row.clientWidth + 1 || name.scrollWidth > name.clientWidth + 1 || value.getBoundingClientRect().right > row.getBoundingClientRect().right + 1;
+        const rects = [...range.getClientRects()].filter(r => r.width > 1);
+        // A second line starts below the bottom of the first (the name and the value differ a little in size).
+        return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1 || row.scrollWidth > row.clientWidth + 1 || name.scrollWidth > name.clientWidth + 1 || value.getBoundingClientRect().right > row.getBoundingClientRect().right + 1;
       }).map(row => row.textContent.trim()));
       if (!(await folio.locator(".ck-figs li").count())) problems.push(`${size} ${route}: market figures are not set as a figures list`);
       if (figs.length) problems.push(`${size} ${route}: figure row(s) wrap or are cut off: ${figs.join(" | ")}`);

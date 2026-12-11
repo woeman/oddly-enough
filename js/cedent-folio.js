@@ -117,11 +117,19 @@ class CedentFolio extends HTMLElement {
       this.style.setProperty("--ck-stick", stick + "px");
       this.style.setProperty("--ck-strip", strip.offsetHeight + "px");
     };
+    // The story on screen: the lowest one that has reached the strip. Cards side by side share a row;
+    // there the one you jumped to wins, or else the first in the row.
+    let jumped = (location.hash.match(/\/(block-\d+)$/) || [])[1] || "";
     const current = () => {
       const line = strip.getBoundingClientRect().bottom + 16;
-      let pick = null;
-      for (const head of heads) { if (box(head).getBoundingClientRect().top <= line) pick = head; else break; }
-      return pick;
+      let row = [], rowTop = -Infinity;
+      for (const head of heads) {
+        const top = box(head).getBoundingClientRect().top;
+        if (top > line) continue;
+        if (Math.abs(top - rowTop) < 2) row.push(head);
+        else if (top > rowTop) { row = [head]; rowTop = top; }
+      }
+      return row.find(head => head.dataset.block === jumped) || row[0] || null;
     };
     let shown = "", saveTimer = 0, frame = 0;
     const save = pick => {
@@ -168,6 +176,7 @@ class CedentFolio extends HTMLElement {
       if (!head) return;
       event.preventDefault();
       details.open = false;
+      jumped = head.dataset.block;
       const goal = box(head);
       goal.scrollIntoView({block:"start", behavior: reduce() ? "instant" : "smooth"});
       // Pictures loading on the way can move the story; once the scroll settles, finish the jump exactly.
