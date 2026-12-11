@@ -91,14 +91,28 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
         return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1;
       }).map(cell => cell.textContent.trim()));
       if (broken.length) problems.push(`${size} ${route}: table name(s) break across lines: ${broken.join(", ")}`);
-      // Figures sit one to a line, name left and value right, with nothing cut off or pushed past the edge.
-      const figs = await folio.locator(".ck-figs li").evaluateAll(rows => rows.filter(row => {
-        const [name, value] = row.children;
-        const range = document.createRange(); range.selectNodeContents(row);
+      // Figures: name left, value right. A long name may wrap, but nothing is cut off, the value stays on
+      // one line, and nothing is pushed past the edge.
+      const oneLine = el => {
+        const range = document.createRange(); range.selectNodeContents(el);
         const rects = [...range.getClientRects()].filter(r => r.width > 1);
-        // A second line starts below the bottom of the first (the name and the value differ a little in size).
-        return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1 || row.scrollWidth > row.clientWidth + 1 || name.scrollWidth > name.clientWidth + 1 || value.getBoundingClientRect().right > row.getBoundingClientRect().right + 1;
-      }).map(row => row.textContent.trim()));
+        return Math.max(...rects.map(r => r.top)) < Math.min(...rects.map(r => r.bottom)) - 1;
+      };
+      const figs = await folio.locator(".ck-figs li").evaluateAll((rows, src) => { const oneLine = eval(src); return rows.filter(row => {
+        const [name, value] = row.children;
+        return !oneLine(value) || row.scrollWidth > row.clientWidth + 1 || name.scrollWidth > name.clientWidth + 1 || getComputedStyle(name).textOverflow === "ellipsis" || value.getBoundingClientRect().right > row.getBoundingClientRect().right + 1;
+      }).map(row => row.textContent.trim()); }, oneLine.toString());
+      // Figures in a table (the rates) stay on one line.
+      const rates = await folio.locator(".ck-table td.ck-num").evaluateAll((cells, src) => { const oneLine = eval(src); return cells.filter(cell => !oneLine(cell)).map(cell => cell.textContent.trim()); }, oneLine.toString());
+      if (rates.length) problems.push(`${size} ${route}: table figure(s) break across lines: ${rates.join(", ")}`);
+      // On a phone, a short card's heading and figure sit to the right of its picture, not under it.
+      if (size === "phone") {
+        const under = await folio.locator(".ck-brief:not(.ck-wide)").evaluateAll(cards => cards.filter(card => {
+          const pic = card.querySelector(".ck-brief-head .edition-plate").getBoundingClientRect();
+          return [...card.querySelectorAll(".ck-brief-title, .ck-brief-rest")].some(part => part.getBoundingClientRect().left < pic.right);
+        }).map(card => card.textContent.trim().slice(0, 30)));
+        if (under.length) problems.push(`${size} ${route}: card text sits under its picture: ${under.join(" | ")}`);
+      }
       if (!(await folio.locator(".ck-figs li").count())) problems.push(`${size} ${route}: market figures are not set as a figures list`);
       if (figs.length) problems.push(`${size} ${route}: figure row(s) wrap or are cut off: ${figs.join(" | ")}`);
       // Sources fold away, closed.
@@ -140,9 +154,10 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const listed = await folio.locator(".ck-stories-list a", {hasText: "The Colophon"}).count();
       if (!colophon || !listed) problems.push(`${size} ${route}: the colophon is missing or not in the Stories list`);
     }
-    // No picture sits beside text: none floats, and a card's picture comes before its text.
-    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
-    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) still float beside text`);
+    // On a desktop no picture floats; on a phone only square or tall story pictures do, at under half the column.
+    const floated = await folio.locator(".edition-plate").evaluateAll((figs, phone) => figs.filter(fig => getComputedStyle(fig).float !== "none" &&
+      !(phone && fig.classList.contains("beside") && fig.getBoundingClientRect().width <= fig.parentElement.getBoundingClientRect().width * .5)).length, size === "phone");
+    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) float where they should not`);
     const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.querySelector(":scope > .ck-brief-head > .edition-plate")).length);
     if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {
