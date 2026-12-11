@@ -456,13 +456,18 @@ function ckStoryHTML(group, plates, first) {
     return `<section class="ck-story">${firstPlate(blockRunHTML(group, plates), first)}</section>`;
   }
   const leadAt = group.slice(0, head).find(([index]) => plates[index]?.lead)?.[0];
-  const headPlates = leadAt === undefined ? plates : { ...plates, [leadAt]: { ...plates[leadAt], only: "ck-m" } };
+  // A small picture on the headline moves to the top of the body on a desktop, floated right, so the text or
+  // figures run beside it instead of under a gap.
+  const spots = group.slice(0, head).filter(([index]) => plates[index] && !plates[index].lead && !plates[index].wide && !plates[index].preview).map(([index]) => index);
+  const headPlates = { ...plates };
+  if (leadAt !== undefined) headPlates[leadAt] = { ...plates[leadAt], only: "ck-m" };
+  for (const index of spots) headPlates[index] = { ...plates[index], only: "ck-m" };
   const headHTML = blockRunHTML(group.slice(0, head), headPlates);
   const text = body.filter(([, block]) => ["p", "note", "li", "dd", "s", "q"].includes(block.t) && !sourcesNote(block.x)).map(([, block]) => plainText(block.x)).join(" ").length;
   const wide = body.some(([index]) => plates[index] && (plates[index].wide || plates[index].preview));
   const cols = !body.some(([, block]) => block.t === "table") && (text > 650 || (wide && text > 250));
-  const bodyHTML = (leadAt === undefined ? "" : issuePlate({ ...plates[leadAt], only: "ck-d" })) + blockRunHTML(body, plates, true);
-  return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head${plates[group[0][0]] || group.slice(0, head).some(([index]) => plates[index] && !plates[index].lead && !plates[index].wide && !plates[index].preview) ? " ck-head-pic" : ""}">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div></section>`;
+  const bodyHTML = (leadAt === undefined ? "" : issuePlate({ ...plates[leadAt], only: "ck-d" })) + spots.map(index => issuePlate({ ...plates[index], only: "ck-d" })).join("") + blockRunHTML(body, plates, true);
+  return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div></section>`;
 }
 // The first picture a phone shows in a section's first story runs the full column width (cedent-blocks.css).
 function firstPlate(html, first) {
