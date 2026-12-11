@@ -320,10 +320,10 @@
 
  /* The Colophon: its picture at the right with the words round it, and a glossary you can read. */
  .ck-colophon { display: flow-root; margin-top: 2.4rem; }
- .ck-colophon > .edition-plate { float: right; width: min(32%, 19rem); margin: .3rem 0 1rem 2.2rem; }
+ .ck-colophon > .edition-plate { float: right; width: min(24%, 13rem); margin: .3rem 0 1rem 2.2rem; }
  .ck-colophon > .edition-plate img { width: 100%; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 5px; }
  .ck-colophon h2 { clear: none; }
- .ck-colophon > p { font-size: 1.08rem; max-width: 62ch; }
+ .ck-colophon > p { font-size: 1.08rem; max-width: none; }
  .ck-colophon dl { clear: both; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 2.6rem; margin: 1.4rem 0; }
  .ck-colophon dl > div { padding: .7rem 0; }
  .ck-colophon dt { font-size: 1.2rem; margin-bottom: .15rem; }
