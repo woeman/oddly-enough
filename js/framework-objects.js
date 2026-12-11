@@ -39,8 +39,10 @@ function prism(def, data) {
   const n = def.positions.length;
   const apex = [140, 40], base = [[80, 206], [200, 206]];
   const exit = [170, 124];
+  // Phones push the colour screen and names out towards the right edge; desktop keeps 252.
+  const sx = typeof matchMedia === "function" && matchMedia("(max-width:700px)").matches ? 308 : 252;
   const rays = def.positions.map((p, i) => {
-    const y = 22 + i * (204 / (n - 1)), x = 252;
+    const y = 22 + i * (204 / (n - 1)), x = sx;
     const focus = data?.focus === p.key;
     const d = `M${exit[0]} ${exit[1]}L${x} ${y}`;
     return `<g class="fo-part${focus ? " is-focus" : ""}" data-point="${i}" role="presentation" style="--ray:${rayInk(i)};--i:${i}"><path d="${d}" class="fo-hit"/><path d="${d}" class="fo-ray" pathLength="100"/>${focus ? `<path d="${d}" class="fo-ray-flame" pathLength="100"/><path d="${d}" class="fo-ray-core" pathLength="100"/>` : ""}<circle cx="${x}" cy="${y}" r="4.5" class="fo-ray-end"/>
@@ -53,15 +55,15 @@ function prism(def, data) {
     </linearGradient>
     <linearGradient id="foCrystal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#dcecf6" stop-opacity=".8"/><stop offset=".7" stop-color="#b9cde8" stop-opacity=".75"/><stop offset="1" stop-color="#d9c8ec" stop-opacity=".85"/></linearGradient>
     <linearGradient id="foFan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0473f"/><stop offset=".18" stop-color="#f08a2c"/><stop offset=".34" stop-color="#f3d23a"/><stop offset=".5" stop-color="#53b36a"/><stop offset=".66" stop-color="#3a9ad6"/><stop offset=".83" stop-color="#5a5fc8"/><stop offset="1" stop-color="#9a5ac0"/></linearGradient>
-    <linearGradient id="foTailFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="foTail" maskUnits="userSpaceOnUse" x="252" y="0" width="148" height="246"><rect x="252" y="0" width="148" height="246" fill="url(#foTailFade)"/></mask><linearGradient id="foCrystalSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb6d4"/><stop offset="1" stop-color="#6f86a9"/></linearGradient></defs>
+    <linearGradient id="foTailFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="foTail" maskUnits="userSpaceOnUse" x="${sx}" y="0" width="${400 - sx}" height="246"><rect x="${sx}" y="0" width="${400 - sx}" height="246" fill="url(#foTailFade)"/></mask><linearGradient id="foCrystalSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb6d4"/><stop offset="1" stop-color="#6f86a9"/></linearGradient></defs>
     <path d="M6 140L110 124" class="fo-beam" pathLength="100"/>
     <path d="M140 40l14 -9 60 166 -14 9Z" class="fo-glass-side"/>
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
     <path d="M138 61l-14 38m9-10-5 14M153 47l47 130" class="fo-glass-highlight"/>
-    <path class="fo-fan" d="M170 124L252 8V238Z" fill="url(#foFan)"/>
+    <path class="fo-fan" d="M170 124L${sx} 8V238Z" fill="url(#foFan)"/>
     <g class="fo-stars"><circle cx="24" cy="30" r=".9"/><circle cx="60" cy="12" r="1.2"/><circle cx="196" cy="34" r=".8"/><circle cx="12" cy="88" r="1"/><circle cx="44" cy="206" r=".8"/><circle cx="236" cy="238" r="1"/><circle cx="388" cy="14" r="1.1"/><circle cx="384" cy="120" r=".8"/><circle cx="392" cy="226" r="1"/><circle cx="214" cy="96" r=".7"/><circle cx="96" cy="236" r="1"/><circle cx="160" cy="8" r=".8"/></g>
-    <path class="fo-fan-tail" d="M252 8H400V238H252Z" fill="url(#foFan)" mask="url(#foTail)"/>
-    <path class="fo-fan-glow" d="M170 124L262 0V246Z" fill="url(#foFan)"/>
+    <path class="fo-fan-tail" d="M${sx} 8H400V238H${sx}Z" fill="url(#foFan)" mask="url(#foTail)"/>
+    <path class="fo-fan-glow" d="M170 124L${sx + 10} 0V246Z" fill="url(#foFan)"/>
     <path d="M0 152L75 122" class="fo-beam-wide" pathLength="100"/>
     <g class="fo-crystal">
       <path d="M122 20L216 224L28 224Z" fill="url(#foCrystal)" class="fo-crystal-face"/>

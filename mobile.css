@@ -520,3 +520,9 @@ body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
     #newsView .fo-prism .fo-stars circle:nth-child(3n+1) { animation-delay:-2.6s; }
   }
 }
+/* Tighter run from the short version into the picture (PR 56, round 6). */
+@media screen and (max-width:700px) {
+  #newsView .frameworks-page .fw-verdict { margin-top:10px; margin-bottom:8px; padding-bottom:6px; }
+  #newsView .lens-stage { row-gap:4px; }
+  #newsView .fw-eyebrow-row .fw-info-btn, #newsView .fw-eyebrow-row button { min-height:0; }
+}
