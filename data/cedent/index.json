@@ -3,6 +3,58 @@
  "about": "Money, risk and the people who pass it on: the satirical reinsurance paper.",
  "editions": [
   {
+   "id": "no-5",
+   "no": "No. 5",
+   "date": "Friday 11 December 2026",
+   "dateISO": "2026-12-11",
+   "pages": [
+    "Front page",
+    "The Four Benches",
+    "The Penthouse & The Shop Floor",
+    "Markets & The Record"
+   ],
+   "words": 7157,
+   "lead": "Wall Street loses about 3% in one session as the AI build-out discovers it has to be paid for",
+   "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-5.html",
+   "topics": [
+    "economy",
+    "technology",
+    "world",
+    "politics",
+    "insurance"
+   ],
+   "briefings": [
+    {
+     "title": "Wall Street’s AI margin call",
+     "summary": "Cedent follows the 3% fall on Wall Street, Nscale’s paused data-centre campus and the guarantees behind AI financing.",
+     "reason": "Financing and guarantees behind the AI build-out can spread losses to lenders, insurers and super funds.",
+     "page": 1,
+     "anchor": "block-6"
+    },
+    {
+     "title": "MYEFO’s $13.2bn of savings",
+     "summary": "The issue reports the mid-year update’s $13.2bn of four-year savings, a $25.1bn deficit this year and a peak of $46.6bn in 2028-29.",
+     "reason": "Fiscal tightening and a forecast rise in unemployment affect growth, household budgets and demand for insurance.",
+     "page": 1,
+     "anchor": "block-28"
+    },
+    {
+     "title": "Reinsurers’ 15% cut at 1/1",
+     "summary": "Reinsurers are expected to cut property-catastrophe prices by about 15% at 1 January after a quiet catastrophe year.",
+     "reason": "Wholesale reinsurance prices shape what insurers charge, though the pass-through to households is slow.",
+     "page": 1,
+     "anchor": "block-40"
+    },
+    {
+     "title": "2027 Dataleaks and the cyber spree",
+     "summary": "A gang has set a Sunday deadline for 18,395 Monash IVF client IDs, and other Australian organisations are on its list.",
+     "reason": "Many claims from one group test insurers’ pricing and companies’ duty of care for personal data.",
+     "page": 1,
+     "anchor": "block-64"
+    }
+   ]
+  },
+  {
    "id": "no-4",
    "no": "No. 4",
    "date": "Thursday 10 December 2026",

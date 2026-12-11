@@ -1,0 +1,1434 @@
+{
+ "standfirst": "Money, risk & the people who pass it on. By royal command, we’ll explain, four times, from four benches.",
+ "id": "no-5",
+ "no": "No. 5",
+ "date": "Friday 11 December 2026",
+ "dateISO": "2026-12-11",
+ "masthead": "Cedent",
+ "tagline": "Risk, handed on daily",
+ "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
+ "datebar": "Vol. CXII · No. 5 · Friday 11 December 2026 · Price: whatever is left after the margin call · Four Benches Edition",
+ "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-5.html",
+ "sourceBlobSha": "d1eb57437bdb770d9345ad8934ff73687384efb1",
+ "sourceCommit": "d73e09144087cf04b7cf65e43bd6d8d7aa5f52fe",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "blurb": "",
+   "blocks": [
+    {
+     "t": "k",
+     "x": "By Order of the Crown"
+    },
+    {
+     "t": "h2",
+     "x": "A Fifth Proclamation to Our Pitiful Human Race, Which Sold Everything at Once"
+    },
+    {
+     "t": "deck",
+     "x": "Prices fell. Shares fell harder. Canberra cut. The reinsurers are cutting their own prices. Only the hackers still charge full fare."
+    },
+    {
+     "t": "p",
+     "x": "We, the Crown, this eleventh day of December, proclaim that <b>Wall Street</b> lost about 3% in one session because somebody asked who is paying for the data centres; that <b>American prices</b> fell 0.1% in November and nobody was grateful; that <b>the Treasurer</b> found $13.2bn over four years, $300m of it this year; that <b>the reinsurers</b> will sell their cover about 15% cheaper at 1 January; and that a gang calling itself <b>2027 Dataleaks</b> has set a Sunday deadline for 18,000 fertility patients. Each story is argued four ways on page 2. None of the four wins. Prove us wrong."
+    },
+    {
+     "t": "note",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> real, sourced, timed · everything unmarked is sample · invented quotes are labelled invented · the four benches are satire, labelled · sources on page 4"
+    },
+    {
+     "t": "k",
+     "x": "The AI Margin Call · Wall Street · The Neoclouds"
+    },
+    {
+     "t": "h3",
+     "x": "Wall Street loses about 3% in one session as the AI build-out discovers it has to be paid for"
+    },
+    {
+     "t": "deck",
+     "x": "The Dow fell 1,586 points. Nvidia lost 5.5% the morning after its chief executive spent three hours with the House Intelligence Committee. A data centre for Anthropic stopped for want of a loan. And Broadcom rose, because it had just raised its forecast and guaranteed its customers’ chips."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · Court Correspondent for Silicon, who has never needed financing"
+    },
+    {
+     "t": "art",
+     "x": "The glasshouse is half-built, the banker has gone home, and the chip merchant has decided to keep the chips. Somebody is still selling guarantees.",
+     "id": "cedent-05-margin-call",
+     "size": "1500x1000",
+     "format": "Lead engraving, landscape 3:2, cream paper, navy line, vintage financial-press cross-hatching; plate number to be assigned by the designer. Do not depict any real person’s likeness.",
+     "scene": "A half-built Victorian glasshouse full of server racks stands in a muddy field under a sign reading MONARCH. The scaffolding is roped off with a banner, WORKS PAUSED: AWAITING FINANCE. In the foreground a frock-coated banker walks away with an empty purse held upside down; a chip merchant with a sceptre stands on a crate shouting ‘We shall keep the chips!’; behind him a broker in a top hat hands a small certificate marked GUARANTEE to a customer. A ticker-tape machine on a stand spills tape reading −3%. Big shapes only: glasshouse, banner, purse, crate; legible on a phone.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "Hear ye. On Thursday in New York, which was overnight here, the Dow Jones Industrial Average fell <span title=\"Real figure, sourced\" class=\"real\">●</span><b>1,586.58 points, or 3.13%,</b> to 49,148.59. The S&P 500 lost <span title=\"Real figure, sourced\" class=\"real\">●</span>2.91% to 7,046.57 and the Nasdaq 3.03% to 23,334.34, AP reports; the S&P is now <span title=\"Real figure, sourced\" class=\"real\">●</span>9.9% below its record. The fear index, the VIX, closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>26.23. Nvidia fell <span title=\"Real figure, sourced\" class=\"real\">●</span>5.5% to $125.57. Ciena lost 11.6%."
+    },
+    {
+     "t": "p",
+     "x": "The spark was a construction site. Nscale, a British “neocloud” backed by Nvidia, paused its Monarch campus in West Virginia while it closes the financing, Dow Jones reports. The campus is central to a computing agreement with Anthropic worth about US$45bn, <a href=\"https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes</a> notes. Nscale hopes to restart once financing closes, which it is targeting for the first quarter. It has pushed its share listing to 2027 and dropped a US$1.65bn takeover of the software start-up Anyscale. CoreWeave fell <span title=\"Real figure, sourced\" class=\"real\">●</span>2.5% and Nebius 5.9%, per <a href=\"https://www.morningstar.com/news/dow-jones/202612107479/neocloud-stocks-fall-as-nscale-data-center-delay-fuels-ai-financing-worries\" rel=\"noopener noreferrer\" target=\"_blank\">Dow Jones</a>. Bloomberg Intelligence had already cut its forecast of neocloud capital spending for 2027 to 2030 from US$1.27 trillion to US$754.8bn, roughly 40%."
+    },
+    {
+     "t": "p",
+     "x": "A neocloud, for the commoners, is a landlord for computing power: it borrows to buy chips and buildings, then rents them to AI firms. When borrowing costs rise (the Fed raised on Wednesday) the landlord’s sums get harder. Nvidia’s own late quarterly filing says its commitments to neoclouds only take effect if the neoclouds secure financing and deploy the capacity, and that “the substantial majority of these commitments have not yet taken effect”. An industry that promised to be paid in the future has noticed the future charges interest."
+    },
+    {
+     "t": "p",
+     "x": "Then the hearing. Jensen Huang spent about three hours in a closed, classified session of the House Intelligence Committee on Thursday afternoon, Washington time. The committee’s top Democrat, Jim Himes, came out and said: “From start to finish, this is a counterintelligence catastrophe,” <a href=\"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a> reports. In prepared remarks Mr Huang called his relationship with a former Megaspeed executive “a serious personal mistake” that “reflected poor judgment about security”. He also told members that Nvidia would keep ownership of some systems “for their entire useful life, giving us visibility into where every system is and who is using it”, <a href=\"https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12\" rel=\"noopener noreferrer\" target=\"_blank\">Business Insider</a> reports, because “a cloud provider cannot resell systems it does not own.” A chip seller turning chip landlord, in the week the landlords ran short of money. The Crown merely notes it. Nobody at Nvidia has been charged with anything."
+    },
+    {
+     "t": "p",
+     "x": "And the odd one out. Broadcom rose about <span title=\"Real figure, sourced\" class=\"real\">●</span>2% after lifting its fiscal 2027 AI revenue forecast to <span title=\"Real figure, sourced\" class=\"real\">●</span>US$125bn, from US$115bn. It is also helping two customers, one of them Anthropic, finance their chips with a guarantee on what the equipment will be worth over five-year leases, <a href=\"https://www.forbes.com/sites/jonmarkman/2026/12/10/broadcom-raises-2027-ai-chip-outlook-to-125-billion-as-sales-nearly-double/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes</a> reports: exposure of US$1.5bn on 1 November, expected to reach about US$50bn by the end of fiscal 2027. That is a residual-value guarantee, which is insurance wearing a chip company’s lanyard. Somebody should tell the underwriters they have competition."
+    },
+    {
+     "t": "p",
+     "x": "Even Canberra noticed. Treasury’s mid-year update, out this morning, warns that “equity market risks are also building”, that gains are “increasingly concentrated in a relatively small number of firms exposed to the United States technology sector”, and that “complex circular financing arrangements” are a source of risk, the <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a> reports. When the Treasury starts sounding like a short-seller, my liege, check your super."
+    },
+    {
+     "t": "h4",
+     "x": "The Margin Ledger <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "li",
+     "x": "Dow, close 10 Dec (US) · 49,148.59, −3.13%"
+    },
+    {
+     "t": "li",
+     "x": "S&P 500 · 7,046.57, −2.91%"
+    },
+    {
+     "t": "li",
+     "x": "Nasdaq · 23,334.34, −3.03%"
+    },
+    {
+     "t": "li",
+     "x": "Nvidia · $125.57, −5.5%"
+    },
+    {
+     "t": "li",
+     "x": "VIX · 26.23"
+    },
+    {
+     "t": "li",
+     "x": "Neocloud capex, 2027–30 (BI) · $1.27tn → $754.8bn"
+    },
+    {
+     "t": "li",
+     "x": "Broadcom guarantee exposure · $1.5bn → ~$50bn"
+    },
+    {
+     "t": "note",
+     "x": "AP and STL.News closes, 10 Dec (US); Dow Jones via Morningstar and Forbes, 10 Dec (US). All US dollars."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Everyone wanted to own the future. Nobody checked whether it came with a mortgage."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b>AP via <a href=\"https://www.startribune.com/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/601941778/\" rel=\"noopener noreferrer\" target=\"_blank\">Star Tribune</a>; <a href=\"https://www.stl.news/stock-market-closing-report-december-10-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a> closing report; <a href=\"https://www.morningstar.com/news/dow-jones/202612107479/neocloud-stocks-fall-as-nscale-data-center-delay-fuels-ai-financing-worries\" rel=\"noopener noreferrer\" target=\"_blank\">Dow Jones</a>; <a href=\"https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes (neoclouds)</a>; <a href=\"https://www.forbes.com/sites/jonmarkman/2026/12/10/broadcom-raises-2027-ai-chip-outlook-to-125-billion-as-sales-nearly-double/\" rel=\"noopener noreferrer\" target=\"_blank\">Forbes (Broadcom)</a>; <a href=\"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a>; <a href=\"https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress\" rel=\"noopener noreferrer\" target=\"_blank\">CNN</a>; <a href=\"https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12\" rel=\"noopener noreferrer\" target=\"_blank\">Business Insider</a>; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a>, 11 Dec. All 10 Dec (US) unless marked."
+    },
+    {
+     "t": "k",
+     "x": "The Treasury · MYEFO"
+    },
+    {
+     "t": "h3",
+     "x": "Chalmers finds $13.2bn of savings over four years, $300m of it this year, and the deficit still gets worse"
+    },
+    {
+     "t": "deck",
+     "x": "The mid-year update cancels 22 projects, freezes NDIS price caps and trims home batteries. The deficit improves to $25.1bn this year, then peaks at $46.6bn in 2028-29, $12.2bn worse than May."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · Correspondent for the Back of the Couch"
+    },
+    {
+     "t": "art",
+     "x": "The clerk finds $13.2bn down the back of the couch. The clock on the wall says the bill comes later.",
+     "id": "cedent-05-myefo-couch",
+     "size": "1000x1250",
+     "format": "Lead engraving, portrait 4:5, cream paper, navy line, cross-hatching. Do not depict any real person’s likeness.",
+     "scene": "A Georgian drawing room. A Treasury clerk in shirtsleeves has the cushions off a long chesterfield and is pulling out coins, bus tickets and a tiny toy train marked RAIL, dropping them into a jar labelled SAVINGS. Behind him a grandfather clock is labelled 2028-29 and a large shadow on the wall is shaped like a deficit bar chart rising. A small battery sits on the mantel with a price tag cut in half. Big shapes only: couch, jar, clock, shadow.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "Treasurer Jim Chalmers released the mid-year economic and fiscal outlook this morning: decisions that improve the budget by <span title=\"Real figure, sourced\" class=\"real\">●</span><b>$13.2bn over four years</b>, including a “modest” <span title=\"Real figure, sourced\" class=\"real\">●</span>$300m this financial year, <a href=\"https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings\" rel=\"noopener noreferrer\" target=\"_blank\">the Guardian</a> reports. “The government has made a series of tough but necessary decisions,” he said."
+    },
+    {
+     "t": "p",
+     "x": "The biggest items: <span title=\"Real figure, sourced\" class=\"real\">●</span>$9.3bn from cancelling 22 major projects and pushing road and rail plans beyond the forward estimates; $3.8bn from a one-year freeze on NDIS price caps and plan indexation; $3.2bn from tighter rules on the cheaper home batteries program; about $2bn of defence spending moved to 2030-31; $2bn less on consultants and labour hire; $1.1bn from capping fee growth in the childcare worker retention payment. A further $7bn goes to Snowy Hydro 2.0 as loans and equity."
+    },
+    {
+     "t": "p",
+     "x": "The bottom line improves only this year. The underlying cash deficit falls <span title=\"Real figure, sourced\" class=\"real\">●</span>$6.4bn to $25.1bn in 2026-27, then peaks at <span title=\"Real figure, sourced\" class=\"real\">●</span>$46.6bn in 2028-29. Across the four years to 2029-30 the deficits are a combined $13.4bn worse. Treasury expects real growth of 1.5% this year and 1.75% next, and unemployment to rise from 4.9% to a peak of 5.25% by mid-2028. Inflation, 4.9% in October, is expected to peak around the end of this year. It marks the end of six years of rolling upgrades to tax revenue, the Guardian notes."
+    },
+    {
+     "t": "p",
+     "x": "The lobbies replied by breakfast. “We don’t want a battery coaster,” said the Smart Energy Council’s David McElrea. The Property Council’s Mike Zorbas called it “a future housing supply hangover, partly of the Albanese government’s choosing,” per the <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a>. Mr Chalmers resisted a higher tax on gas exporters and left diesel subsidies alone."
+    },
+    {
+     "t": "p",
+     "x": "The insurance angle: a weaker economy and unemployment at 5.25% mean more households dropping cover or raising their excess to make the premium fit. Nothing in this update touches insurance premiums directly. The Crown checked. Twice."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>$300m saved this year, against a $25.1bn deficit. The Crown has run up larger bar tabs, and paid them."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>, 11 Dec; <a href=\"https://www.capitalbrief.com/briefing/mid-year-budget-books-132-billion-net-savings-43720c58-5db2-4691-ba56-ae07edc405ff/\" rel=\"noopener noreferrer\" target=\"_blank\">Capital Brief</a>, 11 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a>, 11 Dec."
+    },
+    {
+     "t": "k",
+     "x": "The Penthouse · 1/1 Renewals"
+    },
+    {
+     "t": "h3",
+     "x": "The reinsurers prepare to cut their own prices by about 15% at 1 January, and the buyers are in no hurry"
+    },
+    {
+     "t": "deck",
+     "x": "TD Cowen expects risk-adjusted property-catastrophe rates down by the mid-teens, the top layers by 20% or more, and retrocession by 15–20%. A quiet catastrophe year did the work, not pricing, says Morningstar DBRS."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · Penthouse Correspondent, slippers on"
+    },
+    {
+     "t": "art",
+     "x": "The penthouse has a sale on. The customer is sitting outside, reading the paper, waiting for a bigger one.",
+     "id": "cedent-05-reinsurers-sale",
+     "size": "1000x1250",
+     "format": "Lead engraving, portrait 4:5, cream paper, navy line, cross-hatching. Do not depict any real person’s likeness.",
+     "scene": "A grand Bermuda counting-house with a shop window. A reinsurer in a frock coat hangs a hand-lettered sign, CAT COVER, 15% OFF, UPPER FLOORS 20% OFF. Outside, an insurer in a bowler hat sits on a bench reading a newspaper, ostentatiously not looking, while a pile of sandbags labelled CAPACITY overflows the doorway. Big shapes only: sign, bench, sandbags.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The 1 January renewal, when much of the world’s reinsurance is repriced in one go, is “progressing slowly”, analysts at TD Cowen say, because with “ample capacity available, buyers can afford to wait”. They expect risk-adjusted property-catastrophe rates to fall by about <span title=\"Real figure, sourced\" class=\"real\">●</span><b>15%</b>, <a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Bermuda Re</a> reports, and retrocession, the reinsurance reinsurers buy, by 15–20%."
+    },
+    {
+     "t": "p",
+     "x": "The top layers, priced at a 4–8% rate on line (the premium as a share of the cover), face cuts of 20% or more, <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> reports; those are the layers where catastrophe bonds compete. Rates head back towards 2022 levels: “adequate but less attractive than in 2023-2025”. The higher attachment points won in 2023 are mostly holding, but terms are loosening: free reinstatements, and requests to add terrorism as a covered peril."
+    },
+    {
+     "t": "p",
+     "x": "Why so generous? Not virtue. Morningstar DBRS says eight major reinsurers ran an average reinsurance combined ratio of <span title=\"Real figure, sourced\" class=\"real\">●</span>81.8% in the first nine months of 2026, “driven more by a benign natural catastrophe year rather than by pricing”, and expects about 90% in 2027 in a typical catastrophe year, <a href=\"https://www.reinsurancene.ws/2027-to-test-reinsurers-earnings-power-rather-than-capital-strength-morningstar-dbrs/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> reports. Swiss Re put insured natural-catastrophe losses in the first half at about US$42bn, “below trend”. A quiet year fills the capital tank; a full tank lowers the price. That is the whole market, pet, in two sentences. The loss ratio sum is on page 3."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The reinsurer’s Christmas sale: everything must go, except the exclusions."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Bermuda Re</a>, 10 Dec; <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 7 Dec; <a href=\"https://www.reinsurancene.ws/2027-to-test-reinsurers-earnings-power-rather-than-capital-strength-morningstar-dbrs/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (Morningstar DBRS), 10 Dec; <a href=\"https://www.swissre.com/dam/jcr:fd2ef247-e3dd-4203-ad80-3b7f5b11eedc/sri-14-2026-first-half-2026-insured-natural-catastrophe-losses.2026-08-11-13-13-52.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Swiss Re Institute</a>, Aug 2026."
+    },
+    {
+     "t": "k",
+     "x": "The Royal Gazette · US prices"
+    },
+    {
+     "t": "h3",
+     "x": "American prices fall 0.1% in November, the first good news in months, and the market falls 3% anyway"
+    },
+    {
+     "t": "deck",
+     "x": "Consumer prices dipped 0.1% for the month as petrol fell 8.6%. The annual rate is still 3.7% and core is 2.9%, both as forecast. Wages are growing about 3%. Tomatoes rose 11.5%."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · Correspondent for the Grocery Bill"
+    },
+    {
+     "t": "art",
+     "x": "Petrol got cheaper. The tomato did not get the memo.",
+     "id": "cedent-05-cpi-tomato",
+     "size": "800x800",
+     "format": "Small engraving, square, cream paper, navy line. Do not depict any real person’s likeness.",
+     "scene": "A greengrocer’s scales. On one pan, a petrol can marked −8.6% floats upward; on the other, a single enormous tomato marked +11.5% sinks the pan to the counter. A clerk with a ledger stands between them, scratching his head. Big shapes only.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The US consumer price index fell <span title=\"Real figure, sourced\" class=\"real\">●</span><b>0.1%</b> in November and rose <span title=\"Real figure, sourced\" class=\"real\">●</span>3.7% over the year; core prices, without food and energy, rose 0.2% and 2.9%, all in line with forecasts, <a href=\"https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC</a> reports from the Labor Department release on Thursday morning, Washington time (00:30 today in Sydney)."
+    },
+    {
+     "t": "p",
+     "x": "Petrol fell 8.6% and energy 4.6%; food rose 0.5%, tomatoes 11.5%, shelter 0.4%, and used cars fell 1.6%. Average hourly earnings are up about 3% on the year, <a href=\"https://www.cbsnews.com/news/cpi-report-inflation-november-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a> reports, which quotes the economist Heather Long: “Inflation is running at 3.7% and wages are growing at only 3%.” Bloomberg’s live coverage notes computers and peripherals up 10.5% on the year, a record, and airline fares up 29.7%. The AI boom shows up in your laptop before it shows up in your pay."
+    },
+    {
+     "t": "p",
+     "x": "So why the 3% fall in shares? Because a 3.7% inflation rate does not let the Fed stop raising, and the Fed raised on Wednesday to 4.00–4.25%. A month of cheaper petrol is welcome. It is not a trend. And the tomato, my liege, has not yet been told."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.bls.gov/cpi/news.htm\" rel=\"noopener noreferrer\" target=\"_blank\">BLS</a>; <a href=\"https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC</a>; <a href=\"https://www.cbsnews.com/news/cpi-report-inflation-november-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">CBS News</a>; <a href=\"https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates\" rel=\"noopener noreferrer\" target=\"_blank\">Bloomberg live blog</a>; <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve</a> (9 Dec, context). All 10 Dec (US)."
+    },
+    {
+     "t": "k",
+     "x": "The Foreign Courts · ECB & BoJ"
+    },
+    {
+     "t": "h3",
+     "x": "Next week Frankfurt and Tokyo are both expected to raise, and the yen has already fainted"
+    },
+    {
+     "t": "deck",
+     "x": "All 73 economists in a Reuters poll expect the ECB to lift its deposit rate to 2.75% on 17 December. The Bank of Japan is set to go to 1.5% at its 17–18 December meeting, sources tell Kyodo. The yen touched ¥161.68 per dollar."
+    },
+    {
+     "t": "p",
+     "x": "Everyone is raising except us. The ECB’s deposit rate is 2.5%; <span title=\"Real figure, sourced\" class=\"real\">●</span>all 73 economists surveyed by Reuters on 7–9 December expect 2.75% on 17 December, and 38 see 3.00% by the end of March, <a href=\"https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403\" rel=\"noopener noreferrer\" target=\"_blank\">FXStreet</a> reports. In Tokyo the Bank of Japan is set to move from 1.25% to <span title=\"Real figure, sourced\" class=\"real\">●</span>1.5% on 17–18 December, sources told <a href=\"https://mainichi.jp/english/articles/20261206/p2g/00m/0bu/024000c\" rel=\"noopener noreferrer\" target=\"_blank\">Kyodo</a>: its third rise in a year, a first in 37 years. The yen slid to <span title=\"Real figure, sourced\" class=\"real\">●</span>¥161.68 per US dollar after the Fed, its weakest since July, the <a href=\"https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/\" rel=\"noopener noreferrer\" target=\"_blank\">Japan Times</a> reports. The RBA held at 4.85% on Monday and meets next on 9 February."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403\" rel=\"noopener noreferrer\" target=\"_blank\">FXStreet</a> (Reuters poll), 9 Dec; <a href=\"https://mainichi.jp/english/articles/20261206/p2g/00m/0bu/024000c\" rel=\"noopener noreferrer\" target=\"_blank\">Mainichi/Kyodo</a>, 6 Dec; <a href=\"https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/\" rel=\"noopener noreferrer\" target=\"_blank\">Japan Times</a>, 10 Dec; <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA</a>, 8 Dec."
+    },
+    {
+     "t": "k",
+     "x": "Cyber · Claims · Extortion"
+    },
+    {
+     "t": "h3",
+     "x": "A gang called 2027 Dataleaks sets a Sunday deadline for 18,000 Monash IVF patients, and Bunnings, Crown and Queensland’s justice department join the list"
+    },
+    {
+     "t": "deck",
+     "x": "The ABC reports at least 10 Australian health and aged-care providers hit by the same group. Bunnings says about 70,000 records were accessed. Woolworths is refunding every online order."
+    },
+    {
+     "t": "art",
+     "x": "Everyone on the bench bought a different policy. They are all waiting for the same train.",
+     "id": "cedent-05-ransom-clock",
+     "size": "800x1000",
+     "format": "Small engraving, portrait, cream paper, navy line. Do not depict any real person’s likeness; no real company logos.",
+     "scene": "A Victorian railway-station clock over a waiting room, its face replaced with a countdown reading SUNDAY 9AM. Beneath it a queue of shop signs (a hardware store, a hotel, a hospital, a government office) wait on a bench with luggage. A cyber underwriter at a ticket window stamps each ticket AGGREGATION. Big shapes only.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The group claims <span title=\"Real figure, sourced\" class=\"real\">●</span>18,395 Monash IVF client IDs, with “pregnancy results and outcomes”, and has posted a countdown to <span title=\"Real figure, sourced\" class=\"real\">●</span>9am AEDT on Sunday, the <a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a> reports. Its site lists 21 victims, at least 13 Australian. A forensic firm, NSB Cyber, says it shares infrastructure with Silent Ransom Group and uses a human on the phone posing as IT support. Wesfarmers says about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records were accessed, without cards or passwords; Crown says about 10,000 guests were caught in a third-party breach, <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a> reports. The Signals Directorate warned of fake IT staff on Microsoft Teams moving from first contact to data theft “in under 10 minutes”. An ABC analysis found 182 ASX 200 companies mention cyber risk and only CBA discloses what it spends on cyber security."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Cyber insurance prices each victim separately. The gang works from one list."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC News</a>, 10 Dec; <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a>, 10 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a> (Woolworths, the ASX 200 cyber analysis), 11 Dec."
+    },
+    {
+     "t": "k",
+     "x": "S&P 500, close · real · 10 Dec (US)"
+    },
+    {
+     "t": "s",
+     "x": "7,046.57"
+    },
+    {
+     "t": "s",
+     "x": "<span class=\"down\">▼ 2.91%</span> · 9.9% below its record (AP)"
+    },
+    {
+     "t": "p",
+     "x": "Prices fell 0.1% and shares fell 3%. Deflation, but only for your portfolio."
+    },
+    {
+     "t": "h2",
+     "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Prices fell and I lost three per cent. Next month I’m praying for inflation.</q><span>a fund manager, under the desk · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Bitcoin fell first. It always does. It’s the canary that also charges a fee.</q><span>a crypto evangelist, quieter than usual · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Thirteen point two billion over four years. Over the same four years I’ll lose that on Nvidia by lunch.</q><span>a super fund trustee, horizontal · invented</span>"
+    },
+    {
+     "t": "s",
+     "x": "<span class=\"down\">▼ 1.4%</span> · ABC markets blog snapshot"
+    },
+    {
+     "t": "p",
+     "x": "The battler fell over with everything else. At least it fell in company."
+    },
+    {
+     "t": "note",
+     "x": "The Royal Gazette of Rate Decisions"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Court",
+       "Rate",
+       "Decree"
+      ],
+      [
+       "Fed <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.00–4.25%",
+       "Raised 25bp, 12–0, 9 Dec (US)"
+      ],
+      [
+       "RBA <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.85%",
+       "Held 8 Dec; next 9 Feb"
+      ],
+      [
+       "ECB <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "2.50%",
+       "17 Dec: 73 of 73 economists expect 2.75% (Reuters poll)"
+      ],
+      [
+       "BoJ <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "1.25%",
+       "17–18 Dec: set for 1.5%, sources (Kyodo)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "Fed statement, 9 Dec; RBA statement, 8 Dec; FXStreet on the Reuters poll, 9 Dec; Mainichi/Kyodo, 6 Dec. The ECB and BoJ rows are expectations, not decisions."
+    },
+    {
+     "t": "h2",
+     "x": "The Battler’s Lament <span class=\"sample\">· satire; voices invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Sixty-five cents and a home battery I can’t afford. Reet.</q><span>a sparky in Penrith · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Everyone else hikes, we hold, and the dollar still falls. Explain that, pet.</q><span>an importer, on his third flat white · invented</span>"
+    },
+    {
+     "t": "h2",
+     "x": "Dow <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "49,148.59 <span class=\"down\">▼3.13%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 1,586.58. Close 10 Dec (US), AP."
+    },
+    {
+     "t": "h2",
+     "x": "ASX 200 futures <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "9,006 <span class=\"down\">▼1.3%</span>"
+    },
+    {
+     "t": "p",
+     "x": "About 6:30am AEDT, ABC. Thursday’s close: 9,096.5."
+    },
+    {
+     "t": "h2",
+     "x": "Gold <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "$3,712 <span class=\"down\">▼3.2%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Spot, US$/oz, about 6:30am AEDT, ABC. Even the safe haven sold."
+    },
+    {
+     "t": "h2",
+     "x": "Bitcoin <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "$47,477 <span class=\"down\">▼5.1%</span>"
+    },
+    {
+     "t": "p",
+     "x": "“The fire alarm”, says capital.com’s Kyle Rodda. About 6:30am AEDT, ABC."
+    },
+    {
+     "t": "h2",
+     "x": "Quote of the Day <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "p",
+     "x": "“From start to finish, this is a counterintelligence catastrophe.”"
+    },
+    {
+     "t": "note",
+     "x": "Representative Jim Himes, after Jensen Huang’s classified hearing, 10 December (US), via CBS News"
+    },
+    {
+     "t": "h2",
+     "x": "Letters to the Crown"
+    },
+    {
+     "t": "p",
+     "x": "Your highness, prices went down and my shares went down. Which one am I meant to celebrate? <i>Confused, Jesmond.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Neither, subject. One month of cheap petrol does not stop the Fed, and the Fed is what your shares were afraid of. Read page 1 again, slowly. (Sample letter.)"
+    },
+    {
+     "t": "p",
+     "x": "My liege, the reinsurers are cutting prices 15%. Will my home insurance fall too? <i>Hopeful, Hamilton.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Eventually, perhaps, a little, after your insurer has enjoyed the difference for a year or two. Reinsurance is one cost in your premium, not the whole bill. (Sample letter.)"
+    },
+    {
+     "t": "h2",
+     "x": "Inside Today"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">p.2</span> · <a href=\"#p2\" rel=\"noopener noreferrer\" target=\"_blank\">The Four Benches: every story, four ideologies, with the reading list</a>"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">p.3</span> · <a href=\"#p3\" rel=\"noopener noreferrer\" target=\"_blank\">The Penthouse: 1/1 by layer, the loss ratio sum, cyber, the briefs</a>"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">p.4</span> · <a href=\"#p4\" rel=\"noopener noreferrer\" target=\"_blank\">Markets, sources, the Confessional and the Colophon</a>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Four Benches",
+   "blurb": "The Crown has seated four benches in the gallery and given each the same facts. Two of them sneer. Two of them take notes. Nobody wins, which is how you know it is economics.",
+   "blocks": [
+    {
+     "t": "art",
+     "x": "Four benches, one set of facts. Two shout, two scribble, and the facts lie on the table where they always do.",
+     "id": "cedent-05-four-benches",
+     "size": "1600x400",
+     "format": "Wide strip engraving, 4:1, cream paper, navy line, cross-hatching. Do not depict any real person’s likeness.",
+     "scene": "A parliamentary gallery with four carved benches. Far left, a rowdy figure in a cloth cap waves a red pamphlet and jeers; centre-left, a woman in spectacles takes careful notes beside a pile of reports; centre-right, a man in a waistcoat checks a ledger with a fountain pen; far right, a figure in a tricorn hat thumps the rail and jeers. Below them, on the floor of the chamber, a single sheet of paper labelled THE FACTS lies on a table, untouched. Big shapes only: four benches, one sheet.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h2",
+     "x": "The Four Benches · Every Story, Four Ideologies, One Reading List"
+    },
+    {
+     "t": "p",
+     "x": "Same facts, four readings. <b>The Barricade</b> (hard left) and <b>The Ramparts</b> (hard right) are derisive by design; <b>The Commons</b> (centre-left) and <b>The Counting House</b> (centre-right) are measured. The voices are invented and the opinions are satire; every fact they lean on is sourced on page 1 or page 4. Each take ends with one thinker its bench would cite, and a line on who that thinker was. The Crown endorses none of them, and has notes on all four."
+    },
+    {
+     "t": "h3",
+     "x": "The AI margin call: Wall Street −3%, Nscale pauses, Nvidia keeps the chips"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: S&P 500 −2.91% and Nvidia −5.5% on 10 Dec (US); Nscale paused its Anthropic campus pending finance; Nvidia says most neocloud commitments “have not yet taken effect”; Broadcom guarantees two customers’ equipment values; Treasury warns of “complex circular financing arrangements”."
+    },
+    {
+     "t": "h4",
+     "x": "The Barricade <span class=\"sample\">· Hard left · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Behold the miracle of the market: a chip-maker backs the landlord who rents out its chips, then promises to rent the capacity back, and they call the circle “demand”. Hundreds of billions in promises, secured against a building in West Virginia that has stopped. The workers who were meant to be automated away are, for now, the only ones whose pay cheque cleared."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Fictitious_capital\" rel=\"noopener noreferrer\" target=\"_blank\">Karl Marx</a> (1818–83), who in <i>Capital</i> called claims on future profits “fictitious capital” and argued capitalism lurches from overbuilding to crisis."
+    },
+    {
+     "t": "h4",
+     "x": "The Commons <span class=\"sample\">· Centre-left · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "This is a textbook late-cycle wobble. Long stability encouraged borrowing against ever more optimistic revenue, and a rate rise exposes the weakest borrowers first. The sensible response is disclosure: who guarantees what, to whom, and for how long. Treasury’s warning is welcome. Regulators should map the guarantees before the market does it for them."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Financial_instability_hypothesis\" rel=\"noopener noreferrer\" target=\"_blank\">Hyman Minsky</a> (1919–96), whose financial instability hypothesis holds that calm periods breed riskier borrowing until finance becomes fragile."
+    },
+    {
+     "t": "h4",
+     "x": "The Counting House <span class=\"sample\">· Centre-right · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "Years of cheap money pointed capital at the most fashionable projects. Now money costs something again, and the projects that only worked at zero rates are being repriced. That is painful, and it is the system working. Broadcom, which checks sites and takes payment in advance, rose. Discipline is rewarded even on a bad day."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Austrian_business_cycle_theory\" rel=\"noopener noreferrer\" target=\"_blank\">Friedrich Hayek</a> (1899–1992), Nobel laureate, who argued artificially cheap credit draws investment into projects that later prove unsound."
+    },
+    {
+     "t": "h4",
+     "x": "The Ramparts <span class=\"sample\">· Hard right · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Let it burn. A data centre for a chatbot pauses and Congress holds a classified hearing; Washington could not build a bus shelter in three years, but it will happily “oversee” the only industry it never managed to slow down. If the neoclouds fail, good: their chips will be sold cheap to someone who can pay for them. That is called capitalism, and it is not a crime yet."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Creative_destruction\" rel=\"noopener noreferrer\" target=\"_blank\">Joseph Schumpeter</a> (1883–1950), who popularised “creative destruction”: failing firms free resources for new ones."
+    },
+    {
+     "t": "h3",
+     "x": "MYEFO: $13.2bn of savings, and deficits that peak at $46.6bn"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: $13.2bn net savings over four years ($300m this year); 22 projects cancelled; NDIS price caps frozen; battery rebates trimmed; gas export tax resisted; deficit $25.1bn this year, peaking at $46.6bn in 2028-29; unemployment to 5.25%."
+    },
+    {
+     "t": "h4",
+     "x": "The Barricade <span class=\"sample\">· Hard left · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Austerity, Labor-style: freeze the disability scheme, cancel the train, shave the battery rebate, and leave the gas exporters’ tax bill exactly where their lobbyists put it. The savings fall on people who use services; the windfalls stay with people who own resources. Somewhere a shareholder in an LNG project is toasting “responsible economic management”."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century\" rel=\"noopener noreferrer\" target=\"_blank\">Thomas Piketty</a> (b. 1971), whose <i>Capital in the Twenty-First Century</i> (2013) argues that when returns on wealth outpace growth, inequality compounds unless taxed."
+    },
+    {
+     "t": "h4",
+     "x": "The Commons <span class=\"sample\">· Centre-left · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "There is a case for restraint while inflation is near 5%, and the government has made it. But cutting into a soft economy has a cost: if everyone, government included, tightens at once, demand falls and the deficit it was meant to fix can grow. Treasury’s own numbers show it. The savings should come with protection for the people the economy is about to leave behind."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Paradox_of_thrift\" rel=\"noopener noreferrer\" target=\"_blank\">John Maynard Keynes</a> (1883–1946), whose <i>General Theory</i> (1936) popularised the paradox of thrift: if everyone saves at once, total income can fall."
+    },
+    {
+     "t": "h4",
+     "x": "The Counting House <span class=\"sample\">· Centre-right · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "A net saving in every year of the estimates is a genuine change of direction, and it deserves credit. It is also small: the deficit still peaks at $46.6bn, and the structural problem, spending that grows faster than the tax base, is untouched. Prudence means not leaving the bill to the next generation. This is a down payment, not a settlement."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Edmund_Burke\" rel=\"noopener noreferrer\" target=\"_blank\">Edmund Burke</a> (1729–97), founder of modern conservatism, who described society as a partnership between the living, the dead and those yet to be born."
+    },
+    {
+     "t": "h4",
+     "x": "The Ramparts <span class=\"sample\">· Hard right · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Record savings! Of $300m! In a year! The government spends that before morning tea. It cancels 22 projects it should never have promised, then hands $7bn more to Snowy Hydro, the dam that ate the forward estimates. Canberra calls this discipline. The rest of us call it putting the credit card in the freezer, after buying the boat."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Milton_Friedman\" rel=\"noopener noreferrer\" target=\"_blank\">Milton Friedman</a> (1912–2006), Nobel laureate and monetarist, who argued the true burden of government is what it spends, however it is paid for."
+    },
+    {
+     "t": "h3",
+     "x": "The 1/1 renewals: reinsurers cut prices about 15% after a quiet catastrophe year"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: TD Cowen expects risk-adjusted property-cat rates down about 15%, upper layers 20% or more, retro 15–20%; Morningstar DBRS says eight majors ran an 81.8% combined ratio for nine months, “driven more by a benign natural catastrophe year rather than by pricing”."
+    },
+    {
+     "t": "h4",
+     "x": "The Barricade <span class=\"sample\">· Hard left · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Three years of “hard market” price rises, sold to households as climate reality. Now the profits are in, capital floods back to chase them, and suddenly prices fall: for insurers, at the wholesale level. Your home premium, curiously, has not received the memo. The storm was real; the scarcity was a business model."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Tendency_of_the_rate_of_profit_to_fall\" rel=\"noopener noreferrer\" target=\"_blank\">Karl Marx</a> again, who argued competition for profit floods capital into lucrative trades until the profit rate itself is driven down."
+    },
+    {
+     "t": "h4",
+     "x": "The Commons <span class=\"sample\">· Centre-left · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "Buyers have bargaining power again, and they are using it, which is healthy. The test is whether the saving reaches policyholders in flood- and storm-exposed areas, where affordability is worst. Insurers should show how wholesale cuts flow into retail prices, and governments should ask them to."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Countervailing_power\" rel=\"noopener noreferrer\" target=\"_blank\">John Kenneth Galbraith</a> (1908–2006), whose idea of “countervailing power” (1952) holds that strong buyers can check strong sellers."
+    },
+    {
+     "t": "h4",
+     "x": "The Counting House <span class=\"sample\">· Centre-right · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "This is a market clearing. High prices drew in capital; capital lowered prices. Nobody planned it. The risk is complacency: rates are “adequate but less attractive”, terms are loosening, and a normal catastrophe year would push combined ratios to about 90%. Price cuts are fine. Giving away the attachment points would not be."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/A_Conflict_of_Visions\" rel=\"noopener noreferrer\" target=\"_blank\">Thomas Sowell</a> (b. 1930), economist and author of <i>A Conflict of Visions</i> (1987), who insists every policy is a trade-off, not a solution."
+    },
+    {
+     "t": "h4",
+     "x": "The Ramparts <span class=\"sample\">· Hard right · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Remember when the experts said the climate made cover permanently unaffordable? One quiet year and the same experts are discounting it by 15%. Prices are signals, not sermons. The market priced the risk, the risk did not show up, and the price came down. Nobody in the climate-modelling industry has taken a pay cut."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society\" rel=\"noopener noreferrer\" target=\"_blank\">Friedrich Hayek</a> again, whose essay “The Use of Knowledge in Society” (1945) argues prices carry information no planner could collect."
+    },
+    {
+     "t": "h3",
+     "x": "The cyber spree: Monash IVF’s Sunday deadline, Bunnings, Crown and a state justice department"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> The facts: 2027 Dataleaks claims 18,395 Monash IVF client IDs and at least 10 Australian health and aged-care victims; Bunnings says about 70,000 records accessed; the ASD warns of fake IT staff stealing data “in under 10 minutes”; only CBA among the ASX 200 discloses its cyber spend."
+    },
+    {
+     "t": "h4",
+     "x": "The Barricade <span class=\"sample\">· Hard left · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "Companies harvested our birthdays, addresses and pregnancy results because data was the new oil. Then they stored it like oily rags next to the heater. Now the criminals have the database and the customers have a letter saying “we take your privacy seriously”. The executives will keep their bonuses. The patients cannot change their medical history."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Surveillance_capitalism\" rel=\"noopener noreferrer\" target=\"_blank\">Shoshana Zuboff</a> (b. 1951), author of <i>The Age of Surveillance Capitalism</i> (2019), on firms that profit by extracting personal data."
+    },
+    {
+     "t": "h4",
+     "x": "The Commons <span class=\"sample\">· Centre-left · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "Cyber security is a shared resource: one weak supplier exposes everyone connected to it. Firms under-invest because the cost of a breach falls mostly on customers. Mandatory disclosure of security spending and maturity, which almost no ASX 200 company now gives, would let investors and insurers reward the ones doing the work."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Elinor_Ostrom\" rel=\"noopener noreferrer\" target=\"_blank\">Elinor Ostrom</a> (1933–2012), the first woman to win the economics Nobel, for showing how communities can manage shared resources without ruin."
+    },
+    {
+     "t": "h4",
+     "x": "The Counting House <span class=\"sample\">· Centre-right · measured</span>"
+    },
+    {
+     "t": "p",
+     "x": "Breaches are an externality: the firm saves on security, the customer bears the loss. The fix is to put the cost back on the party best placed to prevent it, through clear liability and cyber insurance priced on actual controls. Insurers asking hard questions at renewal will do more than a new agency."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Coase_theorem\" rel=\"noopener noreferrer\" target=\"_blank\">Ronald Coase</a> (1910–2013), Nobel laureate, whose “The Problem of Social Cost” (1960) shows how clear rights and liabilities can resolve harms between parties."
+    },
+    {
+     "t": "h4",
+     "x": "The Ramparts <span class=\"sample\">· Hard right · derisive · satire</span>"
+    },
+    {
+     "t": "p",
+     "x": "The government cannot keep hackers out of its own Department of Justice, yet it wants your digital ID, your health record and your bank login in one place. Splendid. The first job of a state is to protect its citizens; this one issues “critical alerts” in a press release and convenes a committee. The criminals, meanwhile, work weekends."
+    },
+    {
+     "t": "note",
+     "x": "Reading: <a href=\"https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)\" rel=\"noopener noreferrer\" target=\"_blank\">Thomas Hobbes</a> (1588–1679), whose <i>Leviathan</i> (1651) argues the state’s first duty, and its whole justification, is its subjects’ security."
+    },
+    {
+     "t": "h4",
+     "x": "Who Are These People? · the reading list, one line each"
+    },
+    {
+     "t": "dt",
+     "x": "Karl Marx (1818–83)"
+    },
+    {
+     "t": "dd",
+     "x": "German philosopher and economist; <i>Capital</i> (1867) treats crises as built into capitalism. The left’s founding text. <a href=\"https://en.wikipedia.org/wiki/Karl_Marx\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Hyman Minsky (1919–96)"
+    },
+    {
+     "t": "dd",
+     "x": "American economist; “stability breeds instability”, in paraphrase. Rediscovered after every crash, then forgotten. <a href=\"https://en.wikipedia.org/wiki/Hyman_Minsky\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "John Maynard Keynes (1883–1946)"
+    },
+    {
+     "t": "dd",
+     "x": "British economist; argued governments should spend when private demand collapses. Centre-left touchstone. <a href=\"https://en.wikipedia.org/wiki/John_Maynard_Keynes\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Thomas Piketty (b. 1971)"
+    },
+    {
+     "t": "dd",
+     "x": "French economist; documents long-run inequality and argues for wealth taxes. <a href=\"https://en.wikipedia.org/wiki/Thomas_Piketty\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "John Kenneth Galbraith (1908–2006)"
+    },
+    {
+     "t": "dd",
+     "x": "Canadian-American economist; sceptic of corporate power, champion of public goods. <a href=\"https://en.wikipedia.org/wiki/John_Kenneth_Galbraith\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Elinor Ostrom (1933–2012)"
+    },
+    {
+     "t": "dd",
+     "x": "American political economist; Nobel 2009 for work on governing common resources. <a href=\"https://en.wikipedia.org/wiki/Elinor_Ostrom\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Shoshana Zuboff (b. 1951)"
+    },
+    {
+     "t": "dd",
+     "x": "American scholar; critic of business models built on personal data. <a href=\"https://en.wikipedia.org/wiki/Shoshana_Zuboff\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Friedrich Hayek (1899–1992)"
+    },
+    {
+     "t": "dd",
+     "x": "Austrian-British economist; <i>The Road to Serfdom</i> (1944) warned against central planning. Nobel 1974. <a href=\"https://en.wikipedia.org/wiki/Friedrich_Hayek\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Milton Friedman (1912–2006)"
+    },
+    {
+     "t": "dd",
+     "x": "American economist; monetarism and free markets. Nobel 1976. <a href=\"https://en.wikipedia.org/wiki/Milton_Friedman\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Edmund Burke (1729–97)"
+    },
+    {
+     "t": "dd",
+     "x": "Irish-born statesman; <i>Reflections on the Revolution in France</i> (1790) defends gradual change and inherited institutions. <a href=\"https://en.wikipedia.org/wiki/Edmund_Burke\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Thomas Sowell (b. 1930)"
+    },
+    {
+     "t": "dd",
+     "x": "American economist; writes on trade-offs, incentives and the limits of policy. <a href=\"https://en.wikipedia.org/wiki/Thomas_Sowell\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Joseph Schumpeter (1883–1950)"
+    },
+    {
+     "t": "dd",
+     "x": "Austrian-American economist; saw innovation and failure as capitalism’s engine. <a href=\"https://en.wikipedia.org/wiki/Joseph_Schumpeter\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Ronald Coase (1910–2013)"
+    },
+    {
+     "t": "dd",
+     "x": "British economist; Nobel 1991 for work on transaction costs and property rights. <a href=\"https://en.wikipedia.org/wiki/Ronald_Coase\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "dt",
+     "x": "Thomas Hobbes (1588–1679)"
+    },
+    {
+     "t": "dd",
+     "x": "English philosopher; without a strong sovereign, life is “nasty, brutish, and short”. <a href=\"https://en.wikipedia.org/wiki/Thomas_Hobbes\" rel=\"noopener noreferrer\" target=\"_blank\">More</a>"
+    },
+    {
+     "t": "note",
+     "x": "Thinkers’ ideas are paraphrased, not quoted, except Hobbes’s famous phrase from <i>Leviathan</i>. Their inclusion is not endorsement; the benches that cite them are invented."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Penthouse & The Shop Floor",
+   "blurb": "Reinsurance upstairs, cyber in the basement, and the sum every underwriter learns first, done slowly for the gallery.",
+   "blocks": [
+    {
+     "t": "h2",
+     "x": "The Penthouse"
+    },
+    {
+     "t": "p",
+     "x": "1/1 renewals · by layer"
+    },
+    {
+     "t": "k",
+     "x": "1 January 2027 · Property catastrophe"
+    },
+    {
+     "t": "h3",
+     "x": "Where the discounts land: the higher the layer, the bigger the cut"
+    },
+    {
+     "t": "deck",
+     "x": "The top of a reinsurance programme pays only after a very large loss, so it rarely pays. That is where catastrophe bonds compete, and where prices fall furthest."
+    },
+    {
+     "t": "note",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> TD Cowen’s expectations for 1/1/2027, via Artemis and Bermuda Re"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Layer",
+       "Rate on line",
+       "Expected change"
+      ],
+      [
+       "Upper layers",
+       "4–8%",
+       "−20% or more"
+      ],
+      [
+       "Middle layers",
+       "8–15%",
+       "mid-teens"
+      ],
+      [
+       "Property cat, overall (risk-adjusted)",
+       "·",
+       "about −15%"
+      ],
+      [
+       "Retrocession",
+       "·",
+       "−15% to −20%"
+      ],
+      [
+       "Mid-2027 renewals (early view)",
+       "·",
+       "another ~15%"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "“Rate on line” is the premium divided by the cover limit: pay $5m for $100m of cover and the rate on line is 5%. TD Cowen also says “casualty sidecars are the direction of travel”: side vehicles where outside investors share a reinsurer’s liability book."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 7 Dec; <a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Bermuda Re</a>, 10 Dec."
+    },
+    {
+     "t": "h4",
+     "x": "The Sum, Slowly · loss ratio and combined ratio"
+    },
+    {
+     "t": "p",
+     "x": "Loss ratio = incurred losses ÷ earned premium"
+    },
+    {
+     "t": "p",
+     "x": "<b>Incurred losses</b> are claims paid plus the change in reserves for claims not yet paid, including those not yet reported. <b>Earned premium</b> is the part of the premium that relates to cover already provided: a year’s policy sold in July is half earned by December."
+    },
+    {
+     "t": "p",
+     "x": "<b>Combined ratio</b> = loss ratio + expense ratio (expenses ÷ earned premium). Under 100% is an underwriting profit, before any investment income."
+    },
+    {
+     "t": "li",
+     "x": "Earned premium (sample) · $100m"
+    },
+    {
+     "t": "li",
+     "x": "Incurred losses (sample) · $60m → loss ratio 60%"
+    },
+    {
+     "t": "li",
+     "x": "Expenses (sample) · $25m → expense ratio 25%"
+    },
+    {
+     "t": "li",
+     "x": "Combined ratio (sample) · 85%"
+    },
+    {
+     "t": "li",
+     "x": "Eight majors, 9M 2026 <span title=\"Real figure, sourced\" class=\"real\">●</span> · 81.8% combined"
+    },
+    {
+     "t": "li",
+     "x": "Typical cat year, 2027 (DBRS) <span title=\"Real figure, sourced\" class=\"real\">●</span> · about 90%"
+    },
+    {
+     "t": "note",
+     "x": "An 81.8% combined ratio means roughly 18 cents of underwriting profit per dollar of premium. Morningstar DBRS, via <a href=\"https://www.reinsurancene.ws/2027-to-test-reinsurers-earnings-power-rather-than-capital-strength-morningstar-dbrs/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a>, 10 Dec. The $100m worked example is sample."
+    },
+    {
+     "t": "h2",
+     "x": "Overheard in the Penthouse <span class=\"sample\">· invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Free reinstatements and terrorism cover. Next they’ll want a cushion.</q><span>a Bermuda underwriter, already holding one · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>We’re waiting. They’re waiting. Whoever blinks first buys lunch.</q><span>a broker, on the Hamilton ferry · invented</span>"
+    },
+    {
+     "t": "h2",
+     "x": "The Shop Floor"
+    },
+    {
+     "t": "p",
+     "x": "Cyber · briefs · plain English"
+    },
+    {
+     "t": "k",
+     "x": "Cyber · Aggregation"
+    },
+    {
+     "t": "h3",
+     "x": "Why the cyber underwriter is not sleeping: one flaw, hundreds of servers, a single gang"
+    },
+    {
+     "t": "deck",
+     "x": "Insurers price each policy one by one. The risk they fear most is the one that hits many policyholders at once."
+    },
+    {
+     "t": "p",
+     "x": "This week’s list shows why. Britain’s cyber agency and then the Australian Signals Directorate warned about a newly patched flaw in Microsoft’s .NET Framework; the security firm Huntress said it had seen exploitation against about <span title=\"Real figure, sourced\" class=\"real\">●</span>400 Microsoft web servers across 200 organisations since disclosure, <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nine</a> reports. Separately the ASD warned of fake IT support on Microsoft Teams. Few of the hacked Australian firms have tied their breaches to the flaw, and Queensland says its justice department incident is not linked."
+    },
+    {
+     "t": "p",
+     "x": "For an insurer, that is aggregation: many claims from one cause, landing in the same quarter. It is the cyber version of a cyclone, except the cyclone can choose its next town. The <a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">ABC’s</a> reporting that one group, 2027 Dataleaks, claims at least 10 Australian health and aged-care providers is exactly that pattern. The Crown makes no claim about any company’s cover; none has said what it holds."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The ransom note has better grammar than the privacy policy."
+    },
+    {
+     "t": "h3",
+     "x": "Briefs from the Floor"
+    },
+    {
+     "t": "h4",
+     "x": "NextDC: the board wants a proper offer"
+    },
+    {
+     "t": "p",
+     "x": "NextDC jumped about 16% on Thursday after Goodman Group and Digital Realty built a stake of up to <span title=\"Real figure, sourced\" class=\"real\">●</span>19.9% at $12.25; the board demanded a full takeover offer with a control premium. The ASX 200 closed up 0.13% at 9,096.5. (<a href=\"https://stockhead.com.au/news/closing-bell-asx-finds-green-again-thanks-largely-to-people-digging-holes/\" rel=\"noopener noreferrer\" target=\"_blank\">Stockhead</a>; <a href=\"https://themarketonline.com.au/market-close-asx-edges-higher-as-materials-and-technology-lead-the-way-2026-12-10/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>.)"
+    },
+    {
+     "t": "h4",
+     "x": "QantasLink pilots: bans, no stoppages"
+    },
+    {
+     "t": "p",
+     "x": "About 250 pilots flying QantasLink’s 17 A220s began partial work bans overnight. Qantas says it expects no customer impact and cites a $1bn rise in the group’s fuel bill in six months. (<a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC</a>, 11 Dec.)"
+    },
+    {
+     "t": "h4",
+     "x": "Woolworths: still offline, refunding"
+    },
+    {
+     "t": "p",
+     "x": "Online shopping is still down and every online order is being refunded; Woolworths has not said what the breach will cost. Business interruption, pet: look it up, if you can get online. (ABC, 11 Dec.)"
+    },
+    {
+     "t": "h4",
+     "x": "The Baron’s small print"
+    },
+    {
+     "t": "p",
+     "x": "Nvidia’s late 10-Q lists maximum guarantee exposure of <span title=\"Real figure, sourced\" class=\"real\">●</span>$118bn and cuts neocloud commitments from $36bn to $32bn; its risk-factor section grew from about 5,300 words to about 13,100, <a href=\"https://readassay.com/articles/nvidias-late-10-q-puts-neocloud-capacity-on-its-own-balance-sheet-risk/\" rel=\"noopener noreferrer\" target=\"_blank\">Readassay</a> counts. When the warnings outgrow the business description, read the warnings."
+    },
+    {
+     "t": "h4",
+     "x": "Washington: the funding clock"
+    },
+    {
+     "t": "p",
+     "x": "The Senate voted 45–50 against advancing the big spending bill and turned to the House stopgap to 19 March; funding lapses at 11:59pm Friday Eastern, 3:59pm Saturday in Sydney, <a href=\"https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/\" rel=\"noopener noreferrer\" target=\"_blank\">Roll Call</a> reports. A vote could slip into the weekend."
+    },
+    {
+     "t": "h4",
+     "x": "The Nightcap <span class=\"sample\">· sample</span>"
+    },
+    {
+     "t": "art",
+     "x": "The alarm rang first, as it always does. The members finished their drinks.",
+     "id": "cedent-05-nightcap-fire-alarm",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line. Do not depict any real person’s likeness.",
+     "scene": "A gentlemen’s club at midnight. A brass fire alarm on the wall, shaped like a coin marked ₿, is ringing; beneath it three old men in armchairs raise brandy glasses and do not move. Big shapes only: alarm, armchairs, glasses.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The fire alarm rang at 6:30 this morning (Bitcoin, down 5.1%). The members of the club finished their brandy, read the Treasury’s warning about circular financing, and ordered another, on account. The Crown has seen this film. It is longer than you think, and the ending is the bill."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Markets & The Record",
+   "blurb": "The numbers, with their times; the sources, with their dates; and the Crown’s confession of everything it could not stand up.",
+   "blocks": [
+    {
+     "t": "h2",
+     "x": "The Closing Bell <span class=\"sample\">· <span title=\"Real figure, sourced\" class=\"real\">●</span> every row real, with its as-at time</span>"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Instrument",
+       "Last",
+       "Change",
+       "%"
+      ],
+      [
+       "US equities · close 10 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "S&P 500",
+       "7,046.57",
+       "−211.50",
+       "−2.91%"
+      ],
+      [
+       "Dow Jones Industrial Average",
+       "49,148.59",
+       "−1,586.58",
+       "−3.13%"
+      ],
+      [
+       "Nasdaq Composite",
+       "23,334.34",
+       "−729.04",
+       "−3.03%"
+      ],
+      [
+       "Russell 2000",
+       "·",
+       "·",
+       "−2.99%"
+      ],
+      [
+       "VIX",
+       "26.23",
+       "·",
+       "·"
+      ],
+      [
+       "Nvidia",
+       "125.57",
+       "·",
+       "−5.5%"
+      ],
+      [
+       "Broadcom",
+       "·",
+       "·",
+       "+2%"
+      ],
+      [
+       "Ciena",
+       "·",
+       "·",
+       "−11.6%"
+      ],
+      [
+       "Australia · close Thu 10 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "S&P/ASX 200",
+       "9,096.5",
+       "·",
+       "+0.13%"
+      ],
+      [
+       "Materials sector",
+       "·",
+       "·",
+       "+1.59%"
+      ],
+      [
+       "CSL",
+       "·",
+       "·",
+       "−2.61%"
+      ],
+      [
+       "Xero",
+       "·",
+       "·",
+       "−4.32%"
+      ],
+      [
+       "Overnight snapshot · about 6:30am AEDT Fri 11 Dec, ABC <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "ASX 200 futures",
+       "9,006",
+       "·",
+       "−1.3%"
+      ],
+      [
+       "AUD/USD",
+       "65.12¢",
+       "·",
+       "−1.4%"
+      ],
+      [
+       "FTSE 100 · DAX · EuroStoxx",
+       "·",
+       "·",
+       "−0.9% · −1.4% · −1.3%"
+      ],
+      [
+       "Spot gold, US$/oz",
+       "3,712",
+       "·",
+       "−3.2%"
+      ],
+      [
+       "Brent crude, US$/bbl",
+       "90.17",
+       "·",
+       "+0.5%"
+      ],
+      [
+       "Iron ore, US$/t",
+       "88.95",
+       "·",
+       "−1.2%"
+      ],
+      [
+       "Bitcoin, US$",
+       "47,477",
+       "·",
+       "−5.1%"
+      ],
+      [
+       "US 10-year · Australia 10-year",
+       "4.92% · 4.73%",
+       "·",
+       "·"
+      ],
+      [
+       "USD/JPY, intraday low for the yen (10 Dec)",
+       "161.68",
+       "·",
+       "·"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "US closes: AP via Star Tribune and STL.News. ASX close: Stockhead, The Market Online, Trading Economics. Snapshot: ABC markets blog, “prices current about 6:30am AEDT”. Yen: Japan Times. A dot (·) means we did not have a sourced figure for that cell, so we left it empty rather than guess."
+    },
+    {
+     "t": "h2",
+     "x": "Sources <span class=\"sample\">· the Crown’s reading list, opened this morning · outlet, headline, date</span>"
+    },
+    {
+     "t": "li",
+     "x": "<b>AP</b> via Star Tribune · <a href=\"https://www.startribune.com/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/601941778/\" rel=\"noopener noreferrer\" target=\"_blank\">Wall Street markets report</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>STL.News</b> · <a href=\"https://www.stl.news/stock-market-closing-report-december-10-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">Stock market closing report, December 10, 2026</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Dow Jones</b> via Morningstar · <a href=\"https://www.morningstar.com/news/dow-jones/202612107479/neocloud-stocks-fall-as-nscale-data-center-delay-fuels-ai-financing-worries\" rel=\"noopener noreferrer\" target=\"_blank\">Neocloud stocks fall as Nscale data-center delay fuels AI financing worries</a> · <i>10 Dec 2026, 5:13pm ET</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Forbes</b> · <a href=\"https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/\" rel=\"noopener noreferrer\" target=\"_blank\">The AI boom is running into a neocloud financing problem</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Forbes</b> · <a href=\"https://www.forbes.com/sites/jonmarkman/2026/12/10/broadcom-raises-2027-ai-chip-outlook-to-125-billion-as-sales-nearly-double/\" rel=\"noopener noreferrer\" target=\"_blank\">Broadcom raises 2027 AI chip outlook to $125 billion</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CBS News</b> · <a href=\"https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia’s Jensen Huang before the House Intelligence Committee</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CNN</b> · <a href=\"https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress\" rel=\"noopener noreferrer\" target=\"_blank\">Jensen Huang testimony to Congress</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Business Insider</b> · <a href=\"https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12\" rel=\"noopener noreferrer\" target=\"_blank\">Jensen Huang tells Congress how Nvidia will track AI chips</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Readassay</b> · <a href=\"https://readassay.com/articles/nvidias-late-10-q-puts-neocloud-capacity-on-its-own-balance-sheet-risk/\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia’s late 10-Q puts neocloud capacity on its own balance-sheet risk</a> · <i>Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News</b> · <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">Markets live updates, Friday 11 December</a> · <i>11 Dec 2026, from 7:28am AEDT</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>The Guardian</b> · <a href=\"https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings\" rel=\"noopener noreferrer\" target=\"_blank\">Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Capital Brief</b> · <a href=\"https://www.capitalbrief.com/briefing/mid-year-budget-books-132-billion-net-savings-43720c58-5db2-4691-ba56-ae07edc405ff/\" rel=\"noopener noreferrer\" target=\"_blank\">Mid-year budget books $13.2 billion net savings</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>BLS</b> · <a href=\"https://www.bls.gov/cpi/news.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Consumer Price Index news release</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CNBC</b> · <a href=\"https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html\" rel=\"noopener noreferrer\" target=\"_blank\">CPI inflation report, November 2026</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CBS News</b> · <a href=\"https://www.cbsnews.com/news/cpi-report-inflation-november-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">CPI report: inflation in November 2026</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Bloomberg</b> · <a href=\"https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates\" rel=\"noopener noreferrer\" target=\"_blank\">US CPI report for November: live updates</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Federal Reserve</b> · <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC statement</a> · <i>9 Dec 2026 (context)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>RBA</b> · <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">Statement by the Reserve Bank Board</a> · <i>8 Dec 2026 (context)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>FXStreet</b> · <a href=\"https://www.fxstreet.com/news/economists-unanimously-expect-ecb-rate-hike-next-week-reuters-poll-202612091403\" rel=\"noopener noreferrer\" target=\"_blank\">Economists unanimously expect ECB rate hike next week – Reuters poll</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Mainichi / Kyodo</b> · <a href=\"https://mainichi.jp/english/articles/20261206/p2g/00m/0bu/024000c\" rel=\"noopener noreferrer\" target=\"_blank\">BOJ set for 3rd rate hike this year, to 1.5%: sources</a> · <i>6 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Japan Times</b> · <a href=\"https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/\" rel=\"noopener noreferrer\" target=\"_blank\">Yen slumps to July level</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Bermuda Re</b> · <a href=\"https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure\" rel=\"noopener noreferrer\" target=\"_blank\">Property cat rates face mid-teens cuts at 1/1 renewals; retro under greater pressure</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Upper reinsurance layers, where cat bonds compete, expected to see most softening at Jan 1: TD Cowen</a> · <i>7 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/2027-to-test-reinsurers-earnings-power-rather-than-capital-strength-morningstar-dbrs/\" rel=\"noopener noreferrer\" target=\"_blank\">2027 to test reinsurers’ earnings power rather than capital strength: Morningstar DBRS</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Swiss Re Institute</b> · <a href=\"https://www.swissre.com/dam/jcr:fd2ef247-e3dd-4203-ad80-3b7f5b11eedc/sri-14-2026-first-half-2026-insured-natural-catastrophe-losses.2026-08-11-13-13-52.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">First-half 2026 insured natural catastrophe losses</a> · <i>Aug 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News</b> · <a href=\"https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078\" rel=\"noopener noreferrer\" target=\"_blank\">Monash IVF hacker threatens to release patient details, amid Australian extortion spree</a> · <i>10 Dec 2026, 5:13pm AEDT</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Nine</b> · <a href=\"https://www.nine.com.au/australia-news/bunnings-hit-by-cyberattack-hackers-threaten-to-release-monash-ivf-patient-details-20261210-p61liz.html\" rel=\"noopener noreferrer\" target=\"_blank\">Bunnings hit by cyberattack, hackers threaten to release Monash IVF patient details</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Roll Call</b> · <a href=\"https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/\" rel=\"noopener noreferrer\" target=\"_blank\">Shutdown risk ebbs as Senate turns to House-passed funding bill</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Stockhead</b> · <a href=\"https://stockhead.com.au/news/closing-bell-asx-finds-green-again-thanks-largely-to-people-digging-holes/\" rel=\"noopener noreferrer\" target=\"_blank\">Closing bell: ASX finds green again</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>The Market Online</b> · <a href=\"https://themarketonline.com.au/market-close-asx-edges-higher-as-materials-and-technology-lead-the-way-2026-12-10/\" rel=\"noopener noreferrer\" target=\"_blank\">Market close: ASX edges higher</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/australia/stock-market/news/608527\" rel=\"noopener noreferrer\" target=\"_blank\">Australian stocks close</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Wikipedia</b> · reference pages for the thinkers on page 2 (linked from each entry) · <i>opened 11 Dec 2026</i>"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Thursday 10 December, New York, which is Friday morning in Sydney. The ABC’s 6:30am snapshot had Wall Street lower by 2.6–2.8%; the final AP closes were deeper (S&P −2.91%), so we print the closes and note the gap. Everything without the mark (the letters, the overheard quotes, the four benches’ opinions, the worked loss-ratio example, the Nightcap) is sample or satire, and is labelled."
+    },
+    {
+     "t": "h3",
+     "x": "The Crown’s Confessional · what we could not confirm, and left out"
+    },
+    {
+     "t": "li",
+     "x": "<b>Left out for want of an open source:</b> Reuters pages would not open for us (they returned 401), so Reuters-only details are not used; where Reuters is cited it is through FXStreet or Dow Jones copies, or other outlets reporting the same fact. Lagarde’s 9 December remarks (Bloomberg, paywalled) are not quoted. No cat bond issuance figure for December is printed: we could not open a current one."
+    },
+    {
+     "t": "li",
+     "x": "<b>Not used as current:</b> Huang’s US$1 salary and the 12–0 Fed decision are 9–10 December news, used as context only. The ASX open this morning had not posted when we went to press (about 10:20am AEDT)."
+    },
+    {
+     "t": "li",
+     "x": "<b>Single-source, marked where used:</b> the BoJ’s move to 1.5% (Kyodo, from unnamed sources); the Nvidia 10-Q word counts (Readassay); the Swiss Re half-year figure (Swiss Re’s own report)."
+    },
+    {
+     "t": "li",
+     "x": "<b>Not claimed:</b> that any breached company holds, or will claim on, cyber insurance; that any breach is linked to the .NET flaw (most firms have not said so); that the wholesale reinsurance cuts will reach household premiums."
+    },
+    {
+     "t": "li",
+     "x": "<b>Coming next (AEDT):</b> the US Senate stopgap vote, before funding lapses at 3:59pm Saturday; Monash IVF’s ransom deadline, 9am Sunday; ECB, Thursday 17 December (European evening); BoJ, 17–18 December."
+    },
+    {
+     "t": "p",
+     "x": "<b><span title=\"Real figure, sourced\" class=\"real\">●</span> Real ticker</b> · S&P 500 7,046.57 ▼2.91% · Dow 49,148.59 ▼3.13% · Nasdaq 23,334.34 ▼3.03% · VIX 26.23 · Nvidia $125.57 ▼5.5% · US CPI 3.7% y/y, −0.1% m/m · ASX 200 futures 9,006 ▼1.3% · AUD 65.12¢ · gold $3,712 ▼3.2% · Brent $90.17 · Bitcoin $47,477 ▼5.1% · US 10-year 4.92% · MYEFO savings $13.2bn over four years · 1/1 cat rates about −15% · By Order of the Crown, that is more numbers than you deserve"
+    },
+    {
+     "t": "note",
+     "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The editor asked for four ideologies and no pictures. The Crown supplied four benches, fourteen dead and living economists, and seven notes to the engraver, who is on leave. The pictures will come. The ideologies, the Crown suspects, will still be arguing.</p> <dl> <div><dt>Neocloud</dt><dd>A firm that borrows to buy AI chips and data centres, then rents the computing power out. Think landlord, with a GPU.</dd></div> <div><dt>Retrocession</dt><dd>Reinsurance bought by reinsurers. Risk, handed on again.</dd></div> <div><dt>Rate on line</dt><dd>Premium ÷ cover limit. The lower the number, the less likely the layer is to pay.</dd></div> <div><dt>Loss ratio</dt><dd>Incurred losses ÷ earned premium. The first sum. See page 3.</dd></div> <div><dt>MYEFO</dt><dd>The mid-year economic and fiscal outlook: the budget, revised. Out this morning. You still won’t read it.</dd></div> </dl> <p class=\"colophon\">Cedent is satire, narrated by the Crown. Figures marked ● are real, sourced and timed (sources on page 4); everything else is sample. The four benches’ opinions are invented. Nothing here is advice. Written, typeset and formatted by itself. No CDN.</p>"
+    }
+   ]
+  }
+ ]
+}

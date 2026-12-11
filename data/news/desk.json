@@ -1,105 +1,26 @@
 {
- "edition": "no-4",
- "leadArt": "art/cedent/bell.webp",
- "leadArtAlt": "A quarterly filing passes through the SEC window beneath a disabled alarm bell.",
- "leadArtsNote": "Dashboard rotation, curated from Cedent No. 4: full-scene landscape plates that crop to the wide frame. Spot art on black, portraits, strips, comics and pieces under 700px wide are left out. pos is the CSS object-position focal point; page is the edition page.",
- "leadArts": [
-  {
-   "src": "art/cedent/no-4/p1-03-the-chip-baron.webp",
-   "alt": "Investors kneel at a mountain of chips. One underwriter brackets the entire pile in his ledger.",
-   "title": "The Chip Baron Accepts Tribute",
-   "page": 1,
-   "pos": "center 15%"
-  },
-  {
-   "src": "art/cedent/no-4/p1-07-chain-of-custody.webp",
-   "alt": "In four adjoining doorways, a risk parcel changes hands until it reaches a waiting customer.",
-   "title": "The Chain of Custody",
-   "page": 1,
-   "pos": "center 40%"
-  },
-  {
-   "src": "art/cedent/no-4/p1-08-fed-and-rba-seesaw.webp",
-   "alt": "An inflation boat passes beneath a seesaw bearing central bankers looking in opposite directions.",
-   "title": "Data-Dependent, Direction-Independent",
-   "page": 1,
-   "pos": "center 20%"
-  },
-  {
-   "src": "art/cedent/no-4/p1-11-risk-free-bond.webp",
-   "alt": "A kneeling bondholder, a yawning trader and a howling dog sit beneath the old Treasury yield.",
-   "title": "He Was Told It Was Risk-Free",
-   "page": 1,
-   "pos": "center 22%"
-  },
-  {
-   "src": "art/cedent/no-4/p1-12-view-from-upstairs.webp",
-   "alt": "An empty chair and open premium ledger overlook an exchange and the houses below it.",
-   "title": "The View from Upstairs",
-   "page": 1,
-   "pos": "center 55%"
-  },
-  {
-   "src": "art/cedent/no-4/p2-04-the-fork-in-the-road.webp",
-   "alt": "From a car dashboard, the road divides between the timber mill and the plantation.",
-   "title": "The Fork in the Road",
-   "page": 2
-  },
-  {
-   "src": "art/cedent/no-4/p2-07-the-adjuster-reports-upstairs.webp",
-   "alt": "A soaked adjuster arrives with the claim. An executive turns his lamp towards the paperwork.",
-   "title": "The Loss Adjuster Reports Upstairs",
-   "page": 2,
-   "pos": "center 35%"
-  },
-  {
-   "src": "art/cedent/no-4/p2-08-policy-wording-in-the-rain.webp",
-   "alt": "Officials shelter policy documents under an umbrella while rain reaches the claimant’s empty chair.",
-   "title": "Cover Protects the Paperwork",
-   "page": 2
-  },
-  {
-   "src": "art/cedent/no-4/p2-09-windscreen-calibration.webp",
-   "alt": "A technician aligns a calibration target with the chipped windscreen while the driver waits.",
-   "title": "Windscreen claims: now a firmware update",
-   "page": 2
-  },
-  {
-   "src": "art/cedent/no-4/p3-02-who-gets-the-keys.webp",
-   "alt": "The director receives a ring of keys. A mill worker waits with a single key in a presentation box.",
-   "title": "Who Gets the Keys",
-   "page": 3,
-   "pos": "center 30%"
-  },
-  {
-   "src": "art/cedent/no-4/p3-05-vip-treatment.webp",
-   "alt": "A server cabinet passes the velvet rope. Several cables trail towards the same socket.",
-   "title": "VIP Treatment for Tech Accumulation",
-   "page": 3,
-   "pos": "center 30%"
-  },
-  {
-   "src": "art/cedent/no-4/p3-07-yield-on-the-pier.webp",
-   "alt": "Investors count a coupon at the end of a pier while a wave rises behind them.",
-   "title": "Yield, Before the Weather Arrives",
-   "page": 3,
-   "pos": "center 30%"
-  },
-  {
-   "src": "art/cedent/no-4/p3-08-below-trigger.webp",
-   "alt": "A missing roof panel frames an assessor checking a wind gauge below its trigger.",
-   "title": "Parametric covers: paid by the anemometer",
-   "page": 3,
-   "pos": "center 40%"
-  },
-  {
-   "src": "art/cedent/no-4/p6-09-the-pressmans-actual-home.webp",
-   "alt": "Gloved hands connect a cable in a cold server aisle.",
-   "title": "The Pressman’s Actual Home",
-   "page": 6
-  }
- ],
+ "edition": "no-5",
+ "leadSlot": {
+  "id": "cedent-05-margin-call",
+  "size": "1500x1000",
+  "brief": "Lead engraving for Cedent No. 5: a half-built Victorian glasshouse of server racks under a sign reading MONARCH, works paused awaiting finance; a banker walks off with an empty purse. See data/cedent/no-5.json."
+ },
+ "leadArtsNote": "No illustrations yet for Cedent No. 5: all seven plates are placeholders (see data/cedent/no-5.json, blocks of type 'art', and editorial/art-slots.md). Add leadArt / leadArts here when the plates exist.",
+ "leadArts": [],
  "metrics": [
+  {
+   "id": "sp500",
+   "label": "S&P 500 index",
+   "short": "S&P 500",
+   "tag": "S&P",
+   "value": "7,046.57",
+   "change": "Down 2.91% · 9.9% below its record",
+   "asOf": "10 Dec 2026 · US close",
+   "source": "AP via Star Tribune",
+   "url": "https://www.startribune.com/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/601941778/",
+   "story": "margin-call",
+   "lens": "signal"
+  },
   {
    "id": "fed",
    "label": "US federal funds target range",
@@ -110,7 +31,7 @@
    "asOf": "9 Dec 2026 · US decision",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "story": "fed",
+   "story": "margin-call",
    "series": {
     "kind": "step",
     "unit": "%",
@@ -155,7 +76,7 @@
    "asOf": "8 Dec 2026 · Australian decision",
    "source": "Reserve Bank of Australia",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-   "story": "fed",
+   "story": "margin-call",
    "series": {
     "kind": "step",
     "unit": "%",
@@ -204,30 +125,15 @@
    "lens": "macro"
   },
   {
-   "id": "brent",
-   "label": "Brent crude futures",
-   "short": "Brent crude",
-   "value": "US$89.70",
-   "change": "Per barrel · down US$1.05 at settlement",
-   "asOf": "9 Dec 2026 · market close",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
-   "story": "hormuz",
-   "gauge": {
-    "unit": "US$",
-    "min": 60,
-    "max": 130,
-    "value": 89.7,
-    "previous": 90.75,
-    "marks": [
-     {
-      "value": 125,
-      "label": "Wartime peak · above $125",
-      "note": "Earlier in the conflict (Insurance Journal, via Bloomberg)"
-     }
-    ]
-   },
-   "lens": "signal"
+   "id": "cpi",
+   "label": "US consumer prices, annual rate",
+   "short": "US CPI",
+   "tag": "CPI",
+   "value": "3.7%",
+   "change": "Prices fell 0.1% in November · core 2.9%",
+   "asOf": "10 Dec 2026 · US release",
+   "source": "US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/cpi/news.htm"
   }
  ],
  "charts": [
@@ -239,369 +145,200 @@
     "fed",
     "rba"
    ],
-   "caption": "The RBA has raised five times in 2026 and the Fed twice since September. The gap between them is now 0.60 percentage points.",
-   "story": "fed",
+   "caption": "The RBA has raised five times in 2026 and the Fed twice since September. The Fed raised on Wednesday and the RBA held on Monday; the gap between them is now 0.60 percentage points.",
+   "story": "margin-call",
    "lens": "macro"
   }
  ],
  "stories": [
   {
-   "id": "nvidia",
-   "short": "Nvidia",
+   "id": "margin-call",
+   "short": "AI margin call",
    "brief": 0,
+   "tldr": {
+    "line": "Wall Street fell 3% when the AI build-out was asked how it would pay. The answer was a circle.",
+    "verdict": "A financing story: Signal, Prism, Macro and Behav earn their keep. Geopol is a hearing in the corner; Ethos is mostly asleep.",
+    "lenses": {
+     "spectrum": "Left: who owns the landlord? Right: let it burn. Centre: map the guarantees.",
+     "prism": "Keynes’s animal spirits meet Hayek’s repricing. Both are billing today.",
+     "ethos": "Disclosure of who guarantees what is a duty; the rest is ledgers.",
+     "signal": "A paused site, a dearer loan and a guarantee: the shock moves by credit.",
+     "macro": "Investment demand cracks just as the Fed tightens. Nothing is stimulating.",
+     "geopol": "A classified hearing on chip tracking is a side plot to a financing one.",
+     "game": "Lenders who fund their own customers: nobody wants to be first to stop.",
+     "behav": "Herding in, herding out. The cycle is old, the vocabulary is new."
+    }
+   },
    "frameworks": {
     "spectrum": {
-     "summary": "Every position agrees the controls failed. They split on who should pay for it, and on whether Washington’s closeness to the company is the scandal or the solution.",
+     "summary": "Left and right agree the AI boom was financed on promises; they disagree on whether that is a scandal or a cleansing.",
      "positions": {
       "Far left": [
-       "The world's most valuable chipmaker admits its own staff rang the alarm and nobody picked up, and the market's response is to give it a 2% pay rise. The founder takes a theatrical $1 salary; four lieutenants get $15m each for staying in the room. If a warehouse worker ignored a safety report, they'd be fired by lunch. Here they are retained."
+       "Behold the miracle of the market: a chip-maker backs the landlord who rents out its chips, then promises to rent the capacity back, and they call the circle “demand”. Hundreds of billions in promises, secured against a building in West Virginia that has stopped. The workers who were meant to be automated away are, for now, the only ones whose pay cheque cleared.",
+       "Reading: Karl Marx (1818–83), who in Capital called claims on future profits “fictitious capital” and argued capitalism lurches from overbuilding to crisis."
       ],
       "Centre-left": [
-       "The cost of weak controls lands on pension funds, ordinary shareholders and, through directors’ and officers’ cover, every company that buys insurance. This position would push for stronger whistleblower protection and faster SEC enforcement, so that investors are not left owning the uncertainty."
+       "This is a textbook late-cycle wobble. Long stability encouraged borrowing against ever more optimistic revenue, and a rate rise exposes the weakest borrowers first. The sensible response is disclosure: who guarantees what, to whom, and for how long. Treasury’s warning is welcome. Regulators should map the guarantees before the market does it for them.",
+       "Reading: Hyman Minsky (1919–96), whose financial instability hypothesis holds that calm periods breed riskier borrowing until finance becomes fragile."
       ],
       "Centre": [
-       "The numbers held and nothing was restated, so the market’s calm has a basis. The open question is whether remediation is tested before the next filing. A centrist reading wants the controls rebuilt and audited, and no new legislation until the investigations report."
+       "The facts support worry without panic. A paused campus, a cut capex forecast and a 3% fall are real, but no lender has failed and the biggest builders still report demand. The centre asks for what Treasury asked for: sight of the “complex circular financing arrangements”, in plain figures, before anyone legislates."
       ],
       "Centre-right": [
-       "Self-reporting the Taiwan deliveries and cutting the founder’s salary to $1 show governance working, if late. This position warns against regulatory overreach that would punish shareholders a second time, and prefers that the board and auditors fix what they found."
+       "Years of cheap money pointed capital at the most fashionable projects. Now money costs something again, and the projects that only worked at zero rates are being repriced. That is painful, and it is the system working. Broadcom, which checks sites and takes payment in advance, rose. Discipline is rewarded even on a bad day.",
+       "Reading: Friedrich Hayek (1899–1992), Nobel laureate, who argued artificially cheap credit draws investment into projects that later prove unsound."
       ],
       "Far right": [
-       "While Washington's regulators fuss over hotline procedures, the real scandal is that America's crown-jewel technology may have walked out of the door to a foreign customer. A company this strategic should not be left to a board of venture capitalists and compliance consultants. Nationalise the conscience, if not the company."
+       "Let it burn. A data centre for a chatbot pauses and Congress holds a classified hearing; Washington could not build a bus shelter in three years, but it will happily “oversee” the only industry it never managed to slow down. If the neoclouds fail, good: their chips will be sold cheap to someone who can pay for them. That is called capitalism, and it is not a crime yet.",
+       "Reading: Joseph Schumpeter (1883–1950), who popularised “creative destruction”: failing firms free resources for new ones."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "Politics enters through Washington’s closeness to the company, but this is mostly a governance story."
+      "reason": "Everyone has a view on who should pay for the data centres, but no party owns the issue."
      },
-     "takeaway": "Every position agrees that the controls failed. The left asks who the company is run for, the right asks whose side it is on. The centre is arguing about something smaller and more useful: who checks the people at the top, and whether anyone can prove it before the next filing.",
-     "deep": {
-      "Far left": [
-       "Start with the headline the company would prefer you skipped. Item 4 of the 10-Q says its disclosure controls were “not effective” as of 25 October, because of a failure to set an appropriate tone at the top, relationships not reported as its own Code of Conduct requires, and hotline reports that were never escalated. Workers raised concerns. The system built to hear them did not.",
-       "Now look at who was looked after. The founder cut his salary to $1 and forfeited about $189m of unvested equity, a gesture the press will call contrition. Four executive officers, including the CFO and the general counsel, receive retention stock worth $15m each. From here the lesson is obvious: when control fails at the top, the people at the top are paid to stay.",
-       "And the market cheered. The shares rose 2.28% on a confession, because revenue of $115.84bn and net income of $65.29bn will forgive almost anything. That is the far-left point in one number: in a system run for shareholders, a broken conscience is a governance footnote, provided the profits are intact.",
-       "Listen for the tell: “the board ran the company for itself”, “paid to stay”, “a broken conscience”. The far left reads every governance failure as proof that ownership, not procedure, is the problem."
-      ],
-      "Centre-left": [
-       "The centre-left worries about who ends up holding the risk. A failure of controls is the classic opening of a securities lawsuit, and class actions and derivative suits followed in November and December. Pension funds own a large slice of Nvidia through index funds, so ordinary savers carry the uncertainty.",
-       "The fix this position wants is practical: stronger whistleblower protection, so that a hotline report cannot sit unescalated, and faster enforcement, so investors are not left waiting years for an answer. Albert Hirschman would call the hotline a channel of {{exit-voice|voice}}. When voice fails, the only option left to investors is exit, and selling is a blunt instrument.",
-       "There is also a fairness point about the pay. A $1 salary at the top and $15m retention grants beneath it is a signal about whose loyalty the company prizes. Shareholders get a say on pay, and this is a year to use it."
-      ],
-      "Centre": [
-       "The centrist reading starts with what did not happen. Nothing was restated. Every figure matched the 17 November release. The filing arrived within its extension, so it counts as timely. The market's calm is not irrational: the sums were right.",
-       "What did happen is serious but specific. Management says the weaknesses could lead to a future misstatement that “would not be prevented or detected in time”. That is a statement about tomorrow's numbers, not yesterday's. The test is whether the remediation plan works and is audited before the next filing.",
-       "So the centre wants evidence before legislation. Several investigations are under way, by the SEC, the Justice and Commerce departments and several states. An investigation is not a finding, and nobody at Nvidia has been charged. Wait for the facts, then fix what they show."
-      ],
-      "Centre-right": [
-       "The centre-right sees a company correcting itself, late but in public. It self-reported its concerns about Taiwan deliveries, its founder took a $1 salary, and it has appointed its first chief compliance officer in 33 years. That is how markets are meant to discipline firms: through disclosure, pressure from investors, and pay.",
-       "The worry is overreach. Several agencies and states are investigating at once, and every one of them gains from a visible scalp. If the fines are “material”, shareholders pay twice: once for the governance failure, and again for the penalty.",
-       "This position would rather the board and auditors finish the job they have started. There is one awkward detail: reports differ on whether the new compliance chief reports to the board or to the founder. If it is the founder, the centre-right should be the first to object."
-      ],
-      "Far right": [
-       "The far-right story is not about hotlines. It is about China, sovereignty and a company that has grown too big to be trusted with itself. The filing says Nvidia is reviewing “certain Taiwan deliveries of controlled products involving one customer”. To this position, that is a national-security breach dressed up as a compliance footnote.",
-       "Notice how the derision is aimed. The targets are “globalist boards”, “Davos governance” and “compliance consultants”, all of them soft and cosmopolitan and too busy with codes of conduct to guard the nation's crown jewels. The Senate's megabill, which would tighten export controls on AI chips “in the wake of the Nvidia scandal”, is welcomed as a start.",
-       "The remedy is state direction of strategic firms: export licences, board seats, perhaps a golden share. When you hear a private company described as a national asset that has betrayed the nation, you are at the right-hand end of the dial."
-      ]
-     },
-     "sources": [
-      {
-       "label": "SEC EDGAR: Nvidia filings (10-Q and 8-K, 9 December 2026)",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810",
-       "note": "Item 4 is the controls disclosure"
-      },
-      {
-       "label": "House committees: Jensen Huang transcribed interview",
-       "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
-      }
-     ]
+     "takeaway": "Both ends call it a reckoning, one to punish capital and one to cleanse it. The centre’s real ask is narrower and duller: show who guarantees what."
     },
     "prism": {
-     "summary": "North’s institutions do the most work here: the formal rules held, and the informal ones (tone at the top) failed.",
-     "focus": "North",
+     "summary": "Keynes’s animal spirits explain the build-out; Hayek’s repricing explains the fall. Smith asks who was minding other people’s money.",
+     "focus": "Keynes",
      "positions": {
       "Smith": [
-       "Smith doubted that joint-stock directors, managing other people’s money rather than their own, would watch over it with the same “anxious vigilance”. A board that did not escalate its own hotline fits his warning closely."
+       "Managers of other people’s money are seldom as watchful as they would be of their own. A chip-maker guaranteeing its customers’ leases and a lender funding its own buyers are each minding a partner’s purse. Smith would ask who is actually watching the guarantee."
       ],
       "Marx": [
-       "Insurers mostly paid the earlier $290m settlement, so the losses are spread across policyholders while the surplus stays with the firm. A Marxist reading sees the retention grants as capital paying itself to stay."
+       "Claims on future profits trade as if they were present wealth. Capital piles into capacity, rents it to itself and calls the loop revenue. When the loan costs more, the fiction is called in. Overbuilding followed by a scramble for finance is how the cycle is supposed to run."
       ],
       "Keynes": [
-       "Keynes would watch confidence rather than the accounts. Investment in AI capacity runs on animal spirits, and a governance scare at the sector’s anchor firm could chill spending well beyond Nvidia."
+       "{{animal-spirits|Animal spirits}} drove the build-out: investment made on confidence, not calculation. The Dow’s 1,586-point fall is confidence withdrawing. Keynes would fear the second step, when firms stop building because nobody else is, and the ‘demand’ the chips were sold against disappears."
       ],
       "Hayek": [
-       "The share price rose 2.28% on the filing. For Hayek, prices pool dispersed knowledge, and here they judged the sums sound and the controls fixable. The risk is that the price cannot see what the hotline never escalated."
+       "Rising rates are the price signal arriving late. Projects that only worked with cheap money are being repriced, and Broadcom, which takes payment in advance, rose. Hayek would call the fall painful and informative, and would add that the guarantees hide the signal."
       ],
       "Friedman": [
-       "Friedman held that a firm’s duty is to make profit within the rules. The filing shows profit without question ($65.29bn net income) and the rules in question. On his own terms, compliance is part of the job."
+       "The Fed raised on Wednesday; borrowers feel it on Thursday. Friedman would blame neither the chips nor the clouds but the money supply that made them look cheap. His warning would be against bailing out the lender, since the next boom would then be financed by the rescue."
       ],
       "North": [
-       "North separated formal rules from the informal norms that make them work. The formal rules held: the filing was timely within its extension and nothing was restated. The informal ones failed, from tone at the top to the escalation of complaints. Institutions fail at the informal layer first."
+       "The formal rules, disclosure and filings, let the circle be seen: Nvidia’s own filing says the commitments only take effect if financing closes. The informal rule, that suppliers do not quietly fund their customers, was never written down. Institutions fail first at the layer nobody drafted."
       ],
       "Buchanan": [
-       "Public choice asks what the regulators want. Several agencies and states are investigating at once, and each gains from a visible result. Expect overlapping demands and a settlement shaped by agency incentives as much as by harm."
+       "A classified hearing, a Treasury warning and calls to ‘map the guarantees’ are politicians finding a new industry to supervise. Buchanan would ask what each official gains by acting, and note that the same Congress is not known for building what it oversees."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "Who controls a company, and how its information reaches markets, is core economics."
+      "reason": "Credit-fuelled investment and its repricing is core economics: Keynes and Hayek disagree on exactly this."
      },
-     "takeaway": "The economists agree that a company this profitable can still be badly governed. Smith and North say why: managers of other people's money relax, and informal rules fail before formal ones. Hayek warns that the share price cannot see what the hotline never reported.",
-     "deep": {
-      "Smith": [
-       "Smith did not trust joint-stock companies. Their directors, he wrote, manage other people's money rather than their own, so “it cannot well be expected” that they would watch over it with the same anxious vigilance as partners in a private firm. “Negligence and profusion, therefore, must always prevail, more or less,” he concluded.",
-       "That is the {{separation-ownership-control|separation of ownership and control}}, two centuries before economists named it. Nvidia's shareholders own the company, but they could not see that hotline reports were going unescalated. Only the people running it could, and they did not act.",
-       "Smith would not be surprised by the market's 2.28% rise either. He thought shareholders in such companies rarely troubled themselves with the business and were content with their dividend. Revenue up 103% is a very large dividend of reassurance."
-      ],
-      "Marx": [
-       "Marx would read the filing as a document about capital looking after itself. The earlier $290m settlement was mostly paid by insurers, which means the cost was spread across every policyholder in the pool while the surplus stayed inside the firm.",
-       "He would linger on the pay. The founder's $1 salary is a symbolic sacrifice; his wealth is in shares, not wages. The $15m retention grants to four executives are capital paying its managers to stay loyal. To Marx, the managerial class are the officers of capital, and officers are paid to keep their posts in a storm.",
-       "And the controls? Marx expected capitalist firms to be governed by the pursuit of surplus, with rules bent when they get in the way. A Code of Conduct that was not followed would confirm his view that ethics in a firm are decoration on the balance sheet."
-      ],
-      "Keynes": [
-       "Keynes would look past the accounts to confidence. Spending on AI capacity is driven less by measurable returns than by {{animal-spirits|animal spirits}}, a spontaneous urge to act rather than to wait. Nvidia sits at the centre of that boom, and the boom runs on belief.",
-       "A governance scare at the anchor firm could chill investment far beyond Santa Clara. If the labs and cloud companies that buy Nvidia's chips start to wonder what else they do not know, they might delay orders. That is how one firm's problem becomes an economy's problem.",
-       "So far the signs point the other way: the share price rose. Keynes would treat that as a reprieve rather than a verdict. Confidence, he wrote, can collapse for reasons that look trivial afterwards."
-      ],
-      "Hayek": [
-       "Hayek argued that prices pool knowledge scattered across millions of people, which no single mind could gather. That is the {{knowledge-problem|knowledge problem}}, and the share price is a fine example of the solution at work. On the day of the filing, the market's verdict was that the sums were sound and the controls could be fixed.",
-       "Hayek would also see the limit. A price can only aggregate knowledge that reaches the market. Hotline reports that were never escalated never reached anyone. The price was efficient with respect to what was known, which is exactly what Eugene Fama's {{efficient-markets|efficient-market hypothesis}} claims, and no more.",
-       "So the Hayekian lesson cuts both ways. Trust the price to process information, but remember that a firm's controls are part of how information is produced in the first place."
-      ],
-      "Friedman": [
-       "Friedman famously argued that the social responsibility of business is to increase its profits, so long as it stays within the rules of the game. Nvidia has the first half beyond doubt: net income of $65.29bn on revenue of $115.84bn.",
-       "The second half is the question. Investigations into export controls, unreported relationships and a hotline that went quiet are about the rules of the game. On Friedman's own terms, compliance is not a soft extra bolted onto profit. It is a condition of earning it.",
-       "Friedman would also be sceptical of the regulators. He thought government intervention often caused more harm than the failure it was meant to fix. He would want the penalties, if any, to fall on the people who broke the rules, not on the shareholders who did not."
-      ],
-      "North": [
-       "Douglass North drew a line between formal rules, such as laws and filing deadlines, and informal constraints, such as norms, conventions and codes of behaviour. Institutions work when both layers hold. Formal rules alone are never enough. This is his account of {{formal-informal-institutions|formal and informal institutions}}.",
-       "Nvidia's formal rules held. The filing arrived within its extension, the auditors signed, and nothing was restated. Its informal rules failed: the tone at the top, the habit of reporting relationships, the instinct to escalate a complaint. Those are exactly what Item 4 lists.",
-       "North's point is that informal norms change slowly and cannot be legislated into existence. A new compliance officer is a formal fix. Whether people now pick up the phone when the hotline rings is the informal one, and it will take longer."
-      ],
-      "Buchanan": [
-       "Buchanan's {{public-choice|public choice}} theory treats regulators as people with their own interests, not as neutral guardians. Count the investigators here: the SEC, the Justice and Commerce departments, and several states. Each has a budget to justify and a reputation to build.",
-       "That predicts overlapping demands, competition for the most visible result, and a settlement shaped as much by agency incentives as by the harm done. George Stigler went further with {{regulatory-capture|regulatory capture}}, the idea that industries end up steering the agencies meant to police them. With a company this central to the American economy, capture and crusade are both plausible.",
-       "Buchanan would add the Senate. A megabill carrying tighter AI-chip export controls “in the wake of the Nvidia scandal” shows politicians turning a firm's failure into their own legislative wins."
-      ]
-     },
-     "cards": {
-      "Smith": {
-       "verdict": "Unsurprised",
-       "watch": "Whether shareholders use their say on pay",
-       "spar": "Friedman"
-      },
-      "Marx": {
-       "verdict": "Cynical",
-       "watch": "Who pays the fines: the firm or its insurers",
-       "spar": "Friedman"
-      },
-      "Keynes": {
-       "verdict": "Nervous",
-       "watch": "AI spending by Nvidia's customers",
-       "spar": "Hayek"
-      },
-      "Hayek": {
-       "verdict": "Mostly trusting",
-       "watch": "What the investigations find that the price couldn't",
-       "spar": "Keynes"
-      },
-      "Friedman": {
-       "verdict": "Rules are the job",
-       "watch": "The size of any penalty, and who pays it",
-       "spar": "Marx"
-      },
-      "North": {
-       "verdict": "Norms failed",
-       "watch": "Who the new compliance chief reports to",
-       "spar": "Buchanan"
-      },
-      "Buchanan": {
-       "verdict": "Wary of regulators",
-       "watch": "How many agencies claim a scalp",
-       "spar": "North"
-      }
-     }
+     "takeaway": "The economists agree the loop was fragile. Keynes blames confidence, Hayek blames cheap credit, North blames the unwritten rules. None thinks a three-hour hearing fixes it."
     },
     "ethos": {
-     "summary": "Mostly a question of duty: the obligation to disclose holds even when the numbers are fine.",
+     "summary": "Mostly a question of consequences: who is left holding the cost of promises other people made.",
      "weights": {
-      "Duties": 0.55,
-      "Consequences": 0.2,
-      "Virtues": 0.25
+      "Duties": 0.3,
+      "Consequences": 0.5,
+      "Virtues": 0.2
      },
      "positions": {
       "Duties": [
-       "A duty to disclose does not depend on whether disclosure changes the numbers. Code of Conduct disclosures were required and not made. In deontological terms the breach was complete when they were withheld, whatever the market made of it."
+       "Duties here are disclosure duties: a firm that guarantees its customers’ equipment owes its investors a clear account of the exposure. Broadcom’s guarantee growing from $1.5bn to about $50bn is the kind of figure a duty to disclose exists to put in plain sight."
       ],
       "Consequences": [
-       "So far the harm is small: no restatement, and a rising share price. The expected harm is larger. A future misstatement “would not be prevented or detected in time”, and possible fines “could be material”. A consequentialist prices the risk, not the day."
+       "The harm is being priced now. About 3% off the Dow, 5.5% off Nvidia and a neocloud capex forecast cut from $1.27tn to $754.8bn all land on shareholders and super funds. The consequentialist asks who ends up holding the bill if the guarantees are called."
       ],
       "Virtues": [
-       "Taking a $1 salary and forfeiting about $189m in unvested equity is a gesture of contrition. Virtue ethics asks whether the gesture reflects lasting character or only damage control, and that will show in how the hotline is run next year."
-      ]
-     },
-     "fit": {
-      "level": "blazing",
-      "reason": "A duty to disclose that went unmet is an ethical question first."
-     },
-     "takeaway": "This is mostly a story about duty. The obligation to disclose did not depend on whether disclosure would move the numbers, and it was not met. The consequences so far are mild, but that luck does not repair the breach.",
-     "deep": {
-      "Duties": [
-       "Kant's {{categorical-imperative|categorical imperative}} asks whether you could will your rule to be universal. Try it here: “A company may leave hotline reports unescalated whenever the numbers are good.” Universalised, no hotline would mean anything, and the whole practice of reporting would collapse.",
-       "That is why the deontologist is unmoved by the rising share price. The Code of Conduct required certain relationships to be disclosed, and they were not. The duty was breached when the disclosures were withheld, not when anyone noticed.",
-       "W. D. Ross added that we often face several {{prima-facie-duties|prima facie duties}} at once: fidelity, non-maleficence, justice. A board owes fidelity to shareholders, but also honesty to regulators and protection to the employees who reported concerns. Ignoring the hotline failed all three."
-      ],
-      "Consequences": [
-       "Bentham's {{principle-of-utility|principle of utility}} judges acts by their effects on everyone's happiness. On that measure the harm so far is small: no restatement, a rising share price, and revenue that continues to grow.",
-       "The consequentialist does not stop at the day's result, though. The filing warns that future misstatements “would not be prevented or detected in time” and that fines are “reasonably possible and could be material”. A utilitarian prices that expected harm, weighted by its probability, and it is not zero.",
-       "There is also a wider consequence. If the market rewards a confession about broken controls, other companies learn that controls matter little. A utilitarian might support a stiff penalty for exactly that reason: not because this harm was large, but because the lesson would be costly."
-      ],
-      "Virtues": [
-       "Aristotle asked what a person of good character would do, and he placed virtue at the {{golden-mean|mean}} between two extremes. Courage sits between cowardice and recklessness; candour sits between secrecy and indiscretion.",
-       "The founder's $1 salary and forfeited equity are a gesture of contrition. Virtue ethics asks whether the gesture reflects lasting character or is simply good public relations. Virtue is a habit, Aristotle said, not a single act. It shows over years, not in one filing.",
-       "The test will be next year's hotline. If complaints are escalated promptly and the new compliance chief reports to the board rather than to the founder, the gesture will look like the start of a habit. If not, it will look like theatre."
-      ]
-     }
-    },
-    "signal": {
-     "summary": "The shock travels through liability, not earnings: from the filing to D&O premiums and shareholder suits.",
-     "nodes": {
-      "Event": "10-Q says controls “not effective”",
-      "Transmission": "Lawsuits and D&O insurance pricing",
-      "Exposure": "Shareholders, D&O insurers, directors"
-     },
-     "positions": {
-      "Event": [
-       "The delayed 10-Q was filed at 4:41pm Eastern on 9 December, 8:41am in Sydney. Every figure matched the 17 November release. The new fact was Item 4, which says disclosure controls were not effective as of 25 October."
-      ],
-      "Transmission": [
-       "A control failure is the usual opening of a securities lawsuit. Class actions and derivative suits followed in November and December, and D&O underwriters reprice the gap until the new controls have been tested."
-      ],
-      "Exposure": [
-       "Shareholders own the uncertainty and any fine. D&O insurers carry defence costs and settlements, and they spread that cost through premiums for every listed company. Directors carry the personal risk in derivative claims."
-      ]
-     },
-     "fit": {
-      "level": "blazing",
-      "reason": "The shock travels through lawsuits and D&O insurance, a clear transmission chain."
-     },
-     "takeaway": "The filing moved the share price up, so the shock is not in the stock. It travels through lawsuits and insurance: from Item 4, to the courts, to the premium every listed company pays for directors' cover.",
-     "deep": {
-      "Event": [
-       "The 10-Q arrived at 4:41pm Eastern on 9 December, 8:41am the next morning in Sydney, and 49 minutes before the deadline on its five-day extension. It was Nvidia's first late filing since September 2006.",
-       "Every figure matched the 17 November release: revenue of $115.84bn, up 103%, and net income of $65.29bn, with no restatement. The news was in Item 4. Management concluded that its disclosure controls and procedures were “not effective” as of 25 October, because of material weaknesses first flagged in its late-filing notice.",
-       "Alongside it came investigations by the SEC, the Justice and Commerce departments and several states, a review of “certain Taiwan deliveries of controlled products involving one customer”, and new shareholder lawsuits."
-      ],
-      "Transmission": [
-       "A control failure is the usual first chapter of a securities lawsuit. Plaintiffs' lawyers argue that investors bought shares on information the company could not vouch for. Class actions and derivative suits were filed in November and December.",
-       "The next link is directors' and officers' (D&O) insurance, which pays defence costs and settlements when directors are sued. Insurers mostly paid Nvidia's earlier $290m settlement. Underwriters will now reprice the risk until the remediated controls have been tested, and the renewal season is 1 January.",
-       "This is a classic case of {{moral-hazard|moral hazard}}: when insurance covers the cost of a failure, the insured has less reason to prevent it. Underwriters respond by charging more, demanding better controls, or both."
-      ],
-      "Exposure": [
-       "Shareholders own the uncertainty and, ultimately, any fine. The filing says penalties “could be material” but gives no range, so the cost cannot yet be priced.",
-       "D&O insurers carry defence costs and settlements. Because they pool risk across many companies, a large loss at one firm raises premiums for every listed company that buys cover. That is how one company's governance failure reaches a pension fund that never held Nvidia.",
-       "Directors carry personal exposure in derivative suits, where shareholders sue on the company's behalf. That risk is a big part of why boards buy D&O cover in the first place."
-      ]
-     },
-     "sources": [
-      {
-       "label": "SEC EDGAR: Nvidia filings",
-       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810",
-       "note": "10-Q and 8-K, 9 December 2026"
-      },
-      {
-       "label": "House calendar: closed hearing, 10 December",
-       "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
-      }
-     ]
-    },
-    "macro": {
-     "summary": "Little macro effect on its own. The channel to watch is AI investment demand if confidence in the sector cracks.",
-     "shifts": {
-      "Demand": -0.15,
-      "Supply": 0,
-      "Policy response": 0
-     },
-     "positions": {
-      "Demand": [
-       "Nvidia’s investments of $99bn, plus $25bn committed (as reported earlier this month), help fund the labs that buy its chips. A governance scare that slowed this cycle would show up as weaker business investment, a demand effect. No such slowdown has been reported yet."
-      ],
-      "Supply": [
-       "The supply side is only affected if export-control findings restrict shipments. Until the investigations report, productive capacity is unchanged. The Senate’s megabill is the wild card: tighter controls would narrow Nvidia’s markets without reducing how many chips it can make."
-      ],
-      "Policy response": [
-       "The policy response is regulatory, not monetary: SEC, Justice and Commerce inquiries, and possibly new export-control enforcement. No central bank would react to one firm’s filing. These tools shape the industry over years, not the business cycle over quarters."
+       "Prudence was the virtue in short supply: borrowing against revenue that did not yet exist, then guaranteeing the buyer’s equipment. A virtue ethicist would look less at the 3% and more at whether anyone now says ‘we were too confident’ out loud."
       ]
      },
      "fit": {
       "level": "frosted",
-      "reason": "One firm’s filing barely moves the economy."
+      "reason": "A financing wobble is a story about money, not conscience, unless the guarantees are called."
      },
-     "takeaway": "One firm's filing barely registers in the economy. The macro risk is indirect: Nvidia anchors the AI investment boom, and if confidence in the anchor slipped, business investment would feel it.",
-     "deep": {
-      "Demand": [
-       "Nvidia's investments of $99bn, plus $25bn committed, help fund the very labs and cloud companies that buy its chips. Spending on AI capacity has become a noticeable share of business investment in the United States.",
-       "That is where the {{accelerator|accelerator principle}} comes in. Investment depends on expected changes in demand, not its level, so small shifts in sentiment can produce large swings in spending. A governance scare that made buyers hesitate would show up as weaker investment, a demand effect.",
-       "No such slowdown has been reported. The share price rose on the filing, and the orders keep coming. The demand dial shifts slightly left, as a risk rather than an event."
-      ],
-      "Supply": [
-       "Supply would only be affected if the export-control investigations led to new restrictions on shipments. Until they report, Nvidia's productive capacity and its customers' access to chips are unchanged.",
-       "The Senate's proposed megabill, which would tighten export controls on AI chips, is the wild card. Tighter controls would narrow the markets Nvidia can serve, but they would not reduce how many chips it can make."
-      ],
-      "Policy response": [
-       "The policy response here is regulatory, not monetary. No central bank would move rates because of one firm's controls, however large the firm.",
-       "The relevant tools are SEC enforcement, export licences and possibly new law. Those affect the structure of the industry over years, not the business cycle over quarters."
-      ]
-     }
+     "takeaway": "The moral weight is in who holds the consequences. Duty and virtue only matter if the guarantees are ever called."
     },
-    "geopol": {
-     "summary": "The export-control inquiry ties a governance story to US–China technology rivalry.",
-     "bearings": {
-      "Actors": "Nvidia’s board, the SEC, Justice and Commerce, Washington",
-      "Interests": "Market access in Asia against US control of advanced chips",
-      "Constraints": "Export rules, investigations, investor confidence"
+    "signal": {
+     "summary": "A paused building site becomes a dearer loan, then a guarantee, then a share price.",
+     "nodes": {
+      "Event": "Nscale pauses its Monarch campus",
+      "Transmission": "Dearer loans, guarantees, margin calls",
+      "Exposure": "Chip-makers, lenders, super funds"
      },
      "positions": {
-      "Actors": [
-       "Nvidia’s board and management, the SEC, the Justice and Commerce departments and several states. In the background is Washington’s wider interest in where advanced chips go, and Congress, where the founder faces a closed House Intelligence hearing."
+      "Event": [
+       "Nscale, a British neocloud backed by Nvidia, paused its Monarch campus in West Virginia while it closes financing. The campus is central to a computing agreement with Anthropic worth about US$45bn. It also pushed its listing to 2027. The trigger was a construction site, not a balance sheet."
       ],
-      "Interests": [
-       "Nvidia wants to keep selling across Asia. Washington wants to keep its most advanced chips out of rival hands. The review of “certain Taiwan deliveries of controlled products involving one customer” sits where those interests meet."
+      "Transmission": [
+       "The Fed’s rise makes a borrower’s sums harder. Nvidia’s filing says neocloud commitments only take effect once financing closes. Broadcom guarantees equipment values on five-year leases. The shock travels through credit and guarantees, not earnings: CoreWeave fell 2.5% and Nebius 5.9%."
       ],
-      "Constraints": [
-       "The firm says it will self-report any violation, which narrows its room to manoeuvre. Washington is constrained in turn by how much the American economy relies on Nvidia’s market value."
+      "Exposure": [
+       "Exposure sits with chip suppliers whose revenue depends on borrowers, with Broadcom’s guarantee book, and with every index fund holding a handful of AI names. Treasury noted that gains are ‘increasingly concentrated in a relatively small number of firms’. That includes your super."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "A clear chain from a paused site to financing costs to share prices."
+     },
+     "takeaway": "Watch the financing, not the chips: the transmission runs from a loan closing, or not, to the guarantees written behind it."
+    },
+    "macro": {
+     "summary": "Investment demand cracks just as policy tightens; the Fed’s hike and the AI capex cut push the same way.",
+     "shifts": {
+      "Demand": -0.3,
+      "Supply": 0,
+      "Policy response": 0.4
+     },
+     "positions": {
+      "Demand": [
+       "AI capital spending was propping up investment demand. Bloomberg Intelligence’s cut to neocloud capex for 2027 to 2030, from $1.27tn to $754.8bn, is a forecast of that support shrinking. A 3% fall in equities adds a wealth effect on top."
+      ],
+      "Supply": [
+       "Little changes on the supply side yet. Computing capacity is paused, not destroyed, and Nscale hopes to restart once financing closes in the first quarter. The supply story is a delay in future capacity, not a loss of current output."
+      ],
+      "Policy response": [
+       "The Fed raised to 4.00–4.25% on Wednesday and shows no sign of stopping, because US inflation is still 3.7%. Nothing is easing the squeeze on borrowers. Treasury’s warning about equity market risks is the fiscal side noticing the same thing."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "The export-control inquiry links to US–China rivalry, but it is a side plot."
+      "reason": "The tightening and the capex cut push the same way, but one day of falls is not yet a recession."
      },
-     "takeaway": "The export-control inquiry puts Nvidia where commerce meets rivalry. Washington wants the chips sold and controlled at the same time, and this filing shows how hard it is to do both.",
-     "deep": {
+     "takeaway": "A weaker investment engine meets tighter money. It is not a slump, but nothing in the policy mix is leaning against it."
+    },
+    "geopol": {
+     "summary": "The House hearing turns a financing story into a question of who controls where the chips go.",
+     "bearings": {
+      "Actors": "Nvidia, Congress, neoclouds, Anthropic, Treasury",
+      "Interests": "Chip sales against control of who uses them",
+      "Constraints": "Financing, security rules, investor patience"
+     },
+     "positions": {
       "Actors": [
-       "Nvidia's board and management, the SEC, the Justice and Commerce departments and several states are the visible actors. Behind them is Washington's broader strategy of controlling where advanced chips go.",
-       "Congress is an actor too. The founder appears before the House Intelligence Committee in a closed, classified hearing, and the Senate's megabill would tighten export controls on AI chips."
+       "Jensen Huang spent about three hours in a closed House Intelligence Committee session. Around him sit Nvidia, the neoclouds that rent its chips, Anthropic as a major customer and a Treasury that has noticed the exposure. Nobody at Nvidia has been charged with anything."
       ],
       "Interests": [
-       "Nvidia wants to sell everywhere it legally can, including across Asia. Washington wants its most advanced chips kept out of rival hands. Henry Farrell and Abraham Newman call this {{weaponised-interdependence|weaponised interdependence}}: states that control the chokepoints of global networks can turn them into tools of coercion.",
-       "Advanced chips are one of those chokepoints. The review of “certain Taiwan deliveries of controlled products involving one customer” is where the firm's commercial interest and the state's strategic interest meet."
+       "Nvidia wants to keep selling and says it will keep ownership of some systems ‘for their entire useful life’. Congress wants to see where every system is and who is using it. Customers want financing. Those aims pull against each other."
       ],
       "Constraints": [
-       "Nvidia has promised to self-report any violation, which narrows its room to manoeuvre with regulators. It cannot easily argue its way out of a breach it has disclosed.",
-       "Washington is constrained too. Nvidia's market value is a large part of the American stock market, and a penalty heavy enough to hurt the company would hurt pension funds and voters. A {{realism|realist}} would say the state will protect the national champion while disciplining it in public."
+       "The binding constraint is money: a campus can be paused for want of a loan. Next come security rules and the hearing’s findings. A chip seller turning chip landlord, in the week the landlords ran short of cash, narrows Nvidia’s room to manoeuvre."
       ]
-     }
+     },
+     "fit": {
+      "level": "smouldering",
+      "reason": "A classified hearing on chip tracking is a side plot to the financing story."
+     },
+     "takeaway": "The geopolitics is real but secondary here. The hearing is about where chips go; the 3% fall is about who pays for them."
     },
     "game": {
-     "summary": "A disclosure game. Coming clean early is the stable outcome only if regulators reward cooperation.",
+     "summary": "Lenders who also supply their customers are in a trust game: whoever stops first spoils everyone’s sums.",
      "players": [
       {
-       "name": "Nvidia",
-       "cooperate": "Disclose fully",
-       "defect": "Minimise"
+       "name": "Chip supplier",
+       "cooperate": "Keep backing customers",
+       "defect": "Pull the guarantee"
       },
       {
-       "name": "Regulators",
-       "cooperate": "Credit cooperation",
-       "defect": "Maximum penalty"
+       "name": "Neocloud",
+       "cooperate": "Keep building",
+       "defect": "Pause and conserve cash"
       }
      ],
      "payoffs": {
@@ -624,461 +361,242 @@
      },
      "positions": {
       "Both cooperate": [
-       "Nvidia self-reports and regulators credit the cooperation. Fines are lower and the case closes sooner, saving both sides time and money. The company’s promise to self-report any violation suggests it is aiming for this cell."
+       "The supplier keeps its guarantees in place and the neocloud keeps building. The circle spins, revenue flatters, and everyone is paid in promises. It is the best outcome only while the financing keeps closing, which is exactly what is now in doubt."
       ],
       "A acts alone": [
-       "Nvidia minimises what it discloses while regulators stay lenient. This is the best outcome for the firm, and the one a hotline that “was not escalated” could have bought, until it was found."
+       "The supplier steps back and keeps its chips and its cash while the neocloud keeps building. It is the supplier’s best outcome and the neocloud’s worst. Nvidia keeping ownership of some systems is a small step in this direction."
       ],
       "B acts alone": [
-       "Nvidia discloses everything and regulators impose the maximum penalty anyway. That is the worst outcome for the firm, and it is why companies hesitate to self-report. A firm punished for honesty teaches every other firm to stay quiet."
+       "The neocloud pauses and conserves cash while the supplier still stands behind it. That is Nscale’s move: the site stops, and the supplier’s commitments, which only take effect when financing closes, are left waiting."
       ],
       "Both defect": [
-       "Nvidia minimises and regulators pursue the maximum penalty: long litigation and a lasting discount on the shares. Under these stylised payoffs it is the stable outcome, which is why enforcement policy rewards cooperation."
+       "Everyone pulls back at once: sites stop, guarantees are called, orders are cut. Each is protecting itself, and together they produce the crash they feared. Thursday’s 3% fall is the market pricing the chance of this."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "A disclosure game with regulators is in play, but its payoffs are still hidden."
+      "reason": "A trust game is plainly in play, though most of the moves are hidden in contracts."
      },
-     "takeaway": "Enforcement is a game in which the company chooses how much to disclose and the regulator chooses how hard to punish. Policy rewards self-reporting precisely to pull both sides out of the stable but costly cell where the firm hides and the regulator throws the book.",
-     "deep": {
-      "Both cooperate": [
-       "Nvidia discloses fully and regulators credit the cooperation with lower penalties. The case closes sooner, and both sides save time and money. The company's pledge to self-report any violation suggests it is aiming for this cell.",
-       "This is the outcome enforcement policy tries to make attractive. In a repeated game, Robert Axelrod showed, the {{shadow-of-the-future|shadow of the future}} sustains cooperation: both sides know they will meet again."
-      ],
-      "A acts alone": [
-       "Nvidia minimises what it discloses while regulators stay lenient. That is the best outcome for the firm. A hotline that “was not escalated” could have bought it, until the weakness came to light.",
-       "The temptation of this cell is exactly why the game needs enforcement. Without the threat of discovery, minimising would always pay."
-      ],
-      "B acts alone": [
-       "Nvidia discloses everything, and regulators impose the maximum penalty anyway. That is the worst outcome for the firm and the reason companies hesitate to self-report.",
-       "Regulators know this, which is why they publish cooperation credits. A firm that is punished for honesty teaches every other firm to stay quiet."
-      ],
-      "Both defect": [
-       "Nvidia minimises and regulators pursue the maximum penalty. The result is long litigation and a lasting discount on the shares.",
-       "Under these stylised payoffs, it is also the {{nash-equilibrium|Nash equilibrium}}: neither side gains by changing its move alone. That is the structure of the {{prisoners-dilemma|prisoner's dilemma}}, and it explains why cooperation has to be built through rules and repetition rather than goodwill."
-      ]
-     }
+     "takeaway": "Circular financing is a game where cooperating only works while everyone expects everyone else to cooperate. Expectations are what fell on Thursday."
     },
     "behav": {
-     "summary": "“Every number stands” is a powerful anchor. It invites readers to discount a control failure that has no price on it yet.",
+     "summary": "Herding got the money in; loss aversion and herding in reverse are taking it out.",
      "strength": {
-      "Anchoring": 0.8,
-      "Loss aversion": 0.45,
-      "Herding": 0.55,
-      "Availability": 0.35
+      "Anchoring": 0.4,
+      "Loss aversion": 0.6,
+      "Herding": 0.85,
+      "Availability": 0.45
      },
      "positions": {
       "Anchoring": [
-       "The unchanged revenue figure of $115.84bn anchors the story. With the numbers fine, the confession about controls feels small, even though controls govern what future numbers will show. The anchor makes a forward-looking warning easy to discount."
+       "The record high is the anchor: the S&P is 9.9% below it, and every fall is measured against that peak. Forecasts anchor the same way: neocloud capex of $1.27tn was the number to beat, so $754.8bn feels like a collapse even though it is still a very large sum."
       ],
       "Loss aversion": [
-       "Investors had seen more than $855bn of paper value disappear in November. The relief of not losing again may explain part of the 2.28% rise. The board feels it too: admitting a weakness feels like a loss, so disclosure waits for a deadline."
+       "A paused site and a 5.5% fall in Nvidia feel worse than the equivalent gains felt good. Investors who held through the climb sell faster on the way down, and the sale itself becomes the next piece of bad news."
       ],
       "Herding": [
-       "Nvidia is a core holding in index funds and AI portfolios. Selling it means leaving the herd, so buying on the filing is the easy choice. A halo helps as well: a company growing this fast gets the benefit of the doubt on governance."
+       "Money followed money into neoclouds, and now it follows it out: CoreWeave and Nebius fell the same day as Nscale’s pause. Broadcom’s rise on a raised forecast shows the herd still looks for a leader to follow. {{information-cascade|Information cascades}} run both ways."
       ],
       "Availability": [
-       "There is no vivid recent example of a control failure leading to a restatement at a firm this size, so the risk feels remote. That makes it easy to underweight."
+       "A classified hearing and a stalled site are vivid; guarantee exposure growing from $1.5bn to about $50bn is not. Readers fix on the memorable headline and underweight the dull footnote, where the real risk sits."
       ]
      },
      "fit": {
-      "level": "smouldering",
-      "reason": "Investors anchoring on unchanged numbers is real, but secondary."
+      "level": "blazing",
+      "reason": "A herd moving into a trade and out of it again is behavioural finance in its plainest form."
      },
-     "takeaway": "Investors anchored on numbers that did not change and treated a confession about controls as a non-event. The behavioural lesson is that what is absent from a story, such as a restatement, can matter more than what is present.",
-     "deep": {
-      "Anchoring": [
-       "Revenue of $115.84bn and net income of $65.29bn arrived unchanged from the 17 November release. Those figures became the {{anchoring|anchor}}. With the numbers fine, the confession about controls felt minor.",
-       "That gets the logic backwards. Controls govern whether future numbers can be trusted. Anchoring on the past figures made the forward-looking warning, that misstatements “would not be prevented or detected in time”, easy to discount."
-      ],
-      "Loss aversion": [
-       "Investors had watched more than $855bn of paper value vanish in November. {{loss-aversion|Loss aversion}} means losses weigh more than equal gains. The relief of not losing again may explain part of the 2.28% rise.",
-       "It also shapes the board's behaviour. Admitting a weakness feels like a loss, which is one reason companies delay disclosure until a deadline forces it."
-      ],
-      "Herding": [
-       "Nvidia is a core holding for index funds and AI portfolios. Selling means stepping away from the crowd, and if the crowd turns out to be right, standing apart is costly. Buying on the filing was the easy choice.",
-       "There is a halo at work as well. Edward Thorndike's {{halo-effect|halo effect}} describes how one strong impression colours judgements of everything else. A company with Nvidia's growth gets the benefit of the doubt on governance."
-      ],
-      "Availability": [
-       "No vivid recent example comes to mind of a control failure leading to a restatement at a company this large. The {{availability|availability heuristic}} makes that risk feel remote.",
-       "When an example does come along, the reaction will probably be sharp. Risks that feel impossible tend to be priced at zero until the moment they are not."
-      ]
-     }
-    }
-   },
-   "tldr": {
-    "line": "Nvidia's numbers were right, but it admits nobody was checking. The market shrugged and rose 2.28%.",
-    "verdict": "A story of conscience and plumbing: Prism, Ethos and Signal do all the work. Macro is fast asleep, and Spectrum, Geopol, Game and Behav are rubbernecking.",
-    "lenses": {
-     "prism": "Informal rules failed first. Managers of other people's money relax.",
-     "ethos": "The duty to disclose was breached, whatever the share price did.",
-     "signal": "The shock travels through lawsuits and D&O premiums, not the stock.",
-     "spectrum": "Left: who is it run for? Right: whose side is it on?",
-     "geopol": "Washington wants the chips sold and controlled at the same time.",
-     "game": "Self-reporting is the regulator's bribe to escape a costly stalemate.",
-     "behav": "Investors anchored on unchanged numbers and missed the warning.",
-     "macro": "Barely registers, unless the AI investment boom loses its nerve."
+     "takeaway": "Herding did the work in both directions. The lesson is dull but useful: when everyone agrees on the story, check who is standing behind the guarantee."
     }
    }
   },
   {
-   "id": "fed",
-   "short": "Fed",
+   "id": "myefo",
+   "short": "MYEFO",
    "brief": 1,
+   "tldr": {
+    "line": "Canberra finds $13.2bn over four years, only $300m of it this year, and the deficit still peaks at $46.6bn.",
+    "verdict": "A fiscal story: Macro, Prism and Spectrum do the work. Game and Behav have views; Geopol is out of the room.",
+    "lenses": {
+     "spectrum": "Left: the savings fall on service users. Right: it is still too small.",
+     "prism": "Keynes on thrift in a soft economy; Buchanan on the deficit habit.",
+     "ethos": "Duties to the NDIS and to the next generation pull in opposite directions.",
+     "signal": "Cuts land on projects and households; the budget line is the last to move.",
+     "macro": "Tighter budgets into a softer economy. Unemployment is forecast to reach 5.25%.",
+     "geopol": "A defence spend pushed to 2030-31 is the only foreign policy in it.",
+     "game": "Lobbies and Treasury each wait for the other to give ground.",
+     "behav": "Small headline savings, anchored against a $25.1bn deficit."
+    }
+   },
    "frameworks": {
     "spectrum": {
-     "summary": "Left and right both distrust the Fed for opposite reasons. The centre defends its independence.",
+     "summary": "The left says the savings fall on service users, the right says they are too small. Both are reading the same $13.2bn.",
      "positions": {
       "Far left": [
-       "Twelve unelected bankers voted unanimously to make sure your boss can say no to your pay rise. They call it “fighting inflation”. You'll recognise it as “fewer jobs”. The bond market applauded, of course, because nothing pleases a creditor like a sacrificed worker."
+       "Austerity, Labor-style: freeze the disability scheme, cancel the train, shave the battery rebate, and leave the gas exporters’ tax bill exactly where their lobbyists put it. The savings fall on people who use services; the windfalls stay with people who own resources. Somewhere a shareholder in an LNG project is toasting “responsible economic management”.",
+       "Reading: Thomas Piketty (b. 1971), whose Capital in the Twenty-First Century (2013) argues that when returns on wealth outpace growth, inequality compounds unless taxed."
       ],
       "Centre-left": [
-       "Inflation hurts lower-income households most, so the hike can be defended. This position would want fiscal support to cushion borrowers, and it notes that Australian mortgage holders, already at an 18-year-high cash rate, now face a weaker dollar too."
+       "There is a case for restraint while inflation is near 5%, and the government has made it. But cutting into a soft economy has a cost: if everyone, government included, tightens at once, demand falls and the deficit it was meant to fix can grow. Treasury’s own numbers show it. The savings should come with protection for the people the economy is about to leave behind.",
+       "Reading: John Maynard Keynes (1883–1946), whose General Theory (1936) popularised the paradox of thrift: if everyone saves at once, total income can fall."
       ],
       "Centre": [
-       "A 12–0 vote with inflation “too high” is a central bank doing its job. The centre’s concern is the President’s aide emailing governors. Independence is worth more than any single rate decision."
+       "The government made a case for restraint with inflation near 5%, and the numbers show a modest turn: the deficit improves this year, then peaks at $46.6bn in 2028-29. The centre wants the ledger judged over the four years, not the headline, and asks for the economic assumptions behind 5.25% unemployment to be published."
       ],
       "Centre-right": [
-       "Price stability is the foundation of enterprise, so sticking to the mandate despite political pressure is right. This position would add that fiscal restraint, such as a credible MYEFO in Australia, should share the load with monetary policy."
+       "A net saving in every year of the estimates is a genuine change of direction, and it deserves credit. It is also small: the deficit still peaks at $46.6bn, and the structural problem, spending that grows faster than the tax base, is untouched. Prudence means not leaving the bill to the next generation. This is a down payment, not a settlement.",
+       "Reading: Edmund Burke (1729–97), founder of modern conservatism, who described society as a partnership between the living, the dead and those yet to be born."
       ],
       "Far right": [
-       "An unelected committee overruled the elected President of the United States and called it “independence”. The voters chose growth; the Eccles Building chose austerity for Main Street and fat yields for Wall Street. Who exactly elected Kevin Warsh?"
+       "Record savings! Of $300m! In a year! The government spends that before morning tea. It cancels 22 projects it should never have promised, then hands $7bn more to Snowy Hydro, the dam that ate the forward estimates. Canberra calls this discipline. The rest of us call it putting the credit card in the freezer, after buying the boat.",
+       "Reading: Milton Friedman (1912–2006), Nobel laureate and monetarist, who argued the true burden of government is what it spends, however it is paid for."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "A President publicly attacking an independent central bank is partisan politics at its most direct."
+      "reason": "A budget is the most partisan document a government publishes: who is cut and who is spared is the whole argument."
      },
-     "takeaway": "Both ends want the Fed answerable to someone else: the far left to workers, the far right to the President. The centre's real argument is not about 4.25%. It is about who gets to set it.",
-     "deep": {
-      "Far left": [
-       "Read the statement the way a creditor would. “Economic activity is expanding at a strong pace.” Translation: workers have had a little too much bargaining power lately, and the Committee would like it back. The Fed raised its range to 4.00–4.25%, its second rise in three months, and pencilled in more for 2027. Every one of those quarter-points is aimed at the same target: the job market.",
-       "Marx had a name for the mechanism: the {{reserve-army|reserve army of labour}}. A little unemployment keeps everyone else polite. The Fed has simply professionalised it, with dot plots. Note who cheered. Long yields fell nine basis points, because a slower economy is wonderful news if you already own the bonds. The S&P 500 wobbled 1.4% and then recovered by the close: capital has been through worse and always gets bailed out.",
-       "And the President's objection? From here it's a squabble between landlords over the rent. He wanted cheaper money for his asset-holding friends; the Fed wants safer money for its bondholding ones. Workers weren't in either email.",
-       "Listen for the tell: contempt for “unelected bankers”, “sacrifice” and “creditor class”. The far left treats the rate decision as class war by other means, and treats the central bank's technical language as a disguise."
-      ],
-      "Centre-left": [
-       "The uncomfortable fact for progressives is that inflation is regressive. Households on low incomes spend more of their budget on food, rent and energy, and they have the least room to absorb rising prices. A central bank that lets inflation run is not doing the poor any favours.",
-       "So the centre-left case is to accept the hike, and then ask who carries it. In Australia, the RBA has already lifted the cash rate to 4.85%, an 18-year high. Governor Bullock warns that 2027 “is still going to be a difficult year for many Australians”. Mortgage holders who bought at the bottom of the cycle are paying for an inflation they did not cause.",
-       "That is where fiscal policy comes in. Tomorrow's MYEFO is the place to target relief at renters and recent borrowers without pumping up overall demand. A useful test is the {{veil-of-ignorance|veil of ignorance}}: if you didn't know whether you would be a new borrower or an established homeowner, how would you want the pain shared?"
-      ],
-      "Centre": [
-       "Strip out the noise and the decision looks ordinary. Inflation is above target, the economy is growing strongly, and the Fed raised rates a quarter-point by 12 votes to nil. Run the numbers through a {{taylor-rule|Taylor rule}} and you get roughly this answer. The market had priced it in for weeks.",
-       "What is not ordinary is the politics. The President's aide emailed governors urging cuts, and the President said afterwards that the Fed was trying to “kill” the economy. The chair said he learned of the email from colleagues. The centrist worry is less about this quarter-point than about the precedent.",
-       "Economists have a precise reason to care. The problem of {{time-inconsistency}} says a central bank that can be leaned on will be expected to cave, so inflation expectations drift up and every future fight gets harder. The cheapest way to keep inflation low is a bank everyone believes cannot be bullied. Unanimity helps. So does a chair who visibly did not reply to the email."
-      ],
-      "Centre-right": [
-       "Sound money is a conservative principle, and this is what it looks like when someone actually practises it. The Fed is fighting inflation in a strong economy rather than waiting for a recession to do the job. For businesses, a predictable price level matters more than any single rate.",
-       "The centre-right complaint is that monetary policy is doing all the work. The Fed tightens while governments keep spending, which is like braking with one foot and accelerating with the other. The fiscal side deserves as much scrutiny as the Fed does, from Washington's funding deadline to Canberra's MYEFO.",
-       "There is also an institutional point. A conservative should defend independent institutions precisely because they restrain power, including power held by one's own side. Kenneth Rogoff's argument for a {{conservative-central-banker}} is that society is better off appointing someone more inflation-averse than itself. This vote suggests it has one."
-      ],
-      "Far right": [
-       "Who elected the Federal Reserve? Nobody. Yet twelve officials, most of them never chosen by a single voter, have just overruled the man the country did choose. The President wanted cheaper money to build. The Committee wants dearer money to protect the balance sheets of people who already have everything.",
-       "Look at the ritual language. “Data-dependent.” “Inflation remains elevated.” This is a priesthood, not a policy. The same institution that kept rates near zero for years after 2008 now discovers fiscal virtue just as a President it dislikes tries to deliver growth. And Australia? Australia is just dragged along in its wake, with the dollar fainting to 65.5 US cents on cue.",
-       "The sovereignty argument ends in one place: put money back under the control of the elected government, or abolish the committee altogether. Notice how the derision works. “Priesthood”, “ritual” and “unelected” paint independence itself as the scandal. When you hear expertise described as a conspiracy against the people, you are probably at the right-hand end of the dial."
-      ]
-     },
-     "sources": [
-      {
-       "label": "Federal Reserve: FOMC statement, 9 December 2026",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      },
-      {
-       "label": "RBA: Monetary policy decision, 8 December 2026",
-       "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
-      }
-     ]
+     "takeaway": "The two ends argue about who pays and how much, but the centre’s question is the useful one: is $13.2bn over four years a change of direction or a gesture?"
     },
     "prism": {
-     "summary": "Friedman’s monetarism explains the hike; Keynes explains why the bond market doubts it will last.",
-     "focus": "Friedman",
+     "summary": "Keynes and Buchanan frame it: is restraint wise in a soft economy, and who benefits from the deficit habit?",
+     "focus": "Keynes",
      "positions": {
       "Smith": [
-       "Smith offers little on central banking, but much on credit. He warned that lenders chasing the highest rates end up funding prodigals and projectors. Dear money disciplines speculative lending, and at 4.25% marginal projects stop getting funded."
+       "A prudent household does not borrow for what it will not repay. Smith would welcome the cut to waste, such as $2bn less on consultants and labour hire, and ask why the savings are so small beside a $25.1bn deficit."
       ],
       "Marx": [
-       "Interest is a claim on surplus. Raising it moves income from borrowers who produce toward lenders who hold. A Marxist reading sees a rate rise as a quiet transfer to finance."
+       "The savings fall on people who use services, such as the disability scheme, while gas exporters keep their tax position. Marx would read the budget as a ledger of whose claims on the surplus are honoured and whose are deferred."
       ],
       "Keynes": [
-       "Long yields fell nine basis points after a short-rate hike. Keynes would read that as the market expecting slower demand. The Fed tightens, and the bond market prices the slowdown it will cause."
+       "Cutting into a soft economy has a cost: if households, firms and government tighten together, demand falls and the deficit grows. Treasury’s own forecast of unemployment rising to 5.25% is the warning. Keynes would want the cuts protected against the downturn they may deepen."
       ],
       "Hayek": [
-       "Hayek would welcome a positive real rate. Cheap money misdirects investment, and the boom must be corrected. He would also distrust a committee choosing the price of money at all."
+       "The state should not pretend to know which twenty-two projects the country needs. Cancelling projects that were promised beyond the forward estimates is at least a return to discipline. Hayek would ask why the {{prodigals-projectors|projectors}} were believed in the first place."
       ],
       "Friedman": [
-       "“Inflation is always and everywhere a monetary phenomenon.” A unanimous hike with more to come in 2027 is Friedman’s textbook: tighten until expectations come back to target, and say so plainly."
+       "What matters is what government spends, not how it is financed. Savings of $300m this year against a $25.1bn deficit leave the real burden untouched. Friedman would call it a down payment on a discussion the government has not started."
       ],
       "North": [
-       "What protects the decision is the institution, a convention of independence that no statute fully guarantees. An independent central bank is a promise not to inflate debts away for political ends. An aide’s email to governors tests that informal rule."
+       "Formal rules, such as the budget papers and the forward estimates, say one thing; the informal habit of promising projects past the horizon says another. North would say the cuts are a fix at the formal layer and the habit is untouched."
       ],
       "Buchanan": [
-       "Public choice predicts that politicians want cheap money before elections. A President attacking the Fed is the incentive Buchanan described, and independence is the constitutional rule meant to contain it."
+       "Governments run deficits because the voters who benefit are present and the ones who pay are not yet born. A {{deficit-bias|deficit bias}} survives savings of this size. Buchanan would ask what rule, not a promise, would stop it."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "A central bank choosing the price of money is the oldest argument in economics."
+      "reason": "Austerity against stimulus in a soft economy is the oldest argument in economics."
      },
-     "takeaway": "The schools agree on what happened and disagree on what it means. Friedman sees the cure, Keynes sees the cost, Hayek doubts anyone can set the price of money well, and Buchanan wonders who the cure is really for.",
-     "deep": {
-      "Smith": [
-       "Smith wrote before central banks set policy rates, but he had firm views on interest. He thought a legal cap on interest should sit just above the lowest market rate. If it were set too high, lenders would chase the borrowers willing to pay the most, and those were usually {{prodigals-projectors|prodigals and projectors}} rather than sober people.",
-       "Seen that way, a rate rise is a filter. At 4.25%, the marginal speculative project stops getting funded, and capital flows to borrowers with real prospects. Smith would add that the price of credit, like every price, works best when it reflects actual scarcity rather than political convenience.",
-       "He would also notice who complains. Smith was suspicious of merchants and manufacturers who lobby for favours dressed up as national interest. A President demanding cheap credit for a booming economy would not have surprised him."
-      ],
-      "Marx": [
-       "For Marx, interest is a slice of the surplus that workers produce, paid to the owners of money capital. Raising rates moves more of that surplus to lenders. The ten-year bond rallying while the job market braces is exactly the distribution he would predict.",
-       "He would also see the hike as a tool for managing the labour market. Inflation in a strong economy often means workers have the leverage to push wages up. Slowing the economy restores the {{reserve-army|reserve army of labour}}, and with it the employer's upper hand.",
-       "And the fight between the President and the Fed? Marx would call it a family quarrel within the ruling class, between capital that wants cheap credit to expand and capital that wants its money to hold its value."
-      ],
-      "Keynes": [
-       "Keynes would start with the bond market's reaction. The Fed raised short-term rates and long-term yields fell nine basis points. That usually means investors expect slower growth, and eventually lower rates, as the tightening does its work.",
-       "His worry is demand. Investment depends heavily on {{animal-spirits|animal spirits}}, and a central bank signalling more rises can sap them faster than any model predicts. Projections of 4.6% by the end of 2027 imply at least two more increases, a long stretch of dearer money.",
-       "Keynes was no friend of the lender either. He looked forward to the {{euthanasia-rentier|euthanasia of the rentier}}, a world of low rates in which owning money paid little. He would see today's decision as the rentier's comeback, justified only if inflation truly threatens to run away."
-      ],
-      "Hayek": [
-       "Hayek would cheer the direction and distrust the method. He believed that interest rates held too low create {{malinvestment}}, projects that only make sense while money is cheap. Years of low rates followed by fast hikes look to him like the boom and the correction.",
-       "But his deeper point is the {{knowledge-problem|knowledge problem}}. A committee of twelve setting the price of money for the world's largest economy is a form of central planning. No committee can know the right rate. Only a market could discover it.",
-       "So a Hayekian reading is double-edged. The Fed is right to stop subsidising credit, but the fact that one meeting can swing global markets 1.4% in an afternoon shows how much power over prices has been concentrated in one room."
-      ],
-      "Friedman": [
-       "This is Friedman's story. Inflation, he said, is {{monetary-phenomenon|always and everywhere a monetary phenomenon}}, and only the central bank can end it. Chair Warsh's line that inflation “has remained too high” is pure Friedman, and so is the refusal to bend to the White House.",
-       "Friedman would also warn about timing. Policy works with {{long-variable-lags|long and variable lags}}, so the full effect of today's hike will not arrive for a year or more. The danger is overdoing it, raising again because inflation is still high when the earlier rises simply haven't bitten yet.",
-       "He might add, with a grin, that he preferred a fixed rule to clever committees. A steady, announced path is easier for markets to read than a series of decisions about whose emails were read."
-      ],
-      "North": [
-       "North would look past the rate to the institution. Fed independence is mostly a convention, a set of norms rather than an iron law, and norms are only as strong as the willingness to honour them.",
-       "His work with Barry Weingast on {{credible-commitment}} explains why that matters. Governments borrow more cheaply when they cannot easily break their promises. An independent central bank is a promise not to inflate away debts for political ends. Each email from the White House tests whether the promise still holds.",
-       "The 12–0 vote and the chair's distance from the email are institutional signals. North would say the informal rules held this time, and that this, more than the quarter-point, is what the bond market priced."
-      ],
-      "Buchanan": [
-       "Buchanan's {{public-choice|public choice}} starts by assuming that politicians, like everyone else, act in their own interest. A President wants a booming economy before the next election, and cheap money delivers it, with the inflation bill arriving later. William Nordhaus called this the {{political-business-cycle|political business cycle}}.",
-       "Buchanan would also turn the lens on the Fed. Officials want prestige and independence, and fighting inflation visibly earns both. That is not cynical, just realistic. Good outcomes come from good rules, not from trusting anyone's motives.",
-       "His larger complaint was {{deficit-bias|deficit bias}}: democracies spend more than they tax once the old balanced-budget discipline goes. From that angle, monetary policy keeps having to clean up after fiscal policy, which is exactly the situation the Fed is in."
-      ]
-     },
-     "cards": {
-      "Smith": {
-       "verdict": "Sensible filter",
-       "watch": "Which speculative projects stop getting funded at 4.25%",
-       "spar": "Marx"
-      },
-      "Marx": {
-       "verdict": "Rigged",
-       "watch": "The unemployment rate over 2027",
-       "spar": "Friedman"
-      },
-      "Keynes": {
-       "verdict": "Worried",
-       "watch": "Business investment and the ten-year yield",
-       "spar": "Friedman"
-      },
-      "Hayek": {
-       "verdict": "Sceptical",
-       "watch": "Credit-fuelled projects unwinding",
-       "spar": "Keynes"
-      },
-      "Friedman": {
-       "verdict": "Vindicated",
-       "watch": "Inflation expectations, then the lags",
-       "spar": "Keynes"
-      },
-      "North": {
-       "verdict": "Watchful",
-       "watch": "Whether leaning on the Fed becomes a habit",
-       "spar": "Buchanan"
-      },
-      "Buchanan": {
-       "verdict": "Suspicious",
-       "watch": "The President's next move against the Fed",
-       "spar": "North"
-      }
-     }
+     "takeaway": "Keynes warns the cuts may deepen what they treat; Buchanan warns nothing structural has changed. Both can be right at once."
     },
     "ethos": {
-     "summary": "Mainly consequences: who gains and who loses from dearer money, with a duty of independence at stake.",
+     "summary": "A tension between duties to people who rely on services and duties to those who will repay the debt.",
      "weights": {
-      "Duties": 0.3,
-      "Consequences": 0.55,
-      "Virtues": 0.15
+      "Duties": 0.4,
+      "Consequences": 0.4,
+      "Virtues": 0.2
      },
      "positions": {
       "Duties": [
-       "The Fed’s statutory duty is maximum employment and stable prices, not presidential approval. A bank that cut rates whenever a President asked would follow a rule that could never be universal. Ignoring political pressure is what it is obliged to do."
+       "A government has a duty to those who depend on the NDIS, and a duty to those yet to be born who will repay the debt. A one-year freeze on price caps and indexation, worth $3.8bn, tests the first duty. A deficit peaking at $46.6bn tests the second."
       ],
       "Consequences": [
-       "The benefit is lower inflation for everyone later. The cost is higher repayments and weaker hiring for some, now. In Australia the cost is a softer dollar, imported inflation, and an RBA already at 4.85%."
+       "The consequences are uneven. Savings accrue to the budget; costs fall on disability providers, battery buyers and anyone relying on a cancelled project. With unemployment forecast to reach 5.25%, a consequentialist asks whether the saving is worth the extra slack in the labour market."
       ],
       "Virtues": [
-       "The chair said he learned of the email from colleagues and did not respond to it. Restraint and candour are the virtues of a central banker, and so far both are on display."
+       "Restraint is a virtue; so is keeping faith with people who were promised services. The treasurer called them ‘tough but necessary decisions’. A virtue ethicist would test whether toughness was shared equally, and notes that the gas exporters’ tax bill and the diesel subsidies were left alone."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "The moral stakes are real, but they are mostly about who bears the cost rather than any clear wrongdoing."
+      "reason": "Duties to service users and to future taxpayers pull apart, though the numbers are modest."
      },
-     "takeaway": "Duty says the Fed must follow its mandate. Consequences say the pain should be shared fairly. Virtue says the people with power should behave with restraint, and that applies to the White House as much as the Fed.",
-     "deep": {
-      "Duties": [
-       "Kant's {{categorical-imperative|categorical imperative}} asks whether you could will your rule to be universal. A central bank that cut rates whenever a President asked would be following a rule that destroys the very idea of independent money. It cannot be universalised.",
-       "The Fed's duty is written in its mandate: maximum employment and stable prices. A Kantian reading says it must follow that duty even when it is costly and unpopular, and even when the pressure comes from the most powerful office in the world.",
-       "There is a duty on the other side too. Officials owe the public honest reasons. A statement that says plainly that inflation “remains elevated” meets that duty better than a decision hidden in jargon."
-      ],
-      "Consequences": [
-       "Bentham's {{principle-of-utility|principle of utility}} asks for the total effect on everyone. The benefits of lower inflation are spread thinly across a whole population and arrive later. The costs, higher repayments and weaker hiring, land heavily on fewer people and arrive sooner.",
-       "That asymmetry makes the calculation hard. Inflation that becomes entrenched is far more costly to remove later, so a hike now may maximise welfare over time. But it only does if the burden is not concentrated on those least able to bear it.",
-       "For Australia the consequences are imported. A weaker dollar raises the price of imports when inflation is already 4.9% on the monthly measure, and an RBA at 4.85% has little room to help. A utilitarian would count Australian households in the Fed's sum, even though the Fed does not."
-      ],
-      "Virtues": [
-       "Aristotle would ask what a person of good character would do in the chair's seat. Each virtue sits at a {{golden-mean|golden mean}} between two vices. Here the mean lies between rashness, hiking to prove a point, and cowardice, cutting to please the President.",
-       "By that standard, the chair's conduct so far shows restraint. He said he did not see the aide's email, didn't respond to it, and let the decision speak.",
-       "The question of character applies to the President too. Aristotle prized practical wisdom, knowing what to do in particular circumstances. Publicly attacking the institution you depend on to tame inflation is not obviously wise."
-      ]
-     }
+     "takeaway": "The ethical argument is about whose claim comes first, and the budget’s answer is visible in what it left alone."
     },
     "signal": {
-     "summary": "The impulse crosses the Pacific through the exchange rate.",
+     "summary": "The cuts travel through projects and households long before they reach the budget line.",
      "nodes": {
-      "Event": "Fed hikes to 4.00–4.25%, 12–0",
-      "Transmission": "US yields, the dollar, the AUD",
-      "Exposure": "Importers, borrowers, the RBA"
+      "Event": "Mid-year update: $13.2bn of savings",
+      "Transmission": "Cancelled projects, frozen caps, trimmed rebates",
+      "Exposure": "Providers, builders, households, the deficit"
      },
      "positions": {
       "Event": [
-       "At 2pm Eastern on 9 December the FOMC raised its range by a quarter-point to 4.00–4.25%, its second rise in three months. Projections point to at least two more in 2027."
+       "The mid-year update books $13.2bn of net improvement over four years, only $300m of it this financial year. It cancels 22 major projects, freezes NDIS price caps and trims the cheaper home batteries program. It also pushes road and rail plans past the forward estimates."
       ],
       "Transmission": [
-       "A wider US rate path strengthens the US dollar. The Aussie fell 0.7% to near US65.5c, then recovered to about US65.9c. Long US yields eased, a sign that markets expect slower growth."
+       "Savings pass to the economy through the sectors affected first: builders lose pipeline, disability providers face frozen caps, solar and battery sellers lose a subsidy. The lobbies replied by breakfast. Property and energy bodies warned of a ‘housing supply hangover’ and a ‘battery coaster’."
       ],
       "Exposure": [
-       "Australian importers pay more for goods priced in US dollars, which feeds inflation that is already 4.9% on the monthly measure. Borrowers face an RBA under less pressure to cut, and MYEFO lands into that."
-      ]
-     },
-     "fit": {
-      "level": "blazing",
-      "reason": "The decision travels to Australia within hours, through yields and the dollar."
-     },
-     "takeaway": "For Australians the Fed's decision arrives through the exchange rate. A weaker dollar raises import prices and makes it harder for the RBA to ease, even though nothing changed in Martin Place.",
-     "deep": {
-      "Event": [
-       "At 2pm Eastern on Wednesday 9 December, 6am Thursday in Sydney, the FOMC raised the federal funds target range by a quarter-point to 4.00–4.25%. The vote was 12–0. It was the second rise in three months, after September's move to 3.75–4.00%.",
-       "The new information was not the hike, which was widely expected, but the path. Projections put the rate at 4.6% at the end of 2027, implying at least two more rises, and 8 of 18 officials pencilled in a third. Markets had expected one.",
-       "The political backdrop matters to the signal as well. The President's aide had emailed governors urging cuts, and the unanimous vote showed that pressure had not moved the Committee."
-      ],
-      "Transmission": [
-       "The first channel is US yields. The two-year yield, which tracks expected policy, sits at 4.78%. The ten-year fell nine basis points to 4.92%, as investors began pricing slower growth. A flatter curve is the market's way of saying the Fed will win, at a cost.",
-       "The second channel is the dollar. A higher US rate path makes US assets more attractive, so the US dollar strengthens. The Aussie fell 0.7% to near 65.5 US cents and recovered to around 65.9 cents by 9:30am. That is the core of {{global-financial-cycle|the global financial cycle}}: US decisions travel through capital flows whether or not other countries want them.",
-       "The third channel is expectations. With the Fed hiking, the RBA has less room to cut without weakening the dollar further, so Australian rate expectations stay higher for longer."
-      ],
-      "Exposure": [
-       "Australian importers are exposed first. Goods priced in US dollars cost more, and {{pass-through|exchange-rate pass-through}} pushes some of that into shop prices, when CPI is already 3.9% for the year to September and 4.9% on the October monthly measure.",
-       "Borrowers are exposed next. A cash rate at 4.85%, already an 18-year high and now 60 basis points above the top of the US range, is less likely to fall soon.",
-       "Exporters and those holding US assets are on the other side of the trade: a weaker Aussie lifts their returns in local currency. The federal budget is exposed through MYEFO, whose forecasts now face dearer global money."
-      ]
-     },
-     "sources": [
-      {
-       "label": "Federal Reserve: FOMC statement, 9 December 2026",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      },
-      {
-       "label": "RBA: cash rate target history",
-       "url": "https://www.rba.gov.au/statistics/cash-rate/"
-      }
-     ]
-    },
-    "macro": {
-     "summary": "A textbook contraction in demand, aimed at inflation, with a long lag.",
-     "shifts": {
-      "Demand": -0.6,
-      "Supply": 0,
-      "Policy response": 0.6
-     },
-     "positions": {
-      "Demand": [
-       "Dearer credit cuts interest-sensitive spending, such as housing, durable goods and business investment. The Fed says activity is “expanding at a strong pace”, the classic case for tightening. The demand curve moves left, which lowers prices over time at the cost of output."
-      ],
-      "Supply": [
-       "The hike does nothing to supply directly. Monetary policy cannot add a barrel of oil or a shipping lane. If inflation partly comes from costlier oil and shipping, higher rates treat the symptom and leave the cause alone."
-      ],
-      "Policy response": [
-       "This is the policy response. Monetary policy works with a lag of about a year or more. The projected 4.6% at the end of 2027 is the Fed signalling it will keep going until the lag pays off."
-      ]
-     },
-     "fit": {
-      "level": "blazing",
-      "reason": "A rate rise is a textbook demand-side intervention, so the diagram fits exactly."
-     },
-     "takeaway": "The hike pulls demand left to lower inflation, at the cost of slower growth, with a delay of a year or more. If the inflation is really coming from supply, the cure may cost more than it saves.",
-     "deep": {
-      "Demand": [
-       "Higher rates work mainly on demand. Borrowing costs rise for mortgages, cars and business investment, and savers are rewarded for waiting. Total spending slows, which is the leftward shift in the AD curve on the diagram.",
-       "The Fed is acting against a strong economy: its statement says activity is “expanding at a strong pace”. That is the classic case for tightening. The demand that is running ahead of the economy's capacity gets trimmed back before it pushes prices higher.",
-       "The trade-off is captured by the {{phillips-curve|Phillips curve}}: cooling inflation has historically meant fewer jobs. The Fed is betting the cost will be modest this time."
-      ],
-      "Supply": [
-       "Monetary policy cannot add a barrel of oil or a shipping lane. If part of today's inflation comes from costlier energy and freight, a rate rise treats the symptom and leaves the cause alone.",
-       "The Hormuz story in this edition is a reminder. Brent has fallen to $89.70, but it peaked above $125 earlier in the conflict, and marine insurance costs keep rising. Supply shocks raise prices and reduce output together, which is the hardest situation for a central bank.",
-       "That is why the diagram leaves AS still. Today's decision doesn't move it, though supply conditions might well move it later, in either direction."
-      ],
-      "Policy response": [
-       "The lever is set firmly to tighten. With projections at 4.6% by the end of 2027, the Fed is signalling a long campaign rather than a single move.",
-       "Lags are the challenge. The full effect of today's hike will take a year or more to show up, so the Fed is steering by readings that are already out of date. Friedman's phrase was {{long-variable-lags|long and variable lags}}.",
-       "In Australia, the RBA is in a similar position with less room. A cash rate of 4.85% is already restrictive, and the federal government's MYEFO will show whether fiscal policy is pulling in the same direction or against it."
-      ]
-     }
-    },
-    "geopol": {
-     "summary": "US monetary policy is set for America and felt everywhere. Canberra has no seat at the table.",
-     "bearings": {
-      "Actors": "The FOMC, the White House, the RBA, currency markets",
-      "Interests": "US inflation control against Australian stability",
-      "Constraints": "Fed independence, the RBA’s own inflation, MYEFO"
-     },
-     "positions": {
-      "Actors": [
-       "The FOMC decides, and the White House objects, publicly and through an aide’s email. The RBA and Canberra live with the result. Currency traders and bond investors carry it across borders within hours: by 9:30am in Sydney the Aussie had fallen and recovered."
-      ],
-      "Interests": [
-       "Washington’s Fed wants US inflation down. The White House wants growth before the next election. Australia wants its own inflation down without a crash. A strong US dollar helps the first and complicates the last."
-      ],
-      "Constraints": [
-       "The RBA cannot ignore the US path, because a falling Aussie imports inflation, and US rates pull Australian conditions along. The Fed is constrained at home by the political cost of defying the President: every public attack raises the price of the next unpopular decision."
+       "Exposure falls on providers, construction firms and households relying on frozen or cancelled programs, then on growth: real growth is forecast at 1.5% this year and unemployment is expected to rise from 4.9% to a peak of 5.25%. The budget balance improves last and least."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "Monetary policy isn't diplomacy, but the US dollar's reach makes this decision global."
+      "reason": "A clear chain from decision to industries to growth, but the figures are small."
      },
-     "takeaway": "America sets its rates for America, and the rest of the world, Australia included, absorbs the consequences through the dollar. Canberra has no vote at the table where its borrowing costs are partly set.",
-     "deep": {
+     "takeaway": "Follow the cuts through the sectors that lose, not the headline savings. The deficit is the last place the effect shows."
+    },
+    "macro": {
+     "summary": "A fiscal squeeze lands on a softening economy: demand weakens just as inflation is meant to fade.",
+     "shifts": {
+      "Demand": -0.25,
+      "Supply": 0,
+      "Policy response": 0.35
+     },
+     "positions": {
+      "Demand": [
+       "Government spending is demand. Freezing the disability price caps, cancelling projects and trimming rebates takes a slice out of it, in an economy where Treasury expects real growth of 1.5% this year and unemployment rising to 5.25% by mid-2028."
+      ],
+      "Supply": [
+       "The supply picture is mixed. Cancelling road and rail projects delays capacity that might ease future bottlenecks, while $7bn more for Snowy Hydro 2.0 is a bet on energy supply. Inflation, 4.9% in October, is expected to peak around the end of this year."
+      ],
+      "Policy response": [
+       "Fiscal policy is tightening while the central bank holds at 4.85%. That is two brakes at once. Treasury’s own numbers show the savings are small this year and the deficit larger later. The risk is that restraint and high rates together deepen the slowdown."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "Fiscal tightening, a forecast rise in unemployment and a high cash rate are all squarely macro."
+     },
+     "takeaway": "The budget tightens as the economy softens. If the forecasts hold it is a soft landing; if not, restraint is the wrong brake."
+    },
+    "geopol": {
+     "summary": "A defence spend deferred to 2030-31 is the only foreign policy in a domestic document.",
+     "bearings": {
+      "Actors": "Treasury, Canberra, Defence, state governments",
+      "Interests": "Fiscal credibility against capability",
+      "Constraints": "Forward estimates, a soft economy, the Senate"
+     },
+     "positions": {
       "Actors": [
-       "Three actors matter. The FOMC decides. The White House objects publicly and, through an aide's email, privately too. Other central banks, the RBA among them, live with the result.",
-       "Currency traders and bond investors are actors too: they move the decision across borders within hours. By 9:30am in Sydney, the Aussie had already fallen and recovered."
+       "The actors are mostly domestic: the Treasurer, Treasury, the lobbies, the states that lose projects. Defence appears once, as about $2bn of spending moved to 2030-31, which is the only line that faces outward."
       ],
       "Interests": [
-       "Washington's interest, as the Fed defines it, is US price stability. The White House's interest is growth before the next election. Australia's interest is getting its own inflation down without a hard landing.",
-       "Those interests do not line up. A strong US dollar helps America import cheaply and export its inflation, an echo of what Giscard d'Estaing called the dollar's {{exorbitant-privilege|exorbitant privilege}}. It does the opposite for Australia."
+       "The government’s interest is fiscal credibility; Defence’s is capability. Moving about $2bn to 2030-31 is a choice to let the second wait for the first. Gas exporters’ interest in a lower tax bill was also protected."
       ],
       "Constraints": [
-       "Australia's main constraint is the {{trilemma|impossible trinity}}: with a floating dollar and open capital flows, it keeps its own monetary policy. But Hélène Rey's work on {{global-financial-cycle|the global financial cycle}} suggests that independence is partial in practice. US rates still pull Australian conditions along.",
-       "The Fed's constraint is political legitimacy. Every public attack from the White House raises the cost of the next unpopular decision. The RBA's constraint is home-grown inflation, which limits how far it can lean against a falling dollar."
+       "The constraint is time and arithmetic: a deficit that peaks at $46.6bn leaves little room, and a stalled economy leaves less. Whatever is deferred is not cancelled, so the constraint shifts to a later budget and a different strategic setting."
       ]
-     }
+     },
+     "fit": {
+      "level": "frosted",
+      "reason": "A domestic budget with one defence line; geopolitics barely enters."
+     },
+     "takeaway": "Not a geopolitical story, except that capability has been quietly scheduled for later."
     },
     "game": {
-     "summary": "A chicken game between the Fed and the White House, in which neither wants to blink first.",
+     "summary": "Treasury and the lobbies are in a standoff: each wants the other to blink first on cuts.",
      "players": [
       {
-       "name": "Fed",
-       "cooperate": "Pause",
-       "defect": "Hike"
+       "name": "Treasury",
+       "cooperate": "Spare the sectors",
+       "defect": "Cut and hold firm"
       },
       {
-       "name": "White House",
-       "cooperate": "Respect independence",
-       "defect": "Lean on the Fed"
+       "name": "Lobbies",
+       "cooperate": "Accept the trade-off",
+       "defect": "Campaign and blame"
       }
      ],
      "payoffs": {
@@ -1088,472 +606,255 @@
       ],
       "A acts alone": [
        4,
-       2
+       1
       ],
       "B acts alone": [
-       2,
+       1,
        4
       ],
       "Both defect": [
-       1,
-       1
+       2,
+       2
       ]
      },
      "positions": {
       "Both cooperate": [
-       "The Fed pauses and the White House stays quiet. Calm, but it leaves inflation “too high” by the chair’s own account, which is credibility lost on the instalment plan. The Fed judged that this cell no longer matched its mandate."
+       "Treasury shares the pain widely and the lobbies accept it. That is the textbook route to a credible budget. Few believe it, since the lobbies replied by breakfast and the gas exporters’ tax was left alone."
       ],
       "A acts alone": [
-       "The Fed hikes and the White House accepts it. This is the Fed’s preferred outcome: credibility with no institutional crisis. For the White House it is worse than getting its way but better than an all-out fight, so neither side has reason to move."
+       "Treasury cuts firmly, and the lobbies do not retaliate. Treasury gains credibility and the lobbies lose. This is what the update tried: 22 projects cancelled, NDIS caps frozen, and a ‘tough but necessary’ line held."
       ],
       "B acts alone": [
-       "The Fed pauses under pressure. This is the White House’s preferred outcome in the short run, and the one that costs the Fed its credibility. Once markets believe the Fed can be pushed, every future fight costs more."
+       "The lobbies campaign, and Treasury concedes to avoid a fight. Concessions to sectors with the loudest voice defeat the savings. The Smart Energy Council and Property Council statements are the opening moves in this branch."
       ],
       "Both defect": [
-       "The Fed hikes and the White House escalates. That is roughly where things stand after the President’s post. In a game of chicken this is the worst cell for both, which is why each hopes the other blinks."
+       "Treasury cuts, the lobbies campaign, and each blames the other. Savings are announced and then eroded by carve-outs and delay. That is the usual outcome, and it leaves the deficit near where it started."
       ]
      },
      "fit": {
-      "level": "blazing",
-      "reason": "The Fed and the White House are in a public standoff where neither wants to blink."
+      "level": "smouldering",
+      "reason": "A visible standoff between Treasury and affected sectors, though the real bargaining is private."
      },
-     "takeaway": "In a game of chicken, the stable outcomes are the ones where one side backs down. The Fed has just signalled it won't, which leaves the White House choosing between accepting the hike and escalating.",
-     "deep": {
-      "Both cooperate": [
-       "In this cell the Fed pauses and the White House leaves it alone. It looks peaceful, but it leaves inflation “too high” by the chair's own account. For a central bank, a quiet life bought with higher inflation is a loss of credibility on the installment plan.",
-       "That is why the Fed judged this cell no longer available. Cooperation here would have looked like obedience."
-      ],
-      "A acts alone": [
-       "The Fed hikes and the White House accepts it. For the Fed this is the best outcome: it fights inflation and its independence stays intact. For the White House it is worse than getting its way, but better than an all-out fight.",
-       "In the matrix this cell is a {{nash-equilibrium|Nash equilibrium}}. Given that the White House holds back, the Fed has no reason to change its move, and vice versa."
-      ],
-      "B acts alone": [
-       "The Fed pauses because the White House leaned on it. That is the President's best outcome and the Fed's second worst. It is also an equilibrium: once the Fed has caved, the White House has no reason to escalate.",
-       "This is the outcome Kydland and Prescott's {{time-inconsistency}} warns about. Once markets believe the Fed can be pushed, inflation expectations rise and every future fight costs more."
-      ],
-      "Both defect": [
-       "The Fed hikes and the White House escalates. This is the crash in {{chicken|the game of chicken}}, the worst cell for both. The President's post calling the decision an attempt to “kill” the economy edges toward it.",
-       "Neither side wants this cell, and that is what keeps the game stable most of the time. The risk is miscalculation: each side expecting the other to swerve."
-      ]
-     }
+     "takeaway": "Budget savings are a game of who blinks. The deficit path shows whether Treasury held."
     },
     "behav": {
-     "summary": "Herding dominates. The hike was priced for weeks, yet the S&P still swung 1.4% intraday.",
+     "summary": "Anchoring does the most work: $300m looks different against a $25.1bn deficit than it does in a press release.",
      "strength": {
-      "Anchoring": 0.5,
+      "Anchoring": 0.8,
       "Loss aversion": 0.55,
-      "Herding": 0.75,
+      "Herding": 0.2,
       "Availability": 0.4
      },
      "positions": {
       "Anchoring": [
-       "The consensus expected one hike in 2027. The projections showed at least two. Markets anchored on the survey and had to adjust within the session. Households anchor too, on the rate they first borrowed at, so every rise feels like a betrayal."
+       "The headline $13.2bn anchors the debate high; the $300m this year and the $25.1bn deficit anchor it low. Which number you see first decides whether the budget looks bold or timid. The release led with the large one."
       ],
       "Loss aversion": [
-       "Mortgage holders feel each rise far more than the matching fall, which is why rate rises dominate the news. Bullock’s warning that 2027 “is still going to be a difficult year” lands on households already counting losses."
+       "A cut hurts more than an equivalent gain pleases. Groups losing the disability price cap, the battery rebate or a project respond with far more force than any group that gains from a smaller deficit. That asymmetry is why the lobbies replied by breakfast."
       ],
       "Herding": [
-       "The S&P 500 fell 1.4% and then recovered to close up 0.01%. Nothing in the news changed between the low and the close. Traders followed each other down and back up on a decision that had been fully expected."
+       "There is little herding in a budget, except in the response: the property, energy and community lobbies speak in near unison once a cut is announced. The commentary that follows tends to cluster, too."
       ],
       "Availability": [
-       "The inflation shock of 2022 to 2023 is fresh in the memory, so officials and voters may overweight the risk of letting prices run. That memory can stiffen a central bank’s resolve, or lead it to fight the last war by over-tightening."
+       "Vivid items, such as cancelled rail projects and the NDIS freeze, shape opinion more than the dull structural fact that spending is outrunning the tax base. The deficit peak is remembered if it is repeated, and it is a number few can picture."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "Markets' overreaction to a well-telegraphed hike is a behavioural story, but a secondary one."
+      "reason": "Anchoring on a headline number is visible, though budgets always run on framing."
      },
-     "takeaway": "The hike was fully expected, yet markets lurched and then recovered within hours. That gap between expectation and reaction is where behavioural biases do their work.",
-     "deep": {
-      "Anchoring": [
-       "Surveys had anchored on one hike in 2027. When the projections showed at least two, traders had to adjust from that starting point within a single session. {{anchoring|Anchoring}} explains why adjustments like that tend to be too small at first.",
-       "Households anchor too, on the rate they first borrowed at, which makes every rise feel like a betrayal rather than a return to normal."
-      ],
-      "Loss aversion": [
-       "{{loss-aversion|Loss aversion}} means a $100 rise in monthly repayments hurts more than a $100 fall pleases. That asymmetry helps explain why rate rises dominate the news and rate cuts are quickly forgotten.",
-       "It also colours politics. Bullock's warning that 2027 “is still going to be a difficult year for many Australians” lands on voters who are already counting losses, not gains."
-      ],
-      "Herding": [
-       "The S&P 500 fell as much as 1.4% after the announcement and closed up 0.01%. Nothing in the news changed between the low and the close. What changed was the crowd.",
-       "{{information-cascade|Information cascades}} explain this. When enough traders sell, it becomes rational for others to follow without checking why. Then the cascade reverses just as fast."
-      ],
-      "Availability": [
-       "The inflation spike of 2022–23 is still vivid. The {{availability|availability heuristic}} means officials and voters may overweight the risk of letting prices run again, because the last time is so easy to remember.",
-       "That may be no bad thing for a central bank. A memory of how painful inflation was can strengthen its resolve. But it can also lead to over-tightening, fighting the last war."
-      ]
-     }
-    }
-   },
-   "tldr": {
-    "line": "The Fed raised rates 12–0 over the President's objections. The real fight is over who controls money.",
-    "verdict": "Power, money and a dare: Spectrum, Prism, Signal, Macro and Game carry this story on their backs. Ethos, Geopol and Behav are just warming their hands by the fire.",
-    "lenses": {
-     "spectrum": "Both extremes want the Fed answerable to someone. The centre fights over who.",
-     "prism": "Friedman sees the cure, Keynes the cost, Buchanan the motive.",
-     "signal": "It reaches Australia through a weaker dollar, not Martin Place.",
-     "macro": "Demand is pulled left to cool inflation, with a lag of a year or more.",
-     "game": "A game of chicken. The Fed won't swerve, so the White House must.",
-     "ethos": "The mandate is clear. Who bears the pain is not.",
-     "geopol": "America sets its rates for America. Australia absorbs them.",
-     "behav": "A fully expected hike still made markets lurch for an afternoon."
+     "takeaway": "Which number you meet first shapes the verdict. Read the deficit path, not the savings line."
     }
    }
   },
   {
-   "id": "hormuz",
-   "short": "Hormuz",
+   "id": "renewals",
+   "short": "1/1 renewals",
    "brief": 2,
+   "tldr": {
+    "line": "Reinsurers will sell cover about 15% cheaper at 1 January. A quiet year did it, not virtue.",
+    "verdict": "A pricing story: Signal, Game and Prism earn their keep. Behav has a view; Geopol and Ethos mostly watch.",
+    "lenses": {
+     "spectrum": "Left: the scarcity was a business model. Right: prices are signals, not sermons.",
+     "prism": "Marx on capital chasing profit; Hayek and Smith on prices doing their job.",
+     "ethos": "Will the saving reach policyholders in flood and storm country?",
+     "signal": "Wholesale cuts reach households last, and only partly.",
+     "macro": "A softer reinsurance cycle is a small disinflation, years from your premium.",
+     "geopol": "Terrorism cover is the one clause that looks abroad.",
+     "game": "Buyers wait, sellers wait. Whoever blinks first buys lunch.",
+     "behav": "A quiet year is the loudest anchor in the market."
+    }
+   },
    "frameworks": {
     "spectrum": {
-     "summary": "The left asks who profits from the risk premium, the right asks who protects the shipping lanes, and the centre watches the price.",
+     "summary": "Left calls the scarcity a business model, right calls the cut a market working; both agree the premium may not fall.",
      "positions": {
       "Far left": [
-       "Sailors are being shot at near-daily so that a trader in London can enjoy a volatile Tuesday. The crew gets danger money, if they are lucky; the underwriter gets a premium every sunrise; the oil company gets its barrel. Funny how the war always seems to find the people on deck and never the people on the trading floor."
+       "Three years of “hard market” price rises, sold to households as climate reality. Now the profits are in, capital floods back to chase them, and suddenly prices fall: for insurers, at the wholesale level. Your home premium, curiously, has not received the memo. The storm was real; the scarcity was a business model.",
+       "Reading: Karl Marx again, who argued competition for profit floods capital into lucrative trades until the profit rate itself is driven down."
       ],
       "Centre-left": [
-       "Fuel prices hit lower-income households hardest, making an oil shock one of the most regressive price rises there is. This position would support targeted relief if prices rise again, rather than broad fuel-tax cuts, and diplomacy over escalation to keep the strait open."
+       "Buyers have bargaining power again, and they are using it, which is healthy. The test is whether the saving reaches policyholders in flood- and storm-exposed areas, where affordability is worst. Insurers should show how wholesale cuts flow into retail prices, and governments should ask them to.",
+       "Reading: John Kenneth Galbraith (1908–2006), whose idea of “countervailing power” (1952) holds that strong buyers can check strong sellers."
       ],
       "Centre": [
-       "The physical market is oversupplied, US stocks rose 2.4m barrels, and Gulf exports held at 88% of the 2025 average. The centre reads the price as evidence that supply is adapting, and wants that to continue without escalation."
+       "The facts say the market is cyclical, not broken: a benign catastrophe year filled the capital tank and the price came down. The centre asks for two things: that the saving be shown reaching retail premiums, and that buyers do not mistake a quiet year for a permanent one."
       ],
       "Centre-right": [
-       "Free navigation underpins trade, and protecting merchant shipping is a public good markets cannot supply alone. This position supports naval protection for shipping, and the US-convened London talks on bolstering exports, as a defence of open markets."
+       "This is a market clearing. High prices drew in capital; capital lowered prices. Nobody planned it. The risk is complacency: rates are “adequate but less attractive”, terms are loosening, and a normal catastrophe year would push combined ratios to about 90%. Price cuts are fine. Giving away the attachment points would not be.",
+       "Reading: Thomas Sowell (b. 1930), economist and author of A Conflict of Visions (1987), who insists every policy is a trade-off, not a solution."
       ],
       "Far right": [
-       "Two burning tankers a week, and the West's response is a conference in London. A regime that boasts it will control the strait “permanently” is not deterred by talks about export logistics. Drill at home, arm the escorts, and stop asking Gulf producers for permission to have a petrol price."
+       "Remember when the experts said the climate made cover permanently unaffordable? One quiet year and the same experts are discounting it by 15%. Prices are signals, not sermons. The market priced the risk, the risk did not show up, and the price came down. Nobody in the climate-modelling industry has taken a pay cut.",
+       "Reading: Friedrich Hayek again, whose essay “The Use of Knowledge in Society” (1945) argues prices carry information no planner could collect."
       ]
      },
      "fit": {
       "level": "smouldering",
-      "reason": "Energy security splits left and right, but the story is mostly markets and war."
+      "reason": "A price cycle is not a left-right fight, but who benefits from the cut has partisan edges."
      },
-     "takeaway": "The left asks who is paid to take the risk, and the right asks who is paid to remove it. Both ends treat the falling oil price as a cover story. The centre treats it as information: supply is adapting, and the job is to keep it that way without a wider war.",
-     "deep": {
-      "Far left": [
-       "Six vessels attacked in the Gulf of Oman in two weeks, according to the Joint Maritime Information Center, and the threat level raised to substantial. Who carries that risk? The crews, first and last. They are the only people in this story who cannot reprice it.",
-       "Everyone else can. War-risk underwriters re-rate hull, cargo and crew cover voyage by voyage, so every attack becomes a fresh premium. Traders profit from the volatility. The physical oil keeps moving: Gulf exports held at 88% of their 2025 average in November. The barrel is fine. The sailor is not.",
-       "So the far-left reading is that the market has found a way to turn danger into revenue while leaving the danger exactly where it was. Washington's talks in London were with traders, producers and shipping companies. Nobody invited the seafarers' unions.",
-       "Listen for the tell: “danger turned into revenue”, “nobody invited the crews”. The far left reads a war economy as a class system, with labour on deck and capital on the trading floor."
-      ],
-      "Centre-left": [
-       "The centre-left starts with the household budget. Fuel costs take a bigger bite from lower-income families, and an oil shock is one of the most regressive price rises there is. Brent at $89.70 is a relief compared with the peak above $125, but it is still well above where it traded before the conflict.",
-       "This position would prepare targeted relief in case prices rise again, rather than broad fuel-tax cuts that mostly help those who drive the most. It would back diplomacy over escalation, because a closed strait would hurt the poor first.",
-       "It also cares about the crews. International maritime law puts duties on flag states and shipowners. The centre-left would push for safe-passage arrangements and for seafarers' right to refuse to sail into a declared danger zone."
-      ],
-      "Centre": [
-       "The centrist reads the oil price as evidence. Brent fell $1.05 to its lowest close in more than two weeks, because US crude stocks rose 2.4m barrels, petrol 4.4m and distillates 5.9m. The physical market is well supplied, despite the headlines.",
-       "That is not complacency. It is the market doing its job: rerouting cargoes, drawing on inventories and pricing risk through insurance rather than through the barrel. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman altogether.",
-       "The centre's policy is to let that adaptation continue, protect shipping without widening the war, and watch the insurance market for the first sign that the adaptation is breaking down."
-      ],
-      "Centre-right": [
-       "Free navigation is a foundation of the open trading system, and the centre-right sees defending it as a core task of a strong state. Naval protection for merchant shipping is a public good that markets cannot supply on their own.",
-       "This position supports the US-convened talks in London on bolstering exports, and sees them as a sensible complement to deterrence: keep the oil flowing while making attacks costly.",
-       "It also notes what the market has achieved on its own. Insurance, rerouting and inventories have absorbed a shooting war at sea with a falling price. Government's job is to defend the rules, not to replace the market that works within them."
-      ],
-      "Far right": [
-       "The far-right reading begins with humiliation. The IRGC says Iran will control Hormuz “permanently”, attacks shipping near-daily, and the response from the West is a meeting. To this position, that is a failure of nerve.",
-       "Notice where the derision lands: on “talks”, “conferences” and “international partners”, all treated as words for weakness. The rising US crude stockpile is not market adaptation here. It is proof that America never needed the Gulf in the first place.",
-       "The remedy is energy nationalism: drill more, refine at home, and use force freely to keep the lanes open. When you hear diplomacy described as surrender and self-sufficiency as the only security, you are at the right-hand end of the dial."
-      ]
-     },
-     "sources": [
-      {
-       "label": "UKMTO: JMIC maritime security advisories",
-       "url": "https://www.ukmto.org/",
-       "note": "threat levels for the Gulf of Oman"
-      },
-      {
-       "label": "EIA: Weekly Petroleum Status Report",
-       "url": "https://www.eia.gov/petroleum/supply/weekly/",
-       "note": "US crude, petrol and distillate stocks"
-      }
-     ]
+     "takeaway": "The left and right argue about whether prices were ever honest. The centre’s test is simpler: does the saving reach the policyholder?"
     },
     "prism": {
-     "summary": "Hayek’s price signal explains the paradox: dispersed information about supply outweighs dramatic headlines.",
-     "focus": "Hayek",
+     "summary": "Smith and Hayek see prices doing their job; Marx sees capital chasing profit until the profit goes.",
+     "focus": "Smith",
      "positions": {
       "Smith": [
-       "Trade finds a way. Shipowners expect more cargo transfers off India to avoid the Gulf of Oman. When a route closes, competition among traders opens another, and nobody has to plan it."
+       "High prices drew in capital; capital lowered prices. Nobody planned it. Smith would see competition working, with the usual warning that sellers who meet to talk about prices are rarely discussing a cut."
       ],
       "Marx": [
-       "Insurance turns the risk to crews into a commodity priced per voyage. The capital in hull and cargo is covered; the labour on deck is covered last. Underwriters, traders and producers share the risk premium, while sailors earn a hazard bonus, if that."
+       "Capital floods into a lucrative trade until the profit rate itself is driven down. Three hard years brought the money in; the benign year is pushing the price out. Marx would call it the cycle, with households holding the loss."
       ],
       "Keynes": [
-       "Underwriters can price the risk of an attack, but nobody can price the chance the strait closes. That uncertainty pushes up the price of insurance but has not reduced spending on oil. Keynes would watch whether the risk premium spreads into business confidence."
+       "Capital has flooded back and prices are falling to find it a use. Keynes would watch whether the softer market is a sign of confidence or of excess liquidity searching for yield."
       ],
       "Hayek": [
-       "A price brings together information no single person holds. Readers see burning tankers, but the price reflects millions of barrels still moving and inventories rising. A two-week low on Brent is that knowledge at work."
+       "Prices are signals: the market priced the risk, the risk did not arrive, and the price fell. Hayek would say no committee could have known to cut by 15% and that the cut is the knowledge being used."
       ],
       "Friedman": [
-       "Friedman would separate the relative price of oil from general inflation. Dearer oil becomes inflation only if central banks accommodate it with easier money. A falling oil price takes pressure off central banks, unless it rises again."
+       "Reinsurance is a competitive market, and competition has worked. Friedman would resist any call for regulators to ‘ask’ insurers to pass savings on, and trust rivalry among insurers to do it for them."
       ],
       "North": [
-       "Marine insurance is centuries-old institutional machinery that keeps trade moving in a war zone. It prices the risk rather than refusing it. War-risk cover is re-rated voyage by voyage, an institution adapting so that each journey carries its own risk."
+       "Terms are loosening: free reinstatements, terrorism cover added. Formal contracts hold the line while informal norms about attachment points soften. North would watch what quietly changes in the wording, not the price."
       ],
       "Buchanan": [
-       "Every government here claims victory over the same strait: the IRGC says it controls Hormuz “permanently”, Washington says Iran can no longer export oil. Officials gain from rhetoric that is cheap to make, and the bill falls on shippers and motorists."
+       "A call for governments to ‘ask’ insurers to show pass-through is politics entering the pricing. Buchanan would ask who gains from the request, and whether regulated pass-through would leave policyholders better off or only officials busier."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "A price falling during a war is Hayek’s price signal at work."
+      "reason": "Capital, competition and price signals are the basic grammar of economics."
      },
-     "takeaway": "A falling price during a shooting war is Hayek's point exactly: the price knows about the barrels the headlines miss. The other schools explain who pays for the adaptation (Marx), what could still break it (Keynes), and what keeps trade moving through a war zone (North).",
-     "deep": {
-      "Smith": [
-       "Smith's market is a network of people each pursuing their own interest, and in doing so supplying what others need. Nobody in London decided that cargoes would be transferred off India to avoid the Gulf of Oman. Shipowners worked it out for themselves.",
-       "He would also recognise marine insurance. In The Wealth of Nations, he described the insurance trade as one that gives great security to the fortunes of private people, by spreading the loss that would ruin one person among many. A war-risk premium is that principle at work on a dangerous voyage.",
-       "Smith would be wary of the governments here. Both sides claim victory over the same strait. He tended to trust the merchant's ledger more than the minister's speech."
-      ],
-      "Marx": [
-       "Marx would see insurance turning the risk to human life into a commodity with a daily price. Hull and cargo are insured at their market value. The crew are insured too, but they cannot sell their way out of the danger the way capital can.",
-       "He would also note the location of the profit. Underwriters in London, traders in Geneva and producers in the Gulf all gain from the risk premium. The sailors who bear the risk physically earn a hazard bonus, if that.",
-       "For Marx, war at sea is a reminder that capital's circulation depends on labour moving physical goods through dangerous places. The futures price can fall while the price paid in danger rises."
-      ],
-      "Keynes": [
-       "Keynes would distinguish risk, which can be priced, from uncertainty, which cannot. War-risk underwriters can price the probability of an attack on the next voyage. Nobody can price the chance that the strait closes completely.",
-       "So far uncertainty has raised insurance costs without reducing spending on oil. Keynes would watch whether it spreads into business confidence more widely, and whether firms start delaying investment because energy costs feel unknowable.",
-       "He would also note the role of stocks. Inventories are a buffer against uncertainty: they let the economy keep running while the future is unclear. Rising US crude stocks buy time."
-      ],
-      "Hayek": [
-       "This is Hayek's story. In The Use of Knowledge in Society, he argued that the price system pools knowledge that no single person holds. Readers see burning tankers. The price reflects millions of barrels still moving, rising inventories and cargoes quietly rerouted. That is the {{knowledge-problem|knowledge problem}} being solved in real time.",
-       "Hayek used tin as his example: when tin becomes scarce, users economise without needing to know why. The same is happening with oil. Refiners, traders and shipowners each act on their small piece of knowledge, and the price coordinates them.",
-       "A two-week low on Brent is not the market ignoring the war. It is the market reporting that, so far, the war has not reduced supply as much as the headlines suggest."
-      ],
-      "Friedman": [
-       "Friedman would separate a change in one relative price from inflation in general. A rise in oil prices makes oil dearer relative to other goods. It becomes inflation only if the central bank accommodates it with easier money.",
-       "Falling oil prices take pressure off central banks, including the Fed, which has just raised rates. If the strait closed and oil spiked again, Friedman would warn against letting a supply shock turn into a lasting rise in prices, the mistake of the 1970s.",
-       "He would also trust the market's adaptation more than the government's. Rerouting and rising inventories are private solutions to a public problem."
-      ],
-      "North": [
-       "North would point to marine insurance as one of the oldest institutions of trade. Its rules, built up over centuries, let ships sail through danger by pricing risk rather than refusing it. That institutional machinery is why the oil keeps flowing.",
-       "War-risk cover sits outside the ordinary marine policy and is re-rated voyage by voyage. That arrangement is an institution adapting to circumstances: it keeps trade possible while making each voyage carry its own risk.",
-       "North would also note the role of the state. Freedom of navigation is a rule that depends on navies being willing to enforce it. The JMIC, a multinational naval information centre, is the formal institution behind the threat levels the insurers use."
-      ],
-      "Buchanan": [
-       "Buchanan's {{public-choice|public choice}} lens looks at what officials gain. The IRGC claims it will control Hormuz “permanently”. The US Treasury Secretary says Iran can no longer export oil. Both statements serve domestic audiences.",
-       "Rhetoric is cheap for the people who make it and expensive for the people who live with it. The bill falls on shippers, crews and, eventually, motorists.",
-       "Buchanan would also ask who benefits from the London talks. Traders, producers and shipping companies all gain from an export framework that suits them. That may be good policy, but it is also lobbying with a diplomatic setting."
-      ]
-     },
-     "cards": {
-      "Smith": {
-       "verdict": "Trade adapts",
-       "watch": "Cargo transfers off India",
-       "spar": "Marx"
-      },
-      "Marx": {
-       "verdict": "Crews pay",
-       "watch": "Hazard pay against war-risk premiums",
-       "spar": "Smith"
-      },
-      "Keynes": {
-       "verdict": "Uneasy",
-       "watch": "Whether uncertainty dents business confidence",
-       "spar": "Hayek"
-      },
-      "Hayek": {
-       "verdict": "Price knows best",
-       "watch": "The weekly US inventory figures",
-       "spar": "Keynes"
-      },
-      "Friedman": {
-       "verdict": "Not inflation, yet",
-       "watch": "Whether central banks treat a spike as inflation",
-       "spar": "Keynes"
-      },
-      "North": {
-       "verdict": "Insurance holds",
-       "watch": "War-risk premiums, voyage by voyage",
-       "spar": "Buchanan"
-      },
-      "Buchanan": {
-       "verdict": "Cheap talk",
-       "watch": "The next victory claim from either government",
-       "spar": "North"
-      }
-     }
+     "takeaway": "Most thinkers read the cut as the market working. The dispute is whether the saving reaches households and whether discipline survives the soft market."
     },
     "ethos": {
-     "summary": "Consequences and duty are evenly matched: a duty to protect crews against the economic case for keeping oil flowing.",
+     "summary": "Mostly a question of consequences for those in flood and storm country, where affordability is worst.",
      "weights": {
-      "Duties": 0.4,
-      "Consequences": 0.45,
-      "Virtues": 0.15
+      "Duties": 0.25,
+      "Consequences": 0.5,
+      "Virtues": 0.25
      },
      "positions": {
       "Duties": [
-       "Owners and states have a duty of care to crews, whatever the freight rate. Sending ships into a zone the JMIC rates as a substantial threat requires consent and protection."
+       "An insurer’s duty is to price fairly and pass on savings where it can. Wholesale rates falling about 15% create a duty of explanation if retail premiums do not follow. Nothing in the data says whether they will."
       ],
       "Consequences": [
-       "Keeping oil flowing protects household budgets worldwide. That benefit is weighed against risk to a few thousand seafarers. A consequentialist asks whether rerouting, such as transfers off India, changes that balance by cutting the danger to crews without much loss of supply."
+       "If the cut reaches policyholders in flood- and storm-exposed areas, affordability improves where it is worst. If it does not, the benefit stays in the chain. A consequentialist wants the pass-through shown, not promised."
       ],
       "Virtues": [
-       "Two governments claim total victory over the same strait, and the oil price contradicts them both. Virtue ethics asks for prudence and honesty, and both are in short supply. The quiet courage belongs to the crews who still sail."
+       "Restraint in a soft market is a virtue: loosening terms and giving away attachment points to win a client is the vice the cycle rewards. A virtue ethicist would ask whether reinsurers hold their discipline after a benign year."
       ]
      },
      "fit": {
-      "level": "smouldering",
-      "reason": "The duty of care to crews is real, but it sits behind the economics."
+      "level": "frosted",
+      "reason": "A pricing cycle with a fairness question at the retail end, but the ethics are secondary."
      },
-     "takeaway": "Duty and consequences pull against each other. Keeping oil flowing protects billions of household budgets, but it does so by asking a few thousand seafarers to sail into danger. Any honest answer has to say how much risk to them is acceptable, and who decides.",
-     "deep": {
-      "Duties": [
-       "Owners and states owe a duty of care to crews, whatever the freight rate. In law, the {{duty-of-care|duty of care}} is owed to anyone you can reasonably foresee being harmed by your actions. A crew sent into a zone rated as a substantial threat is plainly foreseeable.",
-       "Kant's {{categorical-imperative|categorical imperative}} adds a further test: never treat people merely as a means. Sending seafarers into danger is permissible only if they genuinely consent, are fairly paid for the risk and are protected as far as possible.",
-       "This position would back the right to refuse to sail into a declared war zone, and would judge companies by whether that right is real in practice."
-      ],
-      "Consequences": [
-       "Bentham's {{principle-of-utility|principle of utility}} weighs the happiness of everyone affected. On one side are billions of people whose fuel, food and heating depend on oil moving through the Gulf. On the other are a few thousand seafarers facing a real risk to their lives.",
-       "A crude utilitarian sum favours keeping the oil flowing. A careful one asks whether rerouting, such as transfers off India, can reduce the risk to crews without much loss of supply. If it can, the utilitarian should prefer it.",
-       "The consequentialist also counts the risk of escalation. If retaliation widened the war and closed the strait, the harm would be enormous. That counts in favour of restraint."
-      ],
-      "Virtues": [
-       "Aristotle's {{golden-mean|golden mean}} places courage between cowardice and recklessness. The crews who keep sailing show courage. The governments trading boasts over the strait are closer to recklessness.",
-       "Virtue ethics also asks about honesty. Two governments claim total victory over the same water, and the oil price contradicts them both. Aristotle valued truthfulness as a virtue in itself. Neither side is displaying it.",
-       "Prudence, practical wisdom, is the master virtue in Aristotle's account. Here it would mean protecting shipping without taking steps that would turn a contained conflict into a wider war."
-      ]
-     }
+     "takeaway": "The moral test is the pass-through: wholesale savings that do not reach households are a profit, not a price cut."
     },
     "signal": {
-     "summary": "The shock goes into insurance and freight rather than the oil price.",
+     "summary": "A quiet catastrophe year lowers wholesale prices first; households may see the change a year or two later, if at all.",
      "nodes": {
-      "Event": "Six vessels attacked in two weeks",
-      "Transmission": "War-risk premiums and rerouting",
-      "Exposure": "Shipowners, insurers, eventually motorists"
+      "Event": "A benign catastrophe year, capital rebuilt",
+      "Transmission": "Reinsurance prices fall about 15% at 1/1",
+      "Exposure": "Insurers, then policyholders, slowly"
      },
      "positions": {
       "Event": [
-       "The JMIC says six vessels were attacked in the Gulf of Oman over two weeks, and raised the threat level to substantial. The anchorage near Fujairah fell by more than 40 ships."
+       "Eight major reinsurers ran an average combined ratio of 81.8% in the first nine months of 2026, which Morningstar DBRS says was ‘driven more by a benign natural catastrophe year rather than by pricing’. Swiss Re puts first-half insured losses at about US$42bn, ‘below trend’."
       ],
       "Transmission": [
-       "Hull, cargo and crew war cover are re-rated voyage by voyage, so each attack feeds into the price of the next journey. Higher premiums and rerouting raise the cost of each barrel delivered, even while the futures price falls."
+       "A full capital tank lowers the price. TD Cowen expects risk-adjusted property-catastrophe rates down about 15%, upper layers by 20% or more and retrocession by 15–20%. With ‘ample capacity available’, buyers can afford to wait, and terms are loosening."
       ],
       "Exposure": [
-       "Shipowners and war-risk insurers feel it first: owners pay the premiums or turn away, and insurers carry the losses. Refiners and, in the end, motorists pay it at the pump, slowly and in small amounts, unless the strait closes."
+       "Primary insurers buy this cover, so they benefit first. Whether households do depends on competition among insurers and how much of the premium reinsurance makes up. Reinsurance is one cost in a premium, not the whole bill."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "The shock moves through insurance and freight rather than the oil price itself."
+      "reason": "A textbook chain from a quiet year to capital to price to policyholders."
      },
-     "takeaway": "The shock is real, but it is not in the oil price. It travels through insurance and freight, voyage by voyage, and reaches motorists slowly and in small amounts unless the strait closes.",
-     "deep": {
-      "Event": [
-       "The Joint Maritime Information Center says six vessels were attacked in the Gulf of Oman over two weeks, and the attacks have spread beyond the strait itself. It raised the threat level to substantial and warned that ships at Fujairah face a higher risk than others in the region.",
-       "The number of vessels anchored near Fujairah fell by more than 40 between 3 and 6 December, although about 120 remained. At least two ships had turned away from the region by Tuesday."
-      ],
-      "Transmission": [
-       "Hull war, cargo war and crew cover sit outside the ordinary marine policy. Underwriters re-rate them voyage by voyage, so each attack feeds straight into the price of the next journey.",
-       "Rerouting adds cost too: longer voyages, ship-to-ship transfers off India and more time at sea. Together these raise the cost of each delivered barrel even while the futures price falls.",
-       "This is why the futures price is a poor guide to the shock. Brent measures the value of the oil. The insurance and freight markets measure the cost of moving it."
-      ],
-      "Exposure": [
-       "Shipowners and war-risk insurers feel the shock first. Shipowners pay the premiums or turn away; insurers carry the losses when an attack succeeds.",
-       "Refiners pay higher delivered costs, and pass them on. Motorists eventually pay at the pump, slowly and in small amounts, unless the strait closes. If it did, the shock would move from the insurance market into the oil price itself, as it did when Brent passed $125 earlier in the conflict."
-      ]
-     },
-     "sources": [
-      {
-       "label": "UKMTO: JMIC advisories",
-       "url": "https://www.ukmto.org/"
-      },
-      {
-       "label": "EIA: Weekly Petroleum Status Report",
-       "url": "https://www.eia.gov/petroleum/supply/weekly/"
-      }
-     ]
+     "takeaway": "The shock is a lack of one: no big catastrophe. It travels from capital to wholesale price to retail premium, losing strength as it goes."
     },
     "macro": {
-     "summary": "A supply risk that has not yet shown up in supply. Inventories are building.",
+     "summary": "A softer reinsurance market is a small disinflationary force on premiums, working through with a long lag.",
      "shifts": {
       "Demand": 0,
-      "Supply": 0.2,
+      "Supply": 0.4,
       "Policy response": 0
      },
      "positions": {
       "Demand": [
-       "Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin. A fall in petrol prices acts like a small tax cut, but its effect is smaller and slower than a price spike, so the demand dial stays near the centre."
+       "Demand for cover has not changed much. Buyers are waiting rather than buying more, which is a bargaining move, not a demand shift. The demand-side effect comes if lower premiums let households keep cover they were thinking of dropping."
       ],
       "Supply": [
-       "The threat to supply is real, but supply has grown: US crude stocks are up 2.4m barrels and Gulf exports are running at 88% of last year. Supply moves slightly right despite the headlines."
+       "Supply is the story: capital has returned in force, so capacity is plentiful and the price falls. Cat bonds compete for the top layers, which is where the cuts are largest. It is a rightward shift in the supply of risk capital."
       ],
       "Policy response": [
-       "Washington is convening traders, producers and shippers in London to bolster exports. That is a supply-side policy response through diplomacy, not rates. Central banks watch from a distance: falling oil helps the Fed, while a spike would bring higher inflation and weaker growth together."
+       "No policy lever is pulled. The only policy angle is whether governments ask insurers to show how wholesale cuts flow into retail prices. Inflation is high, so a visible fall in a household bill is politically attractive, though nothing here promises one."
       ]
      },
      "fit": {
-      "level": "smouldering",
-      "reason": "A supply risk that has not yet hit supply."
+      "level": "frosted",
+      "reason": "Too small and too lagged to move the wider economy."
      },
-     "takeaway": "A supply risk that has not yet hit supply. Inventories are rising and Gulf exports are holding, so the macro effect so far is mildly positive: cheaper fuel than a fortnight ago. The danger is a closure, which would turn a risk into a shock.",
-     "deep": {
-      "Demand": [
-       "Demand for oil is steady. The macro question is whether cheaper fuel lifts household spending at the margin. A fall in petrol prices acts like a small tax cut, especially for lower-income households.",
-       "James Hamilton showed that most post-war US recessions were preceded by sharp {{oil-shocks|oil price rises}}. The reverse effect, from falling prices, is smaller and slower. So the demand dial stays near the centre."
-      ],
-      "Supply": [
-       "The threat to supply is real, but supply has actually grown. US crude stocks rose 2.4m barrels to 424.6m, petrol 4.4m and distillates 5.9m. Gulf exports held at 88% of their 2025 average in November.",
-       "So the supply dial moves slightly right despite the headlines. As Phil Flynn of Price Futures Group put it, oil “is somehow finding a way”.",
-       "Inventories are the buffer. They give the market time to reroute before scarcity bites. If the strait closed, they would be drawn down quickly, and the supply dial would swing sharply left."
-      ],
-      "Policy response": [
-       "Washington convened traders, producers and shipping companies in London on 9–10 December to bolster exports. That is a supply-side response through diplomacy, not through interest rates.",
-       "Central banks are watching from a distance. A falling oil price eases inflation pressure, which helps the Fed after its rate rise. A spike would put central banks in a bind: higher inflation and weaker growth at the same time."
-      ]
-     }
+     "takeaway": "More capacity, lower price, long lag. It is a small relief for premiums, not a macro event."
     },
     "geopol": {
-     "summary": "A chokepoint contest in which Iran’s leverage is weakening as the market adapts.",
+     "summary": "Mostly a market story, with one clause that looks abroad: buyers ask to add terrorism as a covered peril.",
      "bearings": {
-      "Actors": "Iran’s IRGC, the US, Gulf producers, shipowners",
-      "Interests": "Control of the strait against freedom of navigation",
-      "Constraints": "Inventories, rerouting, naval presence"
+      "Actors": "Reinsurers, brokers, cat-bond investors",
+      "Interests": "Share of premium against share of risk",
+      "Constraints": "Capital, rating agencies, terms and wording"
      },
      "positions": {
       "Actors": [
-       "Iran’s IRGC, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred. The JMIC, a multinational naval information centre, sets the threat levels everyone else uses. Each has a different stake in the strait."
+       "The actors are reinsurers in Bermuda and elsewhere, brokers, investors in catastrophe bonds, and the buyers on the other side of the table. States appear only as the occasional regulator."
       ],
       "Interests": [
-       "Iran claims it will control Hormuz “permanently”. Washington says Iran can no longer export oil. Each side needs the other’s claim to look false. It is a contest over a sea lane, and whoever controls the sea lanes controls trade."
+       "Reinsurers want to hold on to share without giving away the high attachment points they won in 2023. Buyers want lower prices and broader cover. Requests to add terrorism as a covered peril show buyers pressing for scope as well as price."
       ],
       "Constraints": [
-       "Iran’s leverage depends on scarcity, and inventories are rising. US options are limited by the risk of a wider war that could send prices back towards $125. Rerouting through India reduces both sides’ leverage."
+       "The constraint is the next catastrophe, which nobody can schedule. Morningstar DBRS expects a combined ratio near 90% in a typical year, which leaves much less cushion than 81.8%. Terms given away now are hard to take back."
       ]
      },
      "fit": {
-      "level": "blazing",
-      "reason": "A chokepoint contest between states is geopolitics in its purest form."
+      "level": "frosted",
+      "reason": "A market story; the terrorism clause is the only link to the wider world."
      },
-     "takeaway": "Hormuz is a chokepoint, and a chokepoint is only a weapon while the world depends on it. Rising inventories and rerouting are quietly weakening Iran's leverage, which is why the rhetoric on both sides is getting louder.",
-     "deep": {
-      "Actors": [
-       "Iran's Revolutionary Guard Corps, the US Treasury and Navy, Gulf producers, shipowners and their insurers, and India, where cargoes may be transferred. The JMIC, a multinational naval information centre, sets the threat levels everyone else uses.",
-       "Each actor has a different relationship with the strait. Iran borders it. The US polices it. Gulf producers depend on it. Shipowners have to sail through it."
-      ],
-      "Interests": [
-       "Iran claims it will control Hormuz “permanently”. Washington's Treasury Secretary says Iran can no longer export oil. Each side needs the other's claim to look false, which is a classic {{realism|realist}} contest over a strategic position.",
-       "Alfred Thayer Mahan argued that {{sea-power|sea power}} is the foundation of national power, because whoever controls the sea lanes controls trade. Hormuz is one of the most important of those lanes, and both sides know it."
-      ],
-      "Constraints": [
-       "Iran's leverage depends on scarcity, and inventories are rising. Every barrel rerouted through India weakens its threat. Farrell and Newman's {{weaponised-interdependence|weaponised interdependence}} works only while others depend on the chokepoint.",
-       "US options are limited by the risk of a wider war. Escalation could close the strait and send prices back towards $125. So both sides are constrained, which is why the contest is being fought with attacks on ships and claims of victory rather than open war."
-      ]
-     }
+     "takeaway": "Barely geopolitical. The one place the world intrudes is in the wording of the risk the buyers want covered."
     },
     "game": {
-     "summary": "Deterrence: each side gains from threats, and both lose if threats become a closure.",
+     "summary": "A waiting game: buyers hold back, sellers hold back, and whoever blinks first buys lunch.",
      "players": [
       {
-       "name": "Iran",
-       "cooperate": "Restrain attacks",
-       "defect": "Escalate"
+       "name": "Reinsurers",
+       "cooperate": "Hold prices",
+       "defect": "Cut to win share"
       },
       {
-       "name": "US",
-       "cooperate": "De-escalate",
-       "defect": "Strike back"
+       "name": "Buyers",
+       "cooperate": "Renew early",
+       "defect": "Wait for a better price"
       }
      ],
      "payoffs": {
@@ -1563,114 +864,322 @@
       ],
       "A acts alone": [
        4,
-       2
+       1
       ],
       "B acts alone": [
-       2,
+       1,
        4
       ],
       "Both defect": [
-       1,
-       1
+       2,
+       2
       ]
      },
      "positions": {
       "Both cooperate": [
-       "Restraint on both sides: attacks stop, shipping normalises and premiums fall. Each side must believe the other will hold, which needs a credible signal of good faith. Both will be dealing with this strait for decades, and that helps."
+       "Reinsurers hold prices and buyers renew early. Both get certainty, and neither is exploited. It is the best joint outcome and requires neither side to believe the other will cheat."
       ],
       "A acts alone": [
-       "Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight. Each attack raises the risk of a wider war neither side fully controls, and that shared risk is what makes the threat work."
+       "A reinsurer cuts to win share while buyers renew at the old price. The cutter gains and the others lose. In a soft market each seller is tempted, which is how a 15% fall arrives."
       ],
       "B acts alone": [
-       "The US strikes and Iran holds back. Washington restores deterrence and Tehran loses face. This is deterrence by punishment, threatening costs after an attack. Naval escorts, which make attacks fail, are the other kind: deterrence by denial."
+       "Buyers wait while reinsurers hold, hoping for a better price. The 1/1 renewal is ‘progressing slowly’ for exactly this reason: with ample capacity, buyers can afford to wait, and waiting costs them little."
       ],
       "Both defect": [
-       "Both escalate and the strait closes. Brent passed $125 earlier in the conflict, and a closure could send it higher. Both sides lose heavily, and the very awfulness of this cell is what keeps them away from it, as long as neither miscalculates."
+       "Reinsurers cut and buyers wait for more. Prices fall further, terms loosen and capacity is given away. This is the soft-market spiral analysts are warning about when they say rates are ‘adequate but less attractive’."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "Deterrence at sea is a textbook game of chicken."
+      "reason": "The renewal is a literal waiting game, in the broker’s own words."
      },
-     "takeaway": "Deterrence at sea is a game of chicken. Each side wants the other to back down, and both lose if neither does. Restraint holds only as long as each believes the other might not swerve, which is why the threats are so loud.",
-     "deep": {
-      "Both cooperate": [
-       "Restraint on both sides: attacks stop, shipping normalises and premiums fall. Each side must believe the other will hold, which requires a credible signal of good faith.",
-       "In repeated games, the {{shadow-of-the-future|shadow of the future}} can sustain cooperation. Both sides will be dealing with this strait for decades."
-      ],
-      "A acts alone": [
-       "Iran escalates and the US holds back. Iran shows its leverage at little cost, which is roughly the pattern of the past fortnight.",
-       "Thomas Schelling called this kind of move a {{brinkmanship|threat that leaves something to chance}}. Each attack raises the risk of a wider war that neither side fully controls, and that shared risk is what makes the threat work."
-      ],
-      "B acts alone": [
-       "The US strikes and Iran holds back. Washington restores deterrence, and Tehran loses face.",
-       "Glenn Snyder distinguished {{deterrence|deterrence by punishment}}, threatening costs after an attack, from deterrence by denial, making attacks fail. Naval escorts are denial; strikes are punishment. This cell is punishment working."
-      ],
-      "Both defect": [
-       "Both escalate and the strait closes. Brent passed $125 earlier in the conflict, and a closure could send it higher. Both sides lose heavily.",
-       "This is the crash in {{chicken|the game of chicken}}. Its very awfulness keeps both sides away from it, as long as neither miscalculates."
-      ]
-     }
+     "takeaway": "A soft market is a game where every seller is tempted to cut. The danger is not this renewal but the next one."
     },
     "behav": {
-     "summary": "Availability is the trap: vivid tanker fires versus dull inventory data, and the dull data is winning.",
+     "summary": "A quiet year is the biggest anchor: the 81.8% combined ratio is not what a normal year looks like.",
      "strength": {
-      "Anchoring": 0.6,
-      "Loss aversion": 0.35,
-      "Herding": 0.4,
+      "Anchoring": 0.8,
+      "Loss aversion": 0.4,
+      "Herding": 0.5,
+      "Availability": 0.55
+     },
+     "positions": {
+      "Anchoring": [
+       "An 81.8% combined ratio sets expectations that a typical year, near 90%, will not meet. Buyers anchored on a benign year demand cuts; sellers anchored on the last three hard years are slow to give them. Both are reading the same quiet twelve months."
+      ],
+      "Loss aversion": [
+       "Reinsurers lose more sleep over giving back the attachment points they won in 2023 than they gain from extra share. That is why the cuts concentrate on the upper layers and terms loosen quietly rather than by headline."
+      ],
+      "Herding": [
+       "Capital floods in when others’ returns look good, and sellers follow each other down the price curve. A cat-bond market competing for the top layers adds to the stampede. The 2022 level is the herd’s destination."
+      ],
+      "Availability": [
+       "Quiet years are not memorable; storms are. After a benign year the last big loss fades from view and prices fall. Swiss Re’s ‘below trend’ losses make an ordinary year look like a new normal."
+      ]
+     },
+     "fit": {
+      "level": "smouldering",
+      "reason": "Anchoring on a benign year is plain, but the market is professional and partly self-correcting."
+     },
+     "takeaway": "The anchor is a quiet year. Prices are set as if the weather has been tamed, and the weather has made no such promise."
+    }
+   }
+  },
+  {
+   "id": "cyber",
+   "short": "Cyber spree",
+   "brief": 3,
+   "tldr": {
+    "line": "A gang sets a Sunday deadline for 18,000 IVF patients’ data. Many victims, one gang, one list.",
+    "verdict": "A liability story: Signal, Ethos, Prism and Game earn their keep. Macro and Geopol are in the room but not at the table.",
+    "lenses": {
+     "spectrum": "Left: surveillance capitalism. Right: the state can’t protect its own files.",
+     "prism": "Coase on who bears the cost; Hobbes’s ghost on the state’s first duty.",
+     "ethos": "A duty to protect patients’ data was owed long before the countdown.",
+     "signal": "One gang, one list, many policies: the insurer’s nightmare is aggregation.",
+     "macro": "A small tax on every firm that holds data; not yet a drag on growth.",
+     "geopol": "The victims are local and the response so far is a warning.",
+     "game": "Pay or refuse: each patient wins if the others don’t pay. Nobody coordinates.",
+     "behav": "Fear of a vivid breach beats a dull line in the budget."
+    }
+   },
+   "frameworks": {
+    "spectrum": {
+     "summary": "Left blames data extraction, right blames weak state security; the centre wants disclosure and priced incentives.",
+     "positions": {
+      "Far left": [
+       "Companies harvested our birthdays, addresses and pregnancy results because data was the new oil. Then they stored it like oily rags next to the heater. Now the criminals have the database and the customers have a letter saying “we take your privacy seriously”. The executives will keep their bonuses. The patients cannot change their medical history.",
+       "Reading: Shoshana Zuboff (b. 1951), author of The Age of Surveillance Capitalism (2019), on firms that profit by extracting personal data."
+      ],
+      "Centre-left": [
+       "Cyber security is a shared resource: one weak supplier exposes everyone connected to it. Firms under-invest because the cost of a breach falls mostly on customers. Mandatory disclosure of security spending and maturity, which almost no ASX 200 company now gives, would let investors and insurers reward the ones doing the work.",
+       "Reading: Elinor Ostrom (1933–2012), the first woman to win the economics Nobel, for showing how communities can manage shared resources without ruin."
+      ],
+      "Centre": [
+       "The facts: at least 10 Australian health and aged-care providers hit by one group, a countdown to 9am AEDT on Sunday, and only one ASX 200 company disclosing its cyber spend. The centre wants breach notification enforced, security spending disclosed, and no one to pay a ransom without telling the regulator."
+      ],
+      "Centre-right": [
+       "Breaches are an externality: the firm saves on security, the customer bears the loss. The fix is to put the cost back on the party best placed to prevent it, through clear liability and cyber insurance priced on actual controls. Insurers asking hard questions at renewal will do more than a new agency.",
+       "Reading: Ronald Coase (1910–2013), Nobel laureate, whose “The Problem of Social Cost” (1960) shows how clear rights and liabilities can resolve harms between parties."
+      ],
+      "Far right": [
+       "The government cannot keep hackers out of its own Department of Justice, yet it wants your digital ID, your health record and your bank login in one place. Splendid. The first job of a state is to protect its citizens; this one issues “critical alerts” in a press release and convenes a committee. The criminals, meanwhile, work weekends.",
+       "Reading: Thomas Hobbes (1588–1679), whose Leviathan (1651) argues the state’s first duty, and its whole justification, is its subjects’ security."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "Who is to blame for a breach, the firm, the market or the state, is a live political question."
+     },
+     "takeaway": "Everyone agrees the patients lose. The argument is over whether to blame the data model, the market failure or the state."
+    },
+    "prism": {
+     "summary": "Coase and Buchanan frame who pays; Hobbes’s question hangs over the state’s role.",
+     "focus": "Smith",
+     "positions": {
+      "Smith": [
+       "A firm that holds sensitive data should bear the cost of losing it, or it will under-spend on security. Smith’s invisible hand works only if the loss lands on the party who could have prevented it, and here it lands on patients."
+      ],
+      "Marx": [
+       "Data became a commodity and its owners the product. Firms extracted birthdays, addresses and pregnancy results, stored them badly, and the criminals took the stock. The patients cannot change their medical history. Marx would note who carries the loss."
+      ],
+      "Keynes": [
+       "Every company under-spends on security because it is rational alone, and the sum is a soft target: a fallacy of composition. Keynes would favour a collective rule over individual hope."
+      ],
+      "Hayek": [
+       "Standards drafted centrally will lag the attackers. Hayek would prefer that insurers, who see the risk and price it, set the signals, and let firms that disclose their security spend be rewarded by investors and underwriters."
+      ],
+      "Friedman": [
+       "Put the cost back on the party best placed to prevent it. Clear liability, plus insurance priced on real controls, will do more than a new agency. Friedman would distrust a bureau and trust a premium."
+      ],
+      "North": [
+       "Formal rules, such as breach notification, exist; informal norms, such as spending real money on security and telling customers promptly, are weak: only CBA of the ASX 200 discloses its spend. Institutions fail at the informal layer."
+      ],
+      "Buchanan": [
+       "Governments that cannot keep hackers out of their own justice department ask for citizens’ digital identity. Buchanan would ask what incentive an agency has to be good at security, and note that officials rarely pay for a breach."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "Externalities and liability are core to the economics of insurance and data."
+     },
+     "takeaway": "Economists split on the remedy but agree the cost is landing on the wrong party. The cheapest fix is the one that makes the firm bear it."
+    },
+    "ethos": {
+     "summary": "A duty-of-care story: patients trusted firms with the most private facts of their lives.",
+     "weights": {
+      "Duties": 0.55,
+      "Consequences": 0.3,
+      "Virtues": 0.15
+     },
+     "positions": {
+      "Duties": [
+       "A fertility clinic, a retailer and a state department each hold data under a duty of care. The countdown is the consequence; the breach of duty came earlier, in what was or was not spent on security. Patients’ consent was given on the assumption it would be kept safe."
+      ],
+      "Consequences": [
+       "The consequences fall on people who did nothing: 18,395 client IDs claimed from Monash IVF, about 70,000 Bunnings records, about 10,000 Crown guests. Medical details cannot be recalled. A consequentialist counts the harm that cannot be reversed."
+      ],
+      "Virtues": [
+       "Honesty is the virtue most tested. A letter saying ‘we take your privacy seriously’ after the loss is sincerity at the wrong moment. A virtue ethicist would ask whether the firms disclose plainly, and whether they publish what they spend."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "Fertility patients’ data, a deadline and a duty of care make this an ethics story first."
+     },
+     "takeaway": "The duty was owed before the breach. What counts now is how plainly the firms say what happened and what they will change."
+    },
+    "signal": {
+     "summary": "One group, many victims, one list: the insurer’s fear is the claim that arrives all at once.",
+     "nodes": {
+      "Event": "2027 Dataleaks posts a countdown",
+      "Transmission": "Aggregation: one cause, many policies",
+      "Exposure": "Providers, insurers, patients"
+     },
+     "positions": {
+      "Event": [
+       "A group calling itself 2027 Dataleaks claims 18,395 Monash IVF client IDs, with a countdown to 9am AEDT on Sunday. Its site lists 21 victims, at least 13 Australian. Wesfarmers says about 70,000 Bunnings records were accessed; Crown says about 10,000 guests were caught in a third-party breach."
+      ],
+      "Transmission": [
+       "Insurers price each policy one by one. A single flaw or group hitting many policyholders at once is aggregation: many claims from one cause in the same quarter. A newly patched .NET flaw was seen exploited against about 400 Microsoft web servers across 200 organisations, per Huntress."
+      ],
+      "Exposure": [
+       "Exposure runs from the victims to their insurers and then to premiums for everyone. The Crown makes no claim about any company’s cover; none has said what it holds. Woolworths refunding every online order shows the business-interruption cost, whatever the policy says."
+      ]
+     },
+     "fit": {
+      "level": "blazing",
+      "reason": "Aggregation is the central problem of cyber insurance, and this week is a live example."
+     },
+     "takeaway": "Cyber risk is priced policy by policy but arrives as a flood. Watch aggregation, not the individual breach."
+    },
+    "macro": {
+     "summary": "A small, diffuse tax on every holder of data; no sign yet of a drag on output.",
+     "shifts": {
+      "Demand": -0.05,
+      "Supply": -0.1,
+      "Policy response": 0
+     },
+     "positions": {
+      "Demand": [
+       "Demand effects are small and local: shoppers avoiding an offline retailer, patients avoiding a clinic. Woolworths refunding every online order is the visible revenue loss. Nothing suggests a broad hit to spending."
+      ],
+      "Supply": [
+       "Supply is disrupted at the firm level: online ordering offline, systems rebuilt, staff diverted. Over time security spending is a cost that raises prices a little, like any compliance burden, and only one ASX 200 company says how much it is."
+      ],
+      "Policy response": [
+       "The response so far is warnings: the Signals Directorate cautioned about fake IT staff on Microsoft Teams moving from first contact to data theft ‘in under 10 minutes’. Policy tools such as mandatory spend disclosure are discussed rather than used."
+      ]
+     },
+     "fit": {
+      "level": "frosted",
+      "reason": "Costly for victims, but too diffuse to show up in the macro numbers."
+     },
+     "takeaway": "A tax on data-holding, paid in small instalments. It matters to insurers and patients long before it matters to GDP."
+    },
+    "geopol": {
+     "summary": "The gang’s home is unknown; the response is domestic, and mostly a press release.",
+     "bearings": {
+      "Actors": "2027 Dataleaks, ASD, state agencies, firms",
+      "Interests": "Ransom against privacy and continuity",
+      "Constraints": "Jurisdiction, attribution, patching speed"
+     },
+     "positions": {
+      "Actors": [
+       "The actors are a gang that a forensic firm says shares infrastructure with Silent Ransom Group, the Signals Directorate, a state justice department and a list of firms. The ABC reports at least 10 Australian health and aged-care providers hit by the same group."
+      ],
+      "Interests": [
+       "The gang wants payment. The victims want their data kept private and operations restored. Governments want deterrence and want to be seen doing something, while asking citizens to trust them with more data."
+      ],
+      "Constraints": [
+       "Attribution is slow, so the tools in use are warnings and patching. Queensland says its justice department incident is not linked to the flaw, so even the technical story is unsettled."
+      ]
+     },
+     "fit": {
+      "level": "smouldering",
+      "reason": "Cross-border crime and national agencies are involved, but the stakes here are domestic."
+     },
+     "takeaway": "A transnational crime met by national warnings. The gap between those two is the story."
+    },
+    "game": {
+     "summary": "A ransom game: each victim does best if the others refuse to pay, and nobody coordinates.",
+     "players": [
+      {
+       "name": "Gang",
+       "cooperate": "Honour the deal",
+       "defect": "Leak anyway"
+      },
+      {
+       "name": "Victim",
+       "cooperate": "Pay quietly",
+       "defect": "Refuse and disclose"
+      }
+     ],
+     "payoffs": {
+      "Both cooperate": [
+       3,
+       2
+      ],
+      "A acts alone": [
+       4,
+       1
+      ],
+      "B acts alone": [
+       1,
+       4
+      ],
+      "Both defect": [
+       2,
+       3
+      ]
+     },
+     "positions": {
+      "Both cooperate": [
+       "The victim pays and the gang deletes the data. It is the outcome both sides would take, and the one nobody can verify: a gang that sells deletion once will sell it again."
+      ],
+      "A acts alone": [
+       "The victim pays, and the gang leaks anyway or sells the data on. The gang wins twice and the victim loses twice. That uncertainty is why a deadline is set for Sunday and a countdown is posted."
+      ],
+      "B acts alone": [
+       "The victim refuses and discloses early, and the gang does not leak. It is rare and the best result for the victim; the countdown exists to make that outcome feel unlikely and the other ones urgent."
+      ],
+      "Both defect": [
+       "The victim refuses to pay and the gang leaks. Patients are harmed, but the gang gets no payment and the victim keeps its position. For patients it is the worst of all outcomes, for the system it is the one that removes the incentive."
+      ]
+     },
+     "fit": {
+      "level": "smouldering",
+      "reason": "Ransom is a textbook trust problem, though the real moves happen out of sight."
+     },
+     "takeaway": "Paying rewards the gang and refusing harms the patient. The way out is collective: tougher rules for everyone, not a better move for one."
+    },
+    "behav": {
+     "summary": "Availability does the most work: a vivid countdown beats a dull budget line for security.",
+     "strength": {
+      "Anchoring": 0.3,
+      "Loss aversion": 0.6,
+      "Herding": 0.35,
       "Availability": 0.85
      },
      "positions": {
       "Anchoring": [
-       "The $125 peak anchors expectations. At $89.70 oil feels cheap, even though it is well above where it traded before the conflict. Anchors cut both ways: traders who remember $125 may underreact to a real escalation."
+       "The 18,395 figure and the Sunday countdown anchor attention. The roughly 70,000 Bunnings records and about 10,000 Crown guests get less of it, because their breaches carry no countdown of their own."
       ],
       "Loss aversion": [
-       "Shipowners turn away from the region despite high freight rates. Losing a hull, and possibly a crew, outweighs gaining a cargo. Insurers show the same asymmetry: premiums rise sharply after an attack and fall slowly after a quiet week."
+       "Firms feel the pain of a breach more sharply than they feel the gain of spending on security. That asymmetry is why spending waits for the attack. Only CBA among the ASX 200 publishes its cyber spend."
       ],
       "Herding": [
-       "Ships leaving Fujairah together, more than 40 in three days, look like herding as much as independent risk assessment. When others leave, staying feels reckless. If the threat eased, ships might be slow to return, because nobody wants to be first."
+       "Companies copy each other’s security statements and breach letters, and attackers copy each other’s techniques. A group reusing a pattern across at least 10 providers is the criminals’ version of best practice."
       ],
       "Availability": [
-       "Burning tankers are memorable and inventory tables are not. Vivid events feel more likely than dull data, and frightening risks make people fixate on the worst case. Readers expect a price spike that the barrel data does not support."
+       "A countdown clock on patients’ data is vivid and memorable; a line item for patching is not. Boards fund what they can picture, which is how a newly patched flaw can still be exploited."
       ]
      },
      "fit": {
       "level": "blazing",
-      "reason": "Vivid tanker fires against dull inventory data is the availability heuristic exactly."
+      "reason": "A vivid, frightening story set against a dull but decisive lack of spending is availability in action."
      },
-     "takeaway": "The availability heuristic does the most work here. Burning tankers are vivid, inventory tables are dull, and readers expect a price spike that the data does not support. Learning to look for the dull number is the lesson.",
-     "deep": {
-      "Anchoring": [
-       "The $125 peak earlier in the conflict acts as an {{anchoring|anchor}}. At $89.70, oil feels cheap, even though it is well above where it traded before the war.",
-       "Anchors work in both directions. Traders who remember $125 may underreact to a real escalation, because the price still feels far from its high."
-      ],
-      "Loss aversion": [
-       "Shipowners turn away from the region despite high freight rates. {{loss-aversion|Loss aversion}} explains why: losing a hull, and possibly a crew, weighs far more than the gain from one profitable cargo.",
-       "Insurers show the same asymmetry. After an attack, premiums rise sharply. After a quiet week, they fall slowly."
-      ],
-      "Herding": [
-       "More than 40 ships left the Fujairah anchorage in three days. Some of that reflects each owner's own risk assessment. Some of it looks like an {{information-cascade|information cascade}}: when others leave, staying feels reckless.",
-       "Cascades can overshoot. If the threat eased, ships might take time to return, because nobody wants to be first."
-      ],
-      "Availability": [
-       "Burning tankers are memorable and inventory tables are not. The {{availability|availability heuristic}} makes vivid events feel more likely and more important than dull data.",
-       "Cass Sunstein added {{probability-neglect|probability neglect}}: when a risk is frightening, people focus on the worst case and ignore how likely it is. Readers expect a price spike. The barrel data says the oil is still arriving."
-      ]
-     }
-    }
-   },
-   "tldr": {
-    "line": "Tankers are burning, yet oil fell to a two-week low. The risk is moving through insurance, not the barrel.",
-    "verdict": "Fire on the water, ice in the price: Prism, Signal, Geopol, Game and Behav earn their keep. Spectrum, Ethos and Macro are shouting from the dock.",
-    "lenses": {
-     "prism": "Hayek's price signal: the barrel knows what the headlines miss.",
-     "signal": "Premiums and freight carry the shock, voyage by voyage.",
-     "geopol": "A chokepoint is only a weapon while the world depends on it.",
-     "game": "Deterrence at sea is chicken, and the threats keep both sides swerving.",
-     "behav": "Vivid fires beat dull inventory tables. Look for the dull number.",
-     "spectrum": "Left: who's paid to take the risk? Right: who's paid to end it?",
-     "ethos": "Billions of fuel budgets weighed against a few thousand crews.",
-     "macro": "A supply risk that hasn't hit supply. Inventories are rising."
+     "takeaway": "The vivid breach gets the headlines; the dull patch gets the result. Spend on the second before the first arrives."
     }
    }
   }

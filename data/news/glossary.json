@@ -1,51 +1,31 @@
 {
   "about": "The day's glossary and quote for the NEWS dashboard. Each term is a phrase that appears in the stories of data/news/desk.json for the same edition; the definitions are the paper's own satirical opinion, not reporting. Shown only when \"edition\" matches desk.json.",
-  "edition": "no-4",
+  "edition": "no-5",
   "glossary": [
     {
-      "term": "disclosure controls",
-      "story": "nvidia",
-      "define": "The procedures by which a company learns what it is about to tell you. Declared “not effective” by the company itself, which at least proves the controls are capable of one accurate finding."
+      "term": "complex circular financing arrangements",
+      "story": "margin-call",
+      "define": "A supplier lending to the customer who buys its goods, so that the revenue walks round the block and comes home calling itself demand. Treasury noticed, which is what officials do instead of being alarmed."
     },
     {
-      "term": "tone at the top",
-      "story": "nvidia",
-      "define": "A heartfelt, unwritten promise from senior management that the rules apply to everyone, issued at volume, audited by nobody, and discovered missing only in Item 4."
+      "term": "tough but necessary decisions",
+      "story": "myefo",
+      "define": "Savings found by cancelling things other people were relying on, announced by someone whose own pay is unaffected. “Tough” describes the recipient, “necessary” describes the press release, and $300m this year describes the courage."
     },
     {
-      "term": "Data-dependent",
-      "story": "fed",
-      "define": "A central bank’s promise to behave sensibly once sense becomes available. Chanted before every decision so that, whatever happens, the blame falls on the data, which never gives interviews."
+      "term": "benign natural catastrophe year",
+      "story": "renewals",
+      "define": "Twelve months in which the sky declined to fall on anyone. The reinsurers bank the profit as brilliance, hand back 15% as generosity, and file the next hurricane under surprise."
     },
     {
-      "term": "risk premium",
-      "story": "hormuz",
-      "define": "The fee a distant party pays a nearby party for the privilege of the fire being somewhere else. The underwriters collect it; the sailors receive a hazard bonus, if that."
-    },
-    {
-      "term": "hotline",
-      "story": "nvidia",
-      "define": "A phone line installed so that staff can report wrongdoing directly to nobody. Considered a success if it rings, and a triumph if no one answers."
-    },
-    {
-      "term": "retention stock",
-      "story": "nvidia",
-      "define": "Fifteen million dollars handed to executives so that they do not leave the scene. Known elsewhere as an alibi with a vesting schedule."
-    },
-    {
-      "term": "independence",
-      "story": "fed",
-      "define": "The freedom of twelve unelected people to disappoint everyone equally, including the President, who has asked for his disappointment back."
-    },
-    {
-      "term": "chokepoint",
-      "story": "hormuz",
-      "define": "A narrow stretch of water where the world's economy goes to hold its breath, and where a man with a speedboat can feel like a central bank."
+      "term": "we take your privacy seriously",
+      "story": "cyber",
+      "define": "The sentence a company posts to patients after losing their data, thereby proving it was taken seriously, in the sense that somebody took it. Seriousness is not itemised in the cyber budget, which only one ASX 200 company will put a number on."
     }
   ],
   "quote": {
-    "text": "A central bank is a monarch who may only say “not yet” in eight tones of voice.",
-    "story": "fed",
-    "note": "Cedent No. 4 · The Crown, on the Fed"
+    "text": "Confidence is the one asset that cannot be audited, which is why it was pledged as collateral.",
+    "story": "margin-call",
+    "note": "Cedent No. 5 · The Crown, on animal spirits"
   }
 }
