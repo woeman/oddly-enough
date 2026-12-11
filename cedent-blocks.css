@@ -270,6 +270,8 @@
  .ck-body .edition-plate.lead { margin: .2rem 0 1.3rem; }
  .ck-body:not(.ck-cols) { max-width: 50rem; }
  .ck-body:not(.ck-cols):has(.ck-table, .ck-figs, .edition-plate.wide) { max-width: none; }
+ /* a short body beside a floated picture uses the full width, so the picture sits at the right edge, not mid-page */
+ .ck-body:not(.ck-cols):has(> .edition-plate.ck-d.spot) { max-width: none; }
  .ck-body > ul.ck-figs { columns: 2; column-gap: 2.6rem; }
  .ck-body .edition-plate.wide { width: auto; margin: .5rem 0 1.2rem; }
  .ck-body .edition-plate.wide img { width: 100%; }
@@ -284,6 +286,9 @@
  .ck-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.3rem 2.6rem; margin: 1.3rem 0 .4rem; padding-top: 1rem; border-top: 1px solid var(--hair); }
  .ck-pair .ck-body { max-width: none; }
  .ck-pair .ck-body.ck-cols { columns: auto; }
+ /* a wide picture inside a bench stays modest, so one bench does not tower over its neighbour */
+ .ck-pair .ck-body .edition-plate.wide img { --cap: 13rem; width: min(100%, calc(var(--cap) * var(--w, 4) / var(--h, 3))); }
+ .ck-pair .ck-body:not(.ck-cols) .edition-plate.wide img { width: min(100%, calc(var(--cap) * var(--w, 4) / var(--h, 3))); }
  .ck-pair h4 { margin: 0 0 .35rem; font-size: 1.2rem; }
  .ck-pair .ck-head > :last-child { margin-bottom: .4rem; }
 
