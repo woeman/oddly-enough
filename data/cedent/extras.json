@@ -15,7 +15,7 @@
   "Yield curve inverts again; economists debate whether this inversion is the one that finally means something.",
   "Company misses earnings by 40%, issues statement praising \"disciplined capital allocation\" and \"long-term focus.\"",
   "Central bank buys more of its own bonds to support prices; describes purchase as \"technical adjustment.\"",
-  "Stock surges after CEO tweets a single emoji; analysts scramble to update models with \"sentiment factor.\"",
+  "Stock surges after CEO posts a single emoji; analysts scramble to update models with \"sentiment factor.\"",
   "Inflation remains above target; central bank reiterates commitment to price stability \"over the medium term.\"",
   "Private equity firm acquires struggling retailer, announces plan to \"unlock value\" by closing half the stores.",
   "Markets price in six rate cuts by year-end; central bank has so far cut rates zero times.",
@@ -536,8 +536,8 @@
   },
   {
    "name": "Edith Crane",
-   "place": "Glen",
-   "text": "Waverley The share market is a casino run by people who have never queued for a bus. I bought one share of everything so I could feel involved. It has not helped."
+   "place": "Glen Waverley",
+   "text": "The share market is a casino run by people who have never queued for a bus. I bought one share of everything so I could feel involved. It has not helped."
   },
   {
    "name": "Marcus Bellweather",
@@ -561,13 +561,13 @@
   },
   {
    "name": "Rajiv Mehta",
-   "place": "Box",
-   "text": "Hill I shorted the market because a podcast told me to. The podcast is now behind a paywall. I remain short and increasingly philosophical."
+   "place": "Box Hill",
+   "text": "I shorted the market because a podcast told me to. The podcast is now behind a paywall. I remain short and increasingly philosophical."
   },
   {
    "name": "Felicity “Flick” Dunn",
-   "place": "St",
-   "text": "Kilda Negative gearing is not a loophole; it is a lifestyle. Anyone who disagrees has clearly never met a depreciation schedule and fallen in love."
+   "place": "St Kilda",
+   "text": "Negative gearing is not a loophole; it is a lifestyle. Anyone who disagrees has clearly never met a depreciation schedule and fallen in love."
   },
   {
    "name": "Old Man Hargreaves",

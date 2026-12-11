@@ -24,7 +24,7 @@
 
 - Central bank buys more of its own bonds to support prices; describes purchase as "technical adjustment."
 
-- Stock surges after CEO tweets a single emoji; analysts scramble to update models with "sentiment factor."
+- Stock surges after CEO posts a single emoji; analysts scramble to update models with "sentiment factor."
 
 - Inflation remains above target; central bank reiterates commitment to price stability "over the medium term."
 

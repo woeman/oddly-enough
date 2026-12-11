@@ -32,8 +32,9 @@ const obituaries = paragraphs(read("obituaries")).map(p => p.match(/^\*\*(.+?)\s
 const companies = read("companies").split("\n").map(line => line.split("|").map(clean)).filter(cells => cells.length === 6 && cells[2] && !/^-+$/.test(cells[2]) && cells[1] !== "Company")
   .map(([, name, ticker, industry, profile]) => ({ name, ticker, industry, profile }));
 
-const letters = paragraphs(read("letters-to-the-editor")).map(p => p.match(/^\*\*From:\*\*\s*(.+?),\s*([^,]+?)\s+(\S.+)$/)).filter(Boolean)
-  .map(([, name, place, text]) => ({ name, place, text }));
+// Each letter is a "**From:** Name, Place" line, then the letter on the lines below it.
+const letters = read("letters-to-the-editor").split(/\n\s*\n/).map(p => p.trim().match(/^\*\*From:\*\*\s*(.+),\s*([^,\n]+?)\s*\n([\s\S]+)$/)).filter(Boolean)
+  .map(([, name, place, text]) => ({ name: clean(name), place: clean(place), text: clean(text) }));
 
 const glossary = paragraphs(read("glossary")).map(p => p.match(/^- \*\*(.+?)\*\*\s*(.+)$/)).filter(Boolean)
   .map(([, term, text]) => ({ term, text }));
