@@ -16,7 +16,8 @@ class CedentFolio extends HTMLElement {
     const root = this.attachShadow({mode:"open"});
     const pageIndex = issue.pages.indexOf(page);
     const prev = issue.pages[pageIndex-1], next = issue.pages[pageIndex+1];
-    const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(shortSections[p.n-1] || p.title)+'</a>').join("");
+    const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
+    const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
     const pressCSS = './data/cedent/press/'+issue.id+'.css?v=ab6be52de8'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
@@ -24,9 +25,10 @@ class CedentFolio extends HTMLElement {
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><time datetime="'+esc(issue.dateISO)+'">'+esc(issue.date)+'</time></div>'+
-      '<nav class="section-tabs" aria-label="Sections">'+links+'</nav><details class="mobile-sections"><summary>'+esc(shortSections[page.n-1])+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
+      '<nav class="section-tabs" aria-label="Sections">'+links+'</nav><details class="mobile-sections"><summary>'+esc(sectionName(page))+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
       '<div class="newsprint">'+(page.n===1?'':'<header class="desk-heading"><div><p>Cedent · '+esc(issue.no)+' / '+page.n+'</p><h1 tabindex="-1">'+esc(page.title)+'</h1>'+(page.blurb?'<div>'+esc(page.blurb)+'</div>':'')+'</div><img src="'+esc(deskSpot)+'" alt="" width="120" height="100"></header>')+
-      page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?shortSections[prev.n-1]:'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?shortSections[next.n-1]:'News desk')+' →</a></nav></div>';
+      (page.n === 1 && page.blocks ? '<div class="edition-intro"><p>'+esc(issue.ribbon)+'</p><p>'+esc(issue.datebar)+'</p><p>'+esc(issue.standfirst)+'</p></div>' : '')+
+      page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?sectionName(prev):'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?sectionName(next):'News desk')+' →</a></nav></div>';
     // Expose editable text roles to the reader's section-specific ink preferences.
     for (const [role, selector] of Object.entries({
       body:'p,li,dd,td,blockquote', label:'small,time,figcaption,summary,label,.dateline',
