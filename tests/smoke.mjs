@@ -71,6 +71,11 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const tops = await folio.locator(".ck-briefs").first().locator(".ck-brief").evaluateAll(cards => cards.slice(0, 2).map(card => Math.round(card.getBoundingClientRect().top)));
       if (tops.length < 2 || (size === "desktop") !== (tops[0] === tops[1])) problems.push(size + " " + route + ": brief cards are not laid out for this screen");
     }
+    // No picture sits beside text: none floats, and a card's picture comes before its text.
+    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
+    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) still float beside text`);
+    const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.firstElementChild?.matches(".edition-plate")).length);
+    if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {
       for (const image of images) image.loading = "eager";
       await Promise.all(images.map(image => image.decode().catch(() => {})));

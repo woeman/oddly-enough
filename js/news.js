@@ -358,12 +358,17 @@ function blocksHTML(blocks, plates = null) {
   };
   // A section banner (an h2 that introduces the next kicker or headline) stays in the reading column.
   const card = i => brief(groups[i]) && !(groups[i][0][1].t === "h2" && ["k", "h3"].includes(groups[i + 1]?.[0][1].t));
+  // A card shows its one picture first, across the top, and its text underneath.
+  const briefHTML = group => {
+    const [artIndex] = group.find(([index]) => plates[index]);
+    return `<section class="ck-brief">${issuePlate(plates[artIndex])}${blockRunHTML(group, { ...plates, [artIndex]: null })}</section>`;
+  };
   let html = "";
   for (let i = 0; i < groups.length;) {
     let j = i;
     while (j < groups.length && card(j)) j++;
     if (j - i >= 2) {
-      html += `<div class="ck-briefs">${groups.slice(i, j).map(group => `<section class="ck-brief">${blockRunHTML(group, plates)}</section>`).join("")}</div>`;
+      html += `<div class="ck-briefs">${groups.slice(i, j).map(briefHTML).join("")}</div>`;
       i = j;
     } else {
       html += `<section class="ck-story">${blockRunHTML(groups[i], plates)}</section>`;
