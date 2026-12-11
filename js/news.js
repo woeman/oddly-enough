@@ -2,7 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=5770a63456";
 
-import {artReelHTML, setupArtReel} from "./art-reel.js?v=347e78d41d";
+import {issuePictures, pictureCardHTML, setupPictureCard} from "./cedent-pictures.js?v=0";
 import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=164e9f84cc";
 
 const cache = new Map();
@@ -197,9 +197,11 @@ function setupLeadRotator(view, desk, latest, href) {
   timer = setInterval(tick, 7000);
 }
 
-function teaserHTML(latest, ced, desk, current) {
+function teaserHTML(latest, ced, desk, current, pictures = []) {
   const href = `#news/cedent/${encodeURIComponent(latest.id)}`;
-  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${current ? leadArtHTML(desk, latest, href) : ""}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · ${esc(latest.date || "")}</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2><a class="news-cedent-cta" href="${href}"><span class="news-cedent-cta-kicker">The full paper</span><span class="news-cedent-cta-label">Read Cedent ${esc(latest.no)}</span><span class="news-cedent-cta-meta">${latest.pages?.length ? `${latest.pages.length} pages · ` : ""}${latest.words ? `${Number(latest.words).toLocaleString("en-AU")} words · ` : ""}illustrated satire</span><span class="news-cedent-cta-arrow" aria-hidden="true">→</span></a></article>`;
+  // The newest issue's pictures, one at a time (tap for the next); the desk's lead art if there are none.
+  const art = pictures.length > 1 ? pictureCardHTML(pictures, latest) : current ? leadArtHTML(desk, latest, href) : "";
+  return `<article class="news-latest news-teaser" aria-labelledby="newsTeaserTitle">${art}<p class="news-eyebrow">Cedent ${esc(latest.no)} · ${latest.format === "illustrated" ? "Illustrated edition" : "Satirical newspaper"} · ${esc(latest.date || "")}</p><h2 id="newsTeaserTitle">${esc(latest.lead)}</h2><a class="news-cedent-cta" href="${href}"><span class="news-cedent-cta-kicker">The full paper</span><span class="news-cedent-cta-label">Read Cedent ${esc(latest.no)}</span><span class="news-cedent-cta-meta">${latest.pages?.length ? `${latest.pages.length} pages · ` : ""}${latest.words ? `${Number(latest.words).toLocaleString("en-AU")} words · ` : ""}illustrated satire</span><span class="news-cedent-cta-arrow" aria-hidden="true">→</span></a></article>`;
 }
 
 // First sentence of a paragraph, clipped to a line or two.
@@ -257,7 +259,7 @@ function sinceThePaper(view) {
   }).catch(() => {});
 }
 
-function showDashboard(view, news, ced, satire, desk, extra) {
+function showDashboard(view, news, ced, satire, desk, extra, issue = null) {
   document.title = "News dashboard · Oddly Enough";
   view.dataset.newsView = "dashboard";
   const records = recordsFor(news, ced, satire);
@@ -266,13 +268,13 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   const current = latest && desk.edition === latest.id;
   const stories = resolveStories(desk, latest);
   const dates = [...new Set(records.map(record => record.date))];
+  const pictures = latest?.layout === "blocks" ? issuePictures(issue, latest.id) : [];
   // Drop a stale filter if a later publication update removed its date entirely.
   if (state.date !== "all" && !dates.includes(state.date)) state.date = "all";
   view.innerHTML = `<div class="news-desk">
     <div class="desk-banner" data-art-slot="news-dashboard-banner" data-art-size="1600x300" data-art-brief="Engraved newsroom banner in the Cedent etching style: compositors, a ticker tape, a rate chart pinned to the wall" aria-hidden="true"></div><header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
-    ${artReelHTML({cedentHref: latest ? `#news/cedent/${encodeURIComponent(latest.id)}` : "#news"})}
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
-      ${latest ? teaserHTML(latest, ced, desk, current) : ""}
+      ${latest ? teaserHTML(latest, ced, desk, current, pictures) : ""}
       ${railHTML(railItems(latest, stories, records))}
       ${current && desk.metrics?.length ? '<aside class="desk-figures" aria-label="Key figures"><edition-figures></edition-figures></aside>' : ""}
       ${glossaryHTML(extra, desk, stories)}
@@ -287,8 +289,8 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
   sinceThePaper(view);
-  setupArtReel(view);
-  if (latest && current) setupLeadRotator(view, desk, latest, `#news/cedent/${encodeURIComponent(latest.id)}`);
+  if (pictures.length > 1) setupPictureCard(view, pictures);
+  else if (latest && current) setupLeadRotator(view, desk, latest, `#news/cedent/${encodeURIComponent(latest.id)}`);
   addTabs(view, "dashboard");
   const form = view.querySelector(".news-filters");
   form.addEventListener("submit", event => event.preventDefault());
@@ -632,8 +634,10 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       showFrameworks(view, resolveStories(desk, edition), edition, defs, rest[1], rest[2], concepts);
       return;
     }
-    const [news, satire, extra] = await Promise.all([getJSON("./data/news.json"), getJSON("./data/news/satire-2026-12-09.json"), getJSON("./data/news/glossary.json").catch(() => null)]);
-    if (active()) showDashboard(view, news, ced, satire, desk, extra);
+    const newest = [...ced.editions].sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)))[0];
+    const [news, satire, extra, issue] = await Promise.all([getJSON("./data/news.json"), getJSON("./data/news/satire-2026-12-09.json"), getJSON("./data/news/glossary.json").catch(() => null),
+      newest?.layout === "blocks" ? getJSON(`./data/cedent/${encodeURIComponent(newest.id)}.json`).catch(() => null) : null]);
+    if (active()) showDashboard(view, news, ced, satire, desk, extra, issue);
   } catch (error) {
     if (!active()) return;
     console.warn("The news desk could not load", error);
