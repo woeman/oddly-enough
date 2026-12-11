@@ -67,18 +67,17 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (fw.tops.some((top, i) => !(top >= (i ? fw.tops[i - 1] : -Infinity)))) problems.push(`${size} ${route}: story row, lens title, picture and reading are not stacked in order (${fw.tops.join(", ")})`);
   if (size === "desktop" && (fw.width > 800 || Math.abs(fw.centre) > 4)) problems.push(`${size} ${route}: the Frameworks column is ${fw.width}px wide and ${fw.centre}px off centre (want at most 800px, centred)`);
   await page.screenshot({path: join(SHOTS, `${size}-frameworks-prism.png`)});
-  // Comics: the default All feed mixes Gemini posters in among the strips; the Comics chip stays strips-only.
+  // Comics: the default #comics feed (the Comics chip) and the All chip mix Gemini posters in among the strips.
   route = "#comics";
   await page.goto(base + route);
   await page.locator("#feed .post").first().waitFor();
-  const stamps = () => page.locator("#feed > .post .stamp").allTextContents();
-  const allStamps = await stamps();
-  const posterCount = allStamps.filter(t => t.startsWith("Poster No.")).length;
-  if (!posterCount || posterCount === allStamps.length || !allStamps.slice(0, 4).some(t => t.startsWith("Poster No.")))
-    problems.push(`${size} ${route}: default feed should show posters near the top among the strips (${posterCount} of ${allStamps.length})`);
-  await page.locator('#categories [data-filter="Comics"]').click();
-  if ((await stamps()).some(t => t.startsWith("Poster No."))) problems.push(`${size} ${route}: Comics chip shows posters`);
-  await page.locator('#categories [data-filter="All"]').click();
+  for (const chip of ["Comics", "All"]) {
+    if (chip !== "Comics") await page.locator(`#categories [data-filter="${chip}"]`).click();
+    const stamps = await page.locator("#feed > .post .stamp").allTextContents();
+    const posterCount = stamps.filter(t => t.startsWith("Poster No.")).length;
+    if (!posterCount || posterCount === stamps.length || (chip === "Comics" && !stamps.slice(0, 4).some(t => t.startsWith("Poster No."))))
+      problems.push(`${size} ${route} ${chip}: feed should show posters among the strips (${posterCount} of ${stamps.length})`);
+  }
   // Home: the Cedent label runs across the card, uncut, above the headline.
   route = "#today";
   await page.goto(base + route);
