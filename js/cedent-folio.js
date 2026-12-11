@@ -8,6 +8,7 @@ const spotNames = ["the-chip-dossier","escape-of-water","wind-trigger","checking
 class CedentFolio extends HTMLElement {
   disconnectedCallback() {
     clearInterval(this.metricTimer);
+    this.contentsWatch?.disconnect();
     if (this.openPrint) window.removeEventListener("beforeprint", this.openPrint);
   }
   render(archive, issue, pageNumber, anchor) {
@@ -21,13 +22,20 @@ class CedentFolio extends HTMLElement {
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
     const pressCSS = './data/cedent/press/'+issue.id+'.css?v=d29f2bf350'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
-    root.innerHTML = '<link rel="stylesheet" href="'+pressCSS+'"><link rel="stylesheet" href="./cedent-folio.css?v=97427a0065">'+
+    // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
+    // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
+    const blocks = issue.pages.some(p => p.blocks);
+    const sheet = blocks ? './cedent-blocks.css?v=0' : pressCSS;
+    // A motto written as "Latin Words English words" is set as the Latin, then its translation.
+    const motto = String(issue.ribbon || "").split(/\s+·\s+|\s+[—–]\s+/).length > 1 ? String(issue.ribbon).split(/\s+·\s+|\s+[—–]\s+/)
+      : (String(issue.ribbon || "").match(/^(.+?)\s+([A-Z][^\s]*\s+[a-z].*)$/)?.slice(1) || [String(issue.ribbon || "")]);
+    root.innerHTML = '<link rel="stylesheet" href="'+sheet+'"><link rel="stylesheet" href="./cedent-folio.css?v=97427a0065">'+
       '<div class="folio"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><time datetime="'+esc(issue.dateISO)+'">'+esc(issue.date)+'</time></div>'+
       '<nav class="section-tabs" aria-label="Sections">'+links+'</nav><details class="mobile-sections"><summary>'+esc(sectionName(page))+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
       '<div class="newsprint">'+(page.n===1?'':'<header class="desk-heading"><div><p>Cedent · '+esc(issue.no)+' / '+page.n+'</p><h1 tabindex="-1">'+esc(page.title)+'</h1>'+(page.blurb?'<div>'+esc(page.blurb)+'</div>':'')+'</div><img src="'+esc(deskSpot)+'" alt="" width="120" height="100"></header>')+
-      (page.n === 1 && page.blocks ? '<div class="edition-intro"><p>'+esc(issue.ribbon)+'</p><p>'+esc(issue.datebar)+'</p><p>'+esc(issue.standfirst)+'</p></div>' : '')+
+      (page.n === 1 && page.blocks ? '<div class="edition-intro"><p class="motto">'+motto.map((line,i)=>'<span'+(i?' class="motto-en"':'')+'>'+esc(line)+'</span>').join("")+'</p><p class="datebar">'+esc(issue.datebar)+'</p><p class="standfirst">'+esc(issue.standfirst)+'</p></div>' : '')+
       page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?sectionName(prev):'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?sectionName(next):'News desk')+' →</a></nav></div>';
     // Expose editable text roles to the reader's section-specific ink preferences.
     for (const [role, selector] of Object.entries({
@@ -53,6 +61,29 @@ class CedentFolio extends HTMLElement {
     if (page.n===1 && issue.metrics?.length) this.wireMetrics(root, issue.metrics);
     const primary = root.querySelector("h1");
     if (primary) primary.tabIndex = -1;
+    // The contents list jumps within the page without reloading it; the floating button returns to it.
+    const contents = root.querySelector(".ck-contents");
+    root.addEventListener("click", event => {
+      const link = event.target.closest?.("a[data-jump]");
+      if (!link) return;
+      const goal = link.dataset.jump === "contents" ? contents : root.querySelector('[data-block="'+link.dataset.jump+'"]');
+      if (!goal) return;
+      event.preventDefault();
+      if (link.dataset.jump === "contents") contents.querySelector("details").open = true;
+      else if (!matchMedia("(min-width:900px)").matches) contents?.querySelector("details")?.removeAttribute("open");
+      goal.scrollIntoView({block:"start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+      // Pictures loading on the way can move the story; once the scroll settles, finish the jump exactly.
+      const settle = () => { const top = goal.getBoundingClientRect().top; if (Math.abs(top - parseFloat(getComputedStyle(goal).scrollMarginTop || 0)) > 12) goal.scrollIntoView({block:"start", behavior:"instant"}); };
+      if ("onscrollend" in window) addEventListener("scrollend", settle, {once:true}); else setTimeout(settle, 1200);
+      history.replaceState(null, "", link.getAttribute("href"));
+    });
+    const toContents = root.querySelector(".ck-to-contents");
+    if (contents && toContents && "IntersectionObserver" in window) {
+      this.contentsWatch?.disconnect();
+      this.contentsWatch = new IntersectionObserver(([entry]) => { toContents.hidden = entry.isIntersecting || entry.boundingClientRect.top > 0; });
+      this.contentsWatch.observe(contents);
+    }
+    if (contents && matchMedia("(min-width:900px)").matches) contents.querySelector("details").open = true;
     const anchorOK = /^block-\d+$/.test(anchor);
     const target = anchorOK ? root.querySelector('[data-block="'+anchor+'"]') : null;
     if (target) {

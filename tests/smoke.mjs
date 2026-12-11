@@ -71,6 +71,33 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const tops = await folio.locator(".ck-briefs").first().locator(".ck-brief").evaluateAll(cards => cards.slice(0, 2).map(card => Math.round(card.getBoundingClientRect().top)));
       if (tops.length < 2 || (size === "desktop") !== (tops[0] === tops[1])) problems.push(size + " " + route + ": brief cards are not laid out for this screen");
     }
+    if (pageNo === 1) {
+      // The motto and its translation are two lines; labels sit on their own line; table names never break.
+      if (await folio.locator(".edition-intro .motto span").count() !== 2) problems.push(size + " " + route + ": motto is not split from its translation");
+      const labels = await folio.locator(".ck-label").evaluateAll(els => els.length && els.every(el => getComputedStyle(el).display === "block"));
+      if (!labels) problems.push(size + " " + route + ": Chaser and Sources labels run into their text");
+      // A name on one line is no taller than one line of its row's other cells would allow.
+      const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => {
+        const range = document.createRange(); range.selectNodeContents(cell);
+        const rects = [...range.getClientRects()].filter(r => r.width > 1);
+        // A second line starts below the bottom of the first; the raised ● sits within the first.
+        return Math.max(...rects.map(r => r.top)) >= Math.min(...rects.map(r => r.bottom)) - 1;
+      }).map(cell => cell.textContent.trim()));
+      if (broken.length) problems.push(`${size} ${route}: table name(s) break across lines: ${broken.join(", ")}`);
+      // The contents list jumps straight to a story further down.
+      const jump = folio.locator(".ck-contents a", {hasText: "Battler"});
+      if (!(await jump.isVisible())) await folio.locator(".ck-contents summary").click();
+      await jump.click();
+      // Wait for the scroll to settle: a long smooth scroll can outlast a fixed pause.
+      for (let last = -1, i = 0; i < 20; i++) { await page.waitForTimeout(300); const y = await page.evaluate(() => scrollY); if (y === last) break; last = y; }
+      const top = await folio.locator("h2", {hasText: "Battler"}).evaluate(el => el.getBoundingClientRect().top);
+      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)}, hash ${await page.evaluate(() => location.hash)}, scrollY ${await page.evaluate(() => Math.round(scrollY))})`);
+    }
+    // No picture sits beside text: none floats, and a card's picture comes before its text.
+    const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
+    if (floated) problems.push(`${size} ${route}: ${floated} picture(s) still float beside text`);
+    const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.firstElementChild?.matches(".edition-plate")).length);
+    if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {
       for (const image of images) image.loading = "eager";
       await Promise.all(images.map(image => image.decode().catch(() => {})));

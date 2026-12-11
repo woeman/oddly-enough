@@ -1,0 +1,87 @@
+/* Layout for every Cedent edition written as blocks (plain text laid out by js/news.js).
+   Shared by all such editions, so a new edition looks right with no stylesheet of its own.
+   Pictures never sit beside text; labels, quotes and tables are set the same way every time. */
+.edition-intro, .block-edition { max-width: 76ch; margin-inline: auto; }
+.edition-intro { text-align: center; border-block-end: 3px double var(--rule); font-style: italic; }
+.block-edition { display: flow-root; color: var(--ink); container-type: inline-size; }
+.block-edition :is(h2,h3,.ck-kicker) { clear: both; }
+.block-edition :is(h2,h3) { line-height: 1.12; text-wrap: pretty; margin: 1em 0 .35em; }
+.block-edition h2 { font-size: clamp(1.65rem,3.4vw,2.6rem); }
+.block-edition h3 { font-size: clamp(1.4rem,2.4vw,2rem); }
+.ck-kicker { border-top: 1px solid var(--hair); padding-top: 1em; }
+.ck-kicker, .byline { font: 700 .78rem/1.45 var(--label); letter-spacing: .04em; }
+.ck-deck, .ck-note { font-style: italic; }
+.block-edition a { color: inherit; }
+/* Pictures never sit beside text: each one is a block of its own, above the text it goes with. */
+.edition-plate { margin: 1.1rem 0 1.4rem; }
+.edition-plate.spot { float: none; width: auto; }
+.edition-plate.spot img { --cap: 22rem; }
+.edition-plate.wide { clear: both; text-align: center; }
+/* Each picture knows its shape before it loads (--w and --h come from the edition), so the page never jumps:
+   it is as wide as the column allows, but no taller than --cap. */
+.edition-plate img { display: block; --cap: 22rem; aspect-ratio: var(--w, 4) / var(--h, 3); width: min(100%, calc(var(--cap) * var(--w, 4) / var(--h, 3))); height: auto; margin-inline: auto; }
+.edition-plate.wide img { --cap: 29rem; }
+.edition-plate figcaption { font: italic .86rem/1.4 var(--serif); margin-top: .45rem; }
+.ck-table { overflow-x: auto; }
+/* A small plate that leads straight into a table sits centred above it rather than squeezing it. */
+.ck-table table { border-collapse: collapse; width: 100%; }
+.ck-table :is(td,th) { padding: .4em; border-bottom: 1px solid var(--hair); text-align: start; }
+.block-edition dt { font-weight: bold; }
+.block-edition dd { margin: 0 0 .6em; }
+@media(max-width:600px) {
+ .block-edition { overflow-wrap: anywhere; }
+ .block-edition blockquote { margin-inline: .6rem; }
+}
+/* Stories keep a readable measure; their wide plates may spread to the width of the page. */
+.ck-story { max-width: 76ch; margin-inline: auto; }
+/* Short illustrated items (market figures, quotes, briefs) sit side by side as cards. */
+.ck-briefs { clear: both; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%,17rem),1fr)); gap: 1.2rem 2rem; margin: 1.4rem auto 1.8rem; }
+.ck-brief { display: flow-root; min-width: 0; border-top: 1px solid var(--hair); padding-top: .55rem; }
+.ck-brief :is(h2,h4) { font-size: clamp(1.2rem,1.7vw,1.5rem); line-height: 1.15; margin: .25em 0 .45em; }
+.ck-brief .ck-kicker { border-top: 0; padding-top: 0; margin-top: .2rem; }
+.ck-brief .edition-plate { margin: .35rem 0 .8rem; }
+.ck-brief .edition-plate.spot img { --cap: 11rem; }
+.ck-brief p { margin: 0 0 .55em; }
+.ck-brief ul { padding-left: 1.1rem; margin: .3em 0; }
+@media(min-width:900px) {
+ .block-edition { max-width: 68rem; }
+ .ck-story .edition-plate.wide { width: min(60rem,100cqi); margin-inline: calc((100% - min(60rem,100cqi)) / 2); }
+ .edition-plate.wide img { --cap: 34rem; }
+ .ck-story .edition-plate.spot img { --cap: 26rem; }
+ .ck-brief .edition-plate.spot img { --cap: 12rem; }
+}
+/* An overheard quote's speaker goes on a line of their own, under the quote. */
+.block-edition q + span { display: block; margin-top: .2em; font-size: .88em; font-style: italic; opacity: .85; }
+.block-edition q + span::before { content: "\2014\00a0"; }
+/* Labels such as Chaser and Sources sit on their own line above their text. */
+.block-edition .ck-label { display: block; margin-bottom: .2em; font: 700 .74rem/1.4 var(--label); font-style: normal; letter-spacing: .08em; text-transform: uppercase; }
+/* Long stories breathe: a clear gap between paragraphs, and source notes set a little smaller. */
+.block-edition p { margin: 0 0 1.05em; line-height: 1.62; }
+.block-edition .ck-note { font-size: .92em; }
+/* Tables: the first column (a name such as Fed or RBA) never breaks inside a word. */
+.ck-table :is(td,th):first-child { white-space: nowrap; padding-inline-end: .9em; }
+/* The ● that marks a real, sourced figure is a small raised mark, not a bullet in the sentence. */
+.block-edition .real { font-size: .55em; vertical-align: .5em; margin-inline: .12em .05em; opacity: .7; white-space: nowrap; }
+/* The masthead block: motto, its translation, the date line, then the standfirst, each on its own line. */
+.edition-intro { padding-bottom: 1.1rem; margin-bottom: 1.4rem; }
+.edition-intro p { margin: 0 0 .7rem; }
+.edition-intro .motto span { display: block; }
+.edition-intro .motto span:first-child { font-size: 1.15em; letter-spacing: .02em; }
+.edition-intro .motto .motto-en { font-size: .9em; opacity: .8; }
+.edition-intro .datebar { font: 600 .72rem/1.5 var(--label); font-style: normal; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.edition-intro .standfirst { font-size: 1.05em; }
+/* Stories in this section: a list that jumps straight to each one, and a button back to it. */
+.ck-contents { max-width: 68rem; margin: 0 auto 1.6rem; border-block: 1px solid var(--hair); scroll-margin-top: 5.5rem; }
+.ck-contents summary { display: flex; justify-content: space-between; align-items: center; min-height: 44px; cursor: pointer; font: 700 .8rem/1.3 var(--label); letter-spacing: .05em; text-transform: uppercase; }
+.ck-contents summary span { font-weight: 500; text-transform: none; letter-spacing: 0; opacity: .75; }
+.ck-contents ol { margin: 0 0 .9rem; padding-left: 1.4rem; columns: 2 18rem; column-gap: 2.5rem; }
+.ck-contents li { break-inside: avoid; margin: 0 0 .45rem; line-height: 1.35; }
+.ck-contents a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.block-edition [data-block] { scroll-margin-top: 5.5rem; }
+.ck-to-contents { position: fixed; z-index: 30; right: 14px; bottom: calc(78px + env(safe-area-inset-bottom)); padding: .55rem .95rem; border-radius: 999px; background: var(--ink); color: var(--paper, #f6f0e2) !important; font: 700 .78rem/1 var(--label); letter-spacing: .04em; text-decoration: none; box-shadow: 0 3px 12px #0004; }
+.ck-to-contents[hidden] { display: none; }
+@media(min-width:701px) { .ck-to-contents { bottom: 24px; right: 24px; } }
+@media(max-width:600px) {
+ .ck-brief .edition-plate.spot img { --cap: 15rem; }
+ .ck-contents ol { columns: 1; }
+}

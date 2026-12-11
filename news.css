@@ -556,7 +556,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 /* ---------- News tabs ---------- */
 #newsView .news-tabs {
   position: sticky; top: 0; z-index: 20; margin: 0 0 14px;
-  background: color-mix(in srgb, var(--news-deep) 92%, transparent);
+  background: var(--news-deep); /* solid, so the story never shows through as it scrolls under */
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border: 1px solid var(--news-line); border-top: 3px double var(--news-amber);
   box-shadow: 0 10px 24px -18px #000;
