@@ -82,8 +82,8 @@
 .ck-stories-label::after { content: " \25BE"; }
 .ck-stories details[open] .ck-stories-label::after { content: " \25B4"; }
 .ck-stories-now { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: italic .95rem/1.2 var(--serif); }
-.ck-stories-list { margin: 0; padding: .3rem clamp(13px,3vw,42px) .9rem; list-style: none; max-height: calc(100dvh - var(--ck-stick, 0px) - 60px); overflow-y: auto; overscroll-behavior: contain; columns: 2 20rem; column-gap: 2.5rem; }
-.ck-stories-list > li { break-inside: avoid; margin: 0 0 .7rem; }
+.ck-stories-list { margin: 0; padding: .3rem clamp(13px,3vw,42px) .9rem; list-style: none; max-height: calc(100dvh - var(--ck-stick, 0px) - 60px); overflow: hidden auto; overscroll-behavior: contain; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); column-gap: 2.5rem; align-items: start; }
+.ck-stories-list > li { min-width: 0; margin: 0 0 .7rem; }
 .ck-stories-page { display: block; padding: .35rem 0; font: 700 .7rem/1.3 var(--label); letter-spacing: .1em; text-transform: uppercase; color: #e4c98f !important; text-decoration: none; }
 .ck-stories-list ol { margin: 0; padding: 0; list-style: none; }
 .ck-stories-list ol a { display: block; padding: .42rem 0 .42rem .7rem; border-left: 2px solid #ffffff22; color: #f7efdd !important; text-decoration: none; font: .95rem/1.3 var(--serif); }
@@ -155,7 +155,8 @@
  .ck-brief :is(h2,h4) { font-size: 1.12rem; }
  .edition-intro { padding-bottom: .7rem; margin-bottom: .9rem; }
  .edition-intro p { margin-bottom: .45rem; }
- .ck-stories-list { columns: 1; }
+ /* Leave the phone's bottom bar (56px and the safe area) in view under the open list. */
+ .ck-stories-list { grid-template-columns: 1fr; max-height: calc(100dvh - var(--ck-stick, 0px) - 44px - 72px - env(safe-area-inset-bottom)); }
 }
 /* A longer item in a run of cards (a rates table, the letters) spans the whole row. */
 .ck-brief.ck-wide { grid-column: 1 / -1; }

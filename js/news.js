@@ -405,7 +405,11 @@ function storiesHTML(pages, section, id) {
   const cut = text => text.length > 72 ? text.slice(0, 70).replace(/\s+\S*$/, "") + "…" : text;
   const href = (n, index) => `#news/cedent/${encodeURIComponent(id)}/${n}/block-${index}`;
   const groups = pages.map(pg => {
-    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || colophon(block));
+    // List the stories in the order the page shows them (short cards are grouped, figures first).
+    const shown = new Map();
+    for (const match of String(pg.html || "").matchAll(/\bid="block-(\d+)"/g)) if (!shown.has(+match[1])) shown.set(+match[1], shown.size);
+    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || colophon(block))
+      .map((item, at) => [shown.get(item[0]) ?? Infinity, at, item]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(entry => entry[2]);
     if (!items.length) return "";
     const here = pg.n === section.n;
     return `<li${here ? ' class="here"' : ""}><a class="ck-stories-page" href="#news/cedent/${encodeURIComponent(id)}/${pg.n}"${here ? ' aria-current="page"' : ""}>${esc(pg.shortTitle || pg.title)}</a><ol>${items.map(([index, block]) =>
@@ -554,10 +558,8 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
       const edition = await getJSON(`./data/cedent/${illustrated && metadata.layout !== "blocks" ? "press/" : ""}${encodeURIComponent(metadata.id)}.json`);
       if (!active()) return;
       if (metadata.layout === "blocks") {
-        for (const section of edition.pages) {
-          section.stories = storiesHTML(edition.pages, section, metadata.id);
-          section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
-        }
+        for (const section of edition.pages) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates)}</div>`;
+        for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);
       else readerHTML(view, ced, edition, page, anchor);
