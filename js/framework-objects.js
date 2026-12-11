@@ -170,7 +170,7 @@ function geopol(def, data) {
   </svg><ol class="fo-bearings">${legend}</ol></div>`;
 }
 
-function nash(payoffs) {
+export function nash(payoffs) {
   // Cells: [A move][B move], 0 = cooperate, 1 = defect.
   const cell = (a, b) => payoffs[[["Both cooperate", "B acts alone"], ["A acts alone", "Both defect"]][a][b]] || [0, 0];
   const out = [];

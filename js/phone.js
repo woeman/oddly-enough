@@ -49,7 +49,7 @@
   const spots = [
     // [view, which sub-view (or null), where the button goes, its label]
     ['#newsView', 'dashboard', '.desk-figures', 'Charts, glossary and the archive', '.desk-figures'],
-    ['#newsView', 'frameworks', '.lens-reading', 'Read the full take', '.lens-stage'],
+    // Frameworks has its own "Read the deep read" link (js/phone-frameworks.js).
   ];
   const open = new Set();
   function place() {
