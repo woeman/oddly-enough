@@ -1,0 +1,257 @@
+/* FRAMEWORKS on phones (js/phone-frameworks.js): a story row, one lens strip, a titled instrument
+   and its reading. Everything here is scoped to pf-* (layout) and pi-* (instruments) classes, so
+   Prism's own drawing and the desktop page are untouched. */
+#newsView :is(.pf-head, .pf-title, .pi-wrap, .pf-reading) { display:none; }
+
+@media screen and (max-width:700px) {
+  #newsView[data-news-view="frameworks"] {
+    --pf-ink:#183b38; --pf-ink-2:#4a5d5a; --pf-brass:#a8803c; --pf-brass-lt:#e2c88f;
+    --pf-rule:#d3c8ae; --pf-maroon:#8a3a35; --pf-cream:#f7f1e4; --pf-card:#fbf7ee; --pf-label:#8a5a3c;
+  }
+  html[data-theme] main#newsView[data-news-view="frameworks"] { padding-inline:16px; }
+  #newsView[data-news-view="frameworks"]::before { content:none !important; display:none !important; }
+
+  /* The old two rows, the verdict strip and the per-lens eyebrow give way to the layout below. */
+  #newsView[data-news-view="frameworks"] :is(.fw-bar, .fw-verdict, .fw-eyebrow-row, .lens-reading, .phone-more) { display:none !important; }
+  #newsView .lens-stage.has-pi :is(.lens-left, .lens-copy .lens-points, .fw-missing) { display:none !important; }
+  #newsView[data-news-view="frameworks"]:not([data-pf-deep]) .fw-deep { display:none !important; }
+  html body #newsView[data-news-view="frameworks"][data-pf-deep] .frameworks-page .fw-deep { display:grid !important; }
+
+  /* ---------- Story row, short version, lens strip ---------- */
+  #newsView .pf-head { display:block; position:relative; margin:4px 0 0; color:var(--pf-ink); }
+  #newsView .pf-storyrow { position:relative; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  #newsView .pf-story { position:static; min-width:0; }
+  #newsView .pf-head summary { list-style:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  #newsView .pf-head summary::-webkit-details-marker { display:none; }
+  #newsView .pf-story summary { display:flex; align-items:center; gap:.7rem; min-height:44px; min-width:0; }
+  #newsView .pf-k { flex:none; font:500 .6875rem/1 ui-monospace,monospace; letter-spacing:.18em; text-transform:uppercase; color:var(--pf-ink-2); }
+  #newsView .pf-story b { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font:700 1.375rem/1.15 Georgia,serif; color:var(--pf-ink); }
+  #newsView .pf-chev { flex:none; width:12px; height:12px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; transition:transform .2s; }
+  #newsView .pf-head details[open] > summary .pf-chev { transform:rotate(180deg); }
+  #newsView .pf-brief { flex:none; display:inline-flex; align-items:center; gap:.4rem; min-height:44px; padding:0 .85rem; border:1px solid var(--pf-rule); border-radius:4px;
+    background:var(--pf-card); color:var(--pf-ink); font:650 .9375rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; cursor:pointer; }
+  #newsView .pf-brief svg { width:10px; height:14px; fill:var(--pf-brass); }
+  #newsView .pf-line { margin:.1rem 0 .8rem; font:700 1.4375rem/1.24 Georgia,serif; letter-spacing:-.012em; color:var(--pf-ink); text-wrap:pretty; }
+
+  #newsView .pf-lenses { position:relative; display:flex; align-items:center; gap:6px; padding:6px 0; border-block:1px solid var(--pf-rule); }
+  #newsView .pf-strip { flex:1; min-width:0; display:grid; grid-template-columns:repeat(3,auto); gap:2px; }
+  #newsView .pf-strip a { display:flex; align-items:center; justify-content:center; gap:5px; min-width:0; min-height:44px; padding:0 5px; border-radius:4px;
+    color:var(--pf-ink); font:700 .875rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-decoration:none; white-space:nowrap; }
+  #newsView .pf-strip a span { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+  #newsView .pf-strip a[aria-current] { background:var(--pf-ink); color:var(--pf-cream); }
+  #newsView .pf-fit { flex:none; width:8px; height:8px; fill:none; stroke:var(--pf-brass); stroke-width:1.4; }
+  #newsView .pf-fit-blazing, #newsView .pf-fit .pf-fit-half { fill:var(--pf-brass); }
+  #newsView .pf-fit .pf-fit-half { stroke:none; }
+  #newsView .pf-strip [aria-current] > .pf-fit { stroke:var(--pf-brass-lt); }
+  #newsView .pf-strip [aria-current] > .pf-fit-blazing, #newsView .pf-strip [aria-current] > .pf-fit .pf-fit-half { fill:var(--pf-brass-lt); }
+  #newsView .pf-all { position:static; flex:none; padding-left:8px; border-left:1px solid var(--pf-rule); }
+  #newsView .pf-all summary { display:flex; align-items:center; gap:.4rem; min-height:44px; padding:0 2px 0 2px; white-space:nowrap;
+    font:400 .875rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--pf-ink); }
+  #newsView .pf-menu { position:absolute; z-index:40; left:0; right:0; top:calc(100% + 4px); display:grid; gap:2px; padding:6px; border:1px solid var(--pf-rule); border-radius:6px;
+    background:var(--pf-card); box-shadow:0 10px 28px #1c2b2a33; }
+  #newsView .pf-menu a { display:flex; align-items:center; gap:.6rem; min-height:44px; padding:.35rem .6rem; border-radius:4px; color:var(--pf-ink); text-decoration:none; }
+  #newsView .pf-menu a[aria-current] { background:color-mix(in srgb,var(--pf-ink) 10%,transparent); }
+  #newsView .pf-menu a b { font:700 1rem/1.2 Georgia,serif; }
+  #newsView .pf-menu a span, #newsView .pf-menu a i { min-width:0; font:italic .875rem/1.3 Georgia,serif; color:var(--pf-ink-2); }
+  #newsView .pf-menu-lenses a { display:grid; grid-template-columns:5.6rem 1fr auto; }
+  #newsView .pf-menu .pf-fit { width:10px; height:10px; }
+  #newsView .pf-legend { display:grid; gap:4px; margin:4px 0 0; padding:.55rem .6rem .3rem; border-top:1px solid var(--pf-rule); font:.8125rem/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--pf-ink-2); }
+  #newsView .pf-legend span { display:flex; align-items:center; gap:.5rem; }
+
+  /* ---------- Lens name, descriptor and i; the instrument straight underneath ---------- */
+  #newsView .lens-stage { gap:.55rem; margin-top:.2rem; }
+  #newsView .pf-title { order:-1; position:relative; display:flex; align-items:center; gap:.75rem; margin:.35rem 0 0; color:var(--pf-ink); }
+  #newsView .pf-title h2 { margin:0; font:700 1.75rem/1.1 Georgia,serif; letter-spacing:-.012em; color:var(--pf-ink); }
+  #newsView .pf-title > i { flex:1; min-width:0; font:italic 1rem/1.2 Georgia,serif; color:var(--pf-ink-2); }
+  html body #newsView .pf-title .fw-info { position:static; margin:0 -8px 0 auto; }
+  html body #newsView .pf-title .fw-info > summary { display:grid; place-items:center; width:44px; height:44px; margin:0; padding:0; border:0; border-radius:0; background:none; box-shadow:none; }
+  html body #newsView .pf-title .fw-info > summary span { display:grid; place-items:center; width:26px; height:26px; border:1.3px solid var(--pf-ink-2); border-radius:50%;
+    background:transparent; color:var(--pf-ink); font:italic 600 .875rem/1 Georgia,serif; }
+  html body #newsView .pf-title .fw-info[open] > summary span { background:var(--pf-ink); color:var(--pf-cream); border-color:var(--pf-ink); }
+  html body #newsView .pf-title .fw-info > div { position:absolute; z-index:35; left:0; right:0; top:calc(100% + 6px); width:auto; max-width:none; transform:none; }
+  #newsView .pi-wrap { order:4; display:block; }
+
+  /* ---------- The reading: rule, category, title, text ---------- */
+  #newsView .pf-reading { order:20; display:block; margin-top:.6rem; padding-top:.9rem; border-top:1px solid var(--pf-rule); color:#22302e; }
+  #newsView .pf-cat { margin:0 0 .35rem; font:500 .75rem/1.35 ui-monospace,monospace; letter-spacing:.16em; text-transform:uppercase; color:var(--pf-label); }
+  #newsView .pf-h { margin:0 0 .5rem; font:700 1.5625rem/1.16 Georgia,serif; letter-spacing:-.01em; color:var(--pf-ink); text-wrap:balance; }
+  #newsView .lens-stage:is([data-shape="signal"],[data-shape="geopol"],[data-shape="macro"],[data-shape="behav"]) .pf-h { font-size:1.3125rem; line-height:1.22; }
+  #newsView .pf-h span { margin-left:.3rem; font:400 .8125rem/1 ui-monospace,monospace; letter-spacing:.02em; color:var(--pf-ink-2); white-space:nowrap; }
+  #newsView .pf-reading > p:not(.pf-cat) { margin:0 0 .8rem; font:400 1.125rem/1.55 Georgia,serif; color:#22302e; }
+  #newsView .pf-reading .fw-question { font-style:italic; }
+  #newsView .pf-deep-link { display:inline-flex; align-items:center; gap:.35rem; min-height:44px; padding:0; border:0; background:none; cursor:pointer;
+    color:var(--pf-ink); font:700 .9375rem/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:6px; }
+  #newsView .pf-reading .fw-fusion-read { margin-top:.2rem; }
+  #newsView .pf-reading .fw-fusion-read li button { color:var(--pf-ink); }
+  /* The last line clears the dock and the phone's home bar. */
+  #newsView[data-news-view="frameworks"] .frameworks-page { padding-bottom:calc(1.5rem + env(safe-area-inset-bottom)); }
+
+  /* ---------- Instruments: shared ---------- */
+  #newsView .pi { color:#1e2c2a; }
+  #newsView .pi-svg { display:block; width:100%; height:auto; overflow:visible; }
+  #newsView .pi-hit { fill:transparent; stroke:none; }
+  #newsView .pi .fo-part { cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  #newsView .pi button { font-family:inherit; }
+  #newsView .pi-seg { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:2px; margin-top:.5rem; padding-top:.5rem; border-top:1px solid #d7c9a8; }
+  #newsView .pi-seg button { min-height:44px; padding:0 .25rem; border:0; border-radius:3px; background:transparent; color:#2c3a38; cursor:pointer;
+    font:500 .875rem/1.15 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  #newsView .pi-seg button[aria-pressed="true"] { background:var(--pf-ink); color:var(--pf-cream); font-weight:700; }
+  #newsView .pi-needle { transform-box:view-box; transition:transform .55s cubic-bezier(.3,1.35,.5,1); }
+  @media (prefers-reduced-motion: reduce) { #newsView .pi-needle { transition:none; } }
+
+  /* Ethos: an engraved triangle on ivory with a fine grid */
+  #newsView .pi-plate { padding:10px 10px 8px; border:1px solid #b9a77f; border-radius:4px; background:linear-gradient(#fbf6e8,#f2e9d4);
+    box-shadow:inset 0 0 0 3px #f9f3e4, inset 0 0 0 4px #cdbb92; }
+  #newsView .pi-tri { fill:#e1e7d3; }
+  #newsView .pi-hatch { fill:none; stroke:#97ab93; stroke-width:.7; }
+  #newsView .pi-tri-edge { fill:none; stroke:#2f5a50; stroke-width:1.4; stroke-linejoin:round; }
+  #newsView .pi-spoke { stroke:#2f5a50; stroke-width:1; stroke-dasharray:3 3; opacity:.3; }
+  #newsView .pi-corner.is-on .pi-spoke { opacity:.95; stroke-width:1.3; }
+  #newsView .pi-vertex { fill:#fbf6e8; stroke:#2f5a50; stroke-width:1.5; }
+  #newsView .pi-corner.is-on .pi-vertex { fill:#1f4a43; }
+  #newsView .pi-corner-name { font:700 15px Georgia,serif; fill:#1e2c2a; }
+  #newsView .pi-corner.is-on .pi-corner-name { fill:#1f4a43; text-decoration:underline; }
+  #newsView .pi-corner-who { font:italic 12.5px Georgia,serif; fill:#56605c; }
+  #newsView .pi-weight-ring { fill:#fbf6e8; stroke:#1f4a43; stroke-width:1.5; }
+  #newsView .pi-weight { fill:#1f4a43; }
+
+  /* Signal: a brass wire on dark green enamel */
+  #newsView .pi-enamel { padding:12px 14px; border:2px solid #0e221f; border-radius:6px;
+    background:radial-gradient(circle at 9px 9px,#c8a45a 0 2.2px,transparent 3px), radial-gradient(circle at calc(100% - 9px) 9px,#c8a45a 0 2.2px,transparent 3px),
+      radial-gradient(circle at 9px calc(100% - 9px),#c8a45a 0 2.2px,transparent 3px), radial-gradient(circle at calc(100% - 9px) calc(100% - 9px),#c8a45a 0 2.2px,transparent 3px),
+      linear-gradient(160deg,#22453d,#173530 60%,#122b27);
+    box-shadow:inset 0 0 0 1px #3d6157, inset 0 0 0 5px #17332e, inset 0 0 0 6px #8a744066; }
+  #newsView .pi-wire { margin:0; padding:0; list-style:none; }
+  #newsView .pi-wire li { position:relative; }
+  #newsView .pi-wire li::before { content:""; position:absolute; left:21px; top:0; bottom:0; width:3px; margin-left:-1.5px; background:linear-gradient(90deg,#8a6a2f,#d6b36a,#8a6a2f); }
+  #newsView .pi-wire li:first-child::before { top:50%; }
+  #newsView .pi-wire li:last-child::before { bottom:50%; }
+  #newsView .pi-contact-row { position:relative; display:grid; grid-template-columns:42px minmax(0,1fr); align-items:center; gap:10px; width:100%; min-height:76px;
+    padding:10px 4px 10px 0; border:0; background:none; color:inherit; text-align:left; cursor:pointer; }
+  #newsView .pi-wire li + li .pi-contact-row::after { content:""; position:absolute; left:52px; right:4px; top:0; height:1px; background:#3a5c53; }
+  #newsView .pi-contact { position:relative; z-index:1; justify-self:center; width:28px; height:28px; border-radius:50%;
+    background:radial-gradient(circle at 40% 35%,#8fa39a,#3d5650 60%,#2a3f3a); box-shadow:0 0 0 3px #b8934a, 0 0 0 4px #4d3e1f, 0 2px 4px #0009; transition:box-shadow .3s, background .3s; }
+  #newsView .pi-contact-row.is-on .pi-contact { background:radial-gradient(circle at 40% 35%,#fff6d0,#f0c560 55%,#b88a2a); box-shadow:0 0 0 3px #d9b061, 0 0 0 4px #4d3e1f, 0 0 16px 5px #f2c45f88; }
+  #newsView .pi-sig small { display:block; margin-bottom:.3rem; font:500 .6875rem/1.2 ui-monospace,monospace; letter-spacing:.2em; text-transform:uppercase; color:#b7c2b5; }
+  #newsView .pi-sig > span { display:block; font:400 1.125rem/1.3 Georgia,serif; color:#eef0e4; }
+  #newsView .pi-contact-row.is-on .pi-sig small { color:#e9c47c; }
+  #newsView .pi-contact-row.is-on .pi-sig > span { color:#fff3d6; }
+
+  /* Spectrum: an ivory tuning dial in dark wood with a brass pivot */
+  #newsView .pi-wood { padding:12px; border-radius:6px;
+    background:radial-gradient(circle at 8px 8px,#d9c08a 0 2px,transparent 2.8px), radial-gradient(circle at calc(100% - 8px) 8px,#d9c08a 0 2px,transparent 2.8px),
+      radial-gradient(circle at 8px calc(100% - 8px),#d9c08a 0 2px,transparent 2.8px), radial-gradient(circle at calc(100% - 8px) calc(100% - 8px),#d9c08a 0 2px,transparent 2.8px),
+      repeating-linear-gradient(100deg,#0000 0 7px,#0000000d 7px 9px), linear-gradient(135deg,#5d3521,#3b2014 45%,#4d2a19);
+    box-shadow:inset 0 0 0 1px #7a4c30, inset 0 0 0 3px #2a160d, 0 2px 6px #0003; }
+  #newsView .pi-face { padding:8px 6px 4px; border-radius:3px; background:radial-gradient(120% 100% at 50% 100%,#fcf7ea,#efe5cd); box-shadow:inset 0 0 0 1px #c5b48d, inset 0 2px 8px #0002; }
+  #newsView .pi-minor line { stroke:#3d4a47; stroke-width:1; }
+  #newsView .pi-arc { fill:none; stroke-width:9; }
+  #newsView .pi-arc-inner { fill:none; stroke:#c9bb98; stroke-width:1; }
+  #newsView .pi-mark-dot { fill:#fbf5e6; stroke:#33403d; stroke-width:1.6; }
+  #newsView .pi-mark.is-on .pi-mark-dot { fill:#1f4a43; stroke:#fbf5e6; stroke-width:2; }
+  #newsView .pi-end { font:500 10px ui-monospace,monospace; letter-spacing:.16em; fill:#4a5552; }
+  #newsView .pi-needle path { fill:#22302e; }
+  #newsView .pi-hub { stroke:#6b4f1d; stroke-width:1; }
+  #newsView .pi-dial-label { font:700 19px Georgia,serif; fill:#1e2c2a; }
+
+  /* Geopol: an engraved compass on a pale map grid */
+  #newsView .pi-map { padding:6px; border:1px solid #9aa98f; border-radius:4px;
+    background:linear-gradient(#cfd8c4 1px,transparent 1px) 0 0/22px 22px, linear-gradient(90deg,#cfd8c4 1px,transparent 1px) 0 0/22px 22px, #eaefe0;
+    box-shadow:inset 0 0 0 3px #eef2e6, inset 0 0 0 4px #b6c2a8; }
+  #newsView .pi-contour { fill:none; stroke:#9fae96; stroke-width:.8; }
+  #newsView .pi-bezel { fill:#c9a65e; stroke:#7a5c26; stroke-width:1.2; }
+  #newsView .pi-dial { stroke:#8f7740; stroke-width:1; }
+  #newsView .pi-ring-thin { fill:none; stroke:#b9ad8c; stroke-width:.8; }
+  #newsView .pi-ticks line { stroke:#5d5a48; stroke-width:.8; }
+  #newsView .pi-nesw { font:700 11px Georgia,serif; fill:#3c4a44; }
+  #newsView .pi-rose-a { fill:#56715a; }
+  #newsView .pi-rose-b { fill:#a9b99a; }
+  #newsView .pi-rose-short { opacity:.8; }
+  #newsView .pi-leader { fill:none; stroke:#3c4a44; stroke-width:1; }
+  #newsView .pi-pin { fill:#fbf8ee; stroke:#2b3a35; stroke-width:1.4; }
+  #newsView .pi-bearing.is-on .pi-pin { fill:#1f4a43; }
+  #newsView .pi-tag { fill:transparent; stroke:none; }
+  #newsView .pi-bearing.is-on .pi-tag { fill:#1f3d39; }
+  #newsView .pi-tag-text { font:700 15px Georgia,serif; fill:#1e2c2a; }
+  #newsView .pi-bearing.is-on .pi-tag-text { fill:#f4efe0; }
+  #newsView .pi-needle-compass path { fill:#1f3d39; }
+  #newsView .pi-needle-compass .pi-needle-tip { fill:#3d7268; }
+
+  /* Macro: a drafting grid, labelled axes, the previous curve dashed, a policy lever */
+  #newsView .pi-draft { padding:8px 8px 6px; border:1px solid #b5b29d; border-radius:3px;
+    background:linear-gradient(#e2e5d9 1px,transparent 1px) 0 0/12px 12px, linear-gradient(90deg,#e2e5d9 1px,transparent 1px) 0 0/12px 12px, #fcfbf5;
+    box-shadow:inset 0 0 0 3px #fcfbf5, inset 0 0 0 4px #cfcab3; }
+  #newsView .pi-axis { fill:none; stroke:#2b3533; stroke-width:1.3; }
+  #newsView .pi-arrowhead { fill:none; stroke:#2b3533; stroke-width:1.4; stroke-linejoin:round; }
+  #newsView .pi-axis-label { font:italic 13px Georgia,serif; fill:#3a4644; }
+  #newsView .pi-guide { fill:none; stroke:#7b8682; stroke-width:.8; stroke-dasharray:3 3; }
+  #newsView .pi-line { fill:none; stroke-width:2.4; stroke-linecap:round; }
+  #newsView .pi-ad .pi-line { stroke:#2f6a73; }
+  #newsView .pi-as .pi-line { stroke:#b5782f; }
+  #newsView .pi-curve.is-on .pi-line { stroke-width:3.8; }
+  #newsView .pi-prev { fill:none; stroke:#7b8682; stroke-width:1.4; stroke-dasharray:5 4; }
+  #newsView .pi-hitline { fill:none; stroke:transparent; stroke-width:28; }
+  #newsView .pi-curve-label { font:600 11px ui-monospace,monospace; fill:#3a4644; }
+  #newsView .pi-faint { opacity:.6; }
+  #newsView .pi-shift { fill:none; stroke:#2f6a73; stroke-width:1.6; }
+  #newsView .pi-eq { fill:#1e2c2a; }
+  #newsView .pi-eq-old { fill:#fcfbf5; stroke:#6c7774; stroke-width:1.3; }
+  #newsView .pi-divider { stroke:#d6d2bd; stroke-width:1; }
+  #newsView .pi-lever-cap { font:500 9.5px ui-monospace,monospace; letter-spacing:.16em; fill:#4a5552; }
+  #newsView .pi-lever-label { font:400 11.5px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; fill:#3a4644; }
+  #newsView .pi-slot { fill:#d9d5c4; stroke:#8e8a78; stroke-width:.8; }
+  #newsView .pi-tick { stroke:#8e8a78; stroke-width:1; }
+  #newsView .pi-knob { fill:#c39a4e; stroke:#6e5420; stroke-width:1; }
+  #newsView .pi-knob-line { stroke:#6e5420; stroke-width:1; }
+  #newsView .pi-lever.is-on .pi-knob { stroke:#1e2c2a; stroke-width:1.6; filter:drop-shadow(0 0 4px #c39a4e); }
+  #newsView .pi-note { margin:0 4px; font:400 .6875rem/1.4 ui-monospace,monospace; color:#4a5552; }
+
+  /* Behav: four segmented meters on a dark instrument panel */
+  #newsView .pi-panel { padding:10px 10px 10px; border:2px solid #0d1513; border-radius:6px;
+    background:radial-gradient(circle at 8px 8px,#a68a52 0 2px,transparent 2.8px), radial-gradient(circle at calc(100% - 8px) 8px,#a68a52 0 2px,transparent 2.8px),
+      radial-gradient(circle at 8px calc(100% - 8px),#a68a52 0 2px,transparent 2.8px), radial-gradient(circle at calc(100% - 8px) calc(100% - 8px),#a68a52 0 2px,transparent 2.8px),
+      repeating-linear-gradient(#0000 0 2px,#ffffff06 2px 3px), linear-gradient(#233430,#18241f);
+    box-shadow:inset 0 0 0 1px #3a4a44; }
+  #newsView .pi-panel-head { display:flex; justify-content:space-between; margin:2px 6px 10px; font:500 .6875rem/1 ui-monospace,monospace; letter-spacing:.16em; text-transform:uppercase; color:#b4bfb3; }
+  #newsView .pi-meters { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:auto auto auto; gap:6px 3px; }
+  #newsView .pi-meter { grid-row:span 3; display:grid; grid-template-rows:subgrid; justify-items:center; align-items:start; gap:6px; min-width:0; padding:8px 1px;
+    border:1.5px solid transparent; border-radius:4px; background:transparent; color:#e8ecdf; cursor:pointer; }
+  #newsView .pi-meter[aria-pressed="true"] { border-color:#c9a45a; background:#ffffff08; }
+  #newsView .pi-vu { display:flex; flex-direction:column; gap:3px; width:40px; padding:6px 5px; border-radius:3px; background:#0f1917; box-shadow:inset 0 0 0 1px #3c4c46; }
+  #newsView .pi-vu i { display:block; height:5px; border-radius:1px; background:#2c3b36; }
+  #newsView .pi-vu i.lit { background:#9fb89c; }
+  #newsView .pi-vu i.top { background:#d9b86a; }
+  #newsView .pi-meter b { align-self:start; max-width:100%; font:700 .8125rem/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-align:center; hyphens:manual; }
+  #newsView .pi-meter small { align-self:end; font:500 .9375rem/1 ui-monospace,monospace; color:#e8ecdf; }
+  #newsView .pi-meter[aria-pressed="true"] small { color:#e6c47e; }
+
+  /* Game: a printed payoff table */
+  #newsView .pi-print { padding:10px 10px 8px; border:1px solid #b9a77f; border-radius:3px; background:#f9f2e1; box-shadow:inset 0 0 0 3px #f9f2e1, inset 0 0 0 4px #c9b689; }
+  #newsView .pi-table { display:grid; grid-template-columns:minmax(64px,27%) minmax(0,1fr) minmax(0,1fr); gap:6px; align-items:stretch; }
+  #newsView .pi-bname { grid-column:2 / 4; padding-bottom:4px; border-bottom:1px solid #b9a77f; text-align:center; font:700 1.0625rem/1.2 Georgia,serif; color:var(--pf-maroon); }
+  #newsView .pi-col { align-self:end; text-align:center; font:400 .78rem/1.25 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#2c3a38; }
+  #newsView .pi-row { display:flex; flex-direction:column; justify-content:center; align-items:flex-end; gap:6px; padding-right:2px; text-align:right;
+    font:400 .78rem/1.25 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#2c3a38; }
+  #newsView .pi-aname { align-self:flex-start; text-align:left; font:700 .9375rem/1.2 Georgia,serif; color:var(--pf-ink); }
+  #newsView .pi-cell { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; min-width:0; min-height:72px; padding:8px 4px;
+    border:1px solid #a99a78; border-radius:2px; background:#fdf9ee; color:#1e2c2a; cursor:pointer; }
+  #newsView .pi-cell.pi-eq-cell { border:4px double #1e2c2a; }
+  #newsView .pi-cell.is-on { background:#d6e3cd; }
+  #newsView .pi-cell.is-on::before { content:""; position:absolute; left:2px; top:2px; border-top:12px solid #1f4a43; border-right:12px solid transparent; }
+  #newsView .pi-pay { display:flex; gap:12px; font:700 1.3125rem/1 Georgia,serif; }
+  #newsView .pi-pa { color:var(--pf-ink); }
+  #newsView .pi-pb { color:var(--pf-maroon); }
+  #newsView .pi-cell small { font:400 .75rem/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-align:center; color:#34423f; }
+  #newsView .pi-order { margin:.6rem 2px .2rem; font:400 .78rem/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#45514e; }
+  #newsView .pi-order b { font-weight:700; }
+  #newsView .pi-key { display:flex; flex-wrap:wrap; gap:4px 18px; margin:0 2px; font:400 .75rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#45514e; }
+  #newsView .pi-key span { display:inline-flex; align-items:center; gap:6px; }
+  #newsView .pi-key i { display:inline-block; width:20px; height:12px; border:1px solid #a99a78; box-sizing:border-box; }
+  #newsView .pi-key .pi-key-sel { background:#d6e3cd; }
+  #newsView .pi-key .pi-key-eq { border:3px double #1e2c2a; background:#fdf9ee; }
+
+  @media (max-width:374px) {
+    #newsView .pf-strip a { padding:0 3px; gap:4px; letter-spacing:-.01em; }
+    #newsView .pf-all { padding-left:6px; }
+  }
+}
