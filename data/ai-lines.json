@@ -1,0 +1,26 @@
+{
+ "about": "Short rotating AI disclosures. js/ai-line.js shows one line per visit from the set that fits the page. Every line must say 'AI' outright (tools/check-ai-lines.mjs checks this) and keep to one sentence or two. Grok's drafts land in text/disclaimers/; edited lines go here.",
+ "sets": {
+  "site": [
+   "Everything here was made with AI. The proprietor made the tea.",
+   "Drawn, written and typeset by AI, then read aloud under supervision.",
+   "AI made all of this. Complaints are filed in a folder called stuff2.",
+   "Made with AI. The proprietor supervised, mostly horizontally."
+  ],
+  "comics": [
+   "Every strip here was drawn by AI. It still can't do hands, but it's very proud of the feet.",
+   "AI drew these panels. The laughing is still your job.",
+   "The funny pages, drawn by AI and lettered by AI. The proprietor chose the font."
+  ],
+  "cedent": [
+   "The news is real and sourced. The paper around it was written and set by AI.",
+   "Cedent is satire written with AI. The markets did the rest themselves.",
+   "Real headlines, AI-written commentary, and absolutely no financial advice."
+  ],
+  "uplink": [
+   "Every alien on the Uplink was dreamed up by AI. None of them will remember you.",
+   "Uplink's feeds and faces are AI-made. The galaxy denies everything.",
+   "Transmissions written and drawn by AI. Reception may vary by dimension."
+  ]
+ }
+}

@@ -17,7 +17,7 @@ The bottom dock switches modes. Routes are hashes, so Back and shared links work
 | UPLINK | `#uplink` | Intergram's business feed, loaded on first visit | `uplink/`, `data/uplink/` |
 
 Themes and backdrops: `js/themes.js`, `js/theme-motion.js`, `themes.css`. Shared chrome: `observatory.css`, `shell.css`.
-The AI disclaimer (`js/disclaimer.js`, `proprietors-note.html`) shows once per visit; a visit that starts on a deep link gets a slim notice instead.
+The AI disclaimer opens each visit as a slim notice with one short line, picked at random by `js/ai-line.js` from `data/ai-lines.json` (a set each for the site, Comics, Cedent and Uplink) and never the same line twice running. The full note (`proprietors-note.html`) stays one tap away in the notice and the masthead. Every line must say "AI" outright: `node tools/check-ai-lines.mjs` checks the file, and the app skips any line that doesn't.
 
 ## Adding content
 

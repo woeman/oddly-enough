@@ -1,5 +1,5 @@
-// The AI disclaimer: shown once per visit (sessionStorage, with a cookie fallback), always
-// reachable from the "AI disclaimer" link. Ported from the Dismal Literary Archive.
+// The AI disclaimer: a short rotating notice once per visit (sessionStorage, with a cookie fallback),
+// and the full note always reachable from the "AI disclaimer" link. Ported from the Dismal Literary Archive.
 (() => {
   const key = 'oddly-enough-disclaimer-seen';
   const cookie = key + '=1';
@@ -91,26 +91,43 @@
     showNote().catch(() => location.assign(link.href));
   });
 
-  // A shared link to a particular page should open on that page, so a deep link gets a slim notice
-  // instead of the full dialog. The front page and Comics still show the dialog once per visit.
+  // Each visit opens with a slim notice carrying one short line from data/ai-lines.json, picked by
+  // js/ai-line.js and different from last visit's. The full note stays one tap away, here and in the
+  // masthead. The plain line below shows if the lines can't be loaded.
+  function linesFor(hash) {
+    if (hash.startsWith('#comics')) return 'comics site';
+    if (hash.startsWith('#uplink')) return 'uplink site';
+    if (hash.startsWith('#news/cedent')) return 'cedent site';
+    return 'site';
+  }
+
   function showBanner() {
     const banner = document.createElement('aside');
     banner.className = 'note-banner';
     banner.setAttribute('aria-label', 'AI disclaimer');
-    banner.innerHTML = '<p>Everything here was made by machines, read aloud under supervision. <a href="' + link.getAttribute('href') + '">Read the AI disclaimer</a></p><button type="button" aria-label="Dismiss the AI disclaimer notice">OK</button>';
-    banner.querySelector('a').addEventListener('click', event => {
+    const line = document.createElement('p');
+    const text = document.createElement('span');
+    text.dataset.aiLine = linesFor(location.hash);
+    text.textContent = 'Everything here was made with AI, read aloud under supervision.';
+    const more = document.createElement('a');
+    more.href = link.getAttribute('href');
+    more.textContent = 'Read the AI disclaimer';
+    line.append(text, ' ', more);
+    const ok = document.createElement('button');
+    ok.type = 'button';
+    ok.textContent = 'OK';
+    ok.setAttribute('aria-label', 'Dismiss the AI disclaimer notice');
+    banner.append(line, ok);
+    more.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
       event.preventDefault();
       banner.remove();
       showNote().catch(() => location.assign(link.href));
     });
-    banner.querySelector('button').addEventListener('click', () => { rememberDismissal(); banner.remove(); });
+    ok.addEventListener('click', () => { rememberDismissal(); banner.remove(); });
     document.body.append(banner);
+    window.aiLine?.apply(banner);
   }
 
-  const deepLink = !['', '#', '#comics', '#today'].includes(location.hash);
-  if (!wasDismissed()) {
-    if (deepLink) showBanner();
-    else showNote().catch(() => { /* The permanent link remains available. */ });
-  }
+  if (!wasDismissed()) showBanner();
 })();
