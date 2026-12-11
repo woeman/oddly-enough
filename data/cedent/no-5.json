@@ -148,7 +148,7 @@
     },
     {
      "t": "art",
-     "x": "The clerk finds $13.2bn down the back of the couch. The clock on the wall says the bill comes later.",
+     "x": "The adding machine finds $13.2bn of savings. The tape keeps running, and the bill comes later.",
      "id": "cedent-05-myefo-couch",
      "size": "1000x1250",
      "format": "Lead engraving, portrait 4:5, cream paper, navy line, cross-hatching. Do not depict any real person’s likeness.",
@@ -246,7 +246,7 @@
     },
     {
      "t": "art",
-     "x": "Petrol got cheaper. The tomato did not get the memo.",
+     "x": "Petrol got cheaper, and the cigar smoke drew a falling chart. The tomato still did not get the memo.",
      "id": "cedent-05-cpi-tomato",
      "size": "800x800",
      "format": "Small engraving, square, cream paper, navy line. Do not depict any real person’s likeness.",
@@ -560,10 +560,10 @@
      "lead": true
     },
     "31": {
-     "src": "art/slots/cedent-05-myefo-couch.webp",
-     "width": 560,
-     "height": 747,
-     "alt": "An engraving of a timber mill by a river, with logs stacked on the bank, smoking chimneys, a boat and gum trees, framed by a scrolled border.",
+     "src": "art/cedent/gemini-bank/satire-05-broken-adding-machine.webp",
+     "width": 1080,
+     "height": 608,
+     "alt": "Engraved ink illustration: a broken adding machine on a desk, spilling coils of paper tape and loose gears.",
      "wide": true
     },
     "36": {
@@ -599,7 +599,7 @@
      "src": "art/slots/cedent-05-cpi-tomato.webp",
      "width": 720,
      "height": 720,
-     "alt": "A whisky glass and a smouldering cigar in an oval frame. The smoke rises in the shape of a falling price chart.",
+     "alt": "A whisky glass and a cigar resting in an ashtray beside a cherry, in an oval frame. The smoke rises in the shape of a falling price chart.",
      "wide": true
     },
     "59": {
