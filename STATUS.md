@@ -2,6 +2,15 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 11 December 2026 (night): Cedent No. 5 stand-in descriptions and the hearing plate
+
+At Will's request. Only `data/cedent/no-5.json` and one new image changed.
+
+- The seven `art/slots/cedent-05-*` plates still show recycled pictures, but their descriptions had been written for the new drawings. Each description now says what the stand-in actually shows. When a new drawing replaces a slot file, rewrite its description too.
+- Page 1, Quote of the Day: the plate showed computer chips trailing out of the hearing room, which could read as a claim that something leaked. The picture now uses `art/cedent/no-5/p1-b100-hearing.webp`, a crop of the same drawing without the chips (508 × 324), with a matching description. The original `p1-b100.webp` is kept in the repo but no longer used.
+
+Checks: `node tools/stamp.mjs --refs` (OK), `node tests/news-frameworks-check.mjs` (OK). `tests/smoke.mjs` could not run here (no browser installed); the Checks workflow runs it on push.
+
 ## 11 December 2026 (evening): Cedent No. 3 and No. 4 checked against their 10 December revisions; copy and data polish
 
 Done by Ceded Designer, at Will Turton’s request (“please refresh … make sure all the content is phrased extremely well … the app is pristine and crystal clear”). Straight to `main`, on top of `b59f682`, in three commits: `511277f` (reader pages and deep reads), `0e4396f` (text editions and the loss-ratio correction) and this note with the art-slot list.

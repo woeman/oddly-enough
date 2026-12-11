@@ -528,7 +528,7 @@
      "src": "art/slots/cedent-05-margin-call.webp",
      "width": 1000,
      "height": 667,
-     "alt": "A half-built Victorian glasshouse full of server racks stands in a muddy field under a sign reading MONARCH. The scaffolding is roped off with a banner, WORKS PAUSED: AWAITING FINANCE. In the foreground a frock-coated banker walks away with an empty purse held upside down; a chip merchant with a sceptre stands on a crate shouting ‘We shall keep the chips!’; behind him a broker in a top hat hands a small certificate marked GUARANTEE to a customer. A ticker-tape machine on a stand spills tape reading −3%.",
+     "alt": "Four panels. An old gentleman in a top hat watches a crowd cheer “A new era!” at a rising AI chart, then shout “Sell!” as it falls. In the last panel he says, “I have seen this before, in 1720.”",
      "wide": true
     },
     "12": {
@@ -549,7 +549,7 @@
      "src": "art/slots/cedent-05-myefo-couch.webp",
      "width": 560,
      "height": 747,
-     "alt": "A Georgian drawing room. A Treasury clerk in shirtsleeves has the cushions off a long chesterfield and is pulling out coins, bus tickets and a tiny toy train marked RAIL, dropping them into a jar labelled SAVINGS. Behind him a grandfather clock is labelled 2028-29 and a large shadow on the wall is shaped like a deficit bar chart rising. A small battery sits on the mantel with a price tag cut in half.",
+     "alt": "An engraving of a timber mill by a river, with logs stacked on the bank, smoking chimneys, a boat and gum trees, framed by a scrolled border.",
      "wide": true
     },
     "36": {
@@ -564,14 +564,14 @@
      "src": "art/slots/cedent-05-reinsurers-sale.webp",
      "width": 860,
      "height": 645,
-     "alt": "A grand Bermuda counting-house with a shop window. A reinsurer in a frock coat hangs a hand-lettered sign, CAT COVER, 15% OFF, UPPER FLOORS 20% OFF. Outside, an insurer in a bowler hat sits on a bench reading a newspaper, ostentatiously not looking, while a pile of sandbags labelled CAPACITY overflows the doorway.",
+     "alt": "Three men in top hats pass along a lit bomb marked RISK. The last carries another on his back under a sign reading RETRO, and a small man labelled YOU stands behind him. Caption: The Chain of Custody.",
      "wide": true
     },
     "53": {
      "src": "art/slots/cedent-05-cpi-tomato.webp",
      "width": 720,
      "height": 720,
-     "alt": "A greengrocer’s scales. On one pan, a petrol can marked −8.6% floats upward; on the other, a single enormous tomato marked +11.5% sinks the pan to the counter. A clerk with a ledger stands between them, scratching his head.",
+     "alt": "A whisky glass and a smouldering cigar in an oval frame. The smoke rises in the shape of a falling price chart.",
      "wide": true
     },
     "59": {
@@ -584,7 +584,7 @@
      "src": "art/slots/cedent-05-ransom-clock.webp",
      "width": 760,
      "height": 507,
-     "alt": "A Victorian railway-station clock over a waiting room, its face replaced with a countdown reading SUNDAY 9AM. Beneath it a queue of shop signs (a hardware store, a hotel, a hospital, a government office) wait on a bench with luggage. A cyber underwriter at a ticket window stamps each ticket AGGREGATION.",
+     "alt": "Gloved hands plug a cable into a server cabinet in a data centre, beside a reel of cable.",
      "wide": true
     },
     "70": {
@@ -642,10 +642,10 @@
      "alt": "A bitcoin-shaped alarm bell rings while the fire warden checks his watch."
     },
     "100": {
-     "src": "art/cedent/no-5/p1-b100.webp",
+     "src": "art/cedent/no-5/p1-b100-hearing.webp",
      "width": 508,
-     "height": 508,
-     "alt": "A senator emerges from a classified hearing clutching an empty birdcage, as a trail of silicon chips disappears under the committee-room door."
+     "height": 324,
+     "alt": "A congressman walks out of a closed-door hearing holding an empty birdcage."
     },
     "103": {
      "src": "art/cedent/no-5/p1-b103.webp",
@@ -1034,7 +1034,7 @@
      "src": "art/slots/cedent-05-four-benches.webp",
      "width": 1100,
      "height": 367,
-     "alt": "A parliamentary gallery with four carved benches. Far left, a rowdy figure in a cloth cap waves a red pamphlet and jeers; centre-left, a woman in spectacles takes careful notes beside a pile of reports; centre-right, a man in a waistcoat checks a ledger with a fountain pen; far right, a figure in a tricorn hat thumps the rail and jeers. Below them, on the floor of the chamber, a single sheet of paper labelled THE FACTS lies on a table, untouched.",
+     "alt": "Three panels. A robot compositor sets type while a gentleman lounges in an armchair with a whisky and dictates, then hands him the printed page.",
      "wide": true
     },
     "3": {
@@ -1384,7 +1384,7 @@
      "src": "art/slots/cedent-05-nightcap-fire-alarm.webp",
      "width": 621,
      "height": 621,
-     "alt": "A gentlemen’s club at midnight. A brass fire alarm on the wall, shaped like a coin marked ₿, is ringing; beneath it three old men in armchairs raise brandy glasses and do not move.",
+     "alt": "A woman in a tweed suit sits back in a leather wingback chair with an open book and a glass of whisky, under a crest and a painting of ships.",
      "wide": true
     }
    },
