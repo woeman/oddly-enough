@@ -110,10 +110,12 @@ class CedentFolio extends HTMLElement {
     const box = head => head.closest(".ck-brief") || head;
     const route = block => "#news/cedent/" + issue.id + "/" + page.n + (block ? "/" + block : "");
     const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let stick = 0;
     const measure = () => {
       const tabs = this.parentElement?.querySelector(":scope > .news-tabs");
       const css = tabs && getComputedStyle(tabs);
-      const stick = css && css.position === "sticky" ? (parseFloat(css.top) || 0) + tabs.offsetHeight : 0;
+      // The exact height, not a rounded one, so no sliver of the story shows between the tabs and the strip.
+      stick = css && css.position === "sticky" ? (parseFloat(css.top) || 0) + tabs.getBoundingClientRect().height : 0;
       this.style.setProperty("--ck-stick", stick + "px");
       this.style.setProperty("--ck-strip", strip.offsetHeight + "px");
     };
@@ -148,6 +150,8 @@ class CedentFolio extends HTMLElement {
         now.textContent = (id && links.get(id)?.textContent) || page.shortTitle || page.title;
         for (const [key, link] of links) link.toggleAttribute("aria-current", key === id);
       }
+      // Once the strip sits under the tabs it gets a solid edge above it and a soft one below it.
+      strip.classList.toggle("stuck", strip.getBoundingClientRect().top <= stick + 1);
       if (scrollY > 200) resume.hidden = true;
       clearTimeout(saveTimer);
       saveTimer = setTimeout(() => save(current()), 350);

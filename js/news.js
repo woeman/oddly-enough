@@ -331,12 +331,12 @@ function showDashboard(view, news, ced, satire, desk, extra) {
 
 // Authored Cedent HTML and report paragraphs come from the repository's existing editions.
 // Preserve those paragraphs, inline citations, tables and typographic marks as published.
-function issuePlate(plate, caption = "") {
+function issuePlate(plate, caption = "", beside = false) {
   if (plate.preview) {
     const src = esc(plate.src), preview = esc(plate.preview);
     return `<figure class="edition-plate wide"><a href="${src}" target="_blank" rel="noopener"><img src="${preview}" srcset="${preview} 720w, ${src} ${plate.width}w" sizes="(max-width: 760px) 94vw, 720px" width="${plate.width}" height="${plate.height}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}" loading="lazy" decoding="async"></a></figure>`;
   }
-  return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+  return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}${beside ? " beside" : ""}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
 }
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short
@@ -366,7 +366,8 @@ function blocksHTML(blocks, plates = null) {
     while (head < group.length && ["k", "h2", "h4"].includes(group[head][1].t)) head++;
     if (!head) head = 1;
     const rest = { ...plates, [artIndex]: null };
-    return `<section class="ck-brief${small ? "" : " ck-wide"}"><div class="ck-brief-head">${issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${blockRunHTML(group.slice(head), rest)}</section>`;
+    const body = blockRunHTML(group.slice(head), rest);
+    return `<section class="ck-brief${small ? "" : " ck-wide"}"><div class="ck-brief-head">${issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
   };
   // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
   const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview) &&
@@ -446,14 +447,27 @@ function listHTML(items) {
 const colophon = block => block.t === "colophon" || (block.t === "note" && /^\s*<h2>\s*The Colophon/i.test(block.x || ""));
 const sourcesNote = x => /^<b>Sources?<\/b>/.test(String(x));
 
+// A picture that is squarer than the column (portraits, squares) can sit beside the text that follows it
+// on a phone, so the page doesn't go wide, narrow, wide. Wide pictures, and pictures before figures or
+// tables, stay on their own line.
+const wraps = (plate, next) => {
+  const ratio = (Number(plate?.width) || 4) / (Number(plate?.height) || 3);
+  return !plate.preview && ratio < 1.3 && ["p", "deck", "by", "q", "s"].includes(next?.t);
+};
+// The ● that opens a sentence explaining the mark stays visible on phones; the rest can be hidden there.
+const keyMark = x => String(x).replace(/^(\s*<span\b[^>]*?class=")real"/, '$1real real-key"');
+// A table cell that holds a figure ("4.00–4.25%", "2.50%") never breaks across lines.
+const figureCell = cell => /^[\s\d.,%–\-−+$¢¥€£~()/bpnmk×]*$/i.test(plainText(String(cell).replace(/<span\b[^>]*class="real"[^>]*>●<\/span>/g, ""))) && /\d/.test(cell);
+
 function blockRunHTML(entries, plates) {
   let html = "", list = null, dl = null;
   const close = () => {
     if (list) { html += listHTML(list); list = null; }
     if (dl) { html += `<dl>${dl}</dl>`; dl = null; }
   };
-  for (const [index, block] of entries) {
-    const plate = plates?.[index];
+  for (const [at, [index, raw]] of entries.entries()) {
+    const block = raw.x ? {...raw, x: keyMark(raw.x)} : raw;
+    const plate = plates?.[index], next = entries[at + 1]?.[1];
     if (block.t === "li") {
       if (dl) close();
       (list ||= []).push({x: block.x, plate});
@@ -462,7 +476,7 @@ function blockRunHTML(entries, plates) {
     if (block.t === "dt" || block.t === "dd") { if (list) close(); dl = (dl || "") + `<${block.t}>${block.x}</${block.t}>`; continue; }
     close();
     if (plate && block.t === "art") {
-      html += issuePlate(plate, block.x);
+      html += issuePlate(plate, block.x, wraps(plate, next));
       continue;
     }
     if (block.t === "h2") html += `<h2 ${plates ? `data-block="block-${index}"` : ""} class="ck-sec" id="block-${index}" tabindex="-1">${block.x}</h2>`;
@@ -480,9 +494,9 @@ function blockRunHTML(entries, plates) {
     else if (block.t === "note") html += `<p class="ck-note">${labelled(block.x)}</p>`;
     else if (block.t === "s") html += `<p class="ck-s">${block.x}</p>`;
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
-    else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
+    else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td${figureCell(cell) ? ' class="ck-num"' : ""}>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
     else html += `<p>${labelled(block.x)}</p>`;
-    if (plate) html += issuePlate(plate);
+    if (plate) html += issuePlate(plate, "", wraps(plate, next));
   }
   close();
   return html;
