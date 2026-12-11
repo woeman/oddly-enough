@@ -387,7 +387,9 @@ function blocksHTML(blocks, plates = null) {
       const run = groups.slice(i, j).map((group, k) => [group, card(i + k)]);
       const figures = run.filter(([group]) => market(group)), others = run.filter(([group]) => !market(group));
       for (const [set, kind] of [[figures, "figures"], [others, "notes"]]) {
-        if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${set.map(([group, small]) => briefHTML(group, small)).join("")}</div>`;
+        // Full-width cards go after the small ones, so no row is left half empty before them.
+        const ordered = [...set.filter(([, small]) => small), ...set.filter(([, small]) => !small)];
+        if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${ordered.map(([group, small]) => briefHTML(group, small)).join("")}</div>`;
       }
       i = j;
     } else {
