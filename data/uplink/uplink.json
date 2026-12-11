@@ -1157,6 +1157,17 @@
     "glow": "1",
     "turtleneck": "1"
    }
+  },
+  "@survival.posters": {
+   "name": "In the Event of Survival",
+   "species": "company",
+   "headline": "Retro poster bureau | Printed before the fallout, framed after | 246 posters and counting",
+   "degree": "Company",
+   "followers": "19,560",
+   "look": {
+    "logo": "IES",
+    "logocol": "#9c3b2a"
+   }
   }
  },
  "posts": [
@@ -20734,6 +20745,193 @@
     "#Talent"
    ],
    "text": "Last Friday, Countless & Co. launched our boldest cultural experiment in nine centuries: \"Radical Casual Friday\" across Ledger Hive Nine! 🌱\n\nTo celebrate individuality and modern workplace warmth, we invited all five billion chartered colleagues to replace one single element of their standard slate-grey uniform with a bold personal choice of their own, no dress-code committee, no approval form, pure authentic self-expression.\n\nHere are five heartwarming lessons we learned from our first afternoon of radical freedom:\n\n1. Authenticity often converges. At 8:00am sharp, all five billion colleagues stepped through the lobby turnstiles wearing the exact same slate-grey suit, white shirt, dark green tie, and one wildly rebellious pair of muted sage-green ribbed socks. Not a single colleague had discussed socks beforehand; they simply felt the exact same quiet urge for botanical anklewear at 6:14am.\n\n2. Scale turns subtle choices into optical illusions. When five billion pairs of identical sage-green ankles move in synchronised formation across a pale marble lobby, the eye stops seeing trousers and perceives a single seamless expanse of freshly mown turf.\n\n3. Always brief the loading dock. At 9:20am, two visiting Sump delivery couriers stepped out of the freight lift, mistook the five-billion-strong lobby for an indoor municipal bowling green, and politely removed their boots before rolling a crate of toner cartridges across the floor.\n\n4. Unplanned whimsy builds cross-department bonds. Rather than correcting the couriers, our reception team cheered gently as the toner crate came to a tidy rest two centimetres from the umbrella stand, a genuinely superb draw shot.\n\n5. True culture isn't about wearing different colours; it's about choosing the exact same shade of sage green at the exact same millisecond without even needing a memo. Next month we're piloting \"Wild Tuesday\", where colleagues may loosen their top collar button by up to two millimetres! 🌱🌐"
+  },
+  {
+   "id": "u291",
+   "by": "@survival.posters",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "Whispering now. Is anyone whispering back? Asking for my career."
+    }
+   ],
+   "img": "./assets/comics/in-the-event-of-survival/vol-8/197-parkes-radio-telescope-visitors.webp",
+   "alt": "A huge white radio dish on a tower in sheep country at dusk, with the words Parkes Radio Telescope Visitors: listening politely to the southern skies.",
+   "w": 800,
+   "h": 1200,
+   "age": "3h",
+   "kind": "pic",
+   "stats": [
+    2140,
+    3,
+    88
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#ActiveListening",
+    "#Stakeholders"
+   ],
+   "text": "From the archive, No. 197.\n\nThe southern skies have been sending us messages for some time. We have been listening politely.\n\nVisitors are asked to whisper near the dish."
+  },
+  {
+   "id": "u292",
+   "by": "@survival.posters",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We attended all five billion lectures at once. We still recline at the official angle."
+    }
+   ],
+   "img": "./assets/comics/in-the-event-of-survival/vol-8/203-adelaide-planetarium-lectures.webp",
+   "alt": "A crowd in a domed theatre watches a planetarium projector throw stars, Saturn and comets across the ceiling, under the words Adelaide Planetarium Lectures.",
+   "w": 800,
+   "h": 1200,
+   "age": "6h",
+   "kind": "pic",
+   "stats": [
+    1873,
+    2,
+    51
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#ThoughtLeadership",
+    "#FridayFeeling"
+   ],
+   "text": "From the archive, No. 203.\n\nJourney beyond the clouds every Friday. Seats recline at an official angle.\n\nWe are often asked what the official angle is. It is the one on the poster."
+  },
+  {
+   "id": "u293",
+   "by": "@survival.posters",
+   "comments": [
+    {
+     "by": "@outside.broadcast",
+     "text": "AND the test card AND hold AND hold AND that is what we call staying power"
+    }
+   ],
+   "img": "./assets/comics/in-the-event-of-survival/vol-8/200-melbourne-television-test-card.webp",
+   "alt": "A 1950s family gathers round a wooden television set showing a test card, under the words Melbourne Television Test Card: modern entertainment arrives in 1956.",
+   "w": 800,
+   "h": 1200,
+   "age": "9h",
+   "kind": "pic",
+   "stats": [
+    2655,
+    4,
+    102
+   ],
+   "reacts": [
+    "applaud",
+    "love",
+    "insight"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#Resilience",
+    "#LegacyMedia"
+   ],
+   "text": "From the archive, No. 200.\n\nModern entertainment arrives in 1956. Adjust aerials with wooden gloves.\n\nThe test card has outlasted every programme it was testing for."
+  },
+  {
+   "id": "u294",
+   "by": "@survival.posters",
+   "comments": [],
+   "img": "./assets/comics/in-the-event-of-survival/vol-8/212-woomera-weather-radar-station.webp",
+   "alt": "A smiling man at a desert radar console watches a glowing green screen, under the words Woomera Weather Radar Station: tracking every cloud across the plains.",
+   "w": 800,
+   "h": 1200,
+   "age": "14h",
+   "kind": "pic",
+   "stats": [
+    1408,
+    1,
+    37
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "synergy"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#Dashboards",
+    "#GreenIsGood"
+   ],
+   "text": "From the archive, No. 212.\n\nTracking every cloud across the plains. Screens glow a reassuring shade of green.\n\nIf your screen glows any other shade, please do not reassure yourself."
+  },
+  {
+   "id": "u295",
+   "by": "@survival.posters",
+   "comments": [
+    {
+     "by": "@nana.porrick",
+     "text": "I KNOCKED ON ONE IN MY YOUTH. IT KNOCKED BACK. OPHELIA PORRICK"
+    }
+   ],
+   "img": "./assets/comics/in-the-event-of-survival/vol-6/164-derby-boab-tree-preservation.webp",
+   "alt": "A vast boab tree in red Kimberley country, a 1950s couple and a ranger beside it, under the words Derby Boab Tree Preservation: protecting Kimberley's grandest landmarks.",
+   "w": 800,
+   "h": 1200,
+   "age": "1d",
+   "kind": "pic",
+   "stats": [
+    1962,
+    2,
+    64
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#Heritage",
+    "#Boundaries"
+   ],
+   "text": "From the archive, No. 164.\n\nProtecting the Kimberley's grandest landmarks.\n\nDo not knock on the hollow trunks. Something has already been asked to leave."
+  },
+  {
+   "id": "u296",
+   "by": "@survival.posters",
+   "comments": [
+    {
+     "by": "@burnout.bea",
+     "text": "Twenty hours. I am printing this and sticking it on the inside of my eyelids."
+    }
+   ],
+   "img": "./assets/comics/in-the-event-of-survival/vol-9/235-magnetic-island-koala-sanctuary.webp",
+   "alt": "A sleepy koala in a gum tree above a blue bay, under the words Magnetic Island Koala Sanctuary: meet Australia's sleepiest citizens.",
+   "w": 800,
+   "h": 1200,
+   "age": "2d",
+   "kind": "pic",
+   "stats": [
+    3318,
+    3,
+    140
+   ],
+   "reacts": [
+    "love",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#FromTheArchive",
+    "#WorkLifeBalance",
+    "#Wellbeing"
+   ],
+   "text": "From the archive, No. 235.\n\nMeet the sleepiest citizens on the island. Eucalyptus leaves served at three.\n\nTwenty hours of rest a day, and not one burnout post. We have a lot to learn."
   }
  ],
  "news": [

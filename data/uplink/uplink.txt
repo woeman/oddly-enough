@@ -7854,3 +7854,110 @@ Local bakery reports 300% spike in oat-biscuit demand from riverside studios | 1
 Gorrowmere Civic Library bans chrome bookends after viaduct plans hit bakery van | 2d | 23,980 readers
 Bramble, Mortimer & Thrush invoices post office 14,000 cr for lobby chalk | 4h | 43,670 readers
 Moderator bees publish formal request for one uninterrupted Thursday evening | 25m | 64,210 readers
+
+# ---------------------------------------------------------------- In the Event of Survival posters (added 11 December 2026)
+# Six posters from Oddly Enough's own Posters shelf. Their img paths start ./ so they load from this site, not the
+# Intergram media folder. uplink.json also gives each post w: 800 and h: 1200 so the poster is not cropped square;
+# if the builder does not know w and h yet, add them back to these six posts after a rebuild.
+
+=== profile @survival.posters
+name: In the Event of Survival
+species: company
+headline: Retro poster bureau | Printed before the fallout, framed after | 246 posters and counting
+degree: Company
+followers: 19,560
+look: logo=IES logocol=#9c3b2a
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/197-parkes-radio-telescope-visitors.webp
+alt: A huge white radio dish on a tower in sheep country at dusk, with the words Parkes Radio Telescope Visitors: listening politely to the southern skies.
+age: 3h
+kind: pic
+stats: 2140 3 88
+reacts: insight applaud love
+tags: #FromTheArchive #ActiveListening #Stakeholders
+From the archive, No. 197.
+
+The southern skies have been sending us messages for some time. We have been listening politely.
+
+Visitors are asked to whisper near the dish.
+--- comments
+@kael.intern: Whispering now. Is anyone whispering back? Asking for my career.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/203-adelaide-planetarium-lectures.webp
+alt: A crowd in a domed theatre watches a planetarium projector throw stars, Saturn and comets across the ceiling, under the words Adelaide Planetarium Lectures.
+age: 6h
+kind: pic
+stats: 1873 2 51
+reacts: insight endorse applaud
+tags: #FromTheArchive #ThoughtLeadership #FridayFeeling
+From the archive, No. 203.
+
+Journey beyond the clouds every Friday. Seats recline at an official angle.
+
+We are often asked what the official angle is. It is the one on the poster.
+--- comments
+@we.ledger9: We attended all five billion lectures at once. We still recline at the official angle.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/200-melbourne-television-test-card.webp
+alt: A 1950s family gathers round a wooden television set showing a test card, under the words Melbourne Television Test Card: modern entertainment arrives in 1956.
+age: 9h
+kind: pic
+stats: 2655 4 102
+reacts: applaud love insight
+tags: #FromTheArchive #Resilience #LegacyMedia
+From the archive, No. 200.
+
+Modern entertainment arrives in 1956. Adjust aerials with wooden gloves.
+
+The test card has outlasted every programme it was testing for.
+--- comments
+@outside.broadcast: AND the test card AND hold AND hold AND that is what we call staying power
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-8/212-woomera-weather-radar-station.webp
+alt: A smiling man at a desert radar console watches a glowing green screen, under the words Woomera Weather Radar Station: tracking every cloud across the plains.
+age: 14h
+kind: pic
+stats: 1408 1 37
+reacts: insight endorse synergy
+tags: #FromTheArchive #Dashboards #GreenIsGood
+From the archive, No. 212.
+
+Tracking every cloud across the plains. Screens glow a reassuring shade of green.
+
+If your screen glows any other shade, please do not reassure yourself.
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-6/164-derby-boab-tree-preservation.webp
+alt: A vast boab tree in red Kimberley country, a 1950s couple and a ranger beside it, under the words Derby Boab Tree Preservation: protecting Kimberley's grandest landmarks.
+age: 1d
+kind: pic
+stats: 1962 2 64
+reacts: love applaud insight
+tags: #FromTheArchive #Heritage #Boundaries
+From the archive, No. 164.
+
+Protecting the Kimberley's grandest landmarks.
+
+Do not knock on the hollow trunks. Something has already been asked to leave.
+--- comments
+@nana.porrick: I KNOCKED ON ONE IN MY YOUTH. IT KNOCKED BACK. OPHELIA PORRICK
+
+=== post @survival.posters
+img: ./assets/comics/in-the-event-of-survival/vol-9/235-magnetic-island-koala-sanctuary.webp
+alt: A sleepy koala in a gum tree above a blue bay, under the words Magnetic Island Koala Sanctuary: meet Australia's sleepiest citizens.
+age: 2d
+kind: pic
+stats: 3318 3 140
+reacts: love endorse applaud
+tags: #FromTheArchive #WorkLifeBalance #Wellbeing
+From the archive, No. 235.
+
+Meet the sleepiest citizens on the island. Eucalyptus leaves served at three.
+
+Twenty hours of rest a day, and not one burnout post. We have a lot to learn.
+--- comments
+@burnout.bea: Twenty hours. I am printing this and sticking it on the inside of my eyelids.
