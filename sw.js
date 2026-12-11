@@ -49,6 +49,7 @@ const SHELL_URLS = [
   "./news.css?v=e6677b7349",
   "./js/news.js?v=86b25c6635",
   "./js/news-instruments.js?v=164e9f84cc",
+  "./js/art-reel.js?v=0",
   "./js/framework-objects.js?v=2bcd1698fc",
   "./data/news/frameworks.json?v=47add30aea",
   "./data/news/concepts.json?v=47add30aea",
