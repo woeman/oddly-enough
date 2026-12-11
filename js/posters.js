@@ -1201,6 +1201,830 @@ window.ODDLY_POSTERS = {
      "height": 1200
     }
    ]
+  },
+  {
+   "volume": 6,
+   "theme": "Country Towns & Bush Industry",
+   "posters": [
+    {
+     "id": "poster-147-tamworth-shearing-supplies",
+     "num": "147",
+     "title": "Tamworth Shearing Supplies",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/147-tamworth-shearing-supplies.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-148-dubbo-western-plains-livestock",
+     "num": "148",
+     "title": "Dubbo Western Plains Livestock",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/148-dubbo-western-plains-livestock.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-149-longreach-stockmans-outfitters",
+     "num": "149",
+     "title": "Longreach Stockman’s Outfitters",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/149-longreach-stockmans-outfitters.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-150-mildura-irrigation-trust",
+     "num": "150",
+     "title": "Mildura Irrigation Trust",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/150-mildura-irrigation-trust.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-151-griffith-citrus-growers",
+     "num": "151",
+     "title": "Griffith Citrus Growers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/151-griffith-citrus-growers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-152-bathurst-motor-racing-club",
+     "num": "152",
+     "title": "Bathurst Motor Racing Club",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/152-bathurst-motor-racing-club.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-153-lismore-dairy-festival",
+     "num": "153",
+     "title": "Lismore Dairy Festival",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/153-lismore-dairy-festival.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-154-charleville-wool-brokers",
+     "num": "154",
+     "title": "Charleville Wool Brokers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/154-charleville-wool-brokers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-155-mt-isa-mineral-exhibition",
+     "num": "155",
+     "title": "Mt Isa Mineral Exhibition",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/155-mt-isa-mineral-exhibition.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-156-shepparton-canning-works",
+     "num": "156",
+     "title": "Shepparton Canning Works",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/156-shepparton-canning-works.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-157-echuca-timber-and-sawmills",
+     "num": "157",
+     "title": "Echuca Timber & Sawmills",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/157-echuca-timber-and-sawmills.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-158-warrnambool-cheese-and-butter",
+     "num": "158",
+     "title": "Warrnambool Cheese & Butter",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/158-warrnambool-cheese-and-butter.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-159-horsham-wheat-silo-board",
+     "num": "159",
+     "title": "Horsham Wheat Silo Board",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/159-horsham-wheat-silo-board.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-160-port-augusta-rail-workshops",
+     "num": "160",
+     "title": "Port Augusta Rail Workshops",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/160-port-augusta-rail-workshops.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-161-whyalla-shipbuilding-yards",
+     "num": "161",
+     "title": "Whyalla Shipbuilding Yards",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/161-whyalla-shipbuilding-yards.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-162-naracoorte-caves-tours",
+     "num": "162",
+     "title": "Naracoorte Caves Tours",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/162-naracoorte-caves-tours.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-163-carnarvon-banana-growers",
+     "num": "163",
+     "title": "Carnarvon Banana Growers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/163-carnarvon-banana-growers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-164-derby-boab-tree-preservation",
+     "num": "164",
+     "title": "Derby Boab Tree Preservation",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/164-derby-boab-tree-preservation.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-165-tennant-creek-gold-battery",
+     "num": "165",
+     "title": "Tennant Creek Gold Battery",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/165-tennant-creek-gold-battery.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-166-devonport-potato-marketing-board",
+     "num": "166",
+     "title": "Devonport Potato Marketing Board",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/166-devonport-potato-marketing-board.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-167-burnie-paper-and-pulp-mills",
+     "num": "167",
+     "title": "Burnie Paper & Pulp Mills",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/167-burnie-paper-and-pulp-mills.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-168-armidale-highland-wool-fair",
+     "num": "168",
+     "title": "Armidale Highland Wool Fair",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/168-armidale-highland-wool-fair.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-169-goulburn-merino-monument",
+     "num": "169",
+     "title": "Goulburn Merino Monument",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/169-goulburn-merino-monument.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-170-cooma-snowy-workers-canteen",
+     "num": "170",
+     "title": "Cooma Snowy Workers’ Canteen",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/170-cooma-snowy-workers-canteen.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-171-bega-valley-cheddar-co-op",
+     "num": "171",
+     "title": "Bega Valley Cheddar Co-op",
+     "art": "./assets/comics/in-the-event-of-survival/vol-6/171-bega-valley-cheddar-co-op.webp",
+     "width": 800,
+     "height": 1200
+    }
+   ]
+  },
+  {
+   "volume": 7,
+   "theme": "Fashion, Department Stores & Craft",
+   "posters": [
+    {
+     "id": "poster-172-sydney-grace-arcade-tailors",
+     "num": "172",
+     "title": "Sydney Grace Arcade Tailors",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/172-sydney-grace-arcade-tailors.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-173-melbourne-bourke-st-drapers",
+     "num": "173",
+     "title": "Melbourne Bourke St. Drapers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/173-melbourne-bourke-st-drapers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-174-brisbane-verandah-furniture-co",
+     "num": "174",
+     "title": "Brisbane Verandah Furniture Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/174-brisbane-verandah-furniture-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-175-adelaide-rundle-st-shoemakers",
+     "num": "175",
+     "title": "Adelaide Rundle St. Shoemakers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/175-adelaide-rundle-st-shoemakers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-176-perth-hay-st-jewellers",
+     "num": "176",
+     "title": "Perth Hay St. Jewellers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/176-perth-hay-st-jewellers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-177-hobart-tweed-and-overcoat-house",
+     "num": "177",
+     "title": "Hobart Tweed & Overcoat House",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/177-hobart-tweed-and-overcoat-house.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-178-canberra-haberdashery-and-buttons",
+     "num": "178",
+     "title": "Canberra Haberdashery & Buttons",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/178-canberra-haberdashery-and-buttons.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-179-australian-brilliantine-co",
+     "num": "179",
+     "title": "Australian Brilliantine Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/179-australian-brilliantine-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-180-commonwealth-sewing-machine-works",
+     "num": "180",
+     "title": "Commonwealth Sewing Machine Works",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/180-commonwealth-sewing-machine-works.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-181-geelong-felt-hat-factory",
+     "num": "181",
+     "title": "Geelong Felt Hat Factory",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/181-geelong-felt-hat-factory.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-182-ballarat-woollen-sock-mills",
+     "num": "182",
+     "title": "Ballarat Woollen Sock Mills",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/182-ballarat-woollen-sock-mills.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-183-newcastle-canvas-luggage-co",
+     "num": "183",
+     "title": "Newcastle Canvas Luggage Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/183-newcastle-canvas-luggage-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-184-toowoomba-floral-wallpaper-co",
+     "num": "184",
+     "title": "Toowoomba Floral Wallpaper Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/184-toowoomba-floral-wallpaper-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-185-parramatta-linen-and-manchester",
+     "num": "185",
+     "title": "Parramatta Linen & Manchester",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/185-parramatta-linen-and-manchester.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-186-fremantle-barber-and-tonic-salon",
+     "num": "186",
+     "title": "Fremantle Barber & Tonic Salon",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/186-fremantle-barber-and-tonic-salon.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-187-wollongong-leather-belt-works",
+     "num": "187",
+     "title": "Wollongong Leather Belt Works",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/187-wollongong-leather-belt-works.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-188-launceston-knitting-wool-board",
+     "num": "188",
+     "title": "Launceston Knitting Wool Board",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/188-launceston-knitting-wool-board.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-189-cairns-linen-safari-suits",
+     "num": "189",
+     "title": "Cairns Linen Safari Suits",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/189-cairns-linen-safari-suits.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-190-darwin-canvas-sunhat-makers",
+     "num": "190",
+     "title": "Darwin Canvas Sunhat Makers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/190-darwin-canvas-sunhat-makers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-191-bendigo-carpet-and-rug-weavers",
+     "num": "191",
+     "title": "Bendigo Carpet & Rug Weavers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/191-bendigo-carpet-and-rug-weavers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-192-albury-clock-and-barometer-shop",
+     "num": "192",
+     "title": "Albury Clock & Barometer Shop",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/192-albury-clock-and-barometer-shop.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-193-mackay-umbrella-and-parasol-co",
+     "num": "193",
+     "title": "Mackay Umbrella & Parasol Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/193-mackay-umbrella-and-parasol-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-194-broken-hill-spectacle-makers",
+     "num": "194",
+     "title": "Broken Hill Spectacle Makers",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/194-broken-hill-spectacle-makers.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-195-orange-ceramic-tea-sets",
+     "num": "195",
+     "title": "Orange Ceramic Tea Sets",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/195-orange-ceramic-tea-sets.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-196-commonwealth-umbrella-repair-guild",
+     "num": "196",
+     "title": "Commonwealth Umbrella Repair Guild",
+     "art": "./assets/comics/in-the-event-of-survival/vol-7/196-commonwealth-umbrella-repair-guild.webp",
+     "width": 800,
+     "height": 1200
+    }
+   ]
+  },
+  {
+   "volume": 8,
+   "theme": "Science, Radio & Modern Progress",
+   "posters": [
+    {
+     "id": "poster-197-parkes-radio-telescope-visitors",
+     "num": "197",
+     "title": "Parkes Radio Telescope Visitors",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/197-parkes-radio-telescope-visitors.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-198-commonwealth-film-unit",
+     "num": "198",
+     "title": "Commonwealth Film Unit",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/198-commonwealth-film-unit.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-199-sydney-observatory-star-nights",
+     "num": "199",
+     "title": "Sydney Observatory Star Nights",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/199-sydney-observatory-star-nights.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-200-melbourne-television-test-card",
+     "num": "200",
+     "title": "Melbourne Television Test Card",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/200-melbourne-television-test-card.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-201-australian-gramophone-society",
+     "num": "201",
+     "title": "Australian Gramophone Society",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/201-australian-gramophone-society.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-202-brisbane-typewriter-and-office-co",
+     "num": "202",
+     "title": "Brisbane Typewriter & Office Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/202-brisbane-typewriter-and-office-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-203-adelaide-planetarium-lectures",
+     "num": "203",
+     "title": "Adelaide Planetarium Lectures",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/203-adelaide-planetarium-lectures.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-204-perth-shortwave-radio-club",
+     "num": "204",
+     "title": "Perth Shortwave Radio Club",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/204-perth-shortwave-radio-club.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-205-hobart-antarctic-expedition-supply",
+     "num": "205",
+     "title": "Hobart Antarctic Expedition Supply",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/205-hobart-antarctic-expedition-supply.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-206-canberra-national-archives",
+     "num": "206",
+     "title": "Canberra National Archives",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/206-canberra-national-archives.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-207-australian-camera-and-film-board",
+     "num": "207",
+     "title": "Australian Camera & Film Board",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/207-australian-camera-and-film-board.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-208-commonwealth-encyclopaedia-press",
+     "num": "208",
+     "title": "Commonwealth Encyclopaedia Press",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/208-commonwealth-encyclopaedia-press.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-209-sydney-technical-college-evening-class",
+     "num": "209",
+     "title": "Sydney Technical College Evening Class",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/209-sydney-technical-college-evening-class.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-210-melbourne-tramway-map-press",
+     "num": "210",
+     "title": "Melbourne Tramway Map Press",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/210-melbourne-tramway-map-press.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-211-queensland-solar-heater-co",
+     "num": "211",
+     "title": "Queensland Solar Heater Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/211-queensland-solar-heater-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-212-woomera-weather-radar-station",
+     "num": "212",
+     "title": "Woomera Weather Radar Station",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/212-woomera-weather-radar-station.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-213-tasmanian-geological-survey",
+     "num": "213",
+     "title": "Tasmanian Geological Survey",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/213-tasmanian-geological-survey.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-214-australian-stamp-collectors-guild",
+     "num": "214",
+     "title": "Australian Stamp Collectors’ Guild",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/214-australian-stamp-collectors-guild.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-215-commonwealth-fountain-pen-works",
+     "num": "215",
+     "title": "Commonwealth Fountain Pen Works",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/215-commonwealth-fountain-pen-works.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-216-newcastle-engineering-exhibition",
+     "num": "216",
+     "title": "Newcastle Engineering Exhibition",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/216-newcastle-engineering-exhibition.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-217-geelong-plastics-and-bakelite-co",
+     "num": "217",
+     "title": "Geelong Plastics & Bakelite Co.",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/217-geelong-plastics-and-bakelite-co.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-218-darwin-tropical-botany-institute",
+     "num": "218",
+     "title": "Darwin Tropical Botany Institute",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/218-darwin-tropical-botany-institute.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-219-alice-springs-flying-doctor-radio",
+     "num": "219",
+     "title": "Alice Springs Flying Doctor Radio",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/219-alice-springs-flying-doctor-radio.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-220-broome-tide-table-almanac",
+     "num": "220",
+     "title": "Broome Tide Table Almanac",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/220-broome-tide-table-almanac.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-221-commonwealth-metric-study-group",
+     "num": "221",
+     "title": "Commonwealth Metric Study Group",
+     "art": "./assets/comics/in-the-event-of-survival/vol-8/221-commonwealth-metric-study-group.webp",
+     "width": 800,
+     "height": 1200
+    }
+   ]
+  },
+  {
+   "volume": 9,
+   "theme": "Landmarks, Parks & Coastal Escapes",
+   "posters": [
+    {
+     "id": "poster-222-cradle-mountain-chalet-tours",
+     "num": "222",
+     "title": "Cradle Mountain Chalet Tours",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/222-cradle-mountain-chalet-tours.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-223-kangaroo-valley-suspension-bridge",
+     "num": "223",
+     "title": "Kangaroo Valley Suspension Bridge",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/223-kangaroo-valley-suspension-bridge.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-224-wilsons-promontory-national-park",
+     "num": "224",
+     "title": "Wilsons Promontory National Park",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/224-wilsons-promontory-national-park.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-225-flinders-ranges-scenic-drives",
+     "num": "225",
+     "title": "Flinders Ranges Scenic Drives",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/225-flinders-ranges-scenic-drives.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-226-jenolan-caves-grand-arch",
+     "num": "226",
+     "title": "Jenolan Caves Grand Arch",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/226-jenolan-caves-grand-arch.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-227-grampians-wildflower-excursions",
+     "num": "227",
+     "title": "Grampians Wildflower Excursions",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/227-grampians-wildflower-excursions.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-228-fraser-island-sand-tours",
+     "num": "228",
+     "title": "Fraser Island Sand Tours",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/228-fraser-island-sand-tours.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-229-kalbarri-gorge-lookouts",
+     "num": "229",
+     "title": "Kalbarri Gorge Lookouts",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/229-kalbarri-gorge-lookouts.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-230-katherine-gorge-boat-trips",
+     "num": "230",
+     "title": "Katherine Gorge Boat Trips",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/230-katherine-gorge-boat-trips.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-231-wineglass-bay-walking-tracks",
+     "num": "231",
+     "title": "Wineglass Bay Walking Tracks",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/231-wineglass-bay-walking-tracks.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-232-noosa-heads-national-park",
+     "num": "232",
+     "title": "Noosa Heads National Park",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/232-noosa-heads-national-park.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-233-jervis-bay-white-sands",
+     "num": "233",
+     "title": "Jervis Bay White Sands",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/233-jervis-bay-white-sands.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-234-margaret-river-cave-and-forest-tours",
+     "num": "234",
+     "title": "Margaret River Cave & Forest Tours",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/234-margaret-river-cave-and-forest-tours.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-235-magnetic-island-koala-sanctuary",
+     "num": "235",
+     "title": "Magnetic Island Koala Sanctuary",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/235-magnetic-island-koala-sanctuary.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-236-lord-howe-island-flying-boat-holidays",
+     "num": "236",
+     "title": "Lord Howe Island Flying Boat Holidays",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/236-lord-howe-island-flying-boat-holidays.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-237-ningaloo-coral-lagoon-tours",
+     "num": "237",
+     "title": "Ningaloo Coral Lagoon Tours",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/237-ningaloo-coral-lagoon-tours.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-238-barrington-tops-forest-retreat",
+     "num": "238",
+     "title": "Barrington Tops Forest Retreat",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/238-barrington-tops-forest-retreat.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-239-coorong-lagoon-birdwatching",
+     "num": "239",
+     "title": "Coorong Lagoon Birdwatching",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/239-coorong-lagoon-birdwatching.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-240-monkey-mia-dolphin-shores",
+     "num": "240",
+     "title": "Monkey Mia Dolphin Shores",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/240-monkey-mia-dolphin-shores.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-241-kakadu-escarpment-viewpoints",
+     "num": "241",
+     "title": "Kakadu Escarpment Viewpoints",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/241-kakadu-escarpment-viewpoints.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-242-port-stephens-sand-dune-excursions",
+     "num": "242",
+     "title": "Port Stephens Sand Dune Excursions",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/242-port-stephens-sand-dune-excursions.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-243-bruny-island-ferry-and-lighthouse",
+     "num": "243",
+     "title": "Bruny Island Ferry & Lighthouse",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/243-bruny-island-ferry-and-lighthouse.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-244-dandenong-ranges-puffing-billy",
+     "num": "244",
+     "title": "Dandenong Ranges Puffing Billy",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/244-dandenong-ranges-puffing-billy.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-245-nullarbor-clifftop-lookouts",
+     "num": "245",
+     "title": "Nullarbor Clifftop Lookouts",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/245-nullarbor-clifftop-lookouts.webp",
+     "width": 800,
+     "height": 1200
+    },
+    {
+     "id": "poster-246-commonwealth-national-parks-pass",
+     "num": "246",
+     "title": "Commonwealth National Parks Pass",
+     "art": "./assets/comics/in-the-event-of-survival/vol-9/246-commonwealth-national-parks-pass.webp",
+     "width": 800,
+     "height": 1200
+    }
+   ]
   }
  ]
 };
