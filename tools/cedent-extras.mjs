@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds data/cedent/extras.json, the pool of Grok's invented back-page sundries for Cedent, from the
 // cleaned markdown in text/grok-bank/ (ticker, horoscopes, classifieds, obituaries, mock companies,
-// letters to the editor, glossary). The reader (js/news.js, backPagesHTML) picks a few of each by the
+// letters to the editor, glossary, annual-report footnotes). The reader (js/news.js, backPagesHTML) picks a few of each by the
 // edition's date, so every edition shows a different, stable set before the Colophon.
 //
 // Usage: node tools/cedent-extras.mjs
@@ -39,10 +39,14 @@ const letters = read("letters-to-the-editor").split(/\n\s*\n/).map(p => p.trim()
 const glossary = paragraphs(read("glossary")).map(p => p.match(/^- \*\*(.+?)\*\*\s*(.+)$/)).filter(Boolean)
   .map(([, term, text]) => ({ term, text }));
 
+// Each footnote is a "Note N: text" paragraph, from an imaginary annual report.
+const footnotes = paragraphs(read("footnotes")).map(p => p.match(/^Note\s+(\d+):\s*(.+)$/)).filter(Boolean)
+  .map(([, n, text]) => ({ n, text }));
+
 const pool = {
   note: "Everything on the back pages is invented satire: the companies, prices, people and letters are made up, and none of it is financial advice.",
   source: "text/grok-bank/cedent-*.md (written by Grok, checked for real names), built by tools/cedent-extras.mjs",
-  ticker, horoscopes, classifieds, obituaries, companies, letters, glossary,
+  ticker, horoscopes, classifieds, obituaries, companies, letters, glossary, footnotes,
 };
 const counts = Object.fromEntries(Object.entries(pool).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, v.length]));
 for (const [k, n] of Object.entries(counts)) if (!n) throw new Error(`No ${k} parsed: check text/grok-bank/cedent-${k}.md`);

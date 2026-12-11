@@ -1,6 +1,6 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=bb4b9b0c11";
+import {renderFolio} from "./cedent-folio.js?v=7a29322766";
 
 import {issuePictures, pictureCardHTML, setupPictureCard} from "./cedent-pictures.js?v=b8268fa5bd";
 import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=4b47739a59";
@@ -50,7 +50,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=99ab9131a3`, {cache: "no-cache"}).then(response => { // stamp:news-data
+    cache.set(path, fetch(`${path}?v=0001d228ef`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -614,10 +614,14 @@ function backPagesHTML(pool, seed) {
   const horoscopes = pool.horoscopes || [], signs = pick(horoscopes, 3, 6);
   const sign = h => `<p><b>${esc(h.sign)}.</b> ${esc(h.text)}</p>`;
   const stars = box("stars", "Market Stars", `${signs.map(sign).join("")}<details class="ck-back-more"><summary>The other ${horoscopes.length - signs.length} signs</summary>${horoscopes.filter(h => !signs.includes(h)).map(sign).join("")}</details>`);
+  // Notes to the Accounts: three footnotes from an imaginary annual report, the rest folded away.
+  const notesPool = pool.footnotes || [], notes = pick(notesPool, 3, 9).sort((a, b) => a.n - b.n);
+  const note = f => `<li><b>Note ${esc(f.n)}.</b> ${esc(f.text)}</li>`;
+  const footnotes = notesPool.length ? box("accounts", "Notes to the Accounts", `<ol class="ck-back-notes">${notes.map(note).join("")}</ol><details class="ck-back-more"><summary>${notesPool.length - notes.length} more notes</summary><ol class="ck-back-notes">${notesPool.filter(f => !notes.includes(f)).map(note).join("")}</ol></details>`) : "";
   const glossaryPool = pool.glossary || [], terms = pick(glossaryPool, 3, 8);
   const term = g => `<dt>${esc(g.term)}</dt><dd>${esc(g.text)}</dd>`;
   const glossary = box("terms", "More Terms", `<dl>${terms.map(term).join("")}</dl><details class="ck-back-more"><summary>${glossaryPool.length - terms.length} more terms</summary><dl>${glossaryPool.filter(g => !terms.includes(g)).map(term).join("")}</dl></details>`);
-  return `<section class="ck-back" id="back-pages" aria-label="The Back Pages"><h2 class="ck-back-title">The Back Pages</h2><p class="ck-note ck-back-note">${esc(pool.note || "")}</p>${tape}<div class="ck-back-grid">${board}${obits}${classifieds}${letters}${stars}${glossary}</div></section>`;
+  return `<section class="ck-back" id="back-pages" aria-label="The Back Pages"><h2 class="ck-back-title">The Back Pages</h2><p class="ck-note ck-back-note">${esc(pool.note || "")}</p>${tape}<div class="ck-back-grid">${board}${obits}${classifieds}${letters}${stars}${footnotes}${glossary}</div></section>`;
 }
 
 function blockRunHTML(entries, plates, inStory = false) {

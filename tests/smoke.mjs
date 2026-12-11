@@ -245,7 +245,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const colophon = el.getRootNode().querySelector(".ck-colophon");
       return [el.querySelectorAll(".ck-back-box").length, !!colophon && !!(el.compareDocumentPosition(colophon) & Node.DOCUMENT_POSITION_FOLLOWING)];
     }));
-    if (pageNo === 3 && (back.length !== 1 || back[0][0] !== 6 || !back[0][1])) problems.push(`${size} ${route}: expected the Back Pages (6 boxes) before the Colophon, found ${JSON.stringify(back)}`);
+    if (pageNo === 3 && (back.length !== 1 || back[0][0] !== 7 || !back[0][1])) problems.push(`${size} ${route}: expected the Back Pages (7 boxes) before the Colophon, found ${JSON.stringify(back)}`);
     if (pageNo !== 3 && back.length) problems.push(`${size} ${route}: the Back Pages appear on page ${pageNo}`);
     await folio.locator("img").evaluateAll(async images => {
       for (const image of images) image.loading = "eager";
