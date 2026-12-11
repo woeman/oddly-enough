@@ -76,15 +76,20 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       if (await folio.locator(".edition-intro .motto span").count() !== 2) problems.push(size + " " + route + ": motto is not split from its translation");
       const labels = await folio.locator(".ck-label").evaluateAll(els => els.length && els.every(el => getComputedStyle(el).display === "block"));
       if (!labels) problems.push(size + " " + route + ": Chaser and Sources labels run into their text");
-      const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => cell.scrollWidth > cell.clientWidth + 1 || cell.getClientRects().length !== 1 || cell.offsetHeight > 2.2 * parseFloat(getComputedStyle(cell).lineHeight)).length);
-      if (broken) problems.push(`${size} ${route}: ${broken} table name(s) break across lines`);
+      // A name on one line is no taller than one line of its row's other cells would allow.
+      const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => {
+        const range = document.createRange(); range.selectNodeContents(cell);
+        const lines = new Set([...range.getClientRects()].filter(r => r.width > 1).map(r => Math.round(r.bottom / 4)));
+        return lines.size > 1;
+      }).map(cell => cell.textContent.trim()));
+      if (broken.length) problems.push(`${size} ${route}: table name(s) break across lines: ${broken.join(", ")}`);
       // The contents list jumps straight to a story further down.
       const jump = folio.locator(".ck-contents a", {hasText: "Battler"});
       if (!(await jump.isVisible())) await folio.locator(".ck-contents summary").click();
       await jump.click();
       await page.waitForTimeout(900);
       const top = await folio.locator("h2", {hasText: "Battler"}).evaluate(el => el.getBoundingClientRect().top);
-      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)})`);
+      if (!(top > -5 && top < 260)) problems.push(`${size} ${route}: contents link did not reach the story (top ${Math.round(top)}, hash ${await page.evaluate(() => location.hash)}, scrollY ${await page.evaluate(() => Math.round(scrollY))})`);
     }
     // No picture sits beside text: none floats, and a card's picture comes before its text.
     const floated = await folio.locator(".edition-plate").evaluateAll(figs => figs.filter(fig => getComputedStyle(fig).float !== "none").length);
