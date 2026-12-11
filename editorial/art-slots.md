@@ -47,6 +47,23 @@ frame, because phones crop slightly.
 | `shelf-doomer` | 1600×300 | Prototypes shelf banner on DOOMER | DOOMER. Wet Wollongong street at dusk, one figure, long reflections |
 | `shelf-thicker-papers` | 1600×300 | Prototypes shelf banner on Thicker Papers | Antique pen and ink: a warehouse of filing boxes stacked like a cathedral |
 
+### Cedent No. 5 plates (11 December 2026)
+
+Seven plates for the text edition of Cedent No. 5, taken from the `<!-- ART id="cedent-05-…" -->` briefs in the
+source issue (`sunday-papers`, `site/library/cedent/no-5.html`). Each is an `art` block in
+`data/cedent/no-5.json` and a slot in the reader, hidden until the file exists. Full format, scene and caption
+text for each is in that JSON. All are Cedent etching: cream paper, navy line, cross-hatching, no real likenesses.
+
+| Slot id | Size | Where it shows | Subject |
+| --- | --- | --- | --- |
+| `cedent-05-margin-call` | 1500×1000 | Cedent No. 5 page 1, above the AI margin-call story; also the News dashboard lead (`leadSlot` in `data/news/desk.json`) | Lead engraving, landscape 3:2. A half-built glasshouse of server racks, works paused awaiting finance |
+| `cedent-05-myefo-couch` | 1000×1250 | Cedent No. 5 page 1, MYEFO story | Lead engraving, portrait 4:5. A Treasury clerk finds $13.2bn down the back of a couch |
+| `cedent-05-reinsurers-sale` | 1000×1250 | Cedent No. 5 page 1, 1/1 renewals story | Lead engraving, portrait 4:5. A Bermuda counting-house with a shop window sale |
+| `cedent-05-cpi-tomato` | 800×800 | Cedent No. 5 page 1, US prices story | Small engraving, square. A greengrocer’s scales: petrol falls, the tomato does not |
+| `cedent-05-ransom-clock` | 800×1000 | Cedent No. 5 page 1, cyber story | Small engraving, portrait. A station clock over a waiting room, its face replaced with a countdown |
+| `cedent-05-four-benches` | 1600×400 | Cedent No. 5 page 2, head of The Four Benches | Wide strip, 4:1. A parliamentary gallery with four carved benches |
+| `cedent-05-nightcap-fire-alarm` | 800×800 | Cedent No. 5 page 3, The Nightcap | Small vignette, square. A brass fire alarm in a club at midnight |
+
 New stories add new ids automatically: `today-verdict-<story id>` and `fw-verdict-<story id>`,
 using the ids in `data/news/desk.json`.
 

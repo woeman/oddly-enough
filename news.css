@@ -1435,3 +1435,9 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
   #newsView .cedent-controls label { color:#eee5d4; }
   #newsView .cedent-controls select { background:#344d69; color:#eee5d4; border-color:#91a1b0; color-scheme:dark; }
 }
+
+/* Plates that are not drawn yet (js/art-slots.js): the figure takes no room, and its caption stays hidden, until art/slots/<id>.webp exists. */
+#newsView .ced-body .ck-art { margin: 1rem 0; }
+#newsView .ced-body .ck-art:not(:has(.has-art)) { display: none; }
+#newsView .ced-body .ck-art figcaption { margin-top: .4rem; font: italic 14px/1.4 Georgia, serif; color: #c6d0c5; }
+#newsView .desk-front .news-teaser .lead-slot.has-art { margin-bottom: .75rem; border: 1px solid var(--news-line); }

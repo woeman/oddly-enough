@@ -141,7 +141,7 @@ function renderArchive(view, records) {
 // The day picks the opening plate, so a reload doesn't restart the cycle on the same picture.
 function leadArtHTML(desk, latest, href) {
   const arts = desk.leadArts?.length ? desk.leadArts : desk.leadArt ? [{src: desk.leadArt, alt: desk.leadArtAlt}] : [];
-  if (!arts.length) return "";
+  if (!arts.length) return desk.leadSlot?.id ? `<div class="lead-slot" data-art-slot="${esc(desk.leadSlot.id)}" data-art-size="${esc(desk.leadSlot.size)}" data-art-brief="${esc(desk.leadSlot.brief)}" aria-hidden="true"></div>` : "";
   const start = Math.floor(Date.now() / 864e5) % arts.length;
   const art = arts[start];
   const link = a => a.page ? `#news/cedent/${encodeURIComponent(latest.id)}/${encodeURIComponent(a.page)}` : href;
@@ -350,6 +350,7 @@ function blocksHTML(blocks) {
     else if (block.t === "q") html += `<blockquote>${block.x}</blockquote>`;
     else if (block.t === "note") html += `<p class="ck-note">${block.x}</p>`;
     else if (block.t === "s") html += `<p class="ck-s">${block.x}</p>`;
+    else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
     else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
     else html += `<p>${block.x}</p>`;
   }
