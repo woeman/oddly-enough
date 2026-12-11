@@ -345,6 +345,10 @@
  /* The Back Pages: three boxes across, the mock board two columns wide. */
  .ck-back-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 2.2rem; align-items: start; }
  .ck-back-board { grid-column: span 2; }
+ .ck-back-terms { grid-column: 1 / -1; }
+ .ck-back-terms dl { columns: 3; column-gap: 2.2rem; margin: 0; }
+ .ck-back-terms :is(dt, dd) { break-inside: avoid; }
+ .ck-back-terms dt { break-after: avoid; }
  .ck-tape { columns: 2; column-gap: 2.2rem; }
  .ck-tape li { break-inside: avoid; }
 
