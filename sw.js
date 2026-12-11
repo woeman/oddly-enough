@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}34625fea5b`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}567b5f2ac4`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -8,7 +8,7 @@ const MOVING_PLATES = ["dusk","ripple","magma","aurora","tram","organ","moth","l
 const SHELL_URLS = [
   "./",
   "./index.html",
-  "./data/uplink/far-shore.json?v=ae54a0db85",
+  "./data/uplink/far-shore.json?v=d37a0453b8",
   "./uplink/far-shore.js?v=35bed31483",
   "./style.css?v=20e8cd95a5",
   "./observatory.css?v=ae9e14a9fc",
