@@ -1,0 +1,192 @@
+/* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
+   phone query so the desktop layout is untouched. */
+body.observatory .dock.modes .dock-more { display:none; }
+
+@media screen and (max-width:700px) {
+  /* ---------- Colour: one even paper ---------- */
+  /* The brightness slider dims the moving backdrop only. On plain paper it made a muddy grey. */
+  html[data-stock="plain"] #theme-backdrop,
+  html[data-stock="plain"] body.observatory::before { filter:none !important; }
+  html[data-stock="plain"][data-theme], html[data-stock="plain"][data-theme] body.observatory,
+  html[data-stock="plain"] #theme-backdrop { background:var(--ui-panel); }
+  html[data-stock="plain"] body.observatory .observatory-mast { background:var(--ui-panel); }
+  html[data-stock="plain"] body.observatory::before { display:none !important; }
+
+  /* ---------- Masthead: a thin logo strip. Tapping the logo goes to Today. ---------- */
+  html[data-mast-size] { --mast-height:54px; }
+  html[data-mast-size] body.observatory .observatory-mast .mast-print { padding-block:0; }
+  html[data-cover] body.observatory .mast-actions, body.observatory .mast-toggle { display:none !important; }
+  html[data-cover] .mast-signature { inset:0; align-items:center; justify-content:center; padding:0 12px 3px; }
+  html[data-cover="cedent"] .cedent-wordmark { width:auto; height:36px; max-width:80%; }
+
+  /* ---------- Bottom bar: Comics, News, Uplink, More ---------- */
+  body.observatory .dock.modes :is(.theme-trigger,a[data-mode="today"],a[data-mode="prototypes"]) { display:none !important; }
+  html[data-theme] body.observatory .dock.modes { padding:0 0 env(safe-area-inset-bottom); }
+  html[data-theme] body.observatory .dock.modes :is(a[data-mode],.dock-more) {
+    display:flex; flex:1 1 0; flex-direction:column; align-items:center; justify-content:center;
+    min-height:56px; padding:6px 0; gap:3px; border:0; cursor:pointer;
+    font:600 12.5px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif !important; letter-spacing:0 !important;
+  }
+  html[data-theme] body.observatory .dock.modes .dock-more { background:var(--binding); color:var(--binding-ink); }
+  html[data-theme] body.observatory .dock.modes .dock-more.dock-on {
+    background:var(--ui-panel); color:var(--ui-accent); box-shadow:inset 0 -3px var(--ui-accent);
+  }
+  body.observatory .dock.modes svg { width:22px; height:22px; }
+  .dock-more svg { fill:currentColor; stroke:none; }
+  main, .mode-view { padding-bottom:calc(72px + env(safe-area-inset-bottom)) !important; }
+
+  /* The More sheet rises from the bottom edge. */
+  #moreSheet {
+    box-sizing:border-box; position:fixed; inset:auto 0 0; width:100%; max-width:none; max-height:88dvh; margin:0;
+    padding:6px 16px calc(14px + env(safe-area-inset-bottom)); overflow:auto;
+    border:0; border-top:3px solid var(--ui-accent); border-radius:14px 14px 0 0;
+    color:var(--ui-ink); background:var(--ui-panel); color-scheme:var(--ui-scheme); box-shadow:0 -10px 40px #0008;
+  }
+  #moreSheet::backdrop { background:#0e0c128c; }
+  #moreSheet .more-head { display:flex; align-items:center; justify-content:space-between; }
+  #moreSheet h2 { margin:0; font:700 22px/1.2 Georgia,serif; }
+  #moreSheet .more-close { width:44px; height:44px; margin-right:-10px; border:0; background:none; color:inherit; font:28px/1 Georgia,serif; cursor:pointer; }
+  #moreSheet .more-label { margin:10px 0 4px; color:var(--ui-muted); font:600 13px/1.3 system-ui,sans-serif; }
+  #moreSheet .more-list { display:grid; border-top:1px solid var(--ui-line); }
+  #moreSheet .more-list :is(a,button) {
+    display:grid; gap:1px; min-height:52px; padding:8px 2px; text-align:left; cursor:pointer;
+    color:var(--ui-ink); background:none; border:0; border-bottom:1px solid var(--ui-line); text-decoration:none;
+  }
+  #moreSheet .more-list :is(a,button)[hidden] { display:none; }
+  #moreSheet .more-list b { font:700 17px/1.25 Georgia,serif; }
+  #moreSheet .more-list span { color:var(--ui-muted); font:14px/1.3 system-ui,sans-serif; }
+  #moreSheet .more-list a[aria-current] b { color:var(--ui-accent); }
+  #moreSheet .more-list a[aria-current] b::after { content:" ·  you are here"; font:italic 400 13px Georgia,serif; }
+
+  /* The AI disclaimer fits on one screen: a small plate beside the title, then the text. */
+  .proprietor-dialog { width:calc(100vw - 16px); max-height:calc(100dvh - 16px); }
+  .proprietor-note { grid-template-columns:76px 1fr; align-items:center; }
+  .proprietor-note .note-plate { grid-row:auto; width:76px; height:76px; max-height:none; margin:12px 0 0 12px; border:1px solid var(--ui-line); border-radius:50%; object-fit:cover; object-position:50% 30%; }
+  .proprietor-note .note-heading { padding:12px 14px 0 12px; }
+  .proprietor-note .note-label { margin-bottom:2px; }
+  .proprietor-note h1 { font-size:20px; line-height:1.15; }
+  .proprietor-note .note-text { grid-column:1 / -1; padding:8px 14px 14px; }
+  .proprietor-note .note-text p { margin:0 0 8px; font-size:14px; line-height:1.42; }
+  .proprietor-note .note-accept { width:100%; min-height:44px; margin-top:2px; padding:8px 14px; }
+
+  /* ---------- Shared density ---------- */
+  #main, #newsView { margin-block-start:0; }
+  main, .mode-view, html[data-theme] main#newsView { padding-inline:12px; }
+  html[data-theme] :is(#todayView .today-kicker, #main .edition-label, #main .stamp, #newsView .news-eyebrow) {
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:.06em;
+  }
+
+  /* Over the moving backdrop the paper gets a little inner margin. */
+  html[data-stock="illustrated"] :is(#todayView .today, #main .feed, #main .feed-heading, #main .chips) { padding-inline:10px; }
+
+  /* Today */
+  #todayView .today { padding-top:8px; }
+  html[data-theme] #todayView .today-head { padding:6px 0 10px; margin:0; }
+  #todayView .today-head h1 { margin:2px 0 4px; font-size:24px; }
+  #todayView .today-dek { font-size:14px; line-height:1.4; }
+  #todayView .today-grid { gap:0; }
+  #todayView .today-card { padding:12px 0; gap:4px; }
+  #todayView .today-card > .today-art, #todayView .today-plate { margin:0 0 6px; }
+  #todayView .today-card h2 { font-size:18px; }
+  #todayView .today-card p { font-size:15px; line-height:1.45; }
+  #todayView .today-links { padding-top:2px; }
+  #todayView .today-link { min-height:36px; }
+  #todayView .today-value { font-size:1.8rem !important; }
+  #todayView .today-more { margin-top:8px; }
+
+  /* Comics */
+  html[data-theme] #main .feed-heading { padding:8px 0; margin:0; gap:10px; }
+  #main .feed-heading .feed-note { display:none; }
+  #main #reshuffleFeed { min-height:36px; padding:0 12px; }
+  html[data-theme] #main .chips { gap:10px; padding:6px 0; margin:0; }
+  html[data-theme] #main .chips button { min-height:34px; padding:0 12px; border-radius:999px; font-size:14px; }
+  #main .chip-label { display:none; }
+  #main .chip-group + .chip-group { padding-left:10px; }
+  #main .post { padding:12px 0; }
+  #main .post h2 { font-size:19px; }
+
+  /* News dashboard */
+  html[data-theme] #newsView .news-tabs { margin:0 -12px; padding:0 4px; }
+  #newsView .news-tabs a { min-height:42px; padding-block:8px; }
+  html[data-theme] #newsView .news-tabs strong { font-size:13px; letter-spacing:.03em; }
+  html[data-theme] #newsView .desk-dateline { padding:8px 0; }
+  #newsView .desk-dateline h1 { font-size:20px; }
+  /* News dashboard: the panel itself carries less padding */
+  html[data-stock="plain"] #newsView :is(.news-dashboard,.desk-front) { padding-inline:0; }
+  #newsView :is(.news-dashboard,.desk-front) { padding-block:10px; }
+  html[data-stock="illustrated"] #newsView .desk-dateline { padding-inline:10px; }
+
+  /* Uplink: a one-line brand bar above the feed */
+  #uplinkView .up-mast { padding:10px 12px; }
+  #uplinkView .up-brand { gap:10px; }
+  #uplinkView .up-brand b { font-size:22px; letter-spacing:.18em; }
+  #uplinkView .up-brand small { display:none; }
+  #uplinkView .up-brand .up-emblem { width:30px; height:30px; }
+  #uplinkView .up-start { min-height:42px; margin-top:8px; }
+
+  /* Prototypes: the shelf picker fills the bar */
+  html[data-theme] body.observatory #protoView .prototype-shelf > span { display:none; }
+  html[data-theme] body.observatory #protoView .prototype-shelf label { width:100%; }
+
+  /* ---------- Frameworks: one column that reads top to bottom ---------- */
+  html[data-theme] #newsView .desk-work { padding:0 0 1rem; border:0; }
+  html[data-stock="plain"] #newsView .desk-work { background:transparent; }
+  html[data-stock="illustrated"] #newsView .desk-work { padding-inline:10px; }
+  html[data-stock="illustrated"] #newsView .fw-bar { margin-inline:-10px; padding-inline:10px; }
+  #newsView .fw-bar { margin:0 -12px .6rem; padding:.45rem 12px .45rem; top:0; }
+  #newsView .fw-bar .fw-stories a { min-height:32px; padding:.2rem .7rem; font-size:.82rem; }
+  #newsView .fw-bar .fw-lenses { margin-top:.35rem; gap:4px; }
+  #newsView .fw-bar .fw-lenses a { min-height:34px; padding:.2rem .5rem; gap:.3rem; border-radius:999px; }
+  #newsView .fw-bar .fw-lenses svg:first-child { width:16px; height:16px; }
+  #newsView .fw-bar .fw-lenses strong { font:700 .8rem/1 Georgia,serif; letter-spacing:.02em; text-transform:none; }
+  #newsView .fw-bar .fw-lenses .fit-icon { width:14px; height:14px; }
+  #newsView .fw-legend { display:none; }
+
+  /* The short version: smaller type, the lens buttons on one scrolling line */
+  #newsView[data-news-view="frameworks"] .fw-verdict { padding:.1rem 0 .7rem; }
+  #newsView .fw-verdict-line { margin:.25rem 0 .3rem; font-size:1.05rem; line-height:1.35; }
+  #newsView .fw-verdict-call { margin:0 0 .5rem; font-size:.95rem; line-height:1.45; }
+  #newsView .fw-verdict-start { display:flex; flex-wrap:nowrap; align-items:center; gap:6px; margin:0; overflow-x:auto; scrollbar-width:none; }
+  #newsView .fw-verdict-start > * { flex:none; }
+  #newsView .fw-verdict-start a { min-height:32px; padding:0 .6rem; font-size:.75rem; }
+  #newsView .fw-verdict-start .tldr-bolt { font-size:.85rem; }
+
+  /* The lens: name, how well it fits, the positions, a small diagram, then the reading */
+  #newsView .lens-stage { display:flex; flex-direction:column; align-items:stretch; gap:.5rem; }
+  #newsView :is(.lens-left,.lens-copy) { display:contents; }
+  #newsView .fw-eyebrow-row { order:1; }
+  #newsView .lens-fit { order:2; padding:0; border:0; font-size:.85rem; }
+  #newsView .lens-fit .fit-icon { width:18px; height:18px; }
+  #newsView .lens-summary { order:3; padding:0; font-size:.95rem; line-height:1.45; }
+  #newsView .lens-object { order:4; }
+  #newsView .fw-calibration { order:5; margin:0; font-size:.72rem; }
+  #newsView .lens-points { order:6; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin:0; padding:2px 0; }
+  #newsView .lens-points button { flex:none; min-height:34px; }
+  #newsView .fw-missing { order:7; }
+  #newsView .lens-reading { order:8; margin-top:.2rem; padding-left:.75rem; min-height:0; }
+  #newsView .fw-story-title { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); margin:0; }
+  #newsView .lens-left .lens-object { padding:.4rem; }
+  #newsView .lens-object svg { display:block; max-height:170px; margin:auto; }
+  #newsView .lens-reading p { font-size:1rem; line-height:1.55; margin-bottom:.7rem; }
+
+  #newsView .thinker-card { grid-template-columns:32px 1fr; gap:.55rem; margin:.2rem 0 0; padding:.55rem .65rem; }
+  #newsView .thinker-emblem { width:32px; height:32px; padding:5px; }
+  #newsView .thinker-card b { font-size:.98rem; }
+  #newsView .thinker-idea { font-size:.88rem; line-height:1.4; }
+  #newsView .thinker-quote { margin-top:.35rem; font-size:.88rem; }
+  #newsView .thinker-facts { grid-template-columns:auto 1fr; gap:.3rem .8rem; margin:.4rem 0 .7rem; padding:.45rem .6rem; }
+  #newsView .thinker-facts div:nth-child(2) { grid-column:1 / -1; grid-row:2; }
+  #newsView .thinker-facts dd { font-size:.86rem; }
+
+  #newsView .fw-deep { margin-top:1.2rem; padding-top:.9rem; gap:.3rem; }
+  #newsView .fw-deep h2 { font-size:1.3rem; }
+  #newsView .fw-deep-q { margin-bottom:.5rem; font-size:.92rem; }
+  #newsView .fw-takeaway { margin:.2rem 0 .6rem; padding:.65rem .8rem; border-left-width:4px; }
+  #newsView .fw-takeaway p:last-child { font-size:1rem; line-height:1.45; }
+  #newsView .fw-deep-body p { font-size:1rem; line-height:1.6; }
+  #newsView .fw-concepts, #newsView .fw-sources { font-size:.86rem; }
+}
+
+/* The tab names are written in sentence case. Desktop keeps its capitals. */
+body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
+@media screen and (max-width:700px) { body.observatory .dock.modes a[data-mode] { text-transform:none; } }
