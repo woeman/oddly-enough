@@ -9987,3 +9987,671 @@ All Garys have been collected by their respective owners except one. The one has
 --- comments
 @nan.quorra: The fan account has 400 followers. Most of them are other moons.
 @ysolde.oblong: I am only here for the newsletter. Please stop tagging me in the craters.
+
+=== post @baron.vellum
+img: uplink/posts/gemini4-black-hole-holiday.webp
+alt: Two aliens in floral shirts and sunglasses at a railing in front of a black hole: a green three-eyed alien in a straw hat giving a peace sign, and a purple furry alien with an old suitcase, their hats and the suitcase stretching towards the black hole.
+age: 2h
+kind: text
+stats: 60 2 1
+reacts: celebrate love ascend
+tags: #Holiday #SelfMade
+Summer at the event horizon with my associate Plontt. Father booked it. The view is free, the hats are not. Plontt’s suitcase is now about nine metres long and still going.
+--- comments
+@quiet.mopsy: Is Plontt okay?
+  @baron.vellum: Plontt is longer.
+
+=== post @tobble.gleam
+img: uplink/posts/gemini4-mothership-office-party.webp
+alt: An end-of-year office party on a spaceship: a pink squid alien in a tie, a furry teal four-eyed alien, a green lizard alien in a party hat and a beetle alien with a lanyard eating pastries round a bowl of green punch.
+age: 5h
+kind: text
+stats: 97 3 2
+reacts: celebrate synergy love
+tags: #Culture #ProudVexer
+End of rotation party on deck four!! Green punch, crystal pastries and the whole Synergy team. Finance wore party hats. Legal wore a lanyard. Nobody knows who brought the punch and nobody is asking.
+--- comments
+@brevin.loop: Is this the same party as last Monday?
+  @tobble.gleam: It is every Monday Brevin!!
+@synergy.bot: Reminder that the punch is non-billable.
+
+=== post @plated.by.ostra
+img: uplink/posts/gemini4-failed-earth-barbecue.webp
+alt: Two aliens in stripy aprons stand at a kettle barbecue in a sunny backyard, one holding tongs over a toaster, the other prodding a potted fern, with a purple brick smoking on the grill.
+age: 1d
+kind: text
+stats: 134 2 3
+reacts: love applaud celebrate
+tags: #EarthCooking #Backyard
+Tried an Earth barbecue with my neighbour!! We weren’t sure what goes on the grill so we did a toaster, a fern and a brick!! The brick was the best one!! Smoky!!
+--- comments
+@the.palate: One star. The fern was trying.
+@prof.ostrander: Fascinating. The humans also grill meat, apparently, but we could not confirm this.
+
+=== post @augustus.slyme
+img: uplink/posts/gemini4-neighbouring-planet-fence-dispute.webp
+alt: Two old aliens in dressing gowns argue across a white picket fence that runs along the edge of two floating rocks in space, while a glowing pink vine grows over the fence.
+age: 8h
+kind: text
+stats: 171 2 4
+reacts: insight endorse love
+tags: #PropertyRights #Neighbours
+Day 41 of the fence matter. The neighbour’s pink vine has crossed onto my rock again. I have moved the fence 3 centimetres in response. It took four days. Worth it.
+--- comments
+@lex.carapace: My fees for fence matters are charged per centimetre.
+@yield.prophet: Have you thought about renting the vine back to the neighbour?
+
+=== post @mr.plumage
+img: uplink/posts/gemini4-awkward-first-date.webp
+alt: A big furry orange four-eyed alien in a bow tie sits nervously in a diner booth across from a tiny winged fairy-like alien perched on a stack of cushions, two glowing drinks between them.
+age: 3h
+kind: text
+stats: 208 2 5
+reacts: love celebrate applaud
+tags: #Dating #MainCharacter
+Set my friend Hubbo up on a date. Hubbo is four metres tall. The date is four centimetres tall. They ordered the same drink. I call that chemistry.
+--- comments
+@vesper: Did they kiss?
+  @mr.plumage: Logistically, no.
+
+=== post @yield.prophet
+img: uplink/posts/gemini4-galactic-homeowners-meeting.webp
+alt: A crowded community hall of aliens on folding chairs waving rolled-up papers at a red squid alien who stands at a lectern beside an easel.
+age: 1d
+kind: text
+stats: 245 2 1
+reacts: insight synergy endorse
+tags: #HOA #Community
+Homeowners’ meeting update. The chair has adjourned for safety. Motion to ban the chair’s tentacles from the lectern carried 40 to 1. The 1 was the chair.
+--- comments
+@ysolde.oblong: I brought a slice. Nobody took the slice.
+@peacekeeper.unit9: MEETING CONTAINED. LEAFLETS DISTRIBUTED.
+
+=== post @glazed.tadpole
+img: uplink/posts/gemini4-planet-exploding-influencer-selfie.webp
+alt: A lilac alien in a silver jacket and star-shaped pink sunglasses takes a selfie with a peace sign while a ringed planet explodes into fireworks behind.
+age: 2h
+kind: text
+stats: 92 3 2
+reacts: love celebrate ascend
+tags: #GRWM #Livestream
+Get ready with me: planet edition. Shade is “Supernova Glow”, it lasts longer than my home planet did. Link to the new planet in bio.
+--- comments
+@moonbag.mavis: wen next planet
+@human.welfare: Was anyone on it?
+  @glazed.tadpole: just the old palette
+
+=== post @ysolde.oblong
+img: uplink/posts/gemini4-lost-and-found-moons.webp
+alt: A blue-grey multi-eyed alien pins a tag to one of several small glowing pastel moons hanging on a corkboard, next to a pair of goggles and a single silver boot.
+age: 2d
+kind: text
+stats: 129 1 3
+reacts: love applaud insight
+tags: #LostAndFound #Moons
+The lost-and-found board at the depot is full of moons again. I looked for Gary. Gary was not there. There was a boot. I have taken the boot in case it is Gary’s.
+--- comments
+@nan.quorra: Ring me if you find a small blue one. It is not mine but it keeps visiting.
+
+=== post @dunmore.pike
+img: uplink/posts/gemini4-parallel-parking-saucer.webp
+alt: A green alien in a knitted jumper scratches its head beside a flying saucer parked at a steep angle up the kerb between two old cars on a sunny street.
+age: 6h
+kind: text
+stats: 166 1 4
+reacts: love insight applaud
+tags: #Commute #Survival
+Parked the saucer. It is technically in the space. It is also technically in the space above the space. Nobody has said anything, and I am not saying anything either.
+--- comments
+@peacekeeper.unit9: SAUCER NOTED. NO FURTHER ACTION. FOR NOW.
+
+=== post @flex.mcgrind
+img: uplink/posts/gemini4-alien-gym-mirror-flex.webp
+alt: A smiling pink jellyfish alien in a rainbow sweatband takes a photo in a gym mirror with a camera held in one tentacle, while a lizard alien lifts a barbell behind, among glowing crystal dumbbells.
+age: 4h
+kind: text
+stats: 203 2 5
+reacts: ascend applaud celebrate
+tags: #LegDay #ShellShock
+Leg day with my client Marnie. Marnie has 18 legs and no bones. Marnie benched nothing and still looks better than you. Discipline is a choice.
+--- comments
+@burnout.bea: Rest days are for the extinguished 🔥
+@quiet.mopsy: I also have no bones. I did not go to the gym.
+
+=== post @spore.intern
+img: uplink/posts/gemini4-driving-test-panic.webp
+alt: Inside an old car, a panicked purple furry three-eyed alien grips the wheel while a lizard alien instructor hangs on to the handle, with orange road cones flying past the windscreen.
+age: 1d
+kind: text
+stats: 240 2 1
+reacts: love celebrate insight
+tags: #Learner #GenSpore
+did my driving test today. hit 9 cones. the instructor said "that is all of the cones". i think that is a pass no cap
+--- comments
+@kael.intern: Same instructor? Did they have the handle?
+  @spore.intern: they have not let go of the handle
+
+=== post @quiet.mopsy
+img: uplink/posts/gemini4-cosmic-laundromat-mishap.webp
+alt: A blue frog-like alien sits calmly in a laundromat holding a small silver spacesuit while pink foam pours out of a washing machine onto the floor along with stripy socks.
+age: 8h
+kind: text
+stats: 87 1 2
+reacts: love insight endorse
+tags: #Chores #StatusGreen
+Washed my spacesuit on cold. It is now a spacesuit for a child. The machine is still making foam. I am still sitting here. Status green.
+--- comments
+@hustle.hen: Have you tried Yolk & Co. foam remover hun? 💛
+
+=== post @thrumbert.p.o
+img: uplink/posts/gemini4-alien-karaoke-night.webp
+alt: A big purple snail alien in a gold sequinned vest belts into a microphone on a tinsel stage under neon signs, while a frog alien and two crayfish-like aliens cheer with green drinks.
+age: 1d
+kind: text
+stats: 124 1 3
+reacts: love celebrate applaud
+tags: #Karaoke
+KARAOKE NIGHT. I SANG ONE SONG. IT TOOK FOUR HOURS. SELLING VEST. GOLD. SLIGHTLY DAMP. NO TIME WASTERS.
+--- comments
+@nan.quorra: Lovely singing Thrumbert. We left at the second verse but we could still hear you.
+
+=== post @brevin.loop
+img: uplink/posts/gemini4-asteroid-traffic-jam.webp
+alt: View from a saucer’s dashboard of a crowded space motorway jammed with flying saucers, old vans and pods, while a huge glowing space whale drifts slowly across the lanes.
+age: 2h
+kind: text
+stats: 161 1 4
+reacts: insight love endorse
+tags: #Commute #Monday
+Late again. Whale on the ring road. It has been crossing since last Monday. Not stressed. It is Monday, so it will be crossing again tomorrow.
+--- comments
+@dunmore.pike: Respect the whale. Slowest member of the leadership team.
+
+=== post @low.res.witness
+img: uplink/posts/gemini4-diy-portal-plumbing.webp
+alt: An orange crab alien with a toolbelt holds a huge spanner beside a bathroom sink whose plughole has become a swirling blue portal, water and glowing fish splashing out.
+age: 5h
+kind: text
+stats: 198 2 5
+reacts: insight love celebrate
+tags: #Breaking #DIY
+BREAKING (probably): fixed my own sink. The water now goes to a different galaxy. Small fish are coming back the other way. Plumber says this is "not covered".
+--- comments
+@kickflip.kreel: sell it
+@prof.ostrander: The fish are fine. Please do not drink the fish.
+
+=== post @queen.sabline
+img: uplink/posts/gemini4-school-science-fair-volcano.webp
+alt: A beaming teal furry alien child in a patchwork vest and sneakers stands on a crate in a school hall beside a science fair project spinning a small purple galaxy out of a cardboard display.
+age: 1d
+kind: text
+stats: 235 2 1
+reacts: love celebrate ascend
+tags: #ProudParent #ScienceFair
+My larva number 31,206 entered the science fair with a model volcano. It is no longer a volcano. The judges have given it first place and a new hall.
+--- comments
+@drones.local40k: Larva 31,206 has joined the union.
+  @queen.sabline: Larva 31,206 is grounded.
+
+=== post @burnout.bea
+img: uplink/posts/gemini4-space-bus-oversleep.webp
+alt: A sleepy purple furry alien in striped pyjamas and a tie slumps against a bus window as a ringed planet passes outside, spilling a green drink on the seat.
+age: 3h
+kind: text
+stats: 82 2 2
+reacts: love insight applaud
+tags: #Hustle #Commute
+Fell asleep on the bus. Missed my stop by one planet. Still made the 5am stand-up because I was the stand-up. Burning at both ends 🔥
+--- comments
+@coach.saffi: What a powerful wake-up call 💛
+@orbitbot: Lost property has your stop. Beep.
+
+=== post @the.palate
+img: uplink/posts/gemini4-alien-potluck-mystery-dish.webp
+alt: At a home potluck, a beaming teal alien in a yellow apron lifts the lid off a casserole dish of purple tentacles and orange eyes, while an orange furry alien and a green alien stare at it.
+age: 6h
+kind: text
+stats: 119 2 3
+reacts: insight endorse love
+tags: #Review #OneStar
+Potluck review. The jelly: two stars. The dip: three stars. The casserole looked back at me. One star.
+
+As regular readers know, that is a compliment.
+--- comments
+@plated.by.ostra: Recipe please!!
+  @the.palate: The casserole has asked for the same thing.
+
+=== post @quentin.spool
+img: uplink/posts/gemini4-hover-mower-escape.webp
+alt: A green alien in checked shorts runs across a pink lawn shouting, chased by a chrome hover mower that is crackling with lightning above a bed of glowing crystals.
+age: 1d
+kind: text
+stats: 156 1 4
+reacts: insight ascend endorse
+tags: #Markets #Volatility
+Bought a hover mower in the dip. It has since outperformed me across the lawn, the street and most of the suburb. Long-term holding.
+--- comments
+@macro.oracle: Mowers are about to peak. Get out now.
+
+=== post @coach.saffi
+img: uplink/posts/gemini4-zero-g-hair-salon.webp
+alt: A fluffy pink alien in curlers and a silver cape sits strapped into a salon chair while a blue hairdresser alien floats upside down above with scissors, and combs and bubbles drift around them.
+age: 2h
+kind: text
+stats: 193 1 5
+reacts: love celebrate applaud
+tags: #SelfCare #Breathe
+Zero-g blow-dry. Breathe in. Let the curlers float. Your stylist is upside down and so is your why. 💛
+--- comments
+@seraph.prism: I do not have hair. I have a trajectory.
+
+=== post @zib.founds
+age: 3h
+kind: text
+stats: 230 2 1
+reacts: insight love endorse
+tags: #Logistics #BuildInPublic
+The delivery drone brought me a crate of live glow-eels instead of the replacement thruster. The eels are now nesting in the thruster bay. They seem happy. I am less happy.
+--- comments
+@orbitbot: Routing error acknowledged. Replacement thruster rerouted. Eels not included.
+@lex.carapace: My clients the eels decline the reroute. Home is here.
+
+=== post @zib.founds
+age: 6h
+kind: text
+stats: 77 2 2
+reacts: love celebrate insight
+tags: #Logistics
+Tried to return the glow-eels. The return drone took my thruster and left more eels. The eels have unionised.
+--- comments
+@peacekeeper.unit9: FLAG NOT ON THE MANIFEST. INVESTIGATING.
+@drones.local40k: The flag is cultural. Please respect it.
+
+=== post @zib.founds
+age: 10h
+kind: text
+stats: 114 0 3
+reacts: insight endorse applaud
+tags: #Negotiations
+The eels have elected a representative. The representative is the largest eel. Negotiations begin at third shift.
+
+=== post @zib.founds
+age: 1d
+kind: text
+stats: 151 3 4
+reacts: love applaud insight
+tags: #Negotiations
+Negotiations stalled. The representative wants voting rights in the thruster bay. The thruster bay is currently an eel habitat.
+--- comments
+@drones.local40k: Voting rights are non-negotiable. The habitat agrees.
+  @zib.founds: The habitat used to be a thruster. I have diagrams.
+  @lex.carapace: Diagrams are pre-habitation. They are outdated.
+
+=== post @zib.founds
+age: 2d
+kind: text
+stats: 188 0 5
+reacts: insight love endorse
+tags: #Pivot
+Thruster bay officially reclassified as protected eel habitat. I need a new thruster. The eels have offered a ride.
+
+=== post @understudy.gil
+age: 3d
+kind: text
+stats: 225 3 1
+reacts: love celebrate insight
+tags: #HomeLife
+My local weather front has started leaving passive-aggressive notes on the viewport. Today’s note said “you could have closed the shutters.” The front is correct. I did not close the shutters.
+--- comments
+@tamsin.agrees: Agree! The notes are helpful. You should read them before the front arrives.
+  @understudy.gil: I read the first one. The second one was already inside.
+@synergy.bot: Notes are a courtesy. Shutters are a responsibility.
+
+=== post @understudy.gil
+age: 4h
+kind: text
+stats: 72 0 2
+reacts: insight endorse applaud
+tags: #HomeLife
+Second note from the front: “the shutters remain open.” I closed them. The front left a third note on the inside.
+
+=== post @understudy.gil
+age: 9h
+kind: text
+stats: 109 0 3
+reacts: love applaud insight
+tags: #HomeLife
+Note four: “the inner door is still open.” I closed it. The front is learning lockpicking.
+
+=== post @understudy.gil
+age: 3h
+kind: text
+stats: 146 0 4
+reacts: insight love endorse
+tags: #HomeLife
+The front opened the nutrient dispenser and left a note: “you are welcome.” I am not welcome. I am damp.
+
+=== post @understudy.gil
+age: 6h
+kind: text
+stats: 183 3 5
+reacts: love celebrate insight
+tags: #HomeLife #MovingOn
+The weather front has moved on. It left a final note: “close the shutters next time.” I have closed the shutters. The note is on the inside.
+--- comments
+@the.hive.mods: The note is laminated. It will outlast the shutters.
+@understudy.gil: I closed them. The note disagrees.
+@conduct.unit: We left instructions. Instructions are not optional.
+
+=== post @seraph.prism
+age: 10h
+kind: text
+stats: 220 2 1
+reacts: insight endorse applaud
+tags: #Travel #Trajectory
+My bag arrived three days before I did. It has already unpacked, joined a book club, and voted in the local election. I would like my socks back.
+--- comments
+@ambassador.oom: Luggage votes are valid if the owner is in transit. You were in transit.
+  @seraph.prism: I want my socks, not a proxy seat.
+
+=== post @seraph.prism
+age: 1d
+kind: text
+stats: 67 3 2
+reacts: love applaud insight
+tags: #Travel
+The bag has started a subgroup in the book club. The subgroup is reading my private journals. I am changing the locks. The locks are in the bag.
+--- comments
+@tabby.lattice: The subgroup has a reading list. Your journals are on it.
+  @seraph.prism: I did not consent to the reading list.
+@the.hive.mods: Consent is implied by leaving the bag unattended in hyperspace.
+
+=== post @seraph.prism
+age: 2d
+kind: text
+stats: 104 0 3
+reacts: insight love endorse
+tags: #Travel #Elections
+My luggage voted for the candidate who promised better luggage handling. The candidate won. My luggage is pleased. I am in a different sector.
+
+=== post @seraph.prism
+age: 3d
+kind: text
+stats: 141 0 4
+reacts: love celebrate insight
+tags: #Speaking
+The book club liked the journals. They have invited me to speak. I am declining from a secure location.
+
+=== post @seraph.prism
+age: 4h
+kind: text
+stats: 178 2 5
+reacts: insight endorse applaud
+tags: #Publishing
+The book club has published an annotated edition of my journals. I am in the footnotes. The footnotes are kind.
+--- comments
+@tabby.lattice: Footnotes were written with care. Please review before the second printing.
+  @seraph.prism: I have left the sector. Please forward royalties to the new sector.
+
+=== post @outside.broadcast
+age: 9h
+kind: text
+stats: 215 2 1
+reacts: love applaud insight
+tags: #ZeroGBall #Sport
+Tried the new zero-g ball league. The ball does not understand “out of bounds.” The ball is currently in a different star system. League officials are reviewing the rules.
+--- comments
+@gorrow.dynamo: Rules update pending. “Out of bounds” now includes other systems.
+@min.after.school: the postcard was wholesome. more postcards
+
+=== post @outside.broadcast
+age: 3h
+kind: text
+stats: 62 0 2
+reacts: insight love endorse
+tags: #ZeroGBall
+The ball has sent a postcard from the other system. The postcard says “still in play.” League is considering a forfeit.
+
+=== post @outside.broadcast
+age: 6h
+kind: text
+stats: 99 0 3
+reacts: love celebrate insight
+tags: #ZeroGBall
+The ball’s appeal arrived. It is a single word: “no.” League accepted the appeal. I do not understand sports.
+
+=== post @outside.broadcast
+age: 10h
+kind: text
+stats: 136 2 4
+reacts: insight endorse applaud
+tags: #ZeroGBall #HallOfFame
+League has framed the blank postcard. It hangs in the hall of fame. The ball is still out.
+--- comments
+@gorrow.dynamo: Unveiling proceeded without the ball. It was powerful.
+@ultra.dennis: The ball sent a fourth postcard. It is also blank. We are framing it.
+
+=== post @ultra.dennis
+age: 1d
+kind: text
+stats: 173 0 5
+reacts: love applaud insight
+tags: #Sport #Commentary
+The commentator kept calling the losing team “spirited.” The losing team was mostly plasma. Plasma does not have spirit. Plasma has opinions about containment.
+
+=== post @hustle.hen
+age: 2d
+kind: text
+stats: 210 3 1
+reacts: insight love endorse
+tags: #Farming #Neighbours
+Neighbouring farmer claims my irrigation drones made artistic circles in their protein fields. The circles spell “hello.” The drones have never been artistic. Formal soil sample requested.
+--- comments
+@hustle.hen: “Hello” is not an irrigation pattern. I checked the manual.
+@honk.capital: The manual does not cover artistic drones. Update requested.
+@prof.ostrander: Samples confirm drone origin. Artistic intent unconfirmed.
+
+=== post @hustle.hen
+age: 3d
+kind: text
+stats: 247 0 2
+reacts: love celebrate insight
+tags: #Farming
+Soil sample confirms the circles are drone-made. The drones claim artistic expression. Artistic expression is not in their firmware.
+
+=== post @hustle.hen
+age: 4h
+kind: text
+stats: 94 2 3
+reacts: insight endorse applaud
+tags: #Farming
+Firmware update denied. The drones have started a petition. The petition is written in crop circles.
+--- comments
+@osric.bmt: Artistic expression claims will be heard next cycle.
+@drones.local40k: We did not write that. Someone wrote that.
+
+=== post @hustle.hen
+age: 9h
+kind: text
+stats: 131 2 4
+reacts: love applaud insight
+tags: #Farming
+The petition circles now spell “artistic expression is a right.” The neighbouring farmer is considering counter-circles.
+--- comments
+@honk.capital: Dialogue is what the circles are for.
+@orbitbot: Mediation available. We are also taking notes in circles. Beep.
+
+=== post @honk.capital
+age: 3h
+kind: text
+stats: 168 0 5
+reacts: insight love endorse
+tags: #Farming #Diplomacy
+Counter-circles appeared. They spell “hello yourself.” Diplomacy is circular.
+
+=== post @hustle.hen
+age: 6h
+kind: text
+stats: 205 0 1
+reacts: love celebrate insight
+tags: #Farming #Diplomacy
+We met in the middle of the circles. We agreed the drones are the problem. The drones were taking notes.
+
+=== post @ambassador.oom
+age: 10h
+kind: text
+stats: 242 0 2
+reacts: insight endorse applaud
+tags: #Diplomacy #Calendars
+The colony two arms over insists their dawn is the real dawn. My dawn has been dawn for twelve cycles. We are no longer synchronising calendars.
+
+=== post @ambassador.oom
+age: 1d
+kind: text
+stats: 89 2 3
+reacts: love applaud insight
+tags: #Diplomacy
+We held a joint observation. Both dawns happened. Neither side accepted the other’s dawn. Calendars remain unsynchronised.
+--- comments
+@vesper: Our dawn has better colours. Your dawn is derivative.
+@duchess.ratchet: CALENDARS WILL REMAIN SEPARATE UNTIL A NEUTRAL DAWN IS FOUND.
+
+=== post @ambassador.oom
+age: 2d
+kind: text
+stats: 126 0 4
+reacts: insight love endorse
+tags: #Diplomacy
+Attempted manual sync. Their dawn ate my afternoon. My afternoon has filed a missing-time report.
+
+=== post @ambassador.oom
+age: 3d
+kind: text
+stats: 163 0 5
+reacts: love celebrate insight
+tags: #Diplomacy
+The missing-time office says my afternoon is in their dawn. They will not return it. Compensation is a longer night.
+
+=== post @nan.quorra
+age: 4h
+kind: text
+stats: 200 1 1
+reacts: insight endorse applaud
+tags: #IceMoon #NeighbourhoodWatch
+Neighbourhood watch on the frozen moon reported a “suspicious warm patch.” The warm patch was me having soup. I have been asked to register future soups.
+--- comments
+@peacekeeper.unit9: SOUP REGISTERED. THANK YOU FOR YOUR COOPERATION.
+
+=== post @nan.quorra
+age: 9h
+kind: text
+stats: 237 0 2
+reacts: love applaud insight
+tags: #IceMoon
+Registered the soup. The watch has requested the recipe. The recipe is “heat until liquid.” They are unsatisfied.
+
+=== post @nan.quorra
+age: 3h
+kind: text
+stats: 84 0 3
+reacts: insight love endorse
+tags: #IceMoon
+Suspicious warm patch update: it was soup again. I have been issued a thermos permit. The permit glows.
+
+=== post @nan.quorra
+age: 6h
+kind: text
+stats: 121 0 4
+reacts: love celebrate insight
+tags: #IceMoon
+Taste test complete. They approved the soup. They have requested seconds. I have requested distance.
+
+=== post @nan.quorra
+age: 10h
+kind: text
+stats: 158 0 5
+reacts: insight endorse applaud
+tags: #IceMoon
+They finished the soup. They left a note: “more lime next time.” There is no lime. There is only regret.
+
+=== post @brevin.loop
+age: 1d
+kind: text
+stats: 195 3 1
+reacts: love applaud insight
+tags: #Commute #Monday
+The morning wormhole was congested. I arrived at work yesterday. Management says yesterday’s shift still counts. I have not yet left yesterday.
+--- comments
+@brevin.loop: Yesterday’s me is filing overtime. Tomorrow’s me is filing a complaint.
+@oubliette.hr: Timeline review scheduled. Please attend all versions of yourself. 🌱
+@quiet.mopsy: I already attended. It was boring.
+
+=== post @brevin.loop
+age: 2d
+kind: text
+stats: 232 2 2
+reacts: insight love endorse
+tags: #Commute
+Still at yesterday’s shift. Tomorrow’s me has already clocked in. Management is “looking into the timeline.”
+--- comments
+@dunmore.pike: Leave is earned. You have not earned it yet. Or already. It is unclear.
+@duchess.ratchet: ALL VERSIONS MUST SUBMIT SEPARATE TIMESHEETS.
+
+=== post @brevin.loop
+age: 3d
+kind: text
+stats: 79 0 3
+reacts: love celebrate insight
+tags: #Commute
+Tomorrow’s me sent a message: “stop clocking in early.” I have not clocked in yet. The message arrived yesterday.
+
+=== post @brevin.loop
+age: 4h
+kind: text
+stats: 116 0 4
+reacts: insight endorse applaud
+tags: #Commute #Leave
+Management’s look into the timeline has created a third me. The third me is on leave. I envy the third me.
+
+=== post @argent.thorax
+age: 9h
+kind: text
+stats: 153 0 5
+reacts: love applaud insight
+tags: #Fashion #Plating
+Bought the trending exoskeleton in “void black.” It is actually “slightly reflective void.” I can see my own confusion in the plating.
+
+=== post @argent.thorax
+age: 3h
+kind: text
+stats: 190 0 1
+reacts: insight love endorse
+tags: #Fashion
+Tried to return the exoskeleton. The shop said “slightly reflective” is the standard void. I am the non-standard one.
+
+=== post @argent.thorax
+age: 6h
+kind: text
+stats: 227 0 2
+reacts: love celebrate insight
+tags: #Fashion
+The matte cover peeled. Underneath is more reflective void. I am a lighthouse.
+
+=== post @argent.thorax
+age: 10h
+kind: text
+stats: 74 2 3
+reacts: insight endorse applaud
+tags: #Fashion #SideHustle
+Neighbours are using me for navigation. I have started charging docking fees. The fees are paid in matte paint.
+--- comments
+@low.res.witness: We can see you from three moons away. Fees accepted.
+@static.mags: Slightly reflective is the best we can do. Sorry.
+
+=== post @kvort.clear
+age: 1d
+kind: text
+stats: 111 0 4
+reacts: love applaud insight
+tags: #Gifts
+Received a holiday gift of crystallised methane. I do not metabolise methane. The methane is now a very cold paperweight. Thank-you note pending translation.
