@@ -566,6 +566,7 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .news-tabs a {
   position: relative; flex: 1 0 auto; min-height: 52px; padding: .62rem 1rem .7rem; scroll-snap-align: start;
   color: var(--news-paper); text-decoration: none; display: flex; flex-direction: column; justify-content: center;
+  align-items: center; text-align: center; /* Dashboard and Frameworks sit centred over their halves. */
   transition: background .2s, color .2s;
 }
 #newsView .news-tabs a + a { border-inline-start: 1px solid color-mix(in srgb, var(--news-line) 55%, transparent); }

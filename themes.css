@@ -34,6 +34,11 @@ html[data-theme="signal"] {
   --ui-ink:#e6f0df; --ui-muted:#bad0c7; --ui-accent:#a2d7ba; --ui-on-accent:#142e28;
   --binding:#183d3c; --chart-grid:#73988a; --ui-scheme:dark; --chart-secondary:#e1bf8b;
 }
+html[data-theme="charcoal"] {
+  --ground:#1f2124; --ui-panel:#2a2c30; --ui-raised:#373a3f;
+  --ui-ink:#ecebe7; --ui-muted:#c0bfba; --ui-accent:#9fc3e4; --ui-on-accent:#16202a;
+  --binding:#2e3237; --chart-grid:#6e737a; --ui-scheme:dark; --chart-secondary:#e2b874;
+}
 html[data-cover="cedent"] {
   --jacket:url("./art/observatory/ring-sea.webp");
   --header-focus:56%; --slim-focus:59%;
@@ -357,4 +362,18 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
   html[data-theme] #protoView :is(.dm-cover h1,.dm-title h1,.dm-opening-title h1,.dm-edition h3,.yh-cover h1),
   html[data-theme] #newsView .cedent-section-heading h1, html[data-theme] #lightbox #readerTitle { color:var(--title-on-dark); }
   html[data-theme] #protoView :is(.yh-title h1,.novel-name,.novel-volume-title,.novel-chapter-title,.novel-lock-box h2) { color:var(--title-on-light); }
+}
+
+/* Dark reading palettes: Frameworks was drawn for paper, so its inks follow the palette instead. */
+@media screen {
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] {
+    --news-amber:var(--ui-accent);
+    --pf-ink:var(--ui-ink); --pf-ink-2:var(--ui-muted); --pf-cream:var(--ui-panel); --pf-card:var(--ui-panel);
+    --pf-rule:color-mix(in srgb,var(--ui-ink) 26%,var(--ground)); --pf-label:var(--ui-accent);
+    --pf-brass:#d9b56a; --pf-brass-lt:#f0d79f; --pf-maroon:#f2a59f;
+    --fit-hot:#e0a878; --fit-warm:#cdbfa8; --fit-cold:#9cc0d4;
+  }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
 }
