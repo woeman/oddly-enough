@@ -341,7 +341,7 @@
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=28bca0e26d");
+    const {showNews: renderNews} = await import("./js/news.js?v=470dc391b9");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
@@ -352,9 +352,9 @@
     if (!uplinkLoading) {
       const css = document.createElement("link");
       css.rel = "stylesheet";
-      css.href = "./uplink/uplink.css?v=e3aa89c7d5";
+      css.href = "./uplink/uplink.css?v=5aec941161";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=6674c75e18").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=b38e4bd4b8").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);

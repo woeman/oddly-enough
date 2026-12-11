@@ -1,10 +1,10 @@
 // Uplink inside Oddly Enough: Intergram's business feed (js/ copied from woeman/intergram),
 // started only when the UPLINK mode first opens. Data lives in data/uplink/.
-import { farShoreReader } from './far-shore.js?v=0';
+import { farShoreReader } from './far-shore.js?v=35bed31483';
 import { setAccounts } from './js/ui.js';
 import { setMediaBase, url } from './js/media.js';
 import { initTalk } from './js/talk.js';
-import { initUplink, showUplink, stopUplink } from './js/uplink.js?v=0';
+import { initUplink, showUplink, stopUplink } from './js/uplink.js?v=6ead7eca61';
 
 // Pictures are served from Intergram's own published media folder on the same GitHub Pages site.
 // If they are later committed here under uplink/media/, change this one line to 'uplink/media/'.
@@ -19,7 +19,7 @@ const IDENTITY = `<dialog id="identity" class="sheet paper" aria-labelledby="ide
     <button class="text-btn" type="submit">Save</button></form></dialog>`;
 
 async function get(file, fallback) {
-  try { const r = await fetch('./data/uplink/' + file + '?v=7562d2899e'); // stamp:uplink-data
+  try { const r = await fetch('./data/uplink/' + file + '?v=041354fd71'); // stamp:uplink-data
     if (!r.ok) throw new Error(file); return await r.json(); }
   catch (error) { console.warn('Uplink data', file, error); return fallback; }
 }
