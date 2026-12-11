@@ -131,6 +131,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.goto(base + "?theme=cedent-inverse#news");
   await expectAppearance("cedent","paper","cedent");
   const line = page.locator(".fig-line").first();
+  // Phones keep the charts behind the "Charts, glossary and the archive" button.
+  await page.waitForFunction(() => document.querySelector(".fig-line"));
+  if (await page.locator(".phone-more").isVisible()) await page.locator(".phone-more").click();
   await line.waitFor();
   await page.getByRole("button", {name:"Chart colours", exact:true}).click();
   await picker.locator('[data-chart="primary"]').fill("#4e5b6a");

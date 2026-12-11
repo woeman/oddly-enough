@@ -241,6 +241,21 @@ function glossaryHTML(extra, desk, stories) {
   }).join("")}</dl></div>` : ""}${quote ? `<figure class="news-quote"><p class="news-quote-line">${esc(quote.text)}</p><figcaption>Quote of the day${quote.note ? ` · ${esc(quote.note)}` : ""}</figcaption></figure>` : ""}</section>`;
 }
 
+// "Since the paper": the newest interim updates, as a slim list under the lead story.
+const sydneyShort = new Intl.DateTimeFormat("en-AU", {timeZone: "Australia/Sydney", weekday: "short", hour: "numeric", minute: "2-digit"});
+function sinceThePaper(view) {
+  getJSON("./data/news/interim.json").then(feed => {
+    const host = view.querySelector(".news-teaser");
+    if (!host || !host.isConnected) return;
+    const updates = (feed.updates || []).filter(u => u.id && u.headline && Number.isFinite(Date.parse(u.publishedAt)))
+      .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).slice(0, 3);
+    host.querySelector(".dash-interim")?.remove();
+    host.insertAdjacentHTML("beforeend", `<section class="dash-interim" aria-label="Since the paper"><h3>Since the paper</h3>${updates.length
+      ? `<ul>${updates.map(u => `<li><time datetime="${esc(u.publishedAt)}">${esc(sydneyShort.format(new Date(u.publishedAt)))}</time> <a href="#news/interim/${encodeURIComponent(u.id)}">${esc(u.headline)}</a></li>`).join("")}</ul>`
+      : '<p>No updates since the morning paper.</p>'}</section>`);
+  }).catch(() => {});
+}
+
 function showDashboard(view, news, ced, satire, desk, extra) {
   document.title = "News dashboard · Oddly Enough";
   view.dataset.newsView = "dashboard";
@@ -269,6 +284,7 @@ function showDashboard(view, news, ced, satire, desk, extra) {
     <p class="news-note">Reported stories last updated ${esc(news.updated)}. Dates in the archive refer to the saved editions.</p><p class="news-note">Dispatches: ${esc(satire.note)}</p>
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
+  sinceThePaper(view);
   if (latest && current) setupLeadRotator(view, desk, latest, `#news/cedent/${encodeURIComponent(latest.id)}`);
   addTabs(view, "dashboard");
   const form = view.querySelector(".news-filters");

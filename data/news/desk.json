@@ -247,6 +247,7 @@
  "stories": [
   {
    "id": "nvidia",
+   "short": "Nvidia",
    "brief": 0,
    "frameworks": {
     "spectrum": {
@@ -723,6 +724,7 @@
   },
   {
    "id": "fed",
+   "short": "Fed",
    "brief": 1,
    "frameworks": {
     "spectrum": {
@@ -1199,6 +1201,7 @@
   },
   {
    "id": "hormuz",
+   "short": "Hormuz",
    "brief": 2,
    "frameworks": {
     "spectrum": {

@@ -1,6 +1,7 @@
 /* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
    phone query so the desktop layout is untouched. */
-body.observatory .dock.modes .dock-more { display:none; }
+body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #newsView .fw-bar .fw-lens-more,
+#newsView .fw-howto, #newsView .fo-crystal, #newsView .fw-bar .fw-story-more, #newsView :is(.pill-hot,.pill-clash,.fw-info-steps,.fw-info-steps-title), #newsView .fo-fan, #newsView .fo-fan-glow, #newsView .fo-fan-tail, #newsView .fo-stars, #newsView .fo-beam-wide, #newsView .fo-hot-mark, html body #newsView[data-news-view] .lens-stage .lens-points .fw-fusion { display:none; }
 
 @media screen and (max-width:700px) {
   /* ---------- Colour: one even paper ---------- */
@@ -187,6 +188,341 @@ body.observatory .dock.modes .dock-more { display:none; }
   #newsView .fw-concepts, #newsView .fw-sources { font-size:.86rem; }
 }
 
+/* ---------- Phones: fewer words, the rest one tap away ---------- */
+@media screen and (max-width:700px) {
+  /* A one-line "what is this" above each section. */
+  :is(#todayView,#main,#protoView,#newsView,#uplinkView)::before {
+    display:block; margin:0 -12px; padding:7px 12px; color:var(--ui-ink);
+    background:color-mix(in srgb,var(--ui-accent) 10%,var(--ui-panel)); border-bottom:1px solid var(--ui-line);
+    font:600 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  #todayView::before { content:"Today’s picks from every part of the app."; }
+  #main::before { content:"Comic strips about work and money. Tap one to read."; }
+  #newsView::before { content:"Real business news: the gist first, then the jokes."; }
+  #newsView[data-news-view="frameworks"]::before { content:"One story, seen eight ways. Pick a lens, read the gist."; }
+  #newsView[data-news-view="interim"]::before { content:"Short news updates between editions."; }
+  #newsView[data-news-view="reader"]::before { content:none; }
+  #uplinkView::before { content:"A spoof LinkedIn for other planets. Just scroll."; }
+  #protoView::before { content:"Experiments: new stories and comics."; }
+  html[data-stock="illustrated"] :is(#todayView,#main,#protoView,#newsView,#uplinkView)::before { margin:0 -6px 6px; }
+
+  #uplinkView::before { margin:0 0 6px; }
+  #main .feed-heading .edition-label, #newsView .desk-dateline { display:none; }
+  html[data-theme] #main .feed-heading { justify-content:flex-end; padding:6px 0 0; border:0; }
+
+  /* Today: pictures, titles and one link each. */
+  #todayView :is(.today-head,.today-dek,.today-call,.today-doomer > p:not([class]),.today-figure > p:not([class]),.today-more) { display:none !important; }
+  #todayView .today-card { padding:10px 0; }
+  #todayView .today-cedent { display:grid; grid-template-columns:110px 1fr; gap:0 10px; align-items:start; }
+  #todayView .today-cedent .today-plate { grid-row:1 / span 3; margin:0; }
+  #todayView .today-cedent .today-plate img { aspect-ratio:1; }
+  #todayView .today-cedent h2 { font-size:16px; line-height:1.3; }
+  #todayView .today-line { font-size:16px !important; line-height:1.35 !important; }
+  #todayView .today-figure { display:grid; grid-template-columns:auto 1fr; gap:0 12px; align-items:baseline; }
+  #todayView .today-figure .today-kicker { grid-column:1 / -1; }
+  #todayView .today-kicker { font-size:12px !important; }
+
+  /* News dashboard: picture, headline, the paper, headline list and the figures. */
+  #newsView :is(.lead-rotator figcaption,.news-teaser > .news-eyebrow,.news-cedent-cta-kicker,.news-cedent-cta-meta,.news-rail-desc,.news-rail-item .news-eyebrow) { display:none; }
+  #newsView .news-teaser h2 { font-size:19px !important; line-height:1.25; margin:.5rem 0; }
+  #newsView .news-cedent-cta { padding:.6rem .9rem; }
+  #newsView .news-rail-item { padding-block:.45rem; }
+  #newsView[data-news-view="dashboard"]:not([data-phone-more="open"]) :is(.fig-chart,.fig-chart-caption,.fig-table,.figure-source,.fig-links,.fig-gauge-note,.news-glossary-wrap,.news-desk ~ section,.news-desk ~ *:not(.phone-more):not(.news-tabs)) { display:none; }
+
+  /* Frameworks: the gist and the first paragraph. The rest is one tap away. */
+  #newsView[data-news-view="frameworks"]:not([data-phone-more="open"]) :is(.fw-verdict-call,.lens-summary,.lens-fit,.fw-calibration,.thinker-idea,.thinker-quote,.thinker-facts,.fw-parody ~ x,.lens-reading > h3 ~ p ~ p,.fw-deep) { display:none; }
+  /* Lenses appear once, in the bar, best fit first; "Start with" is gone. */
+  #newsView[data-news-view="frameworks"] .fw-verdict-start { display:none; }
+  #newsView[data-news-view="frameworks"] .lens-reading > h3 { display:none; }
+
+  /* The opt-in button */
+  .phone-more {
+    order:9; display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-height:46px;
+    margin:10px 0 4px; padding:0 14px; cursor:pointer; color:var(--ui-accent); background:color-mix(in srgb,var(--ui-accent) 8%,transparent);
+    border:1px solid var(--ui-line); border-radius:8px; font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif; text-align:left;
+  }
+  .phone-more i::before { content:"＋"; font-style:normal; font-size:18px; }
+  .phone-more[aria-expanded="true"] i::before { content:"－"; }
+  .phone-more[aria-expanded="true"] span::after { content:" (hide)"; font-weight:400; opacity:.75; }
+}
+
+/* ---------- Phones: Frameworks, prism in the first view ---------- */
+@media screen and (max-width:700px) {
+  /* Story pills: one word and the bolt. */
+  #newsView .fw-bar .fw-stories .fw-story-full { display:none; }
+  #newsView .fw-bar .fw-stories a span.fw-story-short { display:inline; color:inherit; font:inherit; }
+  #newsView .fw-bar .fw-stories { gap:6px; }
+  #newsView .fw-bar .fw-story-chip a { min-height:30px; padding:.15rem .65rem; font-size:.88rem; }
+  #newsView .fw-bar .fw-story-chip .tldr-bolt { min-width:30px; min-height:30px; }
+
+  /* Lens row: best fit on the left, and More pinned on the right like the bottom bar. */
+  #newsView .fw-lens-row { display:flex; align-items:center; gap:6px; margin-top:.35rem; }
+  #newsView .fw-lens-row .fw-lenses { flex:1; min-width:0; margin:0; }
+  #newsView .fw-lenses a.lens-blazing { order:0; }
+  #newsView .fw-lenses a.lens-smouldering { order:1; }
+  #newsView .fw-lenses a.lens-frosted { order:2; }
+  #newsView .fw-bar .fw-lens-more {
+    display:flex; flex:none; flex-direction:column; align-items:center; justify-content:center; gap:0;
+    min-width:46px; min-height:36px; padding:0 4px; border:0; border-left:1px solid var(--news-line); border-radius:0;
+    color:var(--news-amber); background:none; font:600 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif; text-decoration:none; cursor:pointer;
+  }
+  #newsView .fw-bar .fw-lens-more svg { width:20px; height:14px; fill:currentColor; stroke:none; }
+
+  /* The short version: just the line. */
+  #newsView[data-news-view="frameworks"] .fw-verdict { padding:0 0 .5rem; }
+  #newsView[data-news-view="frameworks"] .fw-verdict .news-eyebrow { font-size:10px; }
+  #newsView .fw-verdict-line { margin:.15rem 0 0; font-size:1rem; }
+  #newsView[data-news-view="frameworks"] .fw-verdict-art { display:none; }
+
+  /* Lens name and i on one tight line, then the diagram, then the thinkers in two rows. */
+  #newsView .fw-eyebrow-row { justify-content:flex-start; gap:6px; }
+  #newsView .fw-info summary span { width:17px; height:17px; font-size:.68rem; }
+  #newsView .lens-object { order:2; }
+  #newsView .lens-left .lens-object { padding:.25rem .35rem; }
+  #newsView .lens-object svg { max-height:190px; }
+  #newsView .lens-object .fo-sharpest, #newsView .lens-object [data-readout] ~ * { font-size:11px; }
+  #newsView .lens-points {
+    order:6; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:5px; overflow:visible;
+  }
+  #newsView .lens-points:is(:has(> :nth-child(3):last-child),:has(> :nth-child(5):last-child),:has(> :nth-child(6):last-child)) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #newsView .lens-points:has(> :nth-child(4):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #newsView .lens-points button { width:100%; min-width:0; min-height:32px; padding:.15rem .25rem; justify-content:center; font-size:.78rem; letter-spacing:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #newsView .lens-points button .fit-icon { width:13px; height:13px; }
+}
+
+/* ---------- Phones: Frameworks round 3 — square pills, crystal prism, Fusion, how-to ---------- */
+@media screen and (max-width:700px) {
+  /* Square, compact pills everywhere on the page */
+  #newsView .fw-bar :is(.fw-story-chip,.fw-story-chip a,.fw-story-chip .tldr-bolt,.fw-lenses a),
+  #newsView .lens-points button { border-radius:3px; }
+  #newsView .fw-bar .fw-story-chip { border-radius:3px; overflow:hidden; }
+  #newsView .fw-bar .fw-lenses a { min-height:32px; padding:.15rem .45rem; }
+
+  /* How it works: a clear i at the start of the story row */
+  #newsView .fw-bar > .fw-howto, #newsView .fw-bar .fw-howto { display:block; float:left; margin:0 6px 0 0; }
+  #newsView .fw-howto summary { list-style:none; cursor:pointer; }
+  #newsView .fw-howto summary::-webkit-details-marker { display:none; }
+  #newsView .fw-howto summary span {
+    display:grid; place-items:center; width:30px; height:30px; border-radius:3px;
+    color:var(--ui-on-accent); background:var(--news-amber); font:italic 700 16px/1 Georgia,serif;
+  }
+  #newsView .fw-howto[open] summary span { outline:2px solid var(--news-amber); outline-offset:2px; }
+  #newsView .fw-howto ol {
+    position:absolute; left:12px; right:12px; top:44px; z-index:20; margin:0; padding:.7rem .9rem .7rem 2rem;
+    color:var(--news-paper); background:var(--news-panel); border:1px solid var(--news-amber); border-radius:4px;
+    box-shadow:0 14px 30px -14px #000; font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  #newsView .fw-howto li + li { margin-top:.35rem; }
+  #newsView .fw-howto .fit-icon { width:14px; height:14px; vertical-align:-2px; }
+  #newsView .fw-bar .fw-stories { overflow-x:auto; }
+
+  /* The per-lens i: a solid little square, so it reads as a button */
+  #newsView .fw-info summary span { border-radius:3px; opacity:1; border-color:var(--news-amber); color:var(--news-amber); }
+
+  /* Spectrum: the dial is the picker, so no pills */
+  #newsView .lens-stage[data-shape="spectrum"] .lens-points { display:none; }
+  #newsView .lens-stage[data-shape="spectrum"] .lens-object::after {
+    content:"Tap a mark on the dial"; display:block; margin-top:-2px; text-align:center;
+    color:var(--news-muted); font:italic 12px/1.3 Georgia,serif;
+  }
+  #newsView .lens-stage[data-shape="spectrum"] .fo-hit { stroke-width:44px; }
+
+  /* Prism: eight square pills in two rows, the eighth is Fusion */
+  html body #newsView[data-news-view] .lens-stage .lens-points .fw-fusion { display:flex; }
+  #newsView .lens-points .fw-fusion { align-items:center; gap:4px;
+    color:var(--news-paper); border-style:dashed; font-style:italic; }
+  #newsView .lens-points .fw-fusion::before { content:"✦"; font-style:normal; color:var(--news-amber); }
+  #newsView .lens-points .fw-fusion[aria-pressed="true"] { border-style:solid; color:var(--ui-on-accent); background:var(--news-amber); }
+  #newsView .lens-points .fw-fusion[aria-pressed="true"]::before { color:inherit; }
+  #newsView .fw-fusion-read .news-eyebrow { font:700 10px/1.3 ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--news-muted); }
+  #newsView .fw-fusion-read li:nth-child(1) { --ray:#c0504d !important; } #newsView .fw-fusion-read li:nth-child(2) { --ray:#d9822b !important; }
+  #newsView .fw-fusion-read li:nth-child(3) { --ray:#c9a227 !important; } #newsView .fw-fusion-read li:nth-child(4) { --ray:#4f9a5e !important; }
+  #newsView .fw-fusion-read li:nth-child(5) { --ray:#3a8fb7 !important; } #newsView .fw-fusion-read li:nth-child(6) { --ray:#5a5fb0 !important; }
+  #newsView .fw-fusion-read li:nth-child(7) { --ray:#8a5aa8 !important; }
+  #newsView .fw-fusion-read .fw-fusion-take { margin:.2rem 0 .6rem; font:600 1rem/1.5 Georgia,serif; }
+  #newsView .fw-fusion-read ul { display:grid; gap:.45rem; margin:0; padding:0; list-style:none; }
+  #newsView .fw-fusion-read li { padding-left:.6rem; border-left:3px solid var(--ray); font:.92rem/1.45 Georgia,serif; }
+  #newsView .fw-fusion-read li button { padding:0; border:0; background:none; color:var(--news-paper); font:700 .92rem Georgia,serif; cursor:pointer; text-decoration:underline; text-underline-offset:.18em; }
+
+  /* A crystal prism: clear faces, cut facets, a glint, and rays split like light */
+  #newsView .fo-prism :is(.fo-glass,.fo-glass-side,.fo-glass-highlight) { display:none; }
+  #newsView .fo-prism .fo-crystal { display:inline; filter:drop-shadow(0 6px 10px #3a4f7a40); }
+  #newsView .fo-crystal-face { stroke:none; }
+  #newsView .fo-crystal-side { opacity:.85; }
+  #newsView .fo-facet { fill:none; stroke:#ffffff; stroke-width:1; opacity:.75; }
+  #newsView .fo-edge { fill:none; stroke:#7e93b8; stroke-width:1.4; stroke-linejoin:round; }
+  #newsView .fo-glint { stroke:#fff; stroke-width:3; stroke-linecap:round; opacity:.9; }
+  #newsView .fo-sparkle { fill:#fff; stroke:#a9bde0; stroke-width:.6; transform-box:fill-box; transform-origin:center; }
+  @media (prefers-reduced-motion:no-preference) { #newsView .fo-sparkle { animation:fo-twinkle 3.2s ease-in-out infinite; } }
+  @keyframes fo-twinkle { 0%,100% { opacity:.35; transform:scale(.7) rotate(0); } 50% { opacity:1; transform:scale(1.1) rotate(45deg); } }
+  #newsView .fo-prism .fo-through { stroke:#fff; opacity:.9; }
+  #newsView .fo-prism .fo-part[style*="--i:0"] { --ray:#c0504d !important; }
+  #newsView .fo-prism .fo-part[style*="--i:1"] { --ray:#d9822b !important; }
+  #newsView .fo-prism .fo-part[style*="--i:2"] { --ray:#c9a227 !important; }
+  #newsView .fo-prism .fo-part[style*="--i:3"] { --ray:#4f9a5e !important; }
+  #newsView .fo-prism .fo-part[style*="--i:4"] { --ray:#3a8fb7 !important; }
+  #newsView .fo-prism .fo-part[style*="--i:5"] { --ray:#5a5fb0 !important; }
+  #newsView .fo-prism .fo-part[style*="--i:6"] { --ray:#8a5aa8 !important; }
+  #newsView[data-news-view="frameworks"] .fo-prism .fo-part .fo-ray { stroke:var(--ray); opacity:.8; }
+  #newsView[data-news-view="frameworks"] .fo-prism .is-on .fo-ray { stroke:var(--ray); stroke-width:6.5; opacity:1; filter:drop-shadow(0 0 4px var(--ray)); }
+  #newsView .fo-prism .fo-ray-end { fill:var(--ray); stroke:#fff; stroke-width:1.2; }
+}
+
+/* ---------- Phones: Frameworks round 4 — joined strips, dots, one i, Dark Side of the Moon prism ---------- */
+@media screen and (max-width:700px) {
+  /* Joined strips: shared borders, no gaps, rounded only at the ends */
+  #newsView .fw-bar .fw-stories, #newsView .fw-bar .fw-lenses { gap:0 !important; }
+  #newsView .fw-bar .fw-story-chip { margin:0 0 0 -1px; border-radius:0; box-shadow:none; }
+  #newsView .fw-bar .fw-story-chip:first-child { margin-left:0; border-radius:4px 0 0 4px; }
+  #newsView .fw-bar .fw-story-chip:last-child { border-radius:0 4px 4px 0; }
+  #newsView .fw-bar .fw-story-chip a, #newsView .fw-bar .fw-story-chip .tldr-bolt { border-radius:0; }
+  #newsView .fw-bar .fw-story-chip .tldr-bolt { min-width:26px; padding:0 2px; border-left:0; }
+  #newsView .fw-bar .fw-lenses a { margin-left:-1px; border-radius:0; }
+  #newsView .fw-bar .fw-lenses a:first-child { margin-left:0; border-radius:4px 0 0 4px; }
+  #newsView .fw-bar .fw-lenses a:last-child { border-radius:0 4px 4px 0; }
+  #newsView .lens-points { width:100%; box-sizing:border-box; gap:0 !important; border:1px solid var(--news-line); border-radius:4px; overflow:hidden; }
+  #newsView .lens-points button.is-sharp:has(.pill-clash) > .fit-icon { display:none; }
+  #newsView .lens-points button { margin:0; border:0 !important; border-radius:0 !important; box-shadow:inset -1px -1px 0 var(--news-line) !important; }
+
+  /* The how-to i is gone from the story row; its steps live in the lens i */
+  #newsView .fw-bar .fw-howto { display:none !important; }
+  #newsView .fw-info :is(.fw-info-steps-title,.fw-info-steps) { display:block; }
+  #newsView .fw-info .fw-info-steps { margin:.2rem 0 .7rem; padding-left:1.2rem; font:13.5px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  #newsView .fw-info .fw-info-steps .fit-icon { width:13px; height:13px; vertical-align:-2px; }
+  #newsView .fw-info summary span { width:22px; height:22px; color:var(--ui-on-accent); background:var(--news-amber); font-size:.8rem; }
+  #newsView .fw-info > div { left:0; right:auto; width:min(366px,calc(100vw - 24px)); }
+
+  /* Dots, not words: one for every story, one for every lens in brief */
+  #newsView .fw-bar { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; column-gap:6px; }
+  #newsView .fw-bar > :not(.fw-stories):not(.fw-story-more) { grid-column:1 / -1; }
+  #newsView .fw-bar .fw-story-more { display:block; position:relative; }
+  #newsView :is(.fw-story-more summary,.fw-bar .fw-lens-more) {
+    display:grid; place-items:center; width:40px; min-width:40px; height:32px; padding:0; list-style:none; cursor:pointer;
+    color:var(--news-amber); background:none; border:1px solid var(--news-line); border-radius:4px;
+  }
+  #newsView .fw-story-more summary::-webkit-details-marker { display:none; }
+  #newsView :is(.fw-story-more summary,.fw-bar .fw-lens-more) svg { width:20px; height:14px; fill:currentColor; stroke:none; }
+  #newsView .fw-story-more[open] summary { color:var(--ui-on-accent); background:var(--news-amber); }
+  #newsView .fw-story-more > div {
+    position:absolute; right:0; top:38px; z-index:30; width:min(330px,calc(100vw - 24px)); padding:4px 0;
+    background:var(--news-panel); border:1px solid var(--news-amber); border-radius:4px; box-shadow:0 14px 30px -14px #000;
+  }
+  #newsView .fw-story-more a { display:block; padding:.55rem .8rem; color:var(--news-paper); text-decoration:none; font:14px/1.35 Georgia,serif; }
+  #newsView .fw-story-more a + a { border-top:1px solid var(--news-line); }
+  #newsView .fw-story-more a b { display:block; font:700 11px/1.2 ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--news-amber); }
+  #newsView .fw-story-more a[aria-current] { background:color-mix(in srgb,var(--news-amber) 10%,transparent); }
+  #newsView .fw-lens-row .fw-lens-more { border-left:1px solid var(--news-line) !important; }
+
+  /* Flames on every thinker the takeaway names; crossed swords where two of them disagree */
+  #newsView .lens-points :is(.pill-hot,.pill-clash) { display:inline-flex; margin-left:2px; }
+  #newsView .lens-points .pill-hot .fit-icon { width:13px; height:13px; }
+  #newsView .lens-points .pill-clash { font-size:11px; }
+  #newsView .lens-points button.is-sharp { order:0; }
+  #newsView .fo-hot-mark { display:inline; font-size:11px; }
+  #newsView .fo-prism :is(.fo-flame,.fo-sharpest) { display:none; }
+  #newsView .lens-object .fo-sharpest { display:none; }
+
+  /* Dark Side of the Moon: a flat glowing prism on black, white light in, a blended rainbow out */
+  #newsView .lens-object:has(.fo-prism), #newsView .lens-left .lens-object:has(.fo-prism) {
+    background:radial-gradient(120% 90% at 35% 45%,#1b1f2b,#07080c 70%); border-color:#000;
+  }
+  #newsView .fo-prism, #newsView .fo-prism .fo-svg { background:transparent !important; }
+  #newsView .lens-object:has(.fo-prism) { border:0; border-radius:6px; }
+  #newsView[data-news-view="frameworks"] .fo-prism .fo-part:not(.is-on) .fo-ray { opacity:.22 !important; }
+  #newsView .fw-info[open] summary span { color:var(--ui-on-accent); }
+  #newsView .fo-prism .fo-crystal-side { display:none; }
+  #newsView .fo-prism .fo-crystal { filter:drop-shadow(0 0 6px #9fc3ff66); }
+  #newsView .fo-prism .fo-crystal-face { fill:#ffffff; fill-opacity:.06; }
+  #newsView .fo-prism .fo-facet { stroke:#cfe0ff; opacity:.28; }
+  #newsView .fo-prism .fo-edge { stroke:#f4f7ff; stroke-width:2; filter:drop-shadow(0 0 3px #fff); }
+  #newsView .fo-prism .fo-glint { stroke:#ffffff; opacity:.55; stroke-width:2; }
+  #newsView .fo-prism .fo-beam, #newsView .fo .fo-prism .fo-beam { stroke:#ffffff !important; stroke-width:3; filter:drop-shadow(0 0 4px #fff) !important; }
+  #newsView .fo-prism .fo-through { stroke:#ffffff; opacity:.7; }
+  #newsView .fo-prism .fo-fan { display:inline; opacity:.9; filter:blur(.4px); }
+  #newsView[data-news-view="frameworks"] .fo-prism .fo-part .fo-ray { stroke:#fff; stroke-width:1.5; opacity:0; filter:none; }
+  #newsView[data-news-view="frameworks"] .fo-prism .is-on .fo-ray { opacity:.95; stroke:#fff; stroke-width:2.5; filter:drop-shadow(0 0 3px #fff); }
+  #newsView .fo-prism .fo-ray-end { fill:var(--ray); stroke:#07080c; stroke-width:1.5; }
+  #newsView .fo-prism .is-on .fo-ray-end { fill:#fff; }
+  #newsView .fo-prism .fo-ray-label, #newsView[data-news-view="frameworks"] .fo-prism .fo-ray-label { fill:#e9ecf4 !important; }
+  #newsView .fo-prism .is-on .fo-ray-label { fill:#ffffff !important; }
+  #newsView .fo-prism .fo-emblem path, #newsView .fo-prism .fo-emblem circle { stroke:var(--ray); }
+}
+
+/* ---------- Phones: Frameworks round 5 — equal strips, pills attached to a navy prism box ---------- */
+@media screen and (max-width:700px) {
+  /* Story and lens strips share the row equally up to the dots: three stories, four lenses in view */
+  #newsView .fw-bar .fw-stories, #newsView .fw-bar .fw-lenses { overflow-x:auto; scroll-snap-type:x mandatory; }
+  #newsView .fw-bar .fw-story-chip { flex:0 0 calc(100% / 3); display:flex; box-sizing:border-box; scroll-snap-align:start; }
+  #newsView .fw-bar .fw-story-chip a { flex:1; justify-content:center; min-width:0; }
+  #newsView .fw-bar .fw-lenses a { flex:0 0 25% !important; box-sizing:border-box; justify-content:center; gap:.2rem; padding:.15rem .1rem; scroll-snap-align:start; }
+  #newsView .fw-bar .fw-lenses a > svg:first-child { display:none; }
+  #newsView .fw-bar .fw-lenses strong { font-size:.78rem; }
+  #newsView .fw-bar .fw-lenses .fit-icon { width:12px; height:12px; }
+
+  /* Lens title centred over the picture */
+  #newsView .fw-eyebrow-row { justify-content:center; text-align:center; }
+  #newsView .fw-info > div { left:50%; transform:translateX(-50%); }
+
+  /* Cedent navy rather than black */
+  #newsView .lens-object:has(.fo-prism), #newsView .lens-left .lens-object:has(.fo-prism) {
+    background:radial-gradient(120% 95% at 35% 45%,#22355a 0%,#16264a 45%,#0c1730 100%);
+  }
+  #newsView .fo-prism .fo-ray-end { stroke:#0c1730; }
+
+  /* Thinker pills: a compact footer on the prism box, full width */
+  #newsView .lens-copy .lens-points { order:3; padding-right:0 !important; -webkit-mask-image:none !important; mask-image:none !important; }
+  #newsView .lens-stage:has(.fo-prism) .lens-object { border-radius:6px 6px 0 0; }
+  #newsView .lens-stage:has(.fo-prism) .lens-points {
+    margin-top:-.5rem; border:0; border-radius:0 0 6px 6px; background:#0c1730; border-top:1px solid #2d406a;
+  }
+  #newsView .lens-stage:has(.fo-prism) .lens-points button {
+    min-height:30px; padding:.1rem .2rem; color:#dfe5f2; background:transparent; font-size:.74rem;
+    box-shadow:inset -1px -1px 0 #2d406a !important;
+  }
+  #newsView .lens-stage:has(.fo-prism) .lens-points button[aria-pressed="true"] { color:#0c1730; background:#f1f4fb; }
+  #newsView .lens-stage:has(.fo-prism) .lens-points .fw-fusion { color:#dfe5f2; border:0; }
+  #newsView .lens-stage:has(.fo-prism) .lens-points .fw-fusion::before { color:#ffd27a; }
+  #newsView .lens-stage:has(.fo-prism) .lens-points .fw-fusion[aria-pressed="true"] { color:#0c1730; background:#f1f4fb; }
+  #newsView .lens-points button { min-height:30px; font-size:.74rem; }
+}
+
+/* "Since the paper": interim updates on the dashboard (all sizes) */
+#newsView .dash-interim { margin:.8rem 0 0; padding:.55rem .75rem; border-left:3px solid var(--news-amber); background:color-mix(in srgb,var(--news-amber) 7%,transparent); }
+#newsView .dash-interim h3 { margin:0 0 .2rem; color:var(--news-amber); font:700 11px/1.3 ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; }
+#newsView .dash-interim p { margin:0; color:var(--news-muted); font:italic .9rem/1.4 Georgia,serif; }
+#newsView .dash-interim ul { margin:0; padding:0; list-style:none; display:grid; gap:.3rem; }
+#newsView .dash-interim time { color:var(--news-muted); font:600 11px/1 ui-monospace,monospace; }
+#newsView .dash-interim a { color:var(--news-paper); font:600 .95rem/1.35 Georgia,serif; }
+
 /* The tab names are written in sentence case. Desktop keeps its capitals. */
 body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
 @media screen and (max-width:700px) { body.observatory .dock.modes a[data-mode] { text-transform:none; } }
+
+/* Prism glow-up (PR 56, round 6): a broad crystal, a wider rainbow with a soft halo, a faint star field. */
+@media screen and (max-width:700px) {
+  #newsView .fo-prism .fo-beam, #newsView .fo .fo-prism .fo-beam, #newsView .fo-prism .fo-through { display:none !important; }
+  #newsView .fo-prism .fo-beam-wide { display:inline; fill:none; stroke:#fff; stroke-width:3.2; stroke-linecap:round; filter:drop-shadow(0 0 5px #fff); }
+  #newsView .fo-prism .fo-through-wide { stroke:#fff; stroke-width:2; opacity:.75; stroke-dasharray:3 3; }
+  #newsView .fo-prism .fo-fan { opacity:.95; filter:none; }
+  #newsView .fo-prism .fo-fan-glow { display:inline; opacity:.45; filter:blur(9px); }
+  #newsView .fo-prism .fo-fan-tail { display:inline; filter:blur(2px); }
+  #newsView .fo-prism .fo-ray-label { paint-order:stroke; stroke:#0c173099; stroke-width:3px; }
+  #newsView .fo-prism .fo-stars { display:inline; fill:#dfe8ff; opacity:.7; }
+  #newsView .fo-prism .fo-crystal { filter:drop-shadow(0 0 10px #9fc3ff55); }
+  #newsView .fo-prism .fo-crystal-face { fill:url(#foCrystal); fill-opacity:.1; }
+  #newsView .fo-prism .fo-facet { stroke:#cfe0ff; stroke-width:.9; opacity:.3; }
+  #newsView .fo-prism .fo-edge { stroke-width:2.2; }
+  #newsView .fo-prism .fo-edge-tint { fill:none; stroke:url(#foFan); stroke-width:3; opacity:.8; filter:blur(1.2px); }
+  #newsView .fo-prism .fo-svg { overflow:visible; }
+  @media (prefers-reduced-motion:no-preference) {
+    #newsView .fo-prism .fo-stars circle { animation:fo-twinkle 4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+    #newsView .fo-prism .fo-stars circle:nth-child(3n) { animation-delay:-1.3s; }
+    #newsView .fo-prism .fo-stars circle:nth-child(3n+1) { animation-delay:-2.6s; }
+  }
+}
+/* Tighter run from the short version into the picture (PR 56, round 6). */
+@media screen and (max-width:700px) {
+  #newsView .frameworks-page .fw-verdict { margin-top:10px; margin-bottom:8px; padding-bottom:6px; }
+  #newsView .lens-stage { row-gap:4px; }
+  #newsView .fw-eyebrow-row .fw-info-btn, #newsView .fw-eyebrow-row button { min-height:0; }
+}
