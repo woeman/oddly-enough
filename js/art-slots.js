@@ -9,7 +9,7 @@
   if (showMarks) document.documentElement.classList.add("show-art-slots");
   const tried = new Map();
   // art/slots/index.json is written by tools/stamp.mjs from the files in art/slots/.
-  const available = fetch(new URL("index.json?v=19f3821b07", ROOT)).then(r => r.ok ? r.json() : {slots: []}).then(m => new Set(m.slots || [])).catch(() => new Set()); // stamp:art-slots
+  const available = fetch(new URL("index.json?v=02c427b1dc", ROOT)).then(r => r.ok ? r.json() : {slots: []}).then(m => new Set(m.slots || [])).catch(() => new Set()); // stamp:art-slots
 
   function fill(el) {
     if (el.dataset.artReady) return;
