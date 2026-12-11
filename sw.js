@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "oddly-enough-";
 // Written by tools/stamp.mjs after each merge to main. Never edit stamps by hand.
-const CACHE_NAME = `${CACHE_PREFIX}b029bb84a8`; // stamp:cache
+const CACHE_NAME = `${CACHE_PREFIX}dc19f47e81`; // stamp:cache
 const APP_URL = new URL(self.registration.scope);
 const INDEX_URL = new URL("index.html", APP_URL).href;
 const ART_PATHS = ["assets/comics/", "art/", "yohaku/art/"].map(path => new URL(path, APP_URL).pathname);
@@ -10,7 +10,7 @@ const SHELL_URLS = [
   "./index.html",
   "./data/uplink/far-shore.json?v=a028b196fc",
   "./uplink/far-shore.js?v=35bed31483",
-  "./style.css?v=20e8cd95a5",
+  "./style.css?v=18b75adb2b",
   "./observatory.css?v=ae9e14a9fc",
   "./themes.css?v=ecb6de64e1",
   "./js/themes.js?v=5a1eb61df4",
@@ -65,7 +65,7 @@ const SHELL_URLS = [
   "./desktop.css?v=f309442513",
   "./js/phone-frameworks.js?v=6c51ce34f5",
   "./js/phone.js?v=8a6de76487",
-  "./js/disclaimer.js?v=04a6dbbad4",
+  "./js/disclaimer.js?v=a3ec55c209",
   "./js/feed-columns.js?v=93e90b50bc",
   "./proprietors-note.html",
   "./art/pressman/pressman-180.png",
