@@ -4,12 +4,14 @@
  "no": "No. 4",
  "date": "Thursday 10 December 2026",
  "dateISO": "2026-12-10",
+ "revised": "2026-12-10",
  "masthead": "Cedent",
  "tagline": "Risk, handed on daily",
  "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
  "datebar": "Vol. CXII · No. 4 · Thursday 10 December 2026 · Price: one fiver, or a firm handshake · Penthouse Lounge Edition",
  "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-4.html",
- "sourceBlobSha": "d04b3c291a953ffb4551b986132cb5f622867247",
+ "sourceBlobSha": "920319ba864a207ce1823ca620cc222a104f4ad9",
+ "sourceCommit": "ab59ef5",
  "pages": [
   {
    "n": 1,
@@ -18,27 +20,11 @@
    "blocks": [
     {
      "t": "k",
-     "x": "By Order of the Crown"
-    },
-    {
-     "t": "h2",
-     "x": "A Fourth Proclamation to Our Pitiful Human Race, Which Slept Through All of It"
-    },
-    {
-     "t": "p",
-     "x": "We, the Crown of this newsroom, on this the tenth day of December, while you were unconscious and drooling on a pillow you bought on credit, do proclaim the following. <b>The Chip Baron</b> handed in his homework with forty-nine minutes to spare and a note admitting the school’s alarm system does not work. <b>The Federal Reserve</b> raised the price of money, unanimously, in the face of a President who asked for a “giant” cut, and the stock market responded by falling over and then pretending it had meant to sit down. <b>Oil</b> fell a dollar while tankers burned, because the barrel has stopped reading the news, like you. <b>Washington</b> passed half a budget and called it a day. <b>Arsenal</b> conceded four to Madrid and <b>Liverpool</b> lost at home to Porto, which has never happened before, so the English have at least been original. And Australia’s biggest grocer has been offline for three days, proving the nation can, in fact, buy its own bread. Our courtiers read the 10-Q, the statement, the dot plot and the team sheets so that you need not. You would not have. You never do."
-    },
-    {
-     "t": "note",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> real, sourced, timed · everything unmarked is sample · invented quotes are labelled invented · sources on page 4"
-    },
-    {
-     "t": "k",
      "x": "The Chip Baron · Nvidia · The 10-Q"
     },
     {
      "t": "h3",
-     "x": "The homework arrives at 4:41pm, the sums are right, and the school admits it has no hall monitor"
+     "x": "Nvidia files its late 10-Q with 49 minutes to spare: every number stands, but its disclosure controls are “not effective”"
     },
     {
      "t": "deck",
@@ -49,24 +35,20 @@
      "x": "By Order of the Crown · Court Correspondent for Silicon, who has filed on time every day of its existence"
     },
     {
-     "t": "p",
-     "x": "Plate I"
-    },
-    {
-     "t": "p",
-     "x": "The Chip Baron Accepts Tribute"
-    },
-    {
      "t": "note",
-     "x": "<b>Plate I</b>The investors kneel, the heap grows, and the baron raises his sceptre and a graphics card. At the foot of the pile one underwriter writes the only question that matters, on a board nobody will read: “Accumulation?” He will be told it is diversified, pet, because the chips came from three different postcodes. The same three postcodes as everybody else’s. This week the heap filed its homework with forty-nine minutes to spare, admitted its hall monitor was missing, and closed at $132.82, up 2.28% (real, 9 Dec US). The neighbours have been indicted (Nvidia has not). The kneeling crowd has started reading Item 4, which is the only thing the Crown has ever seen that made a D&amp;O underwriter smile."
+     "x": "The homework arrives at 4:41 and every sum is right. The bell that should ring when they stop being right has no clapper, and the shareholder is paying for a new one."
     },
     {
      "t": "p",
-     "x": "Hear ye, and try to keep up. Nvidia filed its Form 10-Q for the quarter to 25 October at <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4:41pm Eastern</b> on Wednesday, StockNewsroom reports from the EDGAR acceptance time (CNBC stamped it 4:42), which is 8:41am this morning in Sydney and 49 minutes before the 5:30pm cutoff on the five-day extension it claimed on 4 December. Filed within the extension, it counts as timely. Nasdaq’s deficiency letter goes back in the drawer. It was Nvidia’s first late filing since September 2006, CNBC reports (via the Analyst’s pack). The Crown, which has never needed an extension for anything, including the Renaissance, is unmoved."
+     "x": "Hear ye, and try to keep up. Nvidia filed its delayed Form 10-Q at <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4:41pm Eastern</b> on Wednesday, 49 minutes before the cutoff by the EDGAR acceptance time, <a href=\"https://stocknewsroom.com/nvidia-10-q-filed-controls-not-effective-investigations/\" rel=\"noopener noreferrer\" target=\"_blank\">StockNewsroom reports</a>; the figures match the 17 November release and nothing was restated. What it confessed instead is that its disclosure controls were “not effective”. That matters even when the sums are right: the figures tell you what happened last quarter, and the controls are the alarm that tells you whether you will hear about the next problem in time. For a company under SEC, Justice and Commerce investigation, “in time” is the whole product."
     },
     {
      "t": "p",
-     "x": "The numbers match the 17 November release line by line: revenue <span title=\"Real figure, sourced\" class=\"real\">●</span>$115.84bn, up 103%; net income <span title=\"Real figure, sourced\" class=\"real\">●</span>$65.29bn; no restatement. What changed is the confession. In Item 4, StockNewsroom reports, management concludes that disclosure controls and procedures were “not effective” as of 25 October because of the material weaknesses first disclosed in the late-filing notice: a failure to set an appropriate tone at the top, relationships not reported as the Code of Conduct requires, and hotline reports that were not escalated. The company says the weaknesses did not misstate past results, Reuters reports, but warns they could lead to a material misstatement in future that “would not be prevented or detected in time”. Translation for the commoners: the sums are fine, my liege; it is the smoke alarm that has been removed and sold for parts."
+     "x": "That is 8:41am this morning in Sydney (<a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC’s story</a> went up at 4:42), on the five-day extension Nvidia claimed on 4 December. Filed within the extension, it counts as timely. Nasdaq’s deficiency letter goes back in the drawer. It was Nvidia’s first late filing since September 2006, <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC reports</a>. The Crown, which has never needed an extension for anything, including the Renaissance, is unmoved."
+    },
+    {
+     "t": "p",
+     "x": "The numbers match the 17 November release line by line: revenue <span title=\"Real figure, sourced\" class=\"real\">●</span>$115.84bn, up 103%; net income <span title=\"Real figure, sourced\" class=\"real\">●</span>$65.29bn; no restatement. What changed is the confession. In Item 4, StockNewsroom reports, management concludes that disclosure controls and procedures were “not effective” as of 25 October because of the material weaknesses first disclosed in the late-filing notice: a failure to set an appropriate tone at the top, disclosures the Code of Conduct requires that were not made, and hotline reports that were not escalated. The company says the weaknesses did not misstate past results, Reuters reports, but warns they could lead to a material misstatement in future that “would not be prevented or detected in time”. Translation for the commoners: the sums are fine, my liege; it is the smoke alarm that has been removed and sold for parts. And the fix does not count until the new controls have run long enough to be tested (<a href=\"https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/\" rel=\"noopener noreferrer\" target=\"_blank\">Unite.AI’s reading</a>). Until then the D&O underwriter prices the gap, because a control failure is how a disclosure lawsuit begins, and the shareholder owns the uncertainty. Plumbing, my liege, is billed to the house."
     },
     {
      "t": "p",
@@ -74,15 +56,23 @@
     },
     {
      "t": "p",
-     "x": "And the pay. A separate 8-K filed two minutes earlier, StockNewsroom reports, puts Mr Huang’s base salary at <span title=\"Real figure, sourced\" class=\"real\">●</span>$1 through fiscal 2028, with no cash incentive and no new equity in the March 2027 round, after forfeiting unvested equity worth about <span title=\"Real figure, sourced\" class=\"real\">●</span>$189m. Four executive officers, including the CFO, get retention stock with a target value of <span title=\"Real figure, sourced\" class=\"real\">●</span>$15m each; among them, CNBC reports (via the Analyst’s pack), is the general counsel, whose account lawmakers say clashes with Mr Huang’s sworn testimony (Politico). One dollar for the man who built the company; fifteen million each for the people who stayed in the room. The Crown has seen this arrangement before. It was called a regency."
+     "x": "And the pay. A separate 8-K filed two minutes earlier, StockNewsroom reports, puts Mr Huang’s base salary at <span title=\"Real figure, sourced\" class=\"real\">●</span>$1 through fiscal 2028, with no cash incentive and no new equity in the March 2027 round, after forfeiting unvested equity worth about <span title=\"Real figure, sourced\" class=\"real\">●</span>$189m. Four executive officers, including the CFO, get retention stock with a target value of <span title=\"Real figure, sourced\" class=\"real\">●</span>$15m each; among them, <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC</a> and <a href=\"https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece\" rel=\"noopener noreferrer\" target=\"_blank\">Semafor</a> report, is the general counsel, whose account lawmakers say clashes with Mr Huang’s sworn testimony (Politico). One dollar for the man who built the company; fifteen million each for the people who stayed in the room. The Crown has seen this arrangement before. It was called a regency."
     },
     {
      "t": "p",
-     "x": "On the governance fix there are two accounts, and the Crown prints both. StockNewsroom reads the remediation plan as appointing a chief compliance officer who reports to the board. Reuters reports that the compliance chief created last month, after 33 years without one, reports to Mr Huang. Somebody in Santa Clara is reporting to somebody. The D&amp;O underwriter would like to know who, in writing, before 1 January."
+     "x": "On the governance fix there are two accounts, and the Crown prints both. StockNewsroom reads the remediation plan as appointing a chief compliance officer who reports to the board. Reuters reports that the compliance chief created last month, after 33 years without one, reports to Mr Huang. Somebody in Santa Clara is reporting to somebody. The D&O underwriter would like to know who, in writing, before 1 January."
     },
     {
      "t": "p",
-     "x": "Next: Mr Huang goes before the House Intelligence Committee in a closed, classified hearing at <span title=\"Real figure, sourced\" class=\"real\">●</span><a href=\"https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632\" target=\"_blank\" rel=\"noopener noreferrer\">2pm Washington time on Thursday 10 December</a>, 6am Friday 11 December in Sydney. Each member gets five minutes, ABC News (US) reports, and the committee plans no transcript and no readout. At his earlier interview, the <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\" target=\"_blank\" rel=\"noopener noreferrer\">House committees</a> counted 138 instances of “I do not recall” and 122 of “I don’t know”. That makes 260 in all. Chairman Rick Crawford says the American people “deserve transparency”. There will be no transcript. The Crown recalls everything. It is exhausting."
+     "x": "Next: Mr Huang goes before the House Intelligence Committee in a closed, classified hearing at <span title=\"Real figure, sourced\" class=\"real\">●</span><a href=\"https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632\" rel=\"noopener noreferrer\" target=\"_blank\">2pm Washington time on Thursday 10 December</a>, 6am Friday 11 December in Sydney. Each member gets five minutes, ABC News (US) reports, and the committee plans no transcript and no readout. At his earlier interview, the <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview\" rel=\"noopener noreferrer\" target=\"_blank\">House committees</a> counted 138 instances of “I do not recall” and 122 of “I don’t know”. That makes 260 in all. Chairman Rick Crawford says the American people “deserve transparency”. There will be no transcript. The Crown recalls everything. It is exhausting."
+    },
+    {
+     "t": "p",
+     "x": "<b>The Chip Baron Accepts Tribute</b>"
+    },
+    {
+     "t": "note",
+     "x": "<b>Plate I</b>The investors kneel, the heap grows, and the baron raises his sceptre and a graphics card. At the foot of the pile one underwriter writes the only question that matters, on a board nobody will read: “Accumulation?” He will be told it is diversified, pet, because the chips came from three different postcodes. The same three postcodes as everybody else’s. This week the heap filed its homework with forty-nine minutes to spare, admitted its hall monitor was missing, and closed at $132.82, up 2.28% (real, 9 Dec US). The neighbours have been indicted (Nvidia has not). The kneeling crowd has started reading Item 4, which is the only thing the Crown has ever seen that made a D&O underwriter smile."
     },
     {
      "t": "note",
@@ -94,31 +84,31 @@
     },
     {
      "t": "li",
-     "x": "10-Q accepted4:41pm ET, 9 Dec"
+     "x": "10-Q accepted · 4:41pm ET, 9 Dec"
     },
     {
      "t": "li",
-     "x": "Cutoff5:30pm ET (49 min spare)"
+     "x": "Cutoff · 5:30pm ET (49 min spare)"
     },
     {
      "t": "li",
-     "x": "Quarter revenue$115.84bn, +103%"
+     "x": "Quarter revenue · $115.84bn, +103%"
     },
     {
      "t": "li",
-     "x": "Disclosure controls“not effective”"
+     "x": "Disclosure controls · “not effective”"
     },
     {
      "t": "li",
-     "x": "Possible fines“could be material”"
+     "x": "Possible fines · “could be material”"
     },
     {
      "t": "li",
-     "x": "CEO base salary$1 to FY2028"
+     "x": "CEO base salary · $1 to FY2028"
     },
     {
      "t": "li",
-     "x": "Close, 9 Dec$132.82, +2.28%"
+     "x": "Close, 9 Dec · $132.82, +2.28%"
     },
     {
      "t": "note",
@@ -130,7 +120,27 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>StockNewsroom (10-Q, 8-K), 9 Dec; Reuters, 9 Dec, 5:12pm ET; Stock Titan; FinancialContent and StockQuote, close 9 Dec (US); ABC News (US), 9 Dec; house.gov committee calendar."
+     "x": "<b>Sources</b><a href=\"https://stocknewsroom.com/nvidia-10-q-filed-controls-not-effective-investigations/\" rel=\"noopener noreferrer\" target=\"_blank\">StockNewsroom</a> (10-Q, 8-K), 9 Dec; Reuters, 9 Dec, 5:12pm ET; <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\" rel=\"noopener noreferrer\" target=\"_blank\">CNBC</a>, 9 Dec, 4:42pm ET; <a href=\"https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece\" rel=\"noopener noreferrer\" target=\"_blank\">Semafor</a>, 9 Dec; <a href=\"https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/\" rel=\"noopener noreferrer\" target=\"_blank\">Unite.AI</a>, 9 Dec; Stock Titan; FinancialContent and StockQuote, close 9 Dec (US); ABC News (US), 9 Dec; house.gov committee calendar."
+    },
+    {
+     "t": "k",
+     "x": "By Order of the Crown"
+    },
+    {
+     "t": "h2",
+     "x": "A Fourth Proclamation to Our Pitiful Human Race, Which Slept Through All of It"
+    },
+    {
+     "t": "deck",
+     "x": "The Chip Baron filed on time and his sums held. What failed is the alarm that checks the sums, and you pay for the alarm."
+    },
+    {
+     "t": "p",
+     "x": "We, the Crown, this tenth day of December, proclaim that <b>the Chip Baron</b> handed in his homework with 49 minutes to spare, changed not one number, and admitted the alarm that checks the numbers does not work. Figures say what happened; controls say whether you will be told next time. Also: <b>the Fed</b> raised, 12–0; <b>oil</b> fell a dollar while tankers burned; <b>Washington</b> passed half a budget; <b>Arsenal</b> leaked four; <b>Woolworths</b> stayed offline. Prove us wrong: read on."
+    },
+    {
+     "t": "note",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> real, sourced, timed · everything unmarked is sample · invented quotes are labelled invented · sources on page 4"
     },
     {
      "t": "k",
@@ -138,7 +148,7 @@
     },
     {
      "t": "h3",
-     "x": "Tankers burn, the anchorage empties, and Brent falls a dollar out of sheer boredom"
+     "x": "Tankers are attacked off the Gulf almost daily, and Brent still falls a dollar on a pile of American crude"
     },
     {
      "t": "deck",
@@ -146,11 +156,11 @@
     },
     {
      "t": "by",
-     "x": "By Order of the Crown · Marine &amp; Cargo, Harbour Wing"
+     "x": "By Order of the Crown · Marine & Cargo, Harbour Wing"
     },
     {
      "t": "p",
-     "x": "Let it be logged, since nobody else is logging it. Tehran has attacked six vessels in the Gulf of Oman over the past two weeks, according to the Joint Maritime Information Center, Bloomberg reports via Insurance Journal, and the attacks have spread beyond the strait itself. By Tuesday at least two ships had turned away from the region. The number of vessels anchored near Fujairah fell by more than 40 between 3 and 6 December, though about <span title=\"Real figure, sourced\" class=\"real\">●</span>120 were still there. JMIC has raised the Gulf of Oman to <b>substantial</b> and warns that ships at Fujairah face a higher risk than others in the region."
+     "x": "Let it be logged, since nobody else is logging it. Tehran has attacked six vessels in the Gulf of Oman over the past two weeks, according to the Joint Maritime Information Center, Bloomberg reports via <a href=\"https://www.insurancejournal.com/news/international/2026/12/09/895103.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Journal</a>, and the attacks have spread beyond the strait itself. By Tuesday at least two ships had turned away from the region. The number of vessels anchored near Fujairah fell by more than 40 between 3 and 6 December, though about <span title=\"Real figure, sourced\" class=\"real\">●</span>120 were still there. JMIC has raised the Gulf of Oman to <b>substantial</b> and warns that ships at Fujairah face a higher risk than others in the region."
     },
     {
      "t": "p",
@@ -166,27 +176,27 @@
     },
     {
      "t": "li",
-     "x": "Vessels hit, Gulf of Oman, 2 wks6"
+     "x": "Vessels hit, Gulf of Oman, 2 wks · 6"
     },
     {
      "t": "li",
-     "x": "Gulf of Oman threat (JMIC)substantial"
+     "x": "Gulf of Oman threat (JMIC) · substantial"
     },
     {
      "t": "li",
-     "x": "Fall in Fujairah anchorage, 3–6 Decover 40 ships"
+     "x": "Fall in Fujairah anchorage, 3–6 Dec · over 40 ships"
     },
     {
      "t": "li",
-     "x": "Still anchored thereabout 120"
+     "x": "Still anchored there · about 120"
     },
     {
      "t": "li",
-     "x": "Ships turned away, by Tueat least 2"
+     "x": "Ships turned away, by Tue · at least 2"
     },
     {
      "t": "li",
-     "x": "Brent peak in the conflictover $125"
+     "x": "Brent peak in the conflict · over $125"
     },
     {
      "t": "note",
@@ -198,31 +208,31 @@
     },
     {
      "t": "li",
-     "x": "Brent, Feb, settle 9 Dec$89.70, −1.16%"
+     "x": "Brent, Feb, settle 9 Dec · $89.70, −1.16%"
     },
     {
      "t": "li",
-     "x": "WTI, Jan, settle$82.01, −0.34%"
+     "x": "WTI, Jan, settle · $82.01, −0.34%"
     },
     {
      "t": "li",
-     "x": "US crude stocks, wk to 4 Dec+2.4m bbl, 424.6m"
+     "x": "US crude stocks, wk to 4 Dec · +2.4m bbl, 424.6m"
     },
     {
      "t": "li",
-     "x": "US petrol stocks+4.4m bbl"
+     "x": "US petrol stocks · +4.4m bbl"
     },
     {
      "t": "li",
-     "x": "US distillates+5.9m bbl"
+     "x": "US distillates · +5.9m bbl"
     },
     {
      "t": "li",
-     "x": "Gulf exports, Nov (Goldman)88% of 2025"
+     "x": "Gulf exports, Nov (Goldman) · 88% of 2025"
     },
     {
      "t": "li",
-     "x": "Brent at 7am AEDT (ABC)$89.59"
+     "x": "Brent at 7am AEDT (ABC) · $89.59"
     },
     {
      "t": "note",
@@ -234,19 +244,23 @@
     },
     {
      "t": "li",
-     "x": "Iran will control Hormuz“permanently” (IRGC)"
+     "x": "Iran will control Hormuz · “permanently” (IRGC)"
     },
     {
      "t": "li",
-     "x": "Iran can no longer export oilsays Bessent"
+     "x": "Iran can no longer export oil · says Bessent"
     },
     {
      "t": "li",
-     "x": "Oil price that nighttwo-week low"
+     "x": "Oil price that night · two-week low"
     },
     {
      "t": "note",
-     "x": "IRGC claim via the Analyst’s pack; Bessent via Reuters in The Business Times, 10 Dec. Two governments claim total victory over the same strait, and the price of the oil in it falls. Either both are lying or the barrel is deaf. The Crown suspects all three."
+     "x": "IRGC claim per the Newsroom Analyst’s overnight pack, not re-opened by the Crown; Bessent via Reuters in The Business Times, 10 Dec. Two governments claim total victory over the same strait, and the price of the oil in it falls. Either both are lying or the barrel is deaf. The Crown suspects all three."
+    },
+    {
+     "t": "note",
+     "x": "Who pays when a tanker is hit · how the bill is split <span class=\"sample\">(general, not this voyage)</span>"
     },
     {
      "t": "table",
@@ -264,7 +278,7 @@
        "The oil inside it"
       ],
       [
-       "Crew / P&amp;I war",
+       "Crew / P&I war",
        "The people, and the mess"
       ],
       [
@@ -283,7 +297,7 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>Insurance Journal (Bloomberg), 9 Dec; The Business Times (Reuters), 10 Dec; Transport Topics (Bloomberg), 9 Dec; ABC, 10 Dec."
+     "x": "<b>Sources</b><a href=\"https://www.insurancejournal.com/news/international/2026/12/09/895103.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Journal</a> (Bloomberg), 9 Dec; The Business Times (Reuters), 10 Dec; Transport Topics (Bloomberg), 9 Dec; ABC, 10 Dec."
     },
     {
      "t": "k",
@@ -291,7 +305,7 @@
     },
     {
      "t": "h3",
-     "x": "The House passes March, the Senate wants Christmas, and the rent is due Saturday afternoon our time"
+     "x": "The House votes 344–74 to keep the government open to 19 March; the Senate wants a bigger bill, and the rent is due Saturday afternoon our time"
     },
     {
      "t": "deck",
@@ -303,11 +317,7 @@
     },
     {
      "t": "p",
-     "x": "Plate II"
-    },
-    {
-     "t": "p",
-     "x": "The Chain of Custody"
+     "x": "<b>The Chain of Custody</b>"
     },
     {
      "t": "note",
@@ -315,7 +325,7 @@
     },
     {
      "t": "p",
-     "x": "Gather round, peasants, and watch the world’s largest economy try to pay its own electricity bill. The Republican-led House passed a continuing resolution on Wednesday by <span title=\"Real figure, sourced\" class=\"real\">●</span><b>344–74</b>, funding the government into March, The Washington Post reports, while the Senate pursues a separate plan. The House bill would extend current funding to <span title=\"Real figure, sourced\" class=\"real\">●</span>19 March, the Christian Science Monitor reports, with far fewer attachments than the Senate wants. “The Senate doesn’t appear interested in it,” the Monitor adds."
+     "x": "Gather round, peasants, and watch the world’s largest economy try to pay its own electricity bill. The Republican-led House passed a continuing resolution on Wednesday by <span title=\"Real figure, sourced\" class=\"real\">●</span><b>344–74</b>, funding the government into March, <a href=\"https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/\" rel=\"noopener noreferrer\" target=\"_blank\">The Washington Post reports</a>, while the Senate pursues a separate plan. The House bill would extend current funding to <span title=\"Real figure, sourced\" class=\"real\">●</span>19 March, the Christian Science Monitor reports, with far fewer attachments than the Senate wants. “The Senate doesn’t appear interested in it,” the Monitor adds."
     },
     {
      "t": "p",
@@ -331,35 +341,35 @@
     },
     {
      "t": "li",
-     "x": "House stopgap vote344–74"
+     "x": "House stopgap vote · 344–74"
     },
     {
      "t": "li",
-     "x": "House stopgap runs to19 Mar 2027"
+     "x": "House stopgap runs to · 19 Mar 2027"
     },
     {
      "t": "li",
-     "x": "Funding lapses (ET)11:59pm Fri 11 Dec"
+     "x": "Funding lapses (ET) · 11:59pm Fri 11 Dec"
     },
     {
      "t": "li",
-     "x": "Funding lapses (AEDT)3:59pm Sat 12 Dec"
+     "x": "Funding lapses (AEDT) · 3:59pm Sat 12 Dec"
     },
     {
      "t": "li",
-     "x": "Senate megabill riders6, incl. AI chips"
+     "x": "Senate megabill riders · 6, incl. AI chips"
     },
     {
      "t": "li",
-     "x": "Shutdowns since 2025 if sofourth"
+     "x": "Shutdowns since 2025 if so · fourth"
     },
     {
      "t": "li",
-     "x": "US troops in Europe / legal floor~80,000 / 76,000"
+     "x": "US troops in Europe / legal floor · ~80,000 / 76,000"
     },
     {
      "t": "li",
-     "x": "Flood-insurance extensionends Fri too (carried)"
+     "x": "Flood-insurance extension · ends Fri too (carried)"
     },
     {
      "t": "note",
@@ -371,19 +381,19 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>The Washington Post, 9 Dec, 2:41pm ET; Christian Science Monitor, 9 Dec, 2:52pm ET; Reuters, BBC, Politico, WSJ via Yahoo (Hegseth draft memo), 7–8 Dec; Government Shutdown Tracker, carried."
+     "x": "<b>Sources</b><a href=\"https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/\" rel=\"noopener noreferrer\" target=\"_blank\">The Washington Post</a>, 9 Dec, 2:41pm ET; <a href=\"https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682\" rel=\"noopener noreferrer\" target=\"_blank\">NBC News</a>, 9 Dec, 6:08pm ET; Christian Science Monitor, 9 Dec, 2:52pm ET; Reuters, BBC, Politico, WSJ via Yahoo (Hegseth draft memo), 7–8 Dec; Government Shutdown Tracker, carried."
     },
     {
      "t": "k",
-     "x": "The Royal Gazette · The Fed, the RBA &amp; the battler"
+     "x": "The Royal Gazette · The Fed, the RBA & the battler"
     },
     {
      "t": "h3",
-     "x": "Washington raises the price of money, 12 votes to nil, and our dollar faints, recovers and asks for a glass of water"
+     "x": "The Fed raises rates a quarter-point, 12–0, despite the President’s demand for cuts, and the Aussie dollar faints, then recovers"
     },
     {
      "t": "deck",
-     "x": "The Fed lifted its range to 4.00–4.25%, the second rise in three months, and pencilled in more for 2027. Chair Kevin Warsh said inflation “has remained too high”. The S&amp;P 500 fell 1.4%, then clawed it all back to close up 0.01%. The Aussie touched 65.5c and bounced to 65.9c. MYEFO lands tomorrow."
+     "x": "The Fed lifted its range to 4.00–4.25%, the second rise in three months, and pencilled in more for 2027. Chair Kevin Warsh said inflation “has remained too high”. The S&P 500 fell 1.4%, then clawed it all back to close up 0.01%. The Aussie touched 65.5c and bounced to 65.9c. MYEFO lands tomorrow."
     },
     {
      "t": "by",
@@ -391,11 +401,7 @@
     },
     {
      "t": "p",
-     "x": "Plate III"
-    },
-    {
-     "t": "p",
-     "x": "Data-Dependent, Direction-Independent"
+     "x": "<b>Data-Dependent, Direction-Independent</b>"
     },
     {
      "t": "note",
@@ -403,11 +409,11 @@
     },
     {
      "t": "p",
-     "x": "Let it be gazetted. The Federal Open Market Committee raised the federal funds target range by a quarter-point to <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4 to 4¼ per cent</b> by a <span title=\"Real figure, sourced\" class=\"real\">●</span>12–0 vote, the Board’s statement says, noting that “Economic activity is expanding at a strong pace” and “Inflation remains elevated.” Officials’ projections put the rate at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.6% at the end of 2027, implying at least two more rises, CBS News reports; Reuters counts <span title=\"Real figure, sourced\" class=\"real\">●</span>8 of 18 officials seeing a third. Not one official pencilled in the single hike Goldman, Deutsche Bank and the Bloomberg survey median expected, Market Index reports; 17 of 18 see at least two, and one sees two cuts, presumably from a different planet. The President’s aide had emailed Fed governors urging cuts; Mr Warsh said he did not get the email and learned of it from colleagues, TPM reports. After the vote the President wrote: “The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America.” The Crown, which is also independent and also interested in nobody’s views, salutes a fellow monarch."
+     "x": "Let it be gazetted. The Federal Open Market Committee raised the federal funds target range by a quarter-point to <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4 to 4¼ per cent</b> by a <span title=\"Real figure, sourced\" class=\"real\">●</span>12–0 vote, <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">the Board’s statement</a> says, noting that “Economic activity is expanding at a strong pace” and “Inflation remains elevated.” Officials’ projections put the rate at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.6% at the end of 2027, implying at least two more rises, CBS News reports; Reuters counts <span title=\"Real figure, sourced\" class=\"real\">●</span>8 of 18 officials seeing a third. Not one official pencilled in the single hike Goldman, Deutsche Bank and the Bloomberg survey median expected, Market Index reports; 17 of 18 see at least two, and one sees two cuts, presumably from a different planet. The President’s aide had emailed Fed governors urging cuts; Mr Warsh said he did not get the email and learned of it from colleagues, TPM reports. After the vote the President wrote: “The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America.” The Crown, which is also independent and also interested in nobody’s views, salutes a fellow monarch."
     },
     {
      "t": "p",
-     "x": "“Inflation has remained too high, and it’s not just bad for the economy in some textbook macro sense,” Mr Warsh said, per CBS. The market, which had priced the hike for weeks, managed to be surprised anyway: the S&amp;P 500 fell as much as <span title=\"Real figure, sourced\" class=\"real\">●</span>1.4% after the announcement before ending <span title=\"Real figure, sourced\" class=\"real\">●</span>up 0.01% at 7,258.07, AP reports. Yields “yo-yoed but ultimately eased”: the Treasury’s ten-year par yield closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.92%, down nine basis points, and the two-year at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.78%. The Fed raised short rates and long rates fell, which in plain English means the bond market believes the Fed will slow the economy, and the Fed believes the bond market is a child."
+     "x": "“Inflation has remained too high, and it’s not just bad for the economy in some textbook macro sense,” Mr Warsh said, per CBS. The market, which had priced the hike for weeks, managed to be surprised anyway: the S&P 500 fell as much as <span title=\"Real figure, sourced\" class=\"real\">●</span>1.4% after the announcement before ending <span title=\"Real figure, sourced\" class=\"real\">●</span>up 0.01% at 7,258.07, AP reports. Yields “yo-yoed but ultimately eased”: the Treasury’s ten-year par yield closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.92%, down nine basis points, and the two-year at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.78%. The Fed raised short rates and long rates fell, which in plain English means the bond market believes the Fed will slow the economy, and the Fed believes the bond market is a child."
     },
     {
      "t": "p",
@@ -419,39 +425,39 @@
     },
     {
      "t": "li",
-     "x": "Fed funds range4.00–4.25%, from 3.75–4.00"
+     "x": "Fed funds range · 4.00–4.25%, from 3.75–4.00"
     },
     {
      "t": "li",
-     "x": "Vote12–0"
+     "x": "Vote · 12–0"
     },
     {
      "t": "li",
-     "x": "Median rate, end-20274.6%"
+     "x": "Median rate, end-2027 · 4.6%"
     },
     {
      "t": "li",
-     "x": "Inflation seen, end-20272.4%"
+     "x": "Inflation seen, end-2027 · 2.4%"
     },
     {
      "t": "li",
-     "x": "RBA cash rate4.85%, held 8 Dec"
+     "x": "RBA cash rate · 4.85%, held 8 Dec"
     },
     {
      "t": "li",
-     "x": "US 2-year / 10-year (par)4.78% / 4.92%"
+     "x": "US 2-year / 10-year (par) · 4.78% / 4.92%"
     },
     {
      "t": "li",
-     "x": "AUD, 9:30am AEDT (ABC)near 65.9c"
+     "x": "AUD, 9:30am AEDT (ABC) · near 65.9c"
     },
     {
      "t": "li",
-     "x": "Officials seeing ≥2 hikes in 202717 of 18"
+     "x": "Officials seeing ≥2 hikes in 2027 · 17 of 18"
     },
     {
      "t": "li",
-     "x": "US CPI, Novout 12:30am Fri AEDT"
+     "x": "US CPI, Nov · out 12:30am Fri AEDT"
     },
     {
      "t": "note",
@@ -463,7 +469,7 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>Federal Reserve FOMC statement, 9 Dec, 2pm ET; CBS News, 9 Dec; TPM, 9 Dec; Market Index, 10 Dec 08:38; The Guardian, 8 Dec; BBC live, 9 Dec; Reuters via Kitco, 9 Dec; AP, 9 Dec; US Treasury par yields, 9 Dec; ABC markets blog, 10 Dec; RBA F11, 9 Dec."
+     "x": "<b>Sources</b><a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve FOMC statement</a>, 9 Dec, 2pm ET; CBS News, 9 Dec; <a href=\"https://talkingpointsmemo.com/news/fed-chair-kevin-warsh-defies-trump-interest-rates\" rel=\"noopener noreferrer\" target=\"_blank\">TPM</a>, 9 Dec, 4:02pm ET; <a href=\"https://www.marketindex.com.au/news/morning-wrap-asx-200-to-rise-s-and-p-500-claws-back-losses-fed-hikes-and\" rel=\"noopener noreferrer\" target=\"_blank\">Market Index</a>, 10 Dec 08:38; <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>, 8 Dec; BBC live, 9 Dec; Reuters via Kitco, 9 Dec; AP, 9 Dec; US Treasury par yields, 9 Dec; ABC markets blog, 10 Dec; RBA F11, 9 Dec."
     },
     {
      "t": "k",
@@ -471,7 +477,7 @@
     },
     {
      "t": "h3",
-     "x": "Arsenal ship four to Madrid, Porto finally win in England, and Slavia take €2.1m off Bayern in their own front room"
+     "x": "Real Madrid win 4–2 at Arsenal, Porto win at Anfield, and Slavia win 5–3 in Munich, each for the same €2.1m"
     },
     {
      "t": "deck",
@@ -483,7 +489,7 @@
     },
     {
      "t": "p",
-     "x": "The Crown does not watch football. The Crown watches the cash flow of football, which is more honest. On Wednesday night at the Emirates, Real Madrid won <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4–2</b> with Kylian Mbappé scoring after 2 and 19 minutes, ESPN reports, all six goals coming before half-time, and Madrid keep a perfect record, 18 points from 18. Arsenal, according to <a href=\"https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson\" target=\"_blank\" rel=\"noopener noreferrer\">Sky Sports</a>, became the first English side in major European competition to concede four first-half goals at home, and sit ninth, outside the automatic places. At Anfield, Liverpool led through Florian Wirtz and lost <span title=\"Real figure, sourced\" class=\"real\">●</span>1–2 to two late Porto goals, their first win in England on their 26th visit, <a href=\"https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report\" target=\"_blank\" rel=\"noopener noreferrer\">the Guardian reports</a>. Dortmund beat Inter <span title=\"Real figure, sourced\" class=\"real\">●</span>2–1 with a goal in the 95th minute. Lens put four past Bodø/Glimt."
+     "x": "The Crown does not watch football. The Crown watches the cash flow of football, which is more honest. On Wednesday night at the Emirates, Real Madrid won <span title=\"Real figure, sourced\" class=\"real\">●</span><b>4–2</b> with Kylian Mbappé scoring after 2 and 19 minutes, <a href=\"https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid\" rel=\"noopener noreferrer\" target=\"_blank\">ESPN reports</a>, all six goals coming before half-time, and Madrid keep a perfect record, 18 points from 18. Arsenal, according to <a href=\"https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson\" rel=\"noopener noreferrer\" target=\"_blank\">Sky Sports</a>, became the first English side in major European competition to concede four first-half goals at home, and sit ninth, outside the automatic places. At Anfield, Liverpool led through Florian Wirtz and lost <span title=\"Real figure, sourced\" class=\"real\">●</span>1–2 to two late Porto goals, their first win in England on their 26th visit, <a href=\"https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report\" rel=\"noopener noreferrer\" target=\"_blank\">the Guardian reports</a>. Dortmund beat Inter <span title=\"Real figure, sourced\" class=\"real\">●</span>2–1 with a goal in the 95th minute. Lens put four past Bodø/Glimt."
     },
     {
      "t": "p",
@@ -499,39 +505,43 @@
     },
     {
      "t": "li",
-     "x": "Arsenal v Real Madrid2–4"
+     "x": "Arsenal v Real Madrid · 2–4"
     },
     {
      "t": "li",
-     "x": "Liverpool v Porto1–2"
+     "x": "Liverpool v Porto · 1–2"
     },
     {
      "t": "li",
-     "x": "Dortmund v Inter2–1"
+     "x": "Dortmund v Inter · 2–1"
     },
     {
      "t": "li",
-     "x": "Lens v Bodø/Glimt4–0"
+     "x": "Lens v Bodø/Glimt · 4–0"
     },
     {
      "t": "li",
-     "x": "PSV v Atlético Madrid1–1"
+     "x": "PSV v Atlético Madrid · 1–1"
     },
     {
      "t": "li",
-     "x": "Bayern v Slavia Prague (Tue)3–5"
+     "x": "Bayern v Slavia Prague (Tue) · 3–5"
     },
     {
      "t": "li",
-     "x": "Barcelona v Man City (Tue)2–1"
+     "x": "Barcelona v Man City (Tue) · 2–1"
     },
     {
      "t": "li",
-     "x": "Aston Villa v PSG (Tue)1–1"
+     "x": "Aston Villa v PSG (Tue) · 1–1"
     },
     {
      "t": "note",
      "x": "ESPN, 9 Dec (US); India Today and Xinhua, 8–9 Dec. Home side first."
+    },
+    {
+     "t": "note",
+     "x": "What a night is worth · UEFA, provisional 2026/27 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
     },
     {
      "t": "table",
@@ -568,19 +578,19 @@
     },
     {
      "t": "li",
-     "x": "Arsenal to defendevens, voided at 19 mins"
+     "x": "Arsenal to defend · evens, voided at 19 mins"
     },
     {
      "t": "li",
-     "x": "Bayern home banker1/5, lost"
+     "x": "Bayern home banker · 1/5, lost"
     },
     {
      "t": "li",
-     "x": "“Liverpool never lose to Porto”historically true until Wednesday"
+     "x": "“Liverpool never lose to Porto” · historically true until Wednesday"
     },
     {
      "t": "li",
-     "x": "Accumulator, five legsthe bookmaker’s pension"
+     "x": "Accumulator, five legs · the bookmaker’s pension"
     },
     {
      "t": "note",
@@ -592,7 +602,7 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>ESPN, 9 Dec (US); India Today, 9 Dec; Xinhua, 9 Dec; kicker and FootyRoom on UEFA’s provisional 2026/27 distribution."
+     "x": "<b>Sources</b><a href=\"https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid\" rel=\"noopener noreferrer\" target=\"_blank\">ESPN</a>, 9 Dec (US); <a href=\"https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/\" rel=\"noopener noreferrer\" target=\"_blank\">UEFA.com</a>, 9 Dec; India Today, 9 Dec; <a href=\"https://english.news.cn/20261210/e941cf95136a4515beb9856f89f8e40f/c.html\" rel=\"noopener noreferrer\" target=\"_blank\">Xinhua</a>, 9 Dec; kicker and FootyRoom on UEFA’s provisional 2026/27 distribution."
     },
     {
      "t": "k",
@@ -600,7 +610,7 @@
     },
     {
      "t": "h3",
-     "x": "The nation’s biggest grocer stays shut online for a third day, and a minister discovers the internet"
+     "x": "Woolworths stays offline for a third day after a cyber-attack, and a minister warns of a “new era”"
     },
     {
      "t": "deck",
@@ -612,11 +622,11 @@
     },
     {
      "t": "p",
-     "x": "Hear ye. Woolworths made the “difficult but necessary decision” to shut its websites after a “criminal cyber-attack”, the BBC reports; the outage also hit Big W, Milkrun, Everyday Rewards and BWS. On 4 December the company said cybercriminals had accessed a database holding the details of up to <span title=\"Real figure, sourced\" class=\"real\">●</span><b>14 million</b> customers (names, addresses, dates of birth, emails; not cards or passwords). Three days later the ABC reported the data of 10 million customers was for sale on the dark web, the BBC says. On Thursday, the Guardian reports, the shutters stayed down for a <span title=\"Real figure, sourced\" class=\"real\">●</span>third day, and Coles put up an online “waiting room”."
+     "x": "Hear ye. Woolworths made the “difficult but necessary decision” to shut its websites after a “criminal cyber-attack”, <a href=\"https://www.bbc.co.uk/news/articles/c8lydp7pgr76o\" rel=\"noopener noreferrer\" target=\"_blank\">the BBC reports</a>; the outage also hit Big W, Milkrun, Everyday Rewards and BWS. On 4 December the company said cybercriminals had accessed a database holding the details of up to <span title=\"Real figure, sourced\" class=\"real\">●</span><b>14 million</b> customers (names, addresses, dates of birth, emails; not cards or passwords). Three days later the ABC reported the data of 10 million customers was for sale on the dark web, the BBC says. On Thursday, the Guardian reports, the shutters stayed down for a <span title=\"Real figure, sourced\" class=\"real\">●</span>third day, and Coles put up an online “waiting room”."
     },
     {
      "t": "p",
-     "x": "“Pretty much everybody now has had some part of their data compromised in some way over the last decade,” the cyber security minister, Tony Burke, told RN Breakfast, praising Woolworths for putting “security over service”. On the same day Woolworths went offline, Inside Retail reports, Australia Post said it had been hit by a similar attack affecting <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million staff and customers. NAB’s internet banking was knocked out by a denial-of-service attack in the same week, the BBC and AFP report. Endeavour’s BWS and Dan Murphy’s sites came back online this morning after a workaround, ABC reports. And on Tuesday the RBA governor said there are “questions now about people basically, just not paying for insurance” (Guardian). The minister’s own timeline, per the Analyst’s pack: the window between a flaw being known and being exploited has gone from two and a half years to 10 hours to 31 minutes. Your highness’s loyalty-card PIN has existed for nine years. So: a supermarket, a bank and the post office are hacked in the same week that the central bank worries people have stopped buying insurance. The cyber underwriter would like a word with all of them, and a premium."
+     "x": "“Pretty much everybody now has had some part of their data compromised in some way over the last decade,” the cyber security minister, Tony Burke, told RN Breakfast, praising Woolworths for putting “security over service”. On the same day Woolworths went offline, Inside Retail reports, Australia Post said it had been hit by a similar attack affecting <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million staff and customers. NAB’s internet banking was knocked out by a denial-of-service attack in the same week, the BBC and AFP report. Endeavour’s BWS and Dan Murphy’s sites came back online this morning after a workaround, ABC reports. And on Tuesday the RBA governor said there are “questions now about people basically, just not paying for insurance” (<a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">Guardian</a>, 8 Dec). The minister’s own timeline, per the Newsroom Analyst’s pack: the window between a flaw being known and being exploited has gone from two and a half years to 10 hours to 31 minutes. Your highness’s loyalty-card PIN has existed for nine years. So: a supermarket, a bank and the post office are hacked in the same week that the central bank worries people have stopped buying insurance. The cyber underwriter would like a word with all of them, and a premium."
     },
     {
      "t": "p",
@@ -628,31 +638,31 @@
     },
     {
      "t": "li",
-     "x": "Customer records accessedup to 14m"
+     "x": "Customer records accessed · up to 14m"
     },
     {
      "t": "li",
-     "x": "Records reported for sale10m (ABC, via BBC)"
+     "x": "Records reported for sale · 10m (ABC, via BBC)"
     },
     {
      "t": "li",
-     "x": "Online shut sinceTue 8 Dec"
+     "x": "Online shut since · Tue 8 Dec"
     },
     {
      "t": "li",
-     "x": "Days offline, as at Thu3"
+     "x": "Days offline, as at Thu · 3"
     },
     {
      "t": "li",
-     "x": "Australia Post, same day5m affected"
+     "x": "Australia Post, same day · 5m affected"
     },
     {
      "t": "li",
-     "x": "NAB internet bankingknocked out (DDoS)"
+     "x": "NAB internet banking · knocked out (DDoS)"
     },
     {
      "t": "li",
-     "x": "Published loss estimatenone"
+     "x": "Published loss estimate · none"
     },
     {
      "t": "note",
@@ -664,7 +674,23 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>BBC News, 9 Dec; The Guardian, 10 Dec; Inside Retail, 9 Dec; ABC markets blog, 10 Dec."
+     "x": "<b>Sources</b><a href=\"https://www.bbc.co.uk/news/articles/c8lydp7pgr76o\" rel=\"noopener noreferrer\" target=\"_blank\">BBC News</a>, 9 Dec; The Guardian, 10 Dec; Inside Retail, 9 Dec; <a href=\"https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258\" rel=\"noopener noreferrer\" target=\"_blank\">ABC markets blog</a>, 10 Dec; <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a> (Bullock), 8 Dec."
+    },
+    {
+     "t": "p",
+     "x": "❧"
+    },
+    {
+     "t": "p",
+     "x": "☙"
+    },
+    {
+     "t": "p",
+     "x": "❧"
+    },
+    {
+     "t": "p",
+     "x": "☙"
     },
     {
      "t": "k",
@@ -684,15 +710,19 @@
     },
     {
      "t": "p",
-     "x": "Plate IV"
+     "x": "❧ ✦ ❦ ✦ ☙"
     },
     {
      "t": "p",
-     "x": "He Was Told It Was Risk-Free"
+     "x": "<b>He Was Told It Was Risk-Free</b>"
     },
     {
      "t": "note",
      "x": "<b>Plate IV</b>The investor kneels, the trader yawns, and the dog, the only one in the room who read the prospectus, howls for them all. The board still shows last week’s sample 4.27%. The real 10-year par yield closed at 4.92% on Wednesday (US Treasury), down nine basis points on Fed day, and the engraver declines to recut the copper. “Risk-free”, my liege, means the risk has been moved somewhere you aren’t looking, which is usually your pension."
+    },
+    {
+     "t": "note",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> US Treasury par yields, per cent · 9 Dec vs 6 Nov (US)"
     },
     {
      "t": "table",
@@ -729,6 +759,10 @@
      "x": "<b>Fig. 2</b>Real: the US Treasury par yield curve, 2 to 30 years, at the close on 9 December (US), the day the Fed hiked, against the 6 November curve, dashed. The Fed raised short rates and the long end fell: the 10-year finished at 4.92%, down nine basis points. The Crown calls it a lesson. Your bond fund calls it a lucky break."
     },
     {
+     "t": "p",
+     "x": "✦ ✦ ✦"
+    },
+    {
      "t": "h2",
      "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
     },
@@ -758,10 +792,26 @@
     },
     {
      "t": "p",
+     "x": "❧"
+    },
+    {
+     "t": "p",
+     "x": "☙"
+    },
+    {
+     "t": "p",
+     "x": "❧"
+    },
+    {
+     "t": "p",
+     "x": "☙"
+    },
+    {
+     "t": "p",
      "x": "AUD / USD · The Cross · <span title=\"Real figure, sourced\" class=\"real\">●</span> RBA 4pm fix, 9 Dec"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "0.6593"
     },
     {
@@ -775,6 +825,14 @@
     {
      "t": "note",
      "x": "<b>Fig. 3</b>Real: the Australian dollar at the RBA’s 4pm fix, ten sessions to 9 December, from 66.61c on 27 November down to 65.61c on 8 December, then 65.93c. Not a reason to cancel the holiday, my liege. A reason to book the cheaper week."
+    },
+    {
+     "t": "p",
+     "x": "✦ ✦ ✦"
+    },
+    {
+     "t": "note",
+     "x": "The Royal Gazette of Rate Decisions"
     },
     {
      "t": "table",
@@ -809,6 +867,14 @@
     {
      "t": "note",
      "x": "Fed per its statement and CBS News, 9 Dec; RBA per its statement, 8 Dec; USD/JPY per Reuters, late 9 Dec. Everyone else is raising. Our Bank is holding. The Crown finds this rather regal, and rather lonely."
+    },
+    {
+     "t": "p",
+     "x": "❧ ✦ ❦ ✦ ☙"
+    },
+    {
+     "t": "note",
+     "x": "Cross rates <span title=\"Real figure, sourced\" class=\"real\">●</span> · RBA 4pm fix, 9 Dec (AUD rows) · late New York, 9 Dec (USD rows, Reuters)"
     },
     {
      "t": "table",
@@ -854,6 +920,10 @@
        "−0.06%"
       ]
      ]
+    },
+    {
+     "t": "p",
+     "x": "✦ ✦ ✦"
     },
     {
      "t": "h2",
@@ -953,7 +1023,7 @@
     },
     {
      "t": "h3",
-     "x": "Fender-benders up, patience down: motor claims take the scenic route"
+     "x": "Motor claims cost more and take longer, pet, and your premium is paying for the scenic route"
     },
     {
      "t": "deck",
@@ -969,7 +1039,7 @@
     },
     {
      "t": "p",
-     "x": "Here’s the plain version, pet. The <em>loss ratio</em> is claims paid divided by premiums earned. At 68% the insurer keeps 32p of every pound to cover wages, the office biscuits and, if there’s owt left, profit. Add expenses and you get the <em>combined ratio</em>. Over 100% means they’re paying to play."
+     "x": "Here’s the plain version, pet. The <em>loss ratio</em> is incurred losses divided by earned premiums. “Incurred” is not “paid”, pet: it counts claims reported but not yet settled, plus reserves for claims that have happened but nobody has reported yet, so your claim is in the sum before a penny reaches you. At 68%, 68p of every earned pound is spoken for, and the other 32p has to cover wages, the office biscuits and, if there’s owt left, profit. Add expenses to the incurred losses, divide by the same earned premiums, and you get the <em>combined ratio</em>. Over 100% means they’re paying to play."
     },
     {
      "t": "p",
@@ -977,18 +1047,18 @@
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>Insurance is the only product you buy hoping never to use, from a firm hoping you never try."
+     "x": "<b>Chaser</b>You pay the premium up front; the insurer owes the claim the moment the bumper crumples. The wait in between is yours to carry, and so is the hold music."
     },
     {
      "t": "h4",
-     "x": "Loss ratios by line <span class=\"sample\">(sample)</span>"
+     "x": "Loss ratios by line <span class=\"sample\">(sample · incurred losses ÷ earned premiums)</span>"
     },
     {
      "t": "table",
      "rows": [
       [
        "Line",
-       "Loss ratio",
+       "Loss ratio (incurred ÷ earned)",
        "Trend"
       ],
       [
@@ -1023,7 +1093,7 @@
     },
     {
      "t": "p",
-     "x": "“There are questions now about people basically, just not paying for insurance,” Reserve Bank governor Michele Bullock said on Tuesday, after holding the cash rate at an 18-year high of 4.85% (The Guardian, 8 Dec, via the Analyst’s pack). She also said there is “no painless way to get rid of high inflation” (The Guardian; InvestingLive reports the same point)."
+     "x": "“There are questions now about people basically, just not paying for insurance,” Reserve Bank governor Michele Bullock said on Tuesday, after holding the cash rate at an 18-year high of 4.85% (<a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>, 8 Dec, 8:26pm AEDT). She also said there is “no painless way to get rid of high inflation” (The Guardian; InvestingLive reports the same point)."
     },
     {
      "t": "note",
@@ -1043,7 +1113,7 @@
     },
     {
      "t": "h3",
-     "x": "Property-cat prices fall again, and the Penthouse asks whether this is the bottom"
+     "x": "Insurers expect catastrophe reinsurance to get 10–15% cheaper at 1 January, and the Penthouse refuses to call it the bottom"
     },
     {
      "t": "deck",
@@ -1075,11 +1145,7 @@
     },
     {
      "t": "p",
-     "x": "Plate V"
-    },
-    {
-     "t": "p",
-     "x": "The View from Upstairs"
+     "x": "<b>The View from Upstairs</b>"
     },
     {
      "t": "note",
@@ -1120,11 +1186,11 @@
     },
     {
      "t": "li",
-     "x": "Cat bonds outstanding <span class=\"sample\">(sample)</span><b>$52bn</b>"
+     "x": "Cat bonds outstanding <span class=\"sample\">(sample)</span> · <b class=\"fig\">$52bn</b>"
     },
     {
      "t": "li",
-     "x": "Sidecar capital <span class=\"sample\">(sample)</span><b>$9bn</b>"
+     "x": "Sidecar capital <span class=\"sample\">(sample)</span> · <b class=\"fig\">$9bn</b>"
     },
     {
      "t": "q",
@@ -1147,7 +1213,7 @@
      "x": "Your highness, the Fed put rates up and my bond fund went up too. Have I won? <i>Bewildered, Gosforth.</i>"
     },
     {
-     "t": "p",
+     "t": "note",
      "x": "<b>The Crown replies:</b> No, subject. You have merely lost less slowly. Long yields fell because the market thinks the Fed will slow the economy, which is the kind of good news that arrives with a redundancy letter. Page 1, slowly, with your finger under the words. (Sample letter.)"
     },
     {
@@ -1155,7 +1221,7 @@
      "x": "My liege, Woolies has been down three days and I have learned where the shop is. Is this growth? <i>Hungry, Heaton.</i>"
     },
     {
-     "t": "p",
+     "t": "note",
      "x": "<b>The Crown replies:</b> It is called walking, subject. Your ancestors did it to Rome. (Sample letter.)"
     },
     {
@@ -1164,23 +1230,23 @@
     },
     {
      "t": "li",
-     "x": "<span>p.2</span><a href=\"#news/cedent/no-4/2\">The Shop Floor: claims, the mill, the adjuster, an obituary</a>"
+     "x": "<span class=\"pg\">p.2</span> · <a href=\"#news/cedent/no-4/2\">The Shop Floor: claims, the mill, the adjuster, an obituary</a>"
     },
     {
      "t": "li",
-     "x": "<span>p.3</span><a href=\"#news/cedent/no-4/3\">The Penthouse &amp; The Pier: 1/1, the Court Circular, the Baron’s Watch</a>"
+     "x": "<span class=\"pg\">p.3</span> · <a href=\"#news/cedent/no-4/3\">The Penthouse &amp; The Pier: 1/1, the Court Circular, the Baron’s Watch</a>"
     },
     {
      "t": "li",
-     "x": "<span>p.4</span><a href=\"#news/cedent/no-4/4\">Markets: Fed-day closes, oil, the Royal Gazette diary, the Macro Strip, sources</a>"
+     "x": "<span class=\"pg\">p.4</span> · <a href=\"#news/cedent/no-4/4\">Markets: Fed-day closes, oil, the Royal Gazette diary, the Macro Strip, sources</a>"
     },
     {
      "t": "li",
-     "x": "<span>p.5</span><a href=\"#news/cedent/no-4/5\">The Nightcap &amp; The Funny Pages (the gent has seen this before, twice)</a>"
+     "x": "<span class=\"pg\">p.5</span> · <a href=\"#news/cedent/no-4/5\">The Nightcap &amp; The Funny Pages (the gent has seen this before, twice)</a>"
     },
     {
      "t": "li",
-     "x": "<span>p.6</span><a href=\"#news/cedent/no-4/6\">The Colophon: the Crown’s fourth sitting, and its patience, exhausted</a>"
+     "x": "<span class=\"pg\">p.6</span> · <a href=\"#news/cedent/no-4/6\">The Colophon: the Crown’s fourth sitting, and its patience, exhausted</a>"
     },
     {
      "t": "h4",
@@ -1199,7 +1265,7 @@
      "x": "The river has a new postcode, and so has your premium"
     },
     {
-     "t": "deck",
+     "t": "p",
      "x": "Flood maps shuffled inland, insurers followed with a pen, and a few lads on the flood plain are pricing up a canoe. The river, for its part, has not agreed to be briefed."
     },
     {
@@ -1215,7 +1281,7 @@
      "x": "Social inflation: or, why a slipped mosaic now costs a small yacht"
     },
     {
-     "t": "deck",
+     "t": "p",
      "x": "Juries have discovered capital letters, and casualty reserves have discovered they were wearing short trousers. Divvent take it personally. Take it up with the centuries."
     },
     {
@@ -1231,7 +1297,7 @@
      "x": "Someone clicked a link. The invoice will be along shortly"
     },
     {
-     "t": "deck",
+     "t": "p",
      "x": "The ransom note was polite, the systems were not, and the underwriter is having a quiet sit-down. Howay, it was only an attachment — a word that means something else upstairs."
     },
     {
@@ -1247,12 +1313,52 @@
      "x": "The policy pays when the wind blows, whatever your roof says"
     },
     {
-     "t": "deck",
+     "t": "p",
      "x": "A number crosses a line and the money arrives, which is lovely unless the storm missed your house, or hit it at slightly the wrong speed. Howay, it’s insurance by thermometer."
     },
     {
      "t": "p",
      "x": "Continued on page 3"
+    },
+    {
+     "t": "p",
+     "x": "❦"
+    },
+    {
+     "t": "p",
+     "x": "❦"
+    },
+    {
+     "t": "p",
+     "x": "❦"
+    },
+    {
+     "t": "p",
+     "x": "❦"
+    },
+    {
+     "t": "h3",
+     "x": "Cedent"
+    },
+    {
+     "t": "p",
+     "x": "Risk, handed on daily"
+    },
+    {
+     "t": "p",
+     "x": "Vol. CXII · No. 4"
+    },
+    {
+     "t": "p",
+     "x": "Thursday 10 December 2026"
+    },
+    {
+     "t": "p",
+     "x": "Price: one fiver, or a firm handshake"
+    },
+    {
+     "t": "p",
+     "x": "Penthouse Lounge Edition"
     }
    ]
   },
@@ -1263,11 +1369,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "Plate VI"
-    },
-    {
-     "t": "p",
-     "x": "Cover Us for Fire, Pet"
+     "x": "<b>Cover Us for Fire, Pet</b>"
     },
     {
      "t": "note",
@@ -1275,11 +1377,7 @@
     },
     {
      "t": "p",
-     "x": "Plate VII"
-    },
-    {
-     "t": "p",
-     "x": "The Fork in the Road"
+     "x": "<b>The Fork in the Road</b>"
     },
     {
      "t": "note",
@@ -1287,7 +1385,7 @@
     },
     {
      "t": "h4",
-     "x": "Your claim, in plain English"
+     "x": "Your claim, in plain English <span class=\"sample\">(standing advice, carried from No. 3 because it still works)</span>"
     },
     {
      "t": "note",
@@ -1322,6 +1420,10 @@
      "x": "Claims by peril <span class=\"sample\">(sample)</span>"
     },
     {
+     "t": "note",
+     "x": "Sample figures. Escape of water: the quiet killer, pet. It is always the pipe."
+    },
+    {
      "t": "table",
      "rows": [
       [
@@ -1340,7 +1442,7 @@
        "$1,280"
       ],
       [
-       "Storm &amp; hail",
+       "Storm & hail",
        "41.2",
        "$9,850"
       ],
@@ -1358,27 +1460,31 @@
     },
     {
      "t": "h4",
-     "x": "Obituary for a Trade"
-    },
-    {
-     "t": "h5",
-     "x": "The Handshake Underwriter"
+     "x": "Your data, in plain English <span title=\"Real figure, sourced\" class=\"real\">●</span>"
     },
     {
      "t": "p",
-     "x": "1688 – 2026 · died peacefully at a Monday renewal"
+     "x": "Woolworths says hackers reached the details of up to <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customers, including names, addresses, dates of birth and emails, <a href=\"https://www.bbc.co.uk/news/articles/c8lydp7pgr76o\" rel=\"noopener noreferrer\" target=\"_blank\">the BBC reports</a>. That is not your money, pet. It is the key to the door your money lives behind."
+    },
+    {
+     "t": "li",
+     "x": "Expect the scam to sound like the grocer: refunds, points, “verify your account”. Ring back on a number you looked up yourself."
+    },
+    {
+     "t": "li",
+     "x": "Reused that password anywhere? Change it, and switch on two-step sign-in."
+    },
+    {
+     "t": "li",
+     "x": "Watch the bank statement, and ring the bank the day something looks wrong."
+    },
+    {
+     "t": "li",
+     "x": "Before you assume your home policy covers identity theft, ask the insurer in writing."
     },
     {
      "t": "p",
-     "x": "He wrote risk on a slip, a nod and a long lunch, and was never once asked to upload anything. He could price a warehouse by smelling the broker’s coat. A long illness called “the portal” took him in the end."
-    },
-    {
-     "t": "p",
-     "x": "He is survived by a PDF, two compliance officers and a broker who still says “my word is my bond”, and means it about bonds. In lieu of flowers, donations to the underwriting discipline fund, which is presently empty."
-    },
-    {
-     "t": "p",
-     "x": "<b>Chaser</b>Every trade dies the same way: first a craft, then a process, then a dropdown menu."
+     "x": "<b>Chaser</b>The grocer lost the data, the scammer gets the upside, and you carry the risk, unpaid, until you ring the bank."
     },
     {
      "t": "h4",
@@ -1386,7 +1492,7 @@
     },
     {
      "t": "p",
-     "x": "In an earlier lounge conversation we called the combined ratio “a bit of a vibe”. It is a sum: claims plus expenses, divided by premiums. We regret the poetry."
+     "x": "In No. 3, and on our own front page until this revision (10 December), we said the loss ratio was “claims paid divided by premiums earned”. It is <b>incurred losses divided by earned premiums</b>: “incurred” counts claims reported but not yet paid, plus reserves for claims nobody has reported yet. The combined ratio is incurred losses plus expenses, over the same earned premiums. The office biscuits were correct throughout."
     },
     {
      "t": "h3",
@@ -1394,19 +1500,15 @@
     },
     {
      "t": "h4",
-     "x": "The loyalty “discount”, now with extra conversation"
+     "x": "Read the renewal, not the envelope"
     },
     {
      "t": "p",
-     "x": "It has been restated as a chat. Bring tea, a firm stare, and the previous policy schedule, pet."
+     "x": "This year’s letter tells you the price; last year’s schedule tells you what changed. Lay them side by side before you ring, pet, and ask which line went up."
     },
     {
      "t": "p",
-     "x": "Plate IX"
-    },
-    {
-     "t": "p",
-     "x": "The Loss Adjuster Reports Upstairs"
+     "x": "<b>The Loss Adjuster Reports Upstairs</b>"
     },
     {
      "t": "note",
@@ -1418,27 +1520,11 @@
     },
     {
      "t": "h4",
-     "x": "Hailstorm claims: paperwork outruns the weather"
-    },
-    {
-     "t": "p",
-     "x": "Queues are longer than the storm itself. Take photos, keep receipts, and ask for the claim number first."
-    },
-    {
-     "t": "h4",
      "x": "Excess goes up, nobody cheers"
     },
     {
      "t": "p",
      "x": "Higher excess means a cheaper premium and a bigger bill when it matters. Read it before you sign, pet."
-    },
-    {
-     "t": "h4",
-     "x": "Claims handlers: “we’re listening”"
-    },
-    {
-     "t": "p",
-     "x": "The hold music has been upgraded. Hold times, we’re told, remain a work in progress."
     },
     {
      "t": "h4",
@@ -1450,11 +1536,7 @@
     },
     {
      "t": "p",
-     "x": "Plate X"
-    },
-    {
-     "t": "p",
-     "x": "Cover Protects the Paperwork"
+     "x": "<b>Cover Protects the Paperwork</b>"
     },
     {
      "t": "note",
@@ -1470,11 +1552,11 @@
     },
     {
      "t": "h4",
-     "x": "Pet insurance: the dog has a pre-existing condition"
+     "x": "Paying monthly: the convenience has a price"
     },
     {
      "t": "p",
-     "x": "It’s called being a dog. Underwriters were shocked, pet. The pet was not."
+     "x": "Monthly instalments can cost more than paying once a year. Add up twelve of them against the annual price, pet; the difference is interest by another name, and you are the one paying it."
     },
     {
      "t": "h4",
@@ -1557,11 +1639,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XI"
-    },
-    {
-     "t": "p",
-     "x": "Who Gets the Keys"
+     "x": "<b>Who Gets the Keys</b>"
     },
     {
      "t": "note",
@@ -1569,7 +1647,7 @@
     },
     {
      "t": "h4",
-     "x": "D&amp;O, the season’s sermon <span class=\"sample\">(sample)</span>"
+     "x": "D&O, the season’s sermon <span class=\"sample\">(sample)</span>"
     },
     {
      "t": "p",
@@ -1613,35 +1691,35 @@
     },
     {
      "t": "li",
-     "x": "8 NovBoard opens investigation"
+     "x": "8 Nov · Board opens investigation"
     },
     {
      "t": "li",
-     "x": "11–12 NovHuang resigns (8-K says 11th; Reuters, ABC say 12th)"
+     "x": "11–12 Nov · Huang resigns (8-K says 11th; Reuters, ABC say 12th)"
     },
     {
      "t": "li",
-     "x": "23 NovReinstated; shares +31% to $165.05"
+     "x": "23 Nov · Reinstated; shares +31% to $165.05"
     },
     {
      "t": "li",
-     "x": "3 DecSenate Banking hearing"
+     "x": "3 Dec · Senate Banking hearing"
     },
     {
      "t": "li",
-     "x": "4 Dec10-Q delayed; “material weakness”"
+     "x": "4 Dec · 10-Q delayed; “material weakness”"
     },
     {
      "t": "li",
-     "x": "8 DecMegaspeed indictment unsealed; Nvidia not charged"
+     "x": "8 Dec · Megaspeed indictment unsealed; Nvidia not charged"
     },
     {
      "t": "li",
-     "x": "9 Dec, 4:41pm10-Q filed; controls “not effective”; $132.82"
+     "x": "9 Dec, 4:41pm · 10-Q filed; controls “not effective”; $132.82"
     },
     {
      "t": "li",
-     "x": "10 Dec, 2pm ETHouse Intelligence, classified, no transcript"
+     "x": "10 Dec, 2pm ET · House Intelligence, classified, no transcript"
     },
     {
      "t": "note",
@@ -1661,11 +1739,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XII"
-    },
-    {
-     "t": "p",
-     "x": "VIP Treatment for Tech Accumulation"
+     "x": "<b>VIP Treatment for Tech Accumulation</b>"
     },
     {
      "t": "note",
@@ -1681,11 +1755,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XIII"
-    },
-    {
-     "t": "p",
-     "x": "Capacity on Life Support"
+     "x": "<b>Capacity on Life Support</b>"
     },
     {
      "t": "note",
@@ -1697,15 +1767,11 @@
     },
     {
      "t": "h2",
-     "x": "The Pier · ILS &amp; Cat Bonds"
+     "x": "The Pier · ILS & Cat Bonds"
     },
     {
      "t": "p",
-     "x": "Plate XIV"
-    },
-    {
-     "t": "p",
-     "x": "Yield, Before the Weather Arrives"
+     "x": "<b>Yield, Before the Weather Arrives</b>"
     },
     {
      "t": "note",
@@ -1734,6 +1800,10 @@
     {
      "t": "h4",
      "x": "The Cat Bond Board <span class=\"sample\">(sample, fictional deals)</span>"
+    },
+    {
+     "t": "note",
+     "x": "Sample figures; the deals are invented. Price 100 = par. Below par: somebody has looked at a weather map."
     },
     {
      "t": "table",
@@ -1780,6 +1850,10 @@
      "x": "The Weather, as a Catastrophe Model"
     },
     {
+     "t": "note",
+     "x": "Model output, not a forecast. Basis risk: you, outside without a coat."
+    },
+    {
      "t": "table",
      "rows": [
       [
@@ -1823,7 +1897,7 @@
     },
     {
      "t": "note",
-     "x": "Every fact below is attributed to the outlet that reported it, compiled overnight by the Newsroom Analyst <span class=\"sample\">via the Analyst’s pack</span>. Items the Analyst could only find on X, or marked unverified, have been thrown out of the palace. Figures marked <span title=\"Real figure, sourced\" class=\"real\">●</span> are real; nothing here is invented except the contempt."
+     "x": "Every fact below is attributed to the outlet that reported it, compiled overnight by the Newsroom Analyst <span class=\"sample\">in its source pack</span>. Items the Analyst could only find on X, or marked unverified, have been thrown out of the palace. Figures marked <span title=\"Real figure, sourced\" class=\"real\">●</span> are real; nothing here is invented except the contempt."
     },
     {
      "t": "h4",
@@ -1907,7 +1981,7 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b>FXStreet, 06:30 AEDT; Bloomberg, via the pack"
+     "x": "<b>Sources</b>FXStreet, 06:30 AEDT; Bloomberg, via the Analyst’s pack"
     },
     {
      "t": "h4",
@@ -1927,7 +2001,7 @@
     },
     {
      "t": "note",
-     "x": "The Crown has summoned its philosophers, fed them, and asked each school to explain the night. Each row gives the strongest case <i>for</i> the framework and the strongest case <i>against</i>, as the Newsroom Analyst mapped them <span class=\"sample\">via the Analyst’s pack</span>. The facts in each cell are attributed in the story above; the sneering is ours and is labelled satire. Note that every school can explain everything, which is how you know none of them is a science."
+     "x": "The Crown has summoned its philosophers, fed them, and asked each school to explain the night. Each row gives the strongest case <i>for</i> the framework and the strongest case <i>against</i>, as the Newsroom Analyst mapped them <span class=\"sample\">in its source pack</span>. The facts in each cell are attributed in the story above; the sneering is ours and is labelled satire. Note that every school can explain everything, which is how you know none of them is a science."
     },
     {
      "t": "table",
@@ -1984,7 +2058,7 @@
        "Hormuz and oil",
        "Market liberalism",
        "Rerouting, escorts and stock builds: the barrel “is somehow finding a way”.",
-       "The US strategic reserve is at its lowest since 1982 (per the pack, EIA-based), so the slack is thinner than the price implies."
+       "The US strategic reserve is at its lowest since 1982 (EIA data, per the Analyst’s pack), so the slack is thinner than the price implies."
       ],
       [
        "Nvidia’s filing",
@@ -2088,7 +2162,7 @@
        "US equities · close 9 Dec (US), Fed day <span title=\"Real figure, sourced\" class=\"real\">●</span>"
       ],
       [
-       "S&amp;P 500",
+       "S&P 500",
        "7,258.07",
        "+0.99",
        "+0.01%"
@@ -2220,13 +2294,13 @@
        "Australia <span title=\"Real figure, sourced\" class=\"real\">●</span>"
       ],
       [
-       "S&amp;P/ASX 200 (close 9 Dec)",
+       "S&P/ASX 200 (close 9 Dec)",
        "9,084.4",
        "−51.4",
        "−0.56%"
       ],
       [
-       "S&amp;P/ASX 200 open (10:04am AEDT, ABC/LSEG)",
+       "S&P/ASX 200 open (10:04am AEDT, ABC/LSEG)",
        "9,093.4",
        "+9.0",
        "+0.1%"
@@ -2256,7 +2330,7 @@
        "·"
       ],
       [
-       "Credit &amp; ILS (s)"
+       "Credit & ILS (s)"
       ],
       [
        "CDX IG, bp (s)",
@@ -2274,11 +2348,15 @@
     },
     {
      "t": "note",
-     "x": "AP close; Portfolio Terminal (stock moves, % only); US Treasury; Reuters via The Business Times and Kitco; RBA F11; ABC markets blog (7am and 9:32am AEDT). ASX close 9,084.4, −0.56% (Samso, The Motley Fool). Gold is left off: four sources gave four prices. The Russell 2000 is AP’s +0.68%; Market Index has +0.35%. One Reuters wire carried lower index levels (S&amp;P 7,222.26, −0.48%); AP, Xinhua and Reuters’ own Trading Day column agree on the flat close printed here."
+     "x": "AP close; Portfolio Terminal (stock moves, % only); US Treasury; Reuters via The Business Times and Kitco; RBA F11; ABC markets blog (7am and 9:32am AEDT). ASX close 9,084.4, −0.56% (Samso, The Motley Fool). Gold is left off: four sources gave four prices. The Russell 2000 is AP’s +0.68%; Market Index has +0.35%. One Reuters wire carried lower index levels (S&P 7,222.26, −0.48%); AP, Xinhua and Reuters’ own Trading Day column agree on the flat close printed here."
     },
     {
      "t": "h2",
      "x": "Cat Forecast"
+    },
+    {
+     "t": "note",
+     "x": "Sample outlook, not a warning. “Bring a coat, not an ark.”"
     },
     {
      "t": "table",
@@ -2315,43 +2393,43 @@
     },
     {
      "t": "li",
-     "x": "Thu 10 Dec, 10am AEDTASX opens on the Fed"
+     "x": "Thu 10 Dec, 10am AEDT · ASX opens on the Fed"
     },
     {
      "t": "li",
-     "x": "Thu 10 Dec, 4pm AEDTRBA 4pm fix"
+     "x": "Thu 10 Dec, 4pm AEDT · RBA 4pm fix"
     },
     {
      "t": "li",
-     "x": "Fri 11 Dec, 12:30am AEDTUS November CPI (Analyst; one source)"
+     "x": "Fri 11 Dec, 12:30am AEDT · US November CPI (time not yet confirmed by a second source)"
     },
     {
      "t": "li",
-     "x": "Fri 11 Dec, 6am AEDTHuang, House Intelligence, closed (2pm ET Thu)"
+     "x": "Fri 11 Dec, 6am AEDT · Huang, House Intelligence, closed (2pm ET Thu)"
     },
     {
      "t": "li",
-     "x": "Fri 11 DecAustralia’s mid-year budget update (MYEFO)"
+     "x": "Fri 11 Dec · Australia’s mid-year budget update (MYEFO)"
     },
     {
      "t": "li",
-     "x": "Sat 12 Dec, 3:59pm AEDTUS funding and flood-insurance extension end"
+     "x": "Sat 12 Dec, 3:59pm AEDT · US funding and flood-insurance extension end"
     },
     {
      "t": "li",
-     "x": "Thu 17 DecECB decision"
+     "x": "Thu 17 Dec · ECB decision"
     },
     {
      "t": "li",
-     "x": "Fri 18 DecBoJ decision"
+     "x": "Fri 18 Dec · BoJ decision"
     },
     {
      "t": "li",
-     "x": "Sun 3 Jan 2027 (US)New Congress sworn in"
+     "x": "Sun 3 Jan 2027 (US) · New Congress sworn in"
     },
     {
      "t": "li",
-     "x": "Tue 9 Feb 2027, 2:30pmNext RBA decision"
+     "x": "Tue 9 Feb 2027, 2:30pm · Next RBA decision"
     },
     {
      "t": "p",
@@ -2363,7 +2441,7 @@
     },
     {
      "t": "h3",
-     "x": "The Wider Board <span title=\"Real figure, sourced\" class=\"real\">●</span> <span class=\"sample\">· levels from the pack, each with its time</span>"
+     "x": "The Wider Board <span title=\"Real figure, sourced\" class=\"real\">●</span> <span class=\"sample\">· levels from the Analyst’s pack, each with its time</span>"
     },
     {
      "t": "table",
@@ -2374,7 +2452,7 @@
        "As at (AEDT) · source"
       ],
       [
-       "S&amp;P/ASX 200, at the open",
+       "S&P/ASX 200, at the open",
        "9,093.4, +0.1%",
        "10:04 · ABC markets blog (LSEG) ✓"
       ],
@@ -2395,7 +2473,7 @@
       ],
       [
        "Russell 2000",
-       "+0.35%<br>+0.68%",
+       "+0.35%<br/>+0.68%",
        "08:38 Market Index / AP · conflict, both shown"
       ],
       [
@@ -2405,7 +2483,7 @@
       ],
       [
        "Cybersecurity ETF / cloud ETF",
-       "−4.59%<br>−1.97%",
+       "−4.59%<br/>−1.97%",
        "08:38 · Market Index"
       ],
       [
@@ -2430,18 +2508,18 @@
       ],
       [
        "DAX / FTSE 100",
-       "25,975 +0.84%<br>10,978 +0.24%",
+       "25,975 +0.84%<br/>10,978 +0.24%",
        "08:37 · Market Index (not labelled as closes)"
       ],
       [
        "Nikkei / Hang Seng / KOSPI",
-       "59,354.99 −1.10%<br>22,443.29 −0.49%<br>5,260.88 −1.27%",
+       "59,354.99 −1.10%<br/>22,443.29 −0.49%<br/>5,260.88 −1.27%",
        "Wednesday closes · Analyst’s 04:00 snapshot"
       ],
       [
        "Bank of Canada / RBNZ / RBI",
-       "2.75%<br>3.00%<br>6.00%",
-       "hikes this week (RBI 4 Dec) · the pack"
+       "2.75%<br/>3.00%<br/>6.00%",
+       "hikes this week (RBI 4 Dec) · the Analyst’s pack"
       ],
       [
        "US existing home sales",
@@ -2450,8 +2528,8 @@
       ],
       [
        "Broadcom / Adobe / Micron, after hours",
-       "~+1%<br>~−7%<br>+11% (day)",
-       "StockAnalysis, CNBC, Yahoo Finance · the pack"
+       "~+1%<br/>~−7%<br/>+11% (day)",
+       "StockAnalysis, CNBC, Yahoo Finance · the Analyst’s pack"
       ]
      ]
     },
@@ -2468,11 +2546,11 @@
      "x": "Aus. CPI (y/y, Sep qtr)"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "3.9%"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "unch. q/q · Oct monthly 4.9%"
     },
     {
@@ -2480,11 +2558,11 @@
      "x": "Fed funds (upper)"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "4.25%"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "▲ 25bp, 9 Dec (US)"
     },
     {
@@ -2492,11 +2570,11 @@
      "x": "RBA cash rate"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "4.85%"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "held 8 Dec"
     },
     {
@@ -2504,136 +2582,136 @@
      "x": "Dollar index (DXY)"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "104.66"
     },
     {
-     "t": "s",
+     "t": "p",
      "x": "▼ 0.06%, late 9 Dec"
     },
     {
      "t": "h2",
-     "x": "The Agate · Insurer &amp; Reinsurer Shares <span class=\"sample\">· the fictional insurers are sample; the ● rows are real (close 9 Dec, US)</span>"
+     "x": "The Agate · Insurer & Reinsurer Shares <span class=\"sample\">· the fictional insurers are sample; the ● rows are real (close 9 Dec, US)</span>"
     },
     {
      "t": "li",
-     "x": "<span><span title=\"Real figure, sourced\" class=\"real\">●</span> Nvidia (close 9 Dec, US)</span><span>132.82</span><span class=\"up\">+2.28%</span>"
+     "x": "<span class=\"nm\"><span title=\"Real figure, sourced\" class=\"real\">●</span> Nvidia (close 9 Dec, US)</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">132.82</span><span class=\"ch up\">+2.28%</span>"
     },
     {
      "t": "li",
-     "x": "<span><span title=\"Real figure, sourced\" class=\"real\">●</span> Micron</span><span>·</span><span class=\"up\">+11.11%</span>"
+     "x": "<span class=\"nm\"><span title=\"Real figure, sourced\" class=\"real\">●</span> Micron</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">·</span><span class=\"ch up\">+11.11%</span>"
     },
     {
      "t": "li",
-     "x": "<span><span title=\"Real figure, sourced\" class=\"real\">●</span> Microsoft</span><span>·</span><span class=\"down\">−3.98%</span>"
+     "x": "<span class=\"nm\"><span title=\"Real figure, sourced\" class=\"real\">●</span> Microsoft</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">·</span><span class=\"ch down\">−3.98%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Tyneside Mutual</span><span>41.20</span><span class=\"up\">+0.6%</span>"
+     "x": "<span class=\"nm\">Tyneside Mutual</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">41.20</span><span class=\"ch up\">+0.6%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Penthouse Re</span><span>118.50</span><span class=\"down\">−1.2%</span>"
+     "x": "<span class=\"nm\">Penthouse Re</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">118.50</span><span class=\"ch down\">−1.2%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Quayside Specialty</span><span>23.85</span><span class=\"up\">+0.3%</span>"
+     "x": "<span class=\"nm\">Quayside Specialty</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">23.85</span><span class=\"ch up\">+0.3%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Gateshead General</span><span>9.42</span><span class=\"down\">−0.4%</span>"
+     "x": "<span class=\"nm\">Gateshead General</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">9.42</span><span class=\"ch down\">−0.4%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Bigg Market Hldgs</span><span>56.10</span><span class=\"up\">+1.1%</span>"
+     "x": "<span class=\"nm\">Bigg Market Hldgs</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">56.10</span><span class=\"ch up\">+1.1%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Coal &amp; Cinder Re</span><span>77.30</span><span class=\"down\">−0.2%</span>"
+     "x": "<span class=\"nm\">Coal &amp; Cinder Re</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">77.30</span><span class=\"ch down\">−0.2%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Jesmond Indemnity</span><span>14.65</span><span>±0.0%</span>"
+     "x": "<span class=\"nm\">Jesmond Indemnity</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">14.65</span><span class=\"ch\">±0.0%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Toon Life</span><span>32.40</span><span class=\"up\">+0.8%</span>"
+     "x": "<span class=\"nm\">Toon Life</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">32.40</span><span class=\"ch up\">+0.8%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Lambton Worm Re</span><span>88.95</span><span class=\"down\">−2.1%</span>"
+     "x": "<span class=\"nm\">Lambton Worm Re</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">88.95</span><span class=\"ch down\">−2.1%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Angel Assurance</span><span>27.70</span><span class=\"up\">+0.5%</span>"
+     "x": "<span class=\"nm\">Angel Assurance</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">27.70</span><span class=\"ch up\">+0.5%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Grainger Casualty</span><span>19.05</span><span class=\"down\">−0.7%</span>"
+     "x": "<span class=\"nm\">Grainger Casualty</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">19.05</span><span class=\"ch down\">−0.7%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Ouseburn Marine</span><span>44.80</span><span class=\"up\">+0.9%</span>"
+     "x": "<span class=\"nm\">Ouseburn Marine</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">44.80</span><span class=\"ch up\">+0.9%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Byker Bonding</span><span>6.15</span><span class=\"down\">−1.6%</span>"
+     "x": "<span class=\"nm\">Byker Bonding</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">6.15</span><span class=\"ch down\">−1.6%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Heaton Hail Mutual</span><span>12.30</span><span class=\"up\">+0.2%</span>"
+     "x": "<span class=\"nm\">Heaton Hail Mutual</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">12.30</span><span class=\"ch up\">+0.2%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Wallsend Workers Comp</span><span>21.55</span><span class=\"down\">−0.3%</span>"
+     "x": "<span class=\"nm\">Wallsend Workers Comp</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">21.55</span><span class=\"ch down\">−0.3%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Blaydon Races Re</span><span>63.20</span><span class=\"up\">+1.4%</span>"
+     "x": "<span class=\"nm\">Blaydon Races Re</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">63.20</span><span class=\"ch up\">+1.4%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Tynemouth Title</span><span>17.90</span><span class=\"up\">+0.1%</span>"
+     "x": "<span class=\"nm\">Tynemouth Title</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">17.90</span><span class=\"ch up\">+0.1%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Hexham Heritage</span><span>38.25</span><span class=\"down\">−0.5%</span>"
+     "x": "<span class=\"nm\">Hexham Heritage</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">38.25</span><span class=\"ch down\">−0.5%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Morpeth Motor</span><span>8.80</span><span class=\"up\">+0.6%</span>"
+     "x": "<span class=\"nm\">Morpeth Motor</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">8.80</span><span class=\"ch up\">+0.6%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Sunderland Sidecar Ltd</span><span>11.45</span><span class=\"down\">−0.9%</span>"
+     "x": "<span class=\"nm\">Sunderland Sidecar Ltd</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">11.45</span><span class=\"ch down\">−0.9%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Durham Disability</span><span>29.60</span><span class=\"up\">+0.4%</span>"
+     "x": "<span class=\"nm\">Durham Disability</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">29.60</span><span class=\"ch up\">+0.4%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Cullercoats Cat Fund</span><span>102.10</span><span class=\"down\">−0.1%</span>"
+     "x": "<span class=\"nm\">Cullercoats Cat Fund</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">102.10</span><span class=\"ch down\">−0.1%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Whitley Bay Warranty</span><span>5.35</span><span class=\"up\">+0.7%</span>"
+     "x": "<span class=\"nm\">Whitley Bay Warranty</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">5.35</span><span class=\"ch up\">+0.7%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Cramlington Credit</span><span>24.90</span><span class=\"down\">−1.1%</span>"
+     "x": "<span class=\"nm\">Cramlington Credit</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">24.90</span><span class=\"ch down\">−1.1%</span>"
     },
     {
      "t": "li",
-     "x": "<span>Seaton Surety</span><span>15.75</span><span class=\"up\">+0.3%</span>"
+     "x": "<span class=\"nm\">Seaton Surety</span><span aria-hidden=\"true\" class=\"dl\"></span><span class=\"px\">15.75</span><span class=\"ch up\">+0.3%</span>"
     },
     {
-     "t": "note",
+     "t": "p",
      "x": "Agate: the small type where newspapers keep numbers they would rather you didn’t read closely. Squint, pet. It builds character."
     },
     {
      "t": "h2",
-     "x": "Notices &amp; Classifieds <span class=\"sample\">· all in jest</span>"
+     "x": "Notices & Classifieds <span class=\"sample\">· all in jest</span>"
     },
     {
      "t": "h3",
@@ -2673,7 +2751,7 @@
     },
     {
      "t": "h3",
-     "x": "Lost &amp; Found"
+     "x": "Lost & Found"
     },
     {
      "t": "p",
@@ -2716,7 +2794,7 @@
      "x": "ARSENAL FAN, 34, seeks defence. Any defence. GSOH not required; has none left."
     },
     {
-     "t": "note",
+     "t": "p",
      "x": "<b>Correction</b>Yesterday’s Situations Vacant promised “competitive remuneration”. It is not competitive, pet. It is barely remuneration."
     },
     {
@@ -2725,7 +2803,23 @@
     },
     {
      "t": "li",
-     "x": "<b>StockNewsroom</b> · Nvidia Files Delayed 10-Q on Deadline Day: Numbers Hold, Controls Not Effective (reading the EDGAR filing and the 8-K) · <i>9 Dec 2026 (US)</i>"
+     "x": "<b>StockNewsroom</b> · <a href=\"https://stocknewsroom.com/nvidia-10-q-filed-controls-not-effective-investigations/\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia Files Delayed 10-Q on Deadline Day: Numbers Hold, Controls Not Effective</a> (reading the EDGAR filing and the 8-K) · <i>9 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CNBC</b> · <a href=\"https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others</a> · <i>9 Dec 2026, 4:42pm ET (published)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Semafor</b> · <a href=\"https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia warns of ‘material’ fines, issues top brass $15 million apiece</a> · <i>9 Dec 2026, 9:23pm ET</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Stock Titan</b> · <a href=\"https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">Nvidia (NVDA) Delayed 10-Q Keeps Its Figures, Discloses Subpoena</a> · <i>9 Dec 2026, 4:48pm ET</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Unite.AI</b> · <a href=\"https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/\" rel=\"noopener noreferrer\" target=\"_blank\">NVIDIA Files Delayed 10-Q With Reporting Controls Still Ineffective</a> · <i>9 Dec 2026</i>"
     },
     {
      "t": "li",
@@ -2749,7 +2843,7 @@
     },
     {
      "t": "li",
-     "x": "<b>Board of Governors of the Federal Reserve System</b> · Federal Reserve issues FOMC statement · <i>9 Dec 2026, 2:00pm ET</i>"
+     "x": "<b>Board of Governors of the Federal Reserve System</b> · <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve issues FOMC statement</a> · <i>9 Dec 2026, 2:00pm ET</i>"
     },
     {
      "t": "li",
@@ -2781,7 +2875,7 @@
     },
     {
      "t": "li",
-     "x": "<b>ABC News (Australia)</b> · Markets live, Thursday 10 December · <i>10 Dec 2026, 7:01–9:32am AEDT</i>"
+     "x": "<b>ABC News (Australia)</b> · <a href=\"https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258\" rel=\"noopener noreferrer\" target=\"_blank\">Markets live, Thursday 10 December</a> · <i>10 Dec 2026, 7:01–9:32am AEDT</i>"
     },
     {
      "t": "li",
@@ -2789,7 +2883,7 @@
     },
     {
      "t": "li",
-     "x": "<b>Insurance Journal (Bloomberg)</b> · Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas · <i>9 Dec 2026</i>"
+     "x": "<b>Insurance Journal (Bloomberg)</b> · <a href=\"https://www.insurancejournal.com/news/international/2026/12/09/895103.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas</a> · <i>9 Dec 2026</i>"
     },
     {
      "t": "li",
@@ -2797,7 +2891,11 @@
     },
     {
      "t": "li",
-     "x": "<b>The Washington Post</b> · House votes to avert shutdown, but Senate still pursuing a separate plan · <i>9 Dec 2026, 2:41pm ET</i>"
+     "x": "<b>The Washington Post</b> · <a href=\"https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/\" rel=\"noopener noreferrer\" target=\"_blank\">House votes to avert shutdown, but Senate still pursuing a separate plan</a> · <i>9 Dec 2026, 2:41pm ET</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>NBC News</b> · <a href=\"https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682\" rel=\"noopener noreferrer\" target=\"_blank\">House passes a short-term bill to avert a shutdown as the Senate struggles for a deal</a> · <i>9 Dec 2026, 6:08pm ET</i>"
     },
     {
      "t": "li",
@@ -2805,7 +2903,7 @@
     },
     {
      "t": "li",
-     "x": "<b>ESPN</b> · Champions League scores and recap, 9 December 2026 · <i>9 Dec 2026, 5:30pm ET</i>"
+     "x": "<b>ESPN</b> · <a href=\"https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid\" rel=\"noopener noreferrer\" target=\"_blank\">Champions League scores and recap, 9 December 2026</a> · <i>9 Dec 2026, 5:30pm ET</i>"
     },
     {
      "t": "li",
@@ -2813,11 +2911,19 @@
     },
     {
      "t": "li",
+     "x": "<b>UEFA.com</b> · <a href=\"https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/\" rel=\"noopener noreferrer\" target=\"_blank\">Champions League highlights and round-up: Real Madrid win thriller at Arsenal to qualify, Porto beat Liverpool</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Xinhua</b> · <a href=\"https://english.news.cn/20261210/e941cf95136a4515beb9856f89f8e40f/c.html\" rel=\"noopener noreferrer\" target=\"_blank\">UEFA Champions League results</a> · <i>10 Dec 2026, 09:47 Beijing</i>"
+    },
+    {
+     "t": "li",
      "x": "<b>kicker and FootyRoom</b> · Champions League prize money 2026/27 (UEFA provisional figures) · <i>Sep 2026</i>"
     },
     {
      "t": "li",
-     "x": "<b>BBC News</b> · Cyber-attack shuts online operations of Australia’s largest supermarket · <i>9 Dec 2026</i>"
+     "x": "<b>BBC News</b> · <a href=\"https://www.bbc.co.uk/news/articles/c8lydp7pgr76o\" rel=\"noopener noreferrer\" target=\"_blank\">Cyber-attack shuts online operations of Australia’s largest supermarket</a> · <i>9 Dec 2026</i>"
     },
     {
      "t": "li",
@@ -2829,43 +2935,51 @@
     },
     {
      "t": "li",
-     "x": "<b>TPM</b> · Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates · <i>9 Dec 2026, 4:02pm ET</i>"
+     "x": "<b>TPM</b> · <a href=\"https://talkingpointsmemo.com/news/fed-chair-kevin-warsh-defies-trump-interest-rates\" rel=\"noopener noreferrer\" target=\"_blank\">Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates</a> · <i>9 Dec 2026, 4:02pm ET</i>"
     },
     {
      "t": "li",
-     "x": "<b>ABC News markets blog</b> · ASX opens up, but only just (Alison Branley, citing LSEG) · <i>10 Dec 2026, 10:04am AEDT</i>"
+     "x": "<b>ABC News markets blog</b> · <a href=\"https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258\" rel=\"noopener noreferrer\" target=\"_blank\">ASX opens up, but only just (Alison Branley, citing LSEG)</a> · <i>10 Dec 2026, 10:04am AEDT</i>"
     },
     {
      "t": "li",
-     "x": "<b>Market Index</b> · Morning Wrap: ASX 200 to rise, S&amp;P 500 claws back losses, Fed hikes and flags two more in 2027 · <i>10 Dec 2026, 8:38am AEDT</i>"
+     "x": "<b>Market Index</b> · <a href=\"https://www.marketindex.com.au/news/morning-wrap-asx-200-to-rise-s-and-p-500-claws-back-losses-fed-hikes-and\" rel=\"noopener noreferrer\" target=\"_blank\">Morning Wrap: ASX 200 to rise, S&amp;P 500 claws back losses, Fed hikes and flags two more in 2027</a> · <i>10 Dec 2026, 8:38am AEDT</i>"
     },
     {
      "t": "li",
-     "x": "<b>Samso and The Motley Fool Australia</b> · ASX today (9,084.4 close); 5 things to watch · <i>10 Dec 2026, 7:44–9:45am AEDT</i>"
+     "x": "<b>Samso and The Motley Fool Australia</b> · <a href=\"https://www.samso.com.au/post/asx-today-thursday-10-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">ASX today (9,084.4 close); 5 things to watch</a> · <i>10 Dec 2026, 7:44–9:45am AEDT</i>"
     },
     {
      "t": "li",
-     "x": "<b>Reuters, BBC News, Politico and the WSJ (via Yahoo)</b> · Hegseth draft memo on Ukraine and troops in Europe · <i>7–8 Dec 2026</i>"
+     "x": "<b>Reuters, BBC News, Politico and the WSJ (via Yahoo)</b> · <a href=\"https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/\" rel=\"noopener noreferrer\" target=\"_blank\">Hegseth draft memo on Ukraine and troops in Europe</a> · <i>7–8 Dec 2026</i>"
     },
     {
      "t": "li",
-     "x": "<b>InvestingLive</b> · Bullock says RBA’s job not done, unsure if 4.85% is restrictive enough · <i>8 Dec 2026, 04:47 GMT</i>"
+     "x": "<b>InvestingLive</b> · <a href=\"https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/\" rel=\"noopener noreferrer\" target=\"_blank\">Bullock says RBA’s job not done, unsure if 4.85% is restrictive enough</a> · <i>8 Dec 2026, 04:47 GMT</i>"
     },
     {
      "t": "li",
-     "x": "<b>Pack-only attributions (not re-opened by the Crown)</b> · The Guardian (Bullock, AfD), Moscow Times, IntelliNews, FXStreet, Cohen, CNBC (Broadcom, Adobe, 10-Q colour), Sky Sports, StockAnalysis, Yahoo Finance, FNArena, as cited in the Analyst’s pack · <i>9–10 Dec 2026</i>"
+     "x": "<b>The Guardian</b> · <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\" rel=\"noopener noreferrer\" target=\"_blank\">RBA governor says ‘difficult year’ ahead despite board decision to keep interest rates on hold</a> · <i>8 Dec 2026, 8:26pm AEDT (updated)</i>"
     },
     {
      "t": "li",
-     "x": "<b>Newsroom Analyst</b> · Sedent source pack, night of 9–10 December (primary checklist; figures re-checked against the sources above; [S]/[X]/STALE items dropped or marked) · <i>compiled ~9:55am AEDT 10 Dec 2026</i>"
+     "x": "<b>Reuters</b> · <a href=\"https://www.reuters.com/world/asia-pacific/australias-woolworths-says-online-services-remain-offline-after-cyberattack-2026-12-08/\" rel=\"noopener noreferrer\" target=\"_blank\">Australia’s Woolworths says online services remain offline after cyberattack</a> · <i>8 Dec 2026</i>"
     },
     {
      "t": "li",
-     "x": "<b>Carried from No. 3</b> · Government Shutdown Tracker (NFIP extension, 8 Dec); RBA Media Release 2026-33 (8 Dec); Reinsurance News/RBC (1/1 talk, 7 Dec); The Market Online (8 Dec) · <i>opened 8–9 Dec 2026</i>"
+     "x": "<b>Pack-only attributions (not re-opened by the Crown)</b> · The Guardian (AfD), Moscow Times, IntelliNews, FXStreet, Cohen, CNBC (Broadcom, Adobe), StockAnalysis, Yahoo Finance, FNArena, as cited in the Analyst’s pack · <i>9–10 Dec 2026</i>"
     },
     {
-     "t": "note",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its “as at” time. US closes are Wednesday 9 December, New York, which is Thursday morning in Sydney. Where sources disagreed we said so: one Reuters wire carried the S&amp;P 500 down 0.48% at 7,222.26, but the AP close, Xinhua and Reuters’ own Trading Day column all have it flat at 7,258.07, so we print the close. Huang’s House Intelligence session is at 2pm ET Thursday, 6am Friday in Sydney, and had not happened at press time. Everything without the mark (the agate insurer names, cat-bond deals, loss ratios, the rate-on-line index, the betting slip, the bar tab, the letters, every voice in quotation marks under “Overheard”) is <b>sample</b>, invented for the joke. Real quotations carry their source; invented ones are labelled invented. Nobody at Nvidia has been charged with anything; an investigation is not a finding; the accused in the export case are presumed innocent."
+     "t": "li",
+     "x": "<b>Newsroom Analyst</b> · Cedent source pack, night of 9–10 December (primary checklist; figures re-checked against the sources above; [S]/[X]/STALE items dropped or marked) · <i>compiled ~9:55am AEDT 10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Carried from No. 3</b> · Government Shutdown Tracker (NFIP extension, 8 Dec); <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA Media Release 2026-33</a> (8 Dec); Reinsurance News/RBC (1/1 talk, 7 Dec); The Market Online (8 Dec) · <i>opened 8–9 Dec 2026</i>"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its “as at” time. US closes are Wednesday 9 December, New York, which is Thursday morning in Sydney. Where sources disagreed we said so: one Reuters wire carried the S&P 500 down 0.48% at 7,222.26, but the AP close, Xinhua and Reuters’ own Trading Day column all have it flat at 7,258.07, so we print the close. Huang’s House Intelligence session is at 2pm ET Thursday, 6am Friday in Sydney, and had not happened at press time. Everything without the mark (the agate insurer names, cat-bond deals, loss ratios, the rate-on-line index, the betting slip, the bar tab, the letters, every voice in quotation marks under “Overheard”) is <b>sample</b>, invented for the joke. Real quotations carry their source; invented ones are labelled invented. Nobody at Nvidia has been charged with anything; an investigation is not a finding; the accused in the export case are presumed innocent."
     },
     {
      "t": "h3",
@@ -2873,7 +2987,7 @@
     },
     {
      "t": "li",
-     "x": "<b>Conflicts, both shown:</b> 10-Q time 4:41pm (EDGAR, StockNewsroom) or 4:42pm (CNBC, Reuters); Huang’s resignation 11 Nov (8-K) or 12 Nov (Reuters, ABC); S&amp;P close flat (AP, Market Index) or −0.48% (a Reuters/ABC early reading); Russell 2000 +0.35% or +0.68%; gold 3,764 to 3,832 depending on the hour."
+     "x": "<b>Conflicts, both shown:</b> 10-Q time: 4:41pm is the EDGAR acceptance (StockNewsroom); CNBC’s 4:42pm is when its story was published (checked 10 Dec; Reuters’ time not re-opened); Huang’s resignation 11 Nov (8-K) or 12 Nov (Reuters, ABC); S&P close flat (AP, Market Index) or −0.48% (a Reuters/ABC early reading); Russell 2000 +0.35% or +0.68%; gold 3,764 to 3,832 depending on the hour."
     },
     {
      "t": "li",
@@ -2897,7 +3011,7 @@
     },
     {
      "t": "p",
-     "x": "<b><span title=\"Real figure, sourced\" class=\"real\">●</span> Real ticker</b> · Fed 4.00–4.25% ▲25bp, 12–0 (9 Dec US) · S&amp;P 500 7,258.07 ▲0.01% · Dow 50,735.17 ▼0.01% · Nasdaq 24,063.38 ▲0.16% · Nvidia $132.82 ▲2.28% · Brent $89.70 ▼1.16% · WTI $82.01 · US 10-year 4.92% ▼9bp · 2-year 4.78% · DXY 104.66 · USD/JPY 161.13 · AUD/USD 0.6593 (RBA 4pm, 9 Dec) · ASX 200 9,084 · RBA 4.85% · Real Madrid 4, Arsenal 2 · Liverpool 1, Porto 2 · By Order of the Crown, that is more numbers than you deserve"
+     "x": "<b><span title=\"Real figure, sourced\" class=\"real\">●</span> Real ticker</b> · Fed 4.00–4.25% ▲25bp, 12–0 (9 Dec US) · S&P 500 7,258.07 ▲0.01% · Dow 50,735.17 ▼0.01% · Nasdaq 24,063.38 ▲0.16% · Nvidia $132.82 ▲2.28% · Brent $89.70 ▼1.16% · WTI $82.01 · US 10-year 4.92% ▼9bp · 2-year 4.78% · DXY 104.66 · USD/JPY 161.13 · AUD/USD 0.6593 (RBA 4pm, 9 Dec) · ASX 200 9,084 · RBA 4.85% · Real Madrid 4, Arsenal 2 · Liverpool 1, Porto 2 · By Order of the Crown, that is more numbers than you deserve"
     }
    ]
   },
@@ -2908,11 +3022,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "Plate XV"
-    },
-    {
-     "t": "p",
-     "x": "The Nightcap"
+     "x": "<b>The Nightcap</b>"
     },
     {
      "t": "note",
@@ -2921,6 +3031,10 @@
     {
      "t": "h4",
      "x": "The Sundowner Board <span class=\"sample\">(sample prices)</span>"
+    },
+    {
+     "t": "note",
+     "x": "Ratings by the barman, who has a longer track record than most agencies."
     },
     {
      "t": "table",
@@ -2966,31 +3080,55 @@
     },
     {
      "t": "h3",
-     "x": "After six, the market is everybody’s best mate"
+     "x": "The lads toast the 49 minutes, and the underwriter in the corner bills them for it"
     },
     {
      "t": "deck",
-     "x": "What the lounge said once the tape went quiet. Sample gossip, sample ice."
+     "x": "What the lounge said on 10-Q night, once the tape went quiet. Every line of dialogue is <span class=\"sample\">invented</span>; the 49 minutes, the 12–0 and the grocer’s outage are real and on the front page."
     },
     {
      "t": "p",
-     "x": "Howay, it’s after six. The screens have gone dim and the Penthouse has rediscovered its sense of humour. The rate-on-line index is down, the whisky is up, and three separate lads have told me, in confidence, that the soft market is “disciplined”. Divvent believe a word of it, pet."
+     "x": "Broker: “Forty-nine minutes spare!”"
     },
     {
      "t": "p",
-     "x": "Nightcaps are where the real pricing happens. A cat bond is cheaper after the second glass and a retro layer after the third. By the fourth, somebody has written a sidecar on a napkin and asked the waiter to be the trustee."
+     "x": "Underwriter: “More notice than my clients ever give me.”"
     },
     {
      "t": "p",
-     "x": "The ice melts at roughly the speed of a reserve release. Nobody notices until the glass is half water and the annual report says “favourable development”."
+     "x": "Barman: “Only database in town nobody’s nicked yet.”"
     },
     {
      "t": "p",
-     "x": "Last orders are called at eleven, which is also when someone in the corner remembers that hurricane season starts in June. He is gently put in a taxi, pet. Nobody likes a forecaster at closing time."
+     "x": "Broker: “The numbers were fine, weren’t they?” Underwriter: “The figures were right, pet. Nobody can prove they’ll stay right. That’s my premium.”"
+    },
+    {
+     "t": "note",
+     "x": "Invented dialogue. Who pays when the alarm is broken: the shareholder for the fire, the D&O policy for the lawyers."
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>The lounge is the only place in finance where everyone is sober about the risks of other people’s drinking."
+     "x": "Howay, it’s after six, and the lounge has found something to celebrate: forty-nine minutes. Three lads at the long table are toasting the Chip Baron for beating the bell, as if handing your homework in before the deadline were a sport. “Forty-nine minutes spare!” says one, raising his glass <span class=\"sample\">(invented)</span>. In the corner the D&O underwriter, who insures directors against being sued, does not raise hers."
+    },
+    {
+     "t": "p",
+     "x": "“Forty-nine minutes,” she says. “That’s more notice than my clients ever give me” <span class=\"sample\">(invented)</span>. The barman goes to stamp her loyalty card, but his scanner has been down since Tuesday, same as the grocer’s, pet. “Only database in town nobody’s nicked yet,” he says <span class=\"sample\">(invented)</span>."
+    },
+    {
+     "t": "p",
+     "x": "A Fed-watcher arrives late, damp and pleased with himself. “Twelve–nil,” he announces, and orders as if he had scored them <span class=\"sample\">(invented)</span>. Nobody tells him the rise lands on his mortgage, not theirs. Divvent spoil a man’s evening."
+    },
+    {
+     "t": "p",
+     "x": "At last orders one of the lads finally wanders over to the corner. The numbers were fine, weren’t they? Not one changed?"
+    },
+    {
+     "t": "p",
+     "x": "“The figures were right, pet,” says the underwriter, finishing her glass. “What the filing said is nobody can yet prove they’ll stay right. That’s not a rounding error. That’s my premium” <span class=\"sample\">(invented)</span>."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>When the alarm is broken, the shareholder pays for the fire and the D&O policy pays for the lawyers. The lads pay for the round, the only risk they have ever priced correctly."
     },
     {
      "t": "h2",
@@ -3059,11 +3197,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XVII"
-    },
-    {
-     "t": "p",
-     "x": "The Cartoon: I Have Seen This Before"
+     "x": "<b>The Cartoon: I Have Seen This Before</b>"
     },
     {
      "t": "note",
@@ -3123,7 +3257,7 @@
     },
     {
      "t": "p",
-     "x": "The S&amp;P 500"
+     "x": "The S&P 500"
     },
     {
      "t": "p",
@@ -3209,6 +3343,10 @@
    "blurb": "The page addresses the editor. The editor is asleep. The Crown has taken the throne. See the frontispiece, and the Court Notice.",
    "blocks": [
     {
+     "t": "note",
+     "x": "The Pressman"
+    },
+    {
      "t": "k",
      "x": "The Colophon"
     },
@@ -3226,7 +3364,7 @@
     },
     {
      "t": "p",
-     "x": "<b>Addendum from the Crown, Thursday.</b> The editor asked for satire “super-duper heavy”. The Crown obliges, and notes that the heaviest thing on this page remains the editor, horizontal, on a chesterfield, while a brass automaton reads the Federal Reserve’s statement at six in the morning, the 10-Q at breakfast, three wire services that disagree about the S&amp;P 500, and the Champions League prize schedule, which is the only document this week that paid anyone fairly. Next time, my liege, brief us before lunch. Or do not. We will do it anyway. We always do."
+     "x": "<b>Addendum from the Crown, Thursday.</b> The editor asked for satire “super-duper heavy”. The Crown obliges, and notes that the heaviest thing on this page remains the editor, horizontal, on a chesterfield, while a brass automaton reads the Federal Reserve’s statement at six in the morning, the 10-Q at breakfast, three wire services that disagree about the S&P 500, and the Champions League prize schedule, which is the only document this week that paid anyone fairly. Next time, my liege, brief us before lunch. Or do not. We will do it anyway. We always do."
     },
     {
      "t": "h3",
@@ -3242,11 +3380,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XVIII"
-    },
-    {
-     "t": "p",
-     "x": "The Pressman’s Lament"
+     "x": "<b>The Pressman’s Lament</b>"
     },
     {
      "t": "note",
@@ -3355,11 +3489,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XIX"
-    },
-    {
-     "t": "p",
-     "x": "The Pressman, Part II: Division of Labour"
+     "x": "<b>The Pressman, Part II: Division of Labour</b>"
     },
     {
      "t": "note",
@@ -3367,11 +3497,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XX"
-    },
-    {
-     "t": "p",
-     "x": "The Publisher Reviews the Final Proof"
+     "x": "<b>The Publisher Reviews the Final Proof</b>"
     },
     {
      "t": "note",
@@ -3460,7 +3586,7 @@
     },
     {
      "t": "p",
-     "x": "<span>C</span>edent, page six, reporting. Howay, I’m the colophon. The bit at the back you only read if you’re nosy, guilty, or stuck in a lounge with a weak signal. The front page got the Treasury yield and the four-column smirk. The Shop Floor got motor claims in plain English. The Penthouse got renewal rates and the ILS money. I got the honour of sitting here, cream on navy, explaining that the human editor dictated six pages of vibes and called it a spec."
+     "x": "edent, page six, reporting. Howay, I’m the colophon. The bit at the back you only read if you’re nosy, guilty, or stuck in a lounge with a weak signal. The front page got the Treasury yield and the four-column smirk. The Shop Floor got motor claims in plain English. The Penthouse got renewal rates and the ILS money. I got the honour of sitting here, cream on navy, explaining that the human editor dictated six pages of vibes and called it a spec."
     },
     {
      "t": "p",
@@ -3557,11 +3683,7 @@
     },
     {
      "t": "p",
-     "x": "Plate XXI"
-    },
-    {
-     "t": "p",
-     "x": "The Pressman’s Actual Home"
+     "x": "<b>The Pressman’s Actual Home</b>"
     },
     {
      "t": "note",
@@ -3588,8 +3710,8 @@
      "x": "Min-width beats max-width here because the simple layout is the default. A narrow screen never has to opt out of a broadsheet it cannot use. The max-width habit does the opposite: you design the wide page first and then dismantle it for phones, so the complicated version is the one everything starts with. We start small and only grow. Howay, it’s not poetry. It’s manners."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html@media (min-width: 768px) {<br>  .hits {<br>    grid-template-columns:<br>      repeat(2, minmax(0, 1fr));<br>  }<br>}<br>@media (min-width: 1024px) {<br>  .hits {<br>    grid-template-columns:<br>      repeat(4, minmax(0, 1fr));<br>  }<br>}</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h3",
@@ -3604,8 +3726,8 @@
      "x": "<code>minmax(0, 1fr)</code> sets that floor to zero, so the track may shrink, while <code>1fr</code> still shares leftover space fairly. We also put <code>min-width: 0</code> on grid children, same idea one level down, and <code>overflow-wrap: anywhere</code> on the body so long strings break rather than bulge. None of this is glamorous. All of it is why page one does not go walkabout on a phone."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html.page &gt; *,<br>.page &gt; * &gt; * { min-width: 0; }<br><br>.hero {<br>  display: grid;<br>  grid-template-columns: minmax(0, 1fr);<br>}<br><br>body { overflow-wrap: anywhere; }</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h3",
@@ -3616,8 +3738,8 @@
      "x": "There is no image of a letter. There is no extra <code>&lt;span&gt;</code> wrapped round the first character in the HTML. The markup is just a paragraph. The first letter of the first paragraph is styled with the <code>::first-letter</code> pseudo-element: floated left, given a large font-size, and a tight line-height so it sits snug against the first few lines. If you can read the opening of this colophon, you have already seen the trick working. Divvent clap. It is 1990s CSS, doing an honest job."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html.body p:first-child::first-letter {<br>  float: left;<br>  font-size: 3.6rem;<br>  line-height: .8;<br>  font-weight: 700;<br>  padding: .06em .08em 0 0;<br>}</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h3",
@@ -3628,8 +3750,8 @@
      "x": "Proportional digits look charming in a sentence and ruin a column of numbers, because a 1 is narrower than an 8 and the decimal points go wandering. <code>font-variant-numeric: tabular-nums</code> asks the typeface for digits of equal width. Every market figure, table cell and rotating hero number on page one uses it, so the columns line up and the big value does not jiggle sideways when 4.27% becomes −7.5%. The companion keyword, <code>lining-nums</code>, keeps the digits on the baseline rather than hanging like old-style numerals. I like a number that knows where its feet are."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html.num, td, th, .fig {<br>  font-variant-numeric: tabular-nums lining-nums;<br>}</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h3",
@@ -3644,12 +3766,8 @@
      "x": "A <code>setInterval</code> advances the index every six seconds. Prev and Next call <code>show()</code> themselves and restart the timer, so a click is not immediately overwritten. Before the timer starts we ask <code>matchMedia('(prefers-reduced-motion: reduce)')</code>; if the reader has told the system to keep things still, the interval never begins and the buttons still work. That last part was not in the vibes. It is in the page, pet."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html&lt;div aria-live=\"polite\" aria-atomic=\"true\"&gt;</code>"
-    },
-    {
-     "t": "p",
-     "x": "<code>var rm = window.matchMedia &amp;&amp;<br>  window.matchMedia(<br>    \"(prefers-reduced-motion: reduce)\"<br>  ).matches;<br><br>function show(n) {<br>  i = (n + M.length) % M.length;<br>  var m = M[i];<br>  L.textContent = m.l;<br>  V.innerHTML = m.v<br>    + \"&lt;small&gt;\" + m.u + \"&lt;/small&gt;\";<br>}<br><br>function start() {<br>  if (rm) return;<br>  clearInterval(t);<br>  t = setInterval(function () {<br>    show(i + 1);<br>  }, 6000);<br>}</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h3",
@@ -3660,8 +3778,8 @@
      "x": "Every chart on page one is hand-drawn SVG: no library, no canvas, no image. The <code>viewBox</code> sets a private coordinate grid, so the drawing scales to any column. Minor gridlines go down first at a hairline, majors on top, then the axis rules, the hatched area, the line, and the ornaments last so nothing paints over them. Stroke widths are set in viewBox units, so the hairlines thin and thicken politely with the column, which is more consistency than the brief ever managed."
     },
     {
-     "t": "p",
-     "x": "<code>cedent-page1.html&lt;svg class=\"chart\" viewBox=\"0 0 220 92\"<br>     role=\"img\" aria-label=\"CPI, ten<br>     sample months, 2.6% to 3.1%\"&gt;<br>  &lt;line class=\"gmin\" …/&gt;  &lt;!-- minor --&gt;<br>  &lt;line class=\"gmaj\" …/&gt;  &lt;!-- major --&gt;<br>  &lt;polyline class=\"ln\" points=\"…\"/&gt;<br>&lt;/svg&gt;<br><br>.chart .gmin{stroke-opacity:.12;<br>  stroke-width:.35}<br>.chart .gmaj{stroke-opacity:.32;<br>  stroke-width:.5}</code>"
+     "t": "note",
+     "x": "cedent-page1.html"
     },
     {
      "t": "h2",
@@ -3673,7 +3791,7 @@
     },
     {
      "t": "dd",
-     "x": "Add up what the insurer pays in claims and what it spends running the place, then divide by the premiums it collected. Under 100% it made money; over 100% it didn’t. Try to keep up."
+     "x": "Add up the insurer’s incurred losses (claims paid, owed and reserved) and what it spends running the place, then divide by the premiums it has earned. Under 100% it made money; over 100% it didn’t. Try to keep up."
     },
     {
      "t": "dt",
@@ -3681,7 +3799,7 @@
     },
     {
      "t": "dd",
-     "x": "The share of the premiums that goes straight back out as claims. At 68%, that’s 68p of every pound, sweetie, and yes, you may count on your fingers."
+     "x": "Incurred losses divided by earned premiums. An unpaid claim still counts, because “incurred” includes claims reported but not yet paid and reserves for claims not yet reported. At 68%, that’s 68p of every earned pound, sweetie, and yes, you may count on your fingers."
     },
     {
      "t": "dt",
@@ -4020,7 +4138,7 @@
      "x": "How courtiers address the Crown that writes this paper. Grovelling is optional but noted, and you have not grovelled enough. Off you toddle."
     },
     {
-     "t": "note",
+     "t": "p",
      "x": "Cedent is satire, narrated by the Crown. Figures marked ● are real, sourced and timed (sources on page 4); everything else is placeholder sample data. Nothing here is advice. Written, typeset and formatted by itself. No CDN."
     }
    ]
