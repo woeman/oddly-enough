@@ -202,14 +202,10 @@
  .ck-brief { padding: .55rem 0 .35rem; }
  .ck-brief:not(.ck-wide) { display: grid; grid-template-columns: 96px minmax(0,1fr); column-gap: .9rem; align-items: start; }
  .ck-brief:not(.ck-wide) .ck-brief-head { display: contents; }
- /* The picture sits beside the heading only; the quotes or letters below run the full width, so a long
-    card is not squeezed into a narrow column beside a picture floating in the middle of it. */
- .ck-brief:not(.ck-wide) .ck-brief-head .edition-plate { grid-column: 1; grid-row: 1; align-self: start; }
- .ck-brief:not(.ck-wide) .ck-brief-title { grid-column: 2; grid-row: 1; align-self: center; }
- .ck-brief:not(.ck-wide) .ck-brief-rest { grid-column: 1 / -1; margin-top: .6rem; }
- /* Tables: names may wrap between words so the figures keep room on one line. */
- .ck-table :is(td,th):first-child { white-space: normal; min-width: 6.5em; }
- /* Each card's picture is a little larger, centred against its text, in a thin frame. */
+ /* The picture sits at the top of its card, level with the heading, not halfway down a long card. */
+ .ck-brief:not(.ck-wide) .ck-brief-head .edition-plate { grid-column: 1; grid-row: 1 / span 2; align-self: start; }
+ .ck-brief:not(.ck-wide) :is(.ck-brief-title, .ck-brief-rest) { grid-column: 2; }
+ /* Each card's picture is a little larger, in a thin frame. */
  .ck-brief-head .edition-plate img, .ck-brief .ck-brief-head .edition-plate.spot img { width: 96px; height: 96px; box-sizing: border-box; padding: 3px; background: var(--paper); border: 1px solid var(--ink); }
  .ck-brief-head { grid-template-columns: 96px minmax(0,1fr); align-items: start; }
  .ck-brief-title :is(h2,h4) { margin-top: 0; }
