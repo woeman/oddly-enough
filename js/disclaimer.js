@@ -62,6 +62,23 @@
     button.textContent = accept.textContent;
     button.addEventListener('click', () => dialog.close());
     accept.replaceWith(button);
+    // The dialog greets visitors with a two-line version; the full statement is one tap away.
+    const short = article.querySelector('.note-short');
+    const full = article.querySelector('.note-full');
+    if (short && full) {
+      short.hidden = false;
+      full.hidden = true;
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'note-more';
+      more.textContent = 'Read the full statement';
+      more.addEventListener('click', () => {
+        short.hidden = true;
+        full.hidden = false;
+        more.remove();
+      });
+      short.after(more);
+    }
     dialog.append(article);
     dialog.addEventListener('click', event => {
       if (event.target === dialog) dialog.close();
