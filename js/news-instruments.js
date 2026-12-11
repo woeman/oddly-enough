@@ -304,6 +304,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const sharp = sharpestKey(def, entry);
     view.innerHTML = `<section class="desk-work frameworks-page">
       <div class="fw-bar">
+        <details class="fw-howto"><summary aria-label="How Frameworks works"><span aria-hidden="true">i</span></summary><ol><li><b>Pick a story</b> from the top row. ⚡ gives the whole story in brief.</li><li><b>Pick a lens.</b> ${fitIcon("blazing")} marks the lenses that fit this story best, so start on the left.</li><li><b>Tap a thinker or position</b> on the picture or the buttons to read their take. ＋ opens the full version.</li></ol></details>
         <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}" title="${escape(s.title)}"${s.id === story.id ? ' aria-current="page"' : ""}><span class="fw-story-full">${escape(s.title)}</span><span class="fw-story-short" aria-hidden="true">${escape(shortName(s))}</span></a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
         <div class="fw-lens-row"><nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
@@ -323,7 +324,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
           <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
           <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}${story.tldr ? ` <button type="button" class="tldr-bolt tldr-bolt-title" data-tldr="${escape(story.id)}" aria-label="TL;DR: ${escape(story.title)}" title="TL;DR">⚡<span>TL;DR</span></button>` : ""}</h2>
           ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
-          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span></button>`).join("")}</div>
+          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span></button>`).join("")}${def.id === "prism" && entry?.takeaway ? '<button type="button" data-point="fusion" class="fw-fusion" aria-pressed="false" title="All seven thinkers at once"><span>Fusion</span></button>' : ""}</div>
           <div class="lens-reading" aria-live="polite"></div>
         </div>
       </section>
@@ -370,6 +371,23 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       }).join("")}</dl></aside>`);
       deep.insertAdjacentHTML("beforeend", `<aside class="fw-sources"><h3>Sources &amp; further reading</h3><ul><li><a href="${story.href}">Cedent ${escape(edition.no)}: ${escape(story.title)}</a> <span>· the story as published</span></li>${sources.map(s => `<li>${safeSource(s.url) ? `<a href="${safeSource(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>` : escape(s.label)}${s.note ? ` <span>· ${escape(s.note)}</span>` : ""}</li>`).join("")}</ul></aside>`);
     };
+    // Fusion: every Prism thinker at once, built from the takeaway and each reading's first sentence.
+    const plain = text => String(text || "").replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, (m, id, shown) => shown || concepts[id]?.name || id);
+    const fuse = () => {
+      stage.querySelectorAll(".lens-points [data-point]").forEach(el => el.setAttribute("aria-pressed", String(el.dataset.point === "fusion")));
+      stage.querySelectorAll(".fo-part").forEach(el => el.classList.add("is-on"));
+      const readout = stage.querySelector("[data-readout]");
+      if (readout) readout.textContent = "Fusion";
+      const used = new Set();
+      const rows = def.positions.map((p, i) => {
+        const first = plain(entry?.positions?.[p.key]?.[0]).match(/^.+?[.!?](?=\s|$)/)?.[0] || "";
+        if (!first) return "";
+        const named = first.startsWith(p.key);
+        return `<li style="--ray:${rayInk(i)}"><button type="button" data-point="${i}">${escape(p.key)}</button>${named ? "" : " "}${escape(named ? first.slice(p.key.length) : first)}</li>`;
+      }).join("");
+      stage.querySelector(".lens-reading").innerHTML = `<div class="fw-fusion-read"><p class="news-eyebrow">Fusion · all seven at once</p><p class="fw-fusion-take">${withConcepts(entry.takeaway, concepts, used)}</p><ul>${rows}</ul></div>`;
+      deep.innerHTML = "";
+    };
     deep.addEventListener("toggle", event => { if (event.target.matches(".fw-deep-more")) lensState.deepOpen = event.target.open; }, true);
     stage.querySelector(".lens-points").addEventListener("keydown", event => {
       if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
@@ -377,9 +395,11 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       const i = buttons.indexOf(document.activeElement);
       if (i < 0) return;
       const next = (i + (event.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length;
-      buttons[next].focus(); select(next);
+      buttons[next].focus();
+      buttons[next].dataset.point === "fusion" ? fuse() : select(Number(buttons[next].dataset.point));
     });
     currentSelect = select;
+    currentFuse = fuse;
     select(start);
   };
 
@@ -408,7 +428,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     dlg.showModal();
   };
 
-  let popover, currentSelect;
+  let popover, currentSelect, currentFuse;
   const closePopover = () => { popover?.remove(); popover = null; view.querySelectorAll(".concept[aria-expanded=true]").forEach(b => b.setAttribute("aria-expanded", "false")); };
   view.onclick = event => {
     const lensLink = event.target.closest("[data-lens]"), storyLink = event.target.closest("[data-story]");
@@ -444,7 +464,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       return;
     }
     const part = event.target.closest(".lens-stage [data-point]");
-    if (part) { currentSelect?.(Number(part.dataset.point)); return; }
+    if (part) { part.dataset.point === "fusion" ? currentFuse?.() : currentSelect?.(Number(part.dataset.point)); return; }
     if (!event.target.closest(".concept-card")) closePopover();
   };
   view.onkeydown = event => {
