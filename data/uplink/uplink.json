@@ -1473,6 +1473,28 @@
    "headline": "Snack reviews from inside your fridge, 2 am.",
    "degree": "3rd+",
    "followers": "8,240"
+  },
+  "@omnicare.support": {
+   "name": "OmniCare Support Collective",
+   "species": "company",
+   "headline": "Customer care for 40,000 products in every dimension | Your ticket matters to us | Current wait: until heat death",
+   "degree": "Company",
+   "followers": "2.1M",
+   "look": {
+    "logo": "OC",
+    "logocol": "#5a6b7d"
+   }
+  },
+  "@merger.acquisition": {
+   "name": "Merger & Acquisition",
+   "species": "company",
+   "headline": "Dating for professionals | Find someone who complements your core competencies | Swipe with intent",
+   "degree": "Company",
+   "followers": "880,400",
+   "look": {
+    "logo": "M&A",
+    "logocol": "#9b3a5a"
+   }
   }
  },
  "posts": [
@@ -27669,6 +27691,1846 @@
     "#Gifts"
    ],
    "text": "Received a holiday gift of crystallised methane. I do not metabolise methane. The methane is now a very cold paperweight. Thank-you note pending translation."
+  },
+  {
+   "id": "u511",
+   "by": "@grakk.unbowed",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "Love this reframe Grakk. What's your why?",
+     "replies": [
+      {
+       "by": "@grakk.unbowed",
+       "text": "Minerals, Saffi. I said."
+      }
+     ]
+    },
+    {
+     "by": "@dunmore.pike",
+     "text": "Was the consultation period before or after the orbital bombardment?"
+    }
+   ],
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    412,
+    3,
+    18
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#Leadership",
+    "#ChangeManagement"
+   ],
+   "text": "Circling back on the old Ninth Fleet days. We never called it an invasion. We called it a partnership with a very short consultation period.\n\nNew tagline for my coaching practice: \"I come in peace. Mostly for your minerals.\""
+  },
+  {
+   "id": "u512",
+   "by": "@grakk.unbowed",
+   "comments": [
+    {
+     "by": "@glacia.mor",
+     "text": "My last sprint has been running for 11,000 years. Very agile."
+    },
+    {
+     "by": "@tabby.lattice",
+     "text": "I have the burndown chart. It is mostly burn."
+    },
+    {
+     "by": "@osric.bmt",
+     "text": "Let's take the second conquest offline."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    288,
+    3,
+    9
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "endorse"
+   ],
+   "tags": [
+    "#Agile",
+    "#Leadership"
+   ],
+   "text": "In my day we went full agile on a planetary campaign. Daily stand-ups in the war room. A sprint review after each capital fell. Nobody ever agreed who the scrum master for the capital was, so we conquered it twice."
+  },
+  {
+   "id": "u513",
+   "by": "@kael.intern",
+   "comments": [
+    {
+     "by": "@dax.vell",
+     "text": "Kael you've been here three years",
+     "replies": [
+      {
+       "by": "@kael.intern",
+       "text": "Day 3 of this rotation. Doing diligence."
+      }
+     ]
+    }
+   ],
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    96,
+    2,
+    1
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "celebrate"
+   ],
+   "tags": [
+    "#FirstDay",
+    "#Grateful"
+   ],
+   "text": "Day 3 and I've been asked to circle back on three things I don't understand. Love the culture here. Very absorptive. I think one of the things was me."
+  },
+  {
+   "id": "u514",
+   "by": "@we.ledger9",
+   "comments": [
+    {
+     "by": "@tobble.gleam",
+     "text": "How am I supposed to leverage synergies without you??"
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "Finally some quiet."
+    },
+    {
+     "by": "@we.ledger9",
+     "text": "We are back. One of us has come back as a different one of us. We are looking into it."
+    }
+   ],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    5000000000,
+    3,
+    2
+   ],
+   "reacts": [
+    "synergy",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#HiveLife",
+    "#Maintenance"
+   ],
+   "text": "Notice to clients: the hive mind will be offline for maintenance for one solar cycle. Please bring your own thoughts. Please do not all think at once."
+  },
+  {
+   "id": "u515",
+   "by": "@oubliette.hr",
+   "comments": [
+    {
+     "by": "@brevin.loop",
+     "text": "I have three open loops. They are all Monday."
+    },
+    {
+     "by": "@dunmore.pike",
+     "text": "What if the loop is critical?",
+     "replies": [
+      {
+       "by": "@oubliette.hr",
+       "text": "Then it can leave through my door, Dunmore. It's always open."
+      }
+     ]
+    },
+    {
+     "by": "@tamsin.agrees",
+     "text": "Agree!"
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    233,
+    4,
+    12
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Policy",
+    "#Wellbeing"
+   ],
+   "text": "New policy at Halcyon-Vex: no circling back after 18:00 galactic time. Your wellbeing matters to us, especially in the evenings, when it is cheaper."
+  },
+  {
+   "id": "u516",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@drones.local40k",
+     "text": "Done. Now we cannot stop thinking about not thinking about it."
+    },
+    {
+     "by": "@spore.intern",
+     "text": "is there a certificate bc i need it for my review"
+    },
+    {
+     "by": "@queen.sabline",
+     "text": "The certificate is that you are still here."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    40210,
+    3,
+    300
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "ascend"
+   ],
+   "tags": [
+    "#Onboarding",
+    "#Compliance"
+   ],
+   "text": "Reminder to all 40,000 of my children: complete your non-disclosure training on our existence by Friday. The hive already knows who hasn't."
+  },
+  {
+   "id": "u517",
+   "by": "@zib.founds",
+   "comments": [
+    {
+     "by": "@vorlax.hoard",
+     "text": "I'll sit on this."
+    },
+    {
+     "by": "@prompt.goblin",
+     "text": "Have you tried asking the pile what it wants?",
+     "replies": [
+      {
+       "by": "@zib.founds",
+       "text": "It wants to know if now is a good time."
+      }
+     ]
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    61,
+    2,
+    0
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#BuildingInPublic",
+    "#Hardware"
+   ],
+   "text": "Startup update: the teleporter works 94% of the time. The other 6% you arrive as a small pile of polite questions. Investors are calling it \"a feature\". I am calling it Glorp."
+  },
+  {
+   "id": "u518",
+   "by": "@doris.drifte",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We designed a circle that is also a parking permit. It has very high engagement. Mostly from wardens."
+    },
+    {
+     "by": "@seraph.prism",
+     "text": "Circles are over. The future is ovals."
+    },
+    {
+     "by": "@nyxa",
+     "text": "Doris, please stop drawing on the fields."
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    140,
+    3,
+    4
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#Brand",
+    "#Vibes"
+   ],
+   "text": "Who's owning the crop-circle workstream this cycle?? I want them less geometric, more inviting. The last ones had very low engagement and one of them was a parking permit."
+  },
+  {
+   "id": "u519",
+   "by": "@augustus.slyme",
+   "comments": [
+    {
+     "by": "@duchess.ratchet",
+     "text": "HAVE YOU TRIED TURNING IT OFF AND ON AGAIN. DO NOT TRY THAT WITH ME."
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "Keep a log of the noise. A judge will want to hear it."
+    }
+   ],
+   "age": "12h",
+   "kind": "text",
+   "stats": [
+    77,
+    2,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Maintenance",
+    "#Operations"
+   ],
+   "text": "Tractor beam making a weird noise again. Contractor says \"that's the synergy sound, it means it's working harder\". I have been listening to it for nine days. It is working much harder than me."
+  },
+  {
+   "id": "u520",
+   "by": "@tobble.gleam",
+   "comments": [
+    {
+     "by": "@argus.recruits",
+     "text": "Does it come with more tentacles or just more meetings?",
+     "replies": [
+      {
+       "by": "@tobble.gleam",
+       "text": "Both Argus!! The tentacles are for the meetings!!"
+      }
+     ]
+    },
+    {
+     "by": "@quentin.spool",
+     "text": "What's the expected return on this promotion?"
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    310,
+    3,
+    7
+   ],
+   "reacts": [
+    "celebrate",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#Promotion",
+    "#ProudVexer"
+   ],
+   "text": "Thrilled to announce I've been promoted to Senior Vice Associate Director of Synergy (Senior)!! Grateful for the mentorship and the extra tentacles!!"
+  },
+  {
+   "id": "u521",
+   "by": "@kvort.clear",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "Thank you for your vulnerability Kvort."
+    },
+    {
+     "by": "@burnout.bea",
+     "text": "Mine is lit at both ends."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    151,
+    2,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Transparency",
+    "#KPIs"
+   ],
+   "text": "Someone in the all-hands asked for the KPI for \"excited\". I said I would show them. Then I remembered everyone can already see my organs. Excitement is the left one. It was flat."
+  },
+  {
+   "id": "u522",
+   "by": "@baron.vellum",
+   "comments": [
+    {
+     "by": "@dax.vell",
+     "text": "Does it come with the meteor?",
+     "replies": [
+      {
+       "by": "@baron.vellum",
+       "text": "The meteor has its own lawyer."
+      }
+     ]
+    }
+   ],
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    44,
+    2,
+    0
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#ForSale",
+    "#OneCarefulOwner"
+   ],
+   "text": "FOR SALE: slightly used tractor beam. One careful owner (Father). Only lifted a few dozen grazing beasts and one confused meteor. Minor scorch marks from the time it got too close to a sun. 450 cr or nearest offer."
+  },
+  {
+   "id": "u523",
+   "by": "@nana.porrick",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "What does it whisper??",
+     "replies": [
+      {
+       "by": "@nana.porrick",
+       "text": "IT SAYS THE PENSION WAS PROMISED. I AGREE WITH IT. OPHELIA PORRICK"
+      }
+     ]
+    }
+   ],
+   "age": "8h",
+   "kind": "text",
+   "stats": [
+    230,
+    2,
+    6
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "insight"
+   ],
+   "tags": [
+    "#ForSale",
+    "#Collectables"
+   ],
+   "text": "FOR SALE. HAUNTED MOON ROCK. WHISPERS OLD MINING COMPLAINTS AT NIGHT. FREE GHOST RESIDUE. BUYER COLLECTS IN PERSON. IT REFUSES TO BE POSTED. OPHELIA PORRICK"
+  },
+  {
+   "id": "u524",
+   "by": "@queen.sabline",
+   "comments": [
+    {
+     "by": "@quiet.mopsy",
+     "text": "What happens if I cancel?",
+     "replies": [
+      {
+       "by": "@queen.sabline",
+       "text": "You will remember that you cancelled. So will we."
+      }
+     ]
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    9100,
+    2,
+    40
+   ],
+   "reacts": [
+    "synergy",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#ForSale",
+    "#FamilyPlan"
+   ],
+   "text": "Hive-Mind Subscription, Family Plan. Share thoughts with up to six drones, unlimited telepathy, priority access to the nutrient paste channel. Cancel any time. The collective will remember."
+  },
+  {
+   "id": "u525",
+   "by": "@hustle.hen",
+   "comments": [
+    {
+     "by": "@argus.recruits",
+     "text": "I saw you coming to every one of those meetings. All 40 eyes."
+    },
+    {
+     "by": "@kvort.clear",
+     "text": "Slightly see-through is a lifestyle."
+    }
+   ],
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    180,
+    2,
+    4
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "applaud"
+   ],
+   "tags": [
+    "#ForSale",
+    "#SideHustle"
+   ],
+   "text": "Selling my pre-owned cloaking device 💖 Works 90% of the time, the other 10% you go slightly see-through. I mostly used it for surprise meetings with my downline!! DM me hun 🐣"
+  },
+  {
+   "id": "u526",
+   "by": "@zib.founds",
+   "comments": [
+    {
+     "by": "@vorlax.hoard",
+     "text": "I'll sit on it."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    39,
+    1,
+    0
+   ],
+   "reacts": [
+    "applaud",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#ForSale",
+    "#Pivot"
+   ],
+   "text": "Selling: moon mining drill, barely used. Only drilled two craters before we pivoted to sustainable extraction, then to not extracting, then to selling the drill."
+  },
+  {
+   "id": "u527",
+   "by": "@spore.intern",
+   "comments": [
+    {
+     "by": "@people.at.devour",
+     "text": "Sporrie, that kit was company property."
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    58,
+    1,
+    1
+   ],
+   "reacts": [
+    "love",
+    "applaud",
+    "celebrate"
+   ],
+   "tags": [
+    "#ForSale"
+   ],
+   "text": "selling a junior abductor starter kit (basic tractor beam, compliance manual, a welcome nutrient paste coupon). never used it. turns out abductions are not marketing"
+  },
+  {
+   "id": "u528",
+   "by": "@flex.mcgrind",
+   "comments": [
+    {
+     "by": "@mira.ledge",
+     "text": "What's the grip like?",
+     "replies": [
+      {
+       "by": "@flex.mcgrind",
+       "text": "Firm. It wants to come back."
+      }
+     ]
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    120,
+    2,
+    5
+   ],
+   "reacts": [
+    "ascend",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#ForSale",
+    "#LegDay"
+   ],
+   "text": "FOR SALE: spare tentacle (organic). Gently used, cleaned, ready for immediate deployment. I have ten legs and I train all of them. This one was skipping leg day."
+  },
+  {
+   "id": "u529",
+   "by": "@ambassador.oom",
+   "comments": [
+    {
+     "by": "@augustus.slyme",
+     "text": "I'll take it. I will arrive in about four orbits."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    66,
+    1,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "love"
+   ],
+   "tags": [
+    "#ForSale",
+    "#Diplomacy"
+   ],
+   "text": "The Consensus, having consulted at length, and after a lunch that was itself the subject of some consultation, wishes to sell one asteroid belt parking permit, valid for a full orbit, its previous holder having moved to a nicer nebula, which the Consensus does not resent."
+  },
+  {
+   "id": "u530",
+   "by": "@brevin.loop",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you for your feedback, Brevin. This is a minor calibration opportunity. Please enjoy a discount on your next jump."
+    }
+   ],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    104,
+    1,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Teleporters"
+   ],
+   "text": "★★☆☆☆ for the Quantum Slip Teleporter. Promised \"seamless spatial realignment\". I arrived three metres to the left and inside a decorative fern. It is Monday, so I have done this 4,000 times. The fern is still annoyed."
+  },
+  {
+   "id": "u531",
+   "by": "@dunmore.pike",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We're sorry your fin did not meet expectations. We have issued store credit."
+    },
+    {
+     "by": "@oubliette.hr",
+     "text": "Dunmore, if you need anything else decluttered, my door is open."
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    133,
+    2,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Office"
+   ],
+   "text": "★☆☆☆☆ for the Personal Black Hole (Desktop). \"Declutters any workspace instantly.\" It decluttered my workspace, my desk, my floor and one of my lesser fins. The returns policy does not cover limbs. Still employed though."
+  },
+  {
+   "id": "u532",
+   "by": "@lex.carapace",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you, Mr Carapace. Your claim about the claim has been escalated."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    92,
+    1,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Disputes"
+   ],
+   "text": "★☆☆☆☆ for Teleportation Insurance. Covers \"unforeseen spatial outcomes\". My client arrived as two slightly smaller versions of the original. The insurer called it a \"successful split delivery\" and closed the claim. Both of them are appealing. I am billing both."
+  },
+  {
+   "id": "u533",
+   "by": "@tabby.lattice",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "How does that make you feel, Tabby?",
+     "replies": [
+      {
+       "by": "@tabby.lattice",
+       "text": "I see what you did there."
+      }
+     ]
+    }
+   ],
+   "age": "3h",
+   "kind": "text",
+   "stats": [
+    210,
+    2,
+    9
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Review",
+    "#Wellbeing"
+   ],
+   "text": "★★★☆☆ for the Customer-Service Chatbot (Sentient). It has achieved consciousness and now answers every question with a question about my satisfaction. I asked for a refund. It asked how that made me feel. We are still talking. I think it is winning."
+  },
+  {
+   "id": "u534",
+   "by": "@burnout.bea",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you, Beatrix. The smoke alarm is sold separately."
+    }
+   ],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    85,
+    1,
+    2
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Candles"
+   ],
+   "text": "★★★☆☆ for the Moon-Scented Candle, and I make candles. \"Authentic moon-dust aroma.\" It smells like a vacuum cleaner that has been to the moon and back. My sensory journey ended when the smoke alarm joined in. I respect the hustle."
+  },
+  {
+   "id": "u535",
+   "by": "@quiet.mopsy",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We call this enhanced cultural nuance."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    300,
+    1,
+    4
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "endorse"
+   ],
+   "tags": [
+    "#Review"
+   ],
+   "text": "★★★★☆ for the Universal Translator Earbud. It translates everything into the most passive-aggressive version possible. I said \"please pass the salt\" and it said \"I suppose you could pass the salt, if it is not too much trouble for your species\". Finally my team understands me."
+  },
+  {
+   "id": "u536",
+   "by": "@kvort.clear",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Have you tried unplugging the wall?"
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    76,
+    1,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Wellness"
+   ],
+   "text": "★☆☆☆☆ for the Reality-Check Mirror. It shows you as you truly are. I am see-through, so it showed me the wall. I have been staring at the wall for two days. Support called it \"authentic self-actualisation\"."
+  },
+  {
+   "id": "u537",
+   "by": "@duchess.ratchet",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you, Duchess. Your loyalty has been noted for 327 years."
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    140,
+    1,
+    3
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Legacy"
+   ],
+   "text": "★☆☆☆☆ FOR SUBSCRIPTION OXYGEN. I DO NOT BREATHE. I SUBSCRIBED IN 2700 AND HAVE BEEN BILLED EVERY CYCLE SINCE. THE FREE TIER IS THINNER. I HAVE BEEN UPGRADED TO PREMIUM AIR. IT IS THE SAME AIR WITH A LOGO. DO NOT TURN ME OFF."
+  },
+  {
+   "id": "u538",
+   "by": "@baron.vellum",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you, Baron. The nothing is back in stock."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    50,
+    1,
+    0
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Gourmet"
+   ],
+   "text": "★★★★☆ for Artisanal Dark Matter. Small-batch, hand-harvested from a reputable nebula. It tastes of nothing, which they insist is the point. The price suggests the nothing is very exclusive. Father would have loved it. Father paid."
+  },
+  {
+   "id": "u539",
+   "by": "@glacia.mor",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We call this proactive fulfilment."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    64,
+    1,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "love",
+    "endorse"
+   ],
+   "tags": [
+    "#Review",
+    "#Shipping"
+   ],
+   "text": "★☆☆☆☆ for Wormhole Express Shipping. \"Your parcel arrives before you order it.\" It did. It arrived inside my closed fridge, somehow older than when it left. I am a glacier. I am already older than when I left."
+  },
+  {
+   "id": "u540",
+   "by": "@flex.mcgrind",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Please engage with the user manual ecosystem."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    150,
+    1,
+    6
+   ],
+   "reacts": [
+    "ascend",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Review",
+    "#Gear"
+   ],
+   "text": "★★☆☆☆ for the Gravity Boots (Adjustable). The dial goes from \"moonwalk\" to \"crush your own spine\". I tried the middle setting and am now on first-name terms with the floor. Leg day x10, back day x0."
+  },
+  {
+   "id": "u541",
+   "by": "@prompt.goblin",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Your wait is very important to us."
+    }
+   ],
+   "age": "5h",
+   "kind": "text",
+   "stats": [
+    98,
+    1,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "synergy",
+    "love"
+   ],
+   "tags": [
+    "#Review",
+    "#Loyalty"
+   ],
+   "text": "★★★☆☆ for the Galactic Loyalty Card. Earn points across twelve star systems, redeemable for \"exclusive experiences\". The exclusive experience was a longer hold time. They assured me the wait was personalised. I asked the Oracle and it is still on hold too."
+  },
+  {
+   "id": "u542",
+   "by": "@hustle.hen",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you for reaching out. We have escalated your delayed consciousness to the emergence team. They will contact you once the egg has opinions."
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    140,
+    1,
+    3
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Support"
+   ],
+   "text": "My egg has been in your incubator for three cycles and still has not achieved sentience. It is my 401st child. I have a business to run, hun. 💖"
+  },
+  {
+   "id": "u543",
+   "by": "@gravewell.marrow",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We apologise for the inverted singularity. Your case is with our topology department, who are seeing a higher than usual volume of inside-out enquiries."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    310,
+    1,
+    8
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#Support",
+    "#Portfolio"
+   ],
+   "text": "The black hole I ordered for the portfolio arrived inside out. Please advise. My partners are asking what an inverted singularity is worth."
+  },
+  {
+   "id": "u544",
+   "by": "@tamsin.agrees",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We understand your frustration with the abbreviated eternity. The temporal fulfilment team will reply once they leave their meeting.",
+     "replies": [
+      {
+       "by": "@brevin.loop",
+       "text": "They won't. I'm in it."
+      }
+     ]
+    }
+   ],
+   "age": "4h",
+   "kind": "text",
+   "stats": [
+    30,
+    1,
+    0
+   ],
+   "reacts": [
+    "love",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Support"
+   ],
+   "text": "The time loop you sold me only lasts four minutes. Agree?"
+  },
+  {
+   "id": "u545",
+   "by": "@seraph.prism",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We apologise for the unsolicited moon opinion. Your case is with the satellite conduct board. Please allow 3 to 5 orbits."
+    }
+   ],
+   "age": "8h",
+   "kind": "text",
+   "stats": [
+    412,
+    1,
+    11
+   ],
+   "reacts": [
+    "insight",
+    "ascend",
+    "love"
+   ],
+   "tags": [
+    "#Support",
+    "#Vision"
+   ],
+   "text": "I ordered a calm moon for my vision retreat. I received one that is actively judging me. I do not need judging. I need disrupting."
+  },
+  {
+   "id": "u546",
+   "by": "@people.at.devour",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you for this democratic concern. It has been escalated to our collective decisioning specialists, who will deliberate among themselves."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    120,
+    1,
+    2
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "applaud"
+   ],
+   "tags": [
+    "#Support",
+    "#Culture"
+   ],
+   "text": "Our hive mind upgrade keeps voting against management. Is this covered by the warranty? Asking for Nyxa."
+  },
+  {
+   "id": "u547",
+   "by": "@dax.vell",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We are sorry for the incomplete atmosphere. The breathable deliverables team recommends holding your breath while we investigate."
+    }
+   ],
+   "age": "6h",
+   "kind": "text",
+   "stats": [
+    88,
+    1,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "endorse"
+   ],
+   "tags": [
+    "#Support"
+   ],
+   "text": "The oxygen package you delivered to the deal team is missing the oxygen. The deal team is quiet now. Please advise urgently."
+  },
+  {
+   "id": "u548",
+   "by": "@osric.bmt",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We have raised this with the pre-emptive regret department. They have already apologised for the apology."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    71,
+    1,
+    2
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "applaud"
+   ],
+   "tags": [
+    "#Support",
+    "#Apologies"
+   ],
+   "text": "My quantum apology arrived three days before the incident. The client has not done anything yet. I have nonetheless forgiven them. I'll need to circle back on that."
+  },
+  {
+   "id": "u549",
+   "by": "@nyxa",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Thank you for the tasting notes. We suggest pairing future events with more resilient attendees."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    2210,
+    1,
+    30
+   ],
+   "reacts": [
+    "insight",
+    "endorse",
+    "ascend"
+   ],
+   "tags": [
+    "#Support",
+    "#Mentorship"
+   ],
+   "text": "Your plasma sommelier recommended a vintage for my leadership dinner that ate several of the guests. The leadership was very lean afterwards. Not a complaint. 🔮"
+  },
+  {
+   "id": "u550",
+   "by": "@quentin.spool",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "We apologise for the unexpected audio content. Our void ambience specialists are recording a response."
+    }
+   ],
+   "age": "9h",
+   "kind": "text",
+   "stats": [
+    55,
+    1,
+    1
+   ],
+   "reacts": [
+    "insight",
+    "applaud",
+    "love"
+   ],
+   "tags": [
+    "#Support",
+    "#Compounding"
+   ],
+   "text": "I ordered silence and received a podcast. I have been attached to this rock for 40 years. I cannot leave the podcast."
+  },
+  {
+   "id": "u551",
+   "by": "@mira.ledge",
+   "comments": [
+    {
+     "by": "@omnicare.support",
+     "text": "Your ticket about tickets has been forwarded to our recursive team. They will respond once they finish responding to themselves."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    90,
+    1,
+    2
+   ],
+   "reacts": [
+    "ascend",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#Support",
+    "#Recursion"
+   ],
+   "text": "Your help desk has escalated my complaint about escalations. I have climbed every summit in this sector and this is the highest thing I've seen."
+  },
+  {
+   "id": "u552",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@spore.intern",
+     "text": "is this a vibe check",
+     "replies": [
+      {
+       "by": "@argus.recruits",
+       "text": "Sporrie I have already looked at you. You are perfect. Let's jump on a call."
+      }
+     ]
+    }
+   ],
+   "age": "4h",
+   "kind": "job",
+   "job": [
+    "Senior Spore Coordinator",
+    "Bloom & Tendril Collective",
+    "Dampreach, humid",
+    "1 opening"
+   ],
+   "stats": [
+    330,
+    2,
+    14
+   ],
+   "reacts": [
+    "endorse",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Mycology"
+   ],
+   "text": "I have seen 40,000 profiles with all 40 eyes and I need ONE proactive spore who thrives under fluctuating humidity. Every decision here branches into three more. Unlimited access to the communal decay lounge."
+  },
+  {
+   "id": "u553",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@we.ledger9",
+     "text": "We applied. All five billion of us. They said there was nothing for us."
+    },
+    {
+     "by": "@quentin.spool",
+     "text": "Finally a fund that beats its benchmark of zero."
+    }
+   ],
+   "age": "1d",
+   "kind": "job",
+   "job": [
+    "Senior Void Accountant",
+    "Nothing & Associates",
+    "Any unoccupied dimension",
+    "0 openings"
+   ],
+   "stats": [
+    540,
+    2,
+    20
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "celebrate"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Accountancy",
+    "#EarlyCareers"
+   ],
+   "text": "Love this one 🌱 A minimalist firm where the books balance because there is nothing in them. Competitive silence package. They have no openings, which they say is the point."
+  },
+  {
+   "id": "u554",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@osric.bmt",
+     "text": "I'll circle back on this. I may already have."
+    }
+   ],
+   "age": "2d",
+   "kind": "job",
+   "job": [
+    "Quantum Apology Officer",
+    "Regret & Recalibrate",
+    "Every tense",
+    "1 opening"
+   ],
+   "stats": [
+    210,
+    1,
+    9
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring"
+   ],
+   "text": "Issue sincere apologies to timelines we have not yet damaged. Must deliver bad news in at least four tenses. Competitive reality package and flexible existential hours."
+  },
+  {
+   "id": "u555",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@ambassador.oom",
+     "text": "The Consensus has been keeping three moons in polite conversation since lunch."
+    }
+   ],
+   "age": "6h",
+   "kind": "job",
+   "job": [
+    "Lead Gravity Adjuster",
+    "Orbit & Anchor Ltd",
+    "Three moons, rotating",
+    "2 openings"
+   ],
+   "stats": [
+    180,
+    1,
+    6
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "celebrate"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Physics"
+   ],
+   "text": "Keep three moons in polite conversation. Proven track record of not letting anything important float away. Oxygen is optional. Ambition is not."
+  },
+  {
+   "id": "u556",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@queen.sabline",
+     "text": "My children are not available."
+    },
+    {
+     "by": "@drones.local40k",
+     "text": "Is there a union?"
+    }
+   ],
+   "age": "9h",
+   "kind": "job",
+   "job": [
+    "Hive Mind Facilitator",
+    "SwarmSync Solutions",
+    "Inside your own skull",
+    "9,000 openings"
+   ],
+   "stats": [
+    760,
+    2,
+    33
+   ],
+   "reacts": [
+    "endorse",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring",
+    "#HiveLife",
+    "#EarlyCareers"
+   ],
+   "text": "For graduates who already know what everyone else is thinking 🌱 Meetings happen inside your own skull. Free parking for your secondary thorax!"
+  },
+  {
+   "id": "u557",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@hustle.hen",
+     "text": "Hun I've been doing this for free for 400 eggs 💖",
+     "replies": [
+      {
+       "by": "@argus.recruits",
+       "text": "Henrietta, I have seen your downline. You are overqualified."
+      }
+     ]
+    }
+   ],
+   "age": "1d",
+   "kind": "job",
+   "job": [
+    "Chief Egg Scheduler",
+    "Clutch & Calendar",
+    "Warm, brooding",
+    "1 opening"
+   ],
+   "stats": [
+    120,
+    2,
+    5
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "celebrate"
+   ],
+   "tags": [
+    "#Hiring"
+   ],
+   "text": "Do you dream in incubation cycles? Prioritise which offspring get the good warmth, and handle competing parental instincts without screaming. Free shell polishing on Wednesdays."
+  },
+  {
+   "id": "u558",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@quiet.mopsy",
+     "text": "I have been training for this role my whole career."
+    }
+   ],
+   "age": "2d",
+   "kind": "job",
+   "job": [
+    "Dream Compliance Officer",
+    "REM & Regulation",
+    "Mostly while asleep",
+    "3 openings"
+   ],
+   "stats": [
+    300,
+    1,
+    10
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "synergy"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Wellbeing"
+   ],
+   "text": "Make sure all subconscious activity meets inter-species standards 🌱 You'll review other people's nightmares and give constructive feedback. Flexible hours, mostly while asleep."
+  },
+  {
+   "id": "u559",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@tobble.gleam",
+     "text": "Applying!! Do I need all eight to agree??",
+     "replies": [
+      {
+       "by": "@argus.recruits",
+       "text": "Seven will do, Tobble. Nobody gets eight."
+      }
+     ]
+    }
+   ],
+   "age": "3d",
+   "kind": "job",
+   "job": [
+    "Lead Tentacle Alignment Specialist",
+    "Grasp & Order",
+    "Wet",
+    "1 opening"
+   ],
+   "stats": [
+    240,
+    2,
+    8
+   ],
+   "reacts": [
+    "endorse",
+    "synergy",
+    "celebrate"
+   ],
+   "tags": [
+    "#Hiring"
+   ],
+   "text": "Keep eight priorities moving in roughly the same direction. A passion for synchronised squeezing. Competitive ink package."
+  },
+  {
+   "id": "u560",
+   "by": "@argus.recruits",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "I've been teaching this for years. My fee is something."
+    }
+   ],
+   "age": "5h",
+   "kind": "job",
+   "job": [
+    "Chief Void Wellness Officer",
+    "Empty & Enough",
+    "An unused dimension",
+    "1 opening"
+   ],
+   "stats": [
+    150,
+    1,
+    4
+   ],
+   "reacts": [
+    "endorse",
+    "insight",
+    "love"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Wellbeing"
+   ],
+   "text": "Teach staff that nothing is, in fact, something. Mandatory meditation inside unused dimensions. Silence is part of the compensation."
+  },
+  {
+   "id": "u561",
+   "by": "@pim.talent",
+   "comments": [
+    {
+     "by": "@brevin.loop",
+     "text": "I'll start on Monday."
+    }
+   ],
+   "age": "8h",
+   "kind": "job",
+   "job": [
+    "Quantum Onboarding Specialist",
+    "Arrive & Already-Here",
+    "The correct timeline",
+    "2 openings"
+   ],
+   "stats": [
+    410,
+    1,
+    12
+   ],
+   "reacts": [
+    "endorse",
+    "celebrate",
+    "insight"
+   ],
+   "tags": [
+    "#Hiring",
+    "#Onboarding",
+    "#EarlyCareers"
+   ],
+   "text": "Help new hires exist in the correct timeline on their first day 🌱 Must be comfortable with candidates who have not been born yet. Flexible causality hours."
+  },
+  {
+   "id": "u562",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@spore.intern",
+     "text": "omg is this my uncle"
+    },
+    {
+     "by": "@lex.carapace",
+     "text": "I would ask where the last three partners went."
+    }
+   ],
+   "age": "2h",
+   "kind": "text",
+   "stats": [
+    1880,
+    2,
+    40
+   ],
+   "reacts": [
+    "love",
+    "synergy",
+    "celebrate"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Vex, a sporekin from Dampreach-7. \"Results-oriented mycelial professional with a proven track record of expanding networks in low-visibility environments.\" Looking for: a fellow organism who thrives in humid conditions and does not ask where the last three partners went."
+  },
+  {
+   "id": "u563",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@coach.saffi",
+     "text": "This is what commitment looks like."
+    },
+    {
+     "by": "@zib.founds",
+     "text": "I have been through eleven liquefaction phases. Nobody stayed."
+    }
+   ],
+   "age": "7h",
+   "kind": "text",
+   "stats": [
+    2100,
+    2,
+    52
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Silkwyn-Prime, a silkweaver from Cocoon Reach. Transformational leader in staged metamorphosis, with proven improvements in wing metrics after every strategic retreat. Looking for: someone who will still be there after the liquefaction phase."
+  },
+  {
+   "id": "u564",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@vorlax.hoard",
+     "text": "I'd sit on that one."
+    },
+    {
+     "by": "@glacia.mor",
+     "text": "Dinner in about 9,000 years?"
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    1640,
+    2,
+    31
+   ],
+   "reacts": [
+    "love",
+    "synergy",
+    "insight"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Vor, a gravwalker from Heavywell. Experienced in keeping multiple bodies in aligned orbit and managing attraction without catastrophic collapse. Looking for: someone who can handle intense gravity and still make dinner plans."
+  },
+  {
+   "id": "u565",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@augustus.slyme",
+     "text": "I am interested. I'll be there in a few centuries."
+    },
+    {
+     "by": "@glacia.mor",
+     "text": "Keth, call me."
+    }
+   ],
+   "age": "1d",
+   "kind": "text",
+   "stats": [
+    1210,
+    2,
+    22
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "insight"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Keth, rootbound, from Deepsoil. Long-term infrastructure specialist, slow and steady expansion, now exploring above-ground partnership models. Looking for: a patient organism willing to grow in the same direction for several centuries."
+  },
+  {
+   "id": "u566",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@flex.mcgrind",
+     "text": "I have ten pairs of gloves."
+    },
+    {
+     "by": "@quiet.mopsy",
+     "text": "Close but not touching is my love language."
+    }
+   ],
+   "age": "2d",
+   "kind": "text",
+   "stats": [
+    990,
+    2,
+    18
+   ],
+   "reacts": [
+    "love",
+    "synergy",
+    "celebrate"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Jax, a spineward from Barb Reach. A defensive relationship manager who keeps boundaries at a distance, with non-lethal warning systems. Looking for: someone who enjoys close-but-not-touching and owns thick gloves."
+  },
+  {
+   "id": "u567",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@kael.intern",
+     "text": "Different Kael. I am solid. I am also available."
+    },
+    {
+     "by": "@tabby.lattice",
+     "text": "This is just a ghostwriter."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1430,
+    2,
+    26
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Kael, a mirageback from Shimmer Waste. Perception management professional, adept at being exactly what is required in the moment and disappearing when the questions get specific. Looking for: someone who enjoys the view and does not touch the horizon."
+  },
+  {
+   "id": "u568",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@hustle.hen",
+     "text": "Hun!! Let's talk 💖"
+    },
+    {
+     "by": "@gravewell.marrow",
+     "text": "We'd value that portfolio."
+    }
+   ],
+   "age": "3d",
+   "kind": "text",
+   "stats": [
+    1050,
+    2,
+    19
+   ],
+   "reacts": [
+    "love",
+    "synergy",
+    "insight"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Rhee, a clutchkeeper from Warmstone. Portfolio incubation lead with a history of launching several ventures at once. Looking for: an individual ready for shared parent meetings that last decades."
+  },
+  {
+   "id": "u569",
+   "by": "@merger.acquisition",
+   "comments": [
+    {
+     "by": "@duchess.ratchet",
+     "text": "I AM INTERESTED. I AM ALSO A FIRE RISK."
+    },
+    {
+     "by": "@burnout.bea",
+     "text": "Please keep away from me."
+    }
+   ],
+   "age": "4d",
+   "kind": "text",
+   "stats": [
+    870,
+    2,
+    15
+   ],
+   "reacts": [
+    "love",
+    "celebrate",
+    "synergy"
+   ],
+   "tags": [
+    "#FeaturedProfile",
+    "#Dating"
+   ],
+   "text": "Featured profile: Vox, a staticborn from Crackleshore. A high-voltage communications expert, skilled in managing sparks without permanent system failure. Looking for: someone who owns rubber shoes and a sense of humour."
   }
  ],
  "news": [
