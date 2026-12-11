@@ -59,6 +59,7 @@ const SHELL_URLS = [
   "./shell.css?v=ecee65cedd",
   "./mobile.css?v=29f21c9984",
   "./frameworks-phone.css?v=f5a654911e",
+  "./desktop.css?v=0",
   "./js/phone-frameworks.js?v=6c51ce34f5",
   "./js/phone.js?v=8a6de76487",
   "./js/disclaimer.js?v=04a6dbbad4",
