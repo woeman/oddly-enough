@@ -50,6 +50,23 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (overflow > 2) problems.push(`${size} ${route}: page is ${overflow}px wider than the screen`);
     await page.screenshot({path: join(SHOTS, `${size}-${route.replace(/\W+/g, "-").replace(/^-|-$/g, "")}.png`)});
   }
+  // Frameworks: the phone layout at every width (story row, lens strip, titled picture, reading),
+  // in one centred column no wider than about 800px on a desktop.
+  route = "#news/frameworks/margin-call/prism";
+  await page.goto(base + route);
+  await page.locator("#newsView .pf-head").waitFor();
+  const fw = await page.evaluate(() => {
+    const parts = [".pf-head", ".pf-title", ".lens-object", ".pf-reading"];
+    const shown = sel => { const el = document.querySelector("#newsView " + sel); return Boolean(el && el.getClientRects().length && getComputedStyle(el).visibility !== "hidden"); };
+    const box = document.querySelector("#newsView .frameworks-page").getBoundingClientRect();
+    return {phone: parts.every(shown), old: [".fw-bar", ".fw-verdict", ".fw-eyebrow-row", ".lens-reading"].filter(shown),
+      tops: parts.map(sel => Math.round(document.querySelector("#newsView " + sel)?.getBoundingClientRect().top ?? NaN)),
+      width: Math.round(box.width), centre: Math.round(box.left + box.width / 2 - document.documentElement.clientWidth / 2)};
+  });
+  if (!fw.phone || fw.old.length) problems.push(`${size} ${route}: not the phone layout (phone parts shown: ${fw.phone}; old parts shown: ${fw.old.join(", ") || "none"})`);
+  if (fw.tops.some((top, i) => !(top >= (i ? fw.tops[i - 1] : -Infinity)))) problems.push(`${size} ${route}: story row, lens title, picture and reading are not stacked in order (${fw.tops.join(", ")})`);
+  if (size === "desktop" && (fw.width > 800 || Math.abs(fw.centre) > 4)) problems.push(`${size} ${route}: the Frameworks column is ${fw.width}px wide and ${fw.centre}px off centre (want at most 800px, centred)`);
+  await page.screenshot({path: join(SHOTS, `${size}-frameworks-prism.png`)});
   // Home: the Cedent label runs across the card, uncut, above the headline.
   route = "#today";
   await page.goto(base + route);

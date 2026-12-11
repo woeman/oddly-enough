@@ -1,5 +1,5 @@
-// Phone-only pieces of the FRAMEWORKS page (frameworks-phone.css shows them under 700px wide,
-// and hides them everywhere else, so desktop never sees any of this).
+// The FRAMEWORKS page layout, built for phones (frameworks-phone.css shows it at every width;
+// desktops get the same layout in a centred column).
 // Prism keeps its own approved instrument; every other lens gets a phone instrument here.
 // Each selectable part carries class "fo-part" and data-point="<position index>", so the
 // page's own select handler drives it exactly like the desktop drawings.

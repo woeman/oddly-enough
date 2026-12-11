@@ -1,5 +1,6 @@
-/* Phones: one compact, obvious reading surface. Loaded last; every rule sits inside the
-   phone query so the desktop layout is untouched. */
+/* Phones: one compact, obvious reading surface. Every rule sits inside the phone query so the
+   desktop layout is untouched, except the FRAMEWORKS rules: those sit in plain "screen" blocks,
+   because the desktop Frameworks page uses the phone layout too (frameworks-phone.css centres it). */
 body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #newsView .fw-bar .fw-lens-more,
 #newsView .fw-howto, #newsView .fo-crystal, #newsView .fw-bar .fw-story-more, #newsView :is(.pill-hot,.pill-clash,.fw-info-steps,.fw-info-steps-title), #newsView .fo-fan, #newsView .fo-fan-glow, #newsView .fo-fan-tail, #newsView .fo-stars, #newsView .fo-beam-wide, #newsView .fo-hot-mark, html body #newsView[data-news-view] .lens-stage .lens-points .fw-fusion { display:none; }
 
@@ -133,6 +134,10 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
   html[data-theme] #newsView .desk-work { padding:0 0 1rem; border:0; }
   html[data-stock="plain"] #newsView .desk-work { background:transparent; }
   html[data-stock="illustrated"] #newsView .desk-work { padding-inline:10px; }
+}
+
+/* Frameworks at every width: the desktop page uses the phone layout too (see frameworks-phone.css). */
+@media screen {
   html[data-stock="illustrated"] #newsView .fw-bar { margin-inline:-10px; padding-inline:10px; }
   #newsView .fw-bar { margin:0 -12px .6rem; padding:.45rem 12px .45rem; top:0; }
   #newsView .fw-bar .fw-stories a { min-height:32px; padding:.2rem .7rem; font-size:.82rem; }
@@ -234,13 +239,17 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
   #newsView .news-cedent-cta { padding:.6rem .9rem; }
   #newsView .news-rail-item { padding-block:.45rem; }
   #newsView[data-news-view="dashboard"]:not([data-phone-more="open"]) :is(.fig-chart,.fig-chart-caption,.fig-table,.figure-source,.fig-links,.fig-gauge-note,.news-glossary-wrap,.news-desk ~ section,.news-desk ~ *:not(.phone-more):not(.news-tabs)) { display:none; }
+}
 
+/* Frameworks at every width (the desktop page uses the phone layout too). */
+@media screen {
   /* Frameworks: the gist and the first paragraph. The rest is one tap away. */
   #newsView[data-news-view="frameworks"]:not([data-phone-more="open"]) :is(.fw-verdict-call,.lens-summary,.lens-fit,.fw-calibration,.thinker-idea,.thinker-quote,.thinker-facts,.fw-parody ~ x,.lens-reading > h3 ~ p ~ p,.fw-deep) { display:none; }
   /* Lenses appear once, in the bar, best fit first; "Start with" is gone. */
   #newsView[data-news-view="frameworks"] .fw-verdict-start { display:none; }
   #newsView[data-news-view="frameworks"] .lens-reading > h3 { display:none; }
-
+}
+@media screen and (max-width:700px) {
   /* The opt-in button */
   .phone-more {
     order:9; display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-height:46px;
@@ -253,7 +262,7 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
 }
 
 /* ---------- Phones: Frameworks, prism in the first view ---------- */
-@media screen and (max-width:700px) {
+@media screen {
   /* Story pills: one word and the bolt. */
   #newsView .fw-bar .fw-stories .fw-story-full { display:none; }
   #newsView .fw-bar .fw-stories a span.fw-story-short { display:inline; color:inherit; font:inherit; }
@@ -297,7 +306,7 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
 }
 
 /* ---------- Phones: Frameworks round 3 — square pills, crystal prism, Fusion, how-to ---------- */
-@media screen and (max-width:700px) {
+@media screen {
   /* Square, compact pills everywhere on the page */
   #newsView .fw-bar :is(.fw-story-chip,.fw-story-chip a,.fw-story-chip .tldr-bolt,.fw-lenses a),
   #newsView .lens-points button { border-radius:3px; }
@@ -375,7 +384,7 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
 }
 
 /* ---------- Phones: Frameworks round 4 — joined strips, dots, one i, Dark Side of the Moon prism ---------- */
-@media screen and (max-width:700px) {
+@media screen {
   /* Joined strips: shared borders, no gaps, rounded only at the ends */
   #newsView .fw-bar .fw-stories, #newsView .fw-bar .fw-lenses { gap:0 !important; }
   #newsView .fw-bar .fw-story-chip { margin:0 0 0 -1px; border-radius:0; box-shadow:none; }
@@ -455,7 +464,7 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
 }
 
 /* ---------- Phones: Frameworks round 5 — equal strips, pills attached to a navy prism box ---------- */
-@media screen and (max-width:700px) {
+@media screen {
   /* Story and lens strips share the row equally up to the dots: three stories, four lenses in view */
   #newsView .fw-bar .fw-stories, #newsView .fw-bar .fw-lenses { overflow-x:auto; scroll-snap-type:x mandatory; }
   #newsView .fw-bar .fw-story-chip { flex:0 0 calc(100% / 3); display:flex; box-sizing:border-box; scroll-snap-align:start; }
@@ -505,7 +514,7 @@ body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
 @media screen and (max-width:700px) { body.observatory .dock.modes a[data-mode] { text-transform:none; } }
 
 /* Prism glow-up (PR 56, round 6): a broad crystal, a wider rainbow with a soft halo, a faint star field. */
-@media screen and (max-width:700px) {
+@media screen {
   #newsView .fo-prism .fo-beam, #newsView .fo .fo-prism .fo-beam, #newsView .fo-prism .fo-through { display:none !important; }
   #newsView .fo-prism .fo-beam-wide { display:inline; fill:none; stroke:#fff; stroke-width:3.2; stroke-linecap:round; filter:drop-shadow(0 0 5px #fff); }
   #newsView .fo-prism .fo-through-wide { stroke:#fff; stroke-width:2; opacity:.75; stroke-dasharray:3 3; }
@@ -527,7 +536,7 @@ body.observatory .dock.modes a[data-mode] { text-transform:uppercase; }
   }
 }
 /* Tighter run from the short version into the picture (PR 56, round 6). */
-@media screen and (max-width:700px) {
+@media screen {
   #newsView .frameworks-page .fw-verdict { margin-top:10px; margin-bottom:8px; padding-bottom:6px; }
   #newsView .lens-stage { row-gap:4px; }
   #newsView .fw-eyebrow-row .fw-info-btn, #newsView .fw-eyebrow-row button { min-height:0; }

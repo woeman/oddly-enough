@@ -1,9 +1,10 @@
-/* FRAMEWORKS on phones (js/phone-frameworks.js): a story row, one lens strip, a titled instrument
-   and its reading. Everything here is scoped to pf-* (layout) and pi-* (instruments) classes, so
-   Prism's own drawing and the desktop page are untouched. */
+/* FRAMEWORKS (js/phone-frameworks.js): a story row, one lens strip, a titled instrument and its
+   reading. Built for phones and used at every width: on desktops and tablets the same layout sits in
+   a centred reading column (the block at the end of this file). Everything here is scoped to pf-*
+   (layout) and pi-* (instruments) classes, so Prism's own drawing is untouched. */
 #newsView :is(.pf-head, .pf-title, .pi-wrap, .pf-reading) { display:none; }
 
-@media screen and (max-width:700px) {
+@media screen {
   #newsView[data-news-view="frameworks"] {
     --pf-ink:#183b38; --pf-ink-2:#4a5d5a; --pf-brass:#a8803c; --pf-brass-lt:#e2c88f;
     --pf-rule:#d3c8ae; --pf-maroon:#8a3a35; --pf-cream:#f7f1e4; --pf-card:#fbf7ee; --pf-label:#8a5a3c;
@@ -253,5 +254,43 @@
   @media (max-width:374px) {
     #newsView .pf-strip a { padding:0 3px; gap:4px; letter-spacing:-.01em; }
     #newsView .pf-all { padding-left:6px; }
+  }
+}
+
+/* ---------- Desktops and tablets: the phone layout, in a centred reading column ----------
+   Everything above (and the Frameworks rules in mobile.css) applies at every width. This block
+   only sizes the column, repeats the few phone rules that live in shared or narrow-only places
+   (mobile.css's .desk-work rule, news.css's single-column deep read below 860px), and scales
+   type and pictures up a little so the column reads like the phone page, not a stretched one. */
+@media screen and (min-width:701px) {
+  html[data-theme] #newsView[data-news-view="frameworks"] .desk-work { padding:0 0 1rem; border:0; }
+  html[data-stock="plain"] #newsView[data-news-view="frameworks"] .desk-work { background:transparent; }
+  html[data-stock="illustrated"] #newsView[data-news-view="frameworks"] .desk-work { padding-inline:20px; }
+  #newsView[data-news-view="frameworks"] .frameworks-page { box-sizing:border-box; width:100%; max-width:720px; margin-inline:auto; padding-top:14px; }
+  html[data-stock="illustrated"] #newsView[data-news-view="frameworks"] .frameworks-page { max-width:760px; }
+
+  /* The deep read in one column, as on the phone (news.css sets two columns above 860px). */
+  #newsView[data-news-view="frameworks"] .fw-deep { grid-template-columns:minmax(0,1fr); }
+  #newsView[data-news-view="frameworks"] :is(.fw-deep > *, .fw-concepts, .fw-sources) { grid-column:1; grid-row:auto; position:static; }
+
+  /* Type a step up from the phone */
+  #newsView .pf-story b { font-size:1.5rem; }
+  #newsView .pf-line { margin-bottom:1rem; font-size:1.625rem; }
+  #newsView .pf-title h2 { font-size:2rem; }
+  #newsView .pf-title > i { font-size:1.0625rem; }
+  #newsView .pf-h { font-size:1.75rem; }
+  #newsView .lens-stage:is([data-shape="signal"],[data-shape="geopol"],[data-shape="macro"],[data-shape="behav"]) .pf-h { font-size:1.4375rem; }
+  #newsView .pf-reading > p:not(.pf-cat) { font-size:1.1875rem; line-height:1.6; }
+
+  /* Pictures: drawn instruments stop growing at about one and a half times their phone size,
+     centred on their panel; the Prism drawing gets a taller box than on the phone. */
+  #newsView[data-news-view="frameworks"] .pi-svg { max-width:480px; margin-inline:auto; }
+  #newsView[data-news-view="frameworks"] .lens-object svg { max-height:280px; }
+
+  /* A mouse gets hover feedback the phone never needed */
+  @media (hover:hover) {
+    #newsView .pf-strip a:not([aria-current]):hover, #newsView .pf-menu a:not([aria-current]):hover { background:color-mix(in srgb,var(--pf-ink) 8%,transparent); }
+    #newsView .pf-brief:hover { border-color:var(--pf-brass); }
+    #newsView .pi-seg button[aria-pressed="false"]:hover { background:color-mix(in srgb,var(--pf-ink) 8%,transparent); }
   }
 }
