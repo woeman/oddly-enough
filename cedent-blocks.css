@@ -159,6 +159,9 @@
 .ck-sources summary::before { content: "\25B8"; transition: transform .15s; }
 .ck-sources[open] summary::before { transform: rotate(90deg); }
 .ck-sources .ck-note { margin: .3em 0 0; }
+/* The link from a main story to its eight Frameworks readings. */
+.ck-fw { margin: 0 0 1.4em; font: 700 .78rem/1.4 var(--label); letter-spacing: .06em; text-transform: uppercase; }
+.ck-fw a { display: inline-flex; align-items: center; gap: .35em; min-height: 32px; color: var(--ink, #1c2433); text-decoration-thickness: 1px; text-underline-offset: .2em; }
 
 /* Short items (market figures, overheard quotes, letters) are compact cards: a small square picture
    beside the heading, the text under it. Tap the picture to see it whole. */
@@ -308,7 +311,7 @@
  .ck-body .edition-plate.ck-d.spot figcaption { font-size: .8rem; }
  .ck-story .edition-plate.wide, .ck-story .edition-plate.wide.beside { margin-inline: 0; }
 
- /* Short opinion pieces (the Four Benches) sit two to a row. */
+ /* Short opinion pieces sit two to a row. */
  .ck-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.3rem 2.6rem; margin: 1.3rem 0 .4rem; padding-top: 1rem; border-top: 1px solid var(--hair); }
  .ck-pair .ck-body { max-width: none; }
  .ck-pair .ck-body.ck-cols { columns: auto; }

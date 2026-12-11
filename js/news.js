@@ -1,6 +1,6 @@
 // The news desk: a compact dated index and a separate, section-by-section Cedent reader.
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
-import {renderFolio} from "./cedent-folio.js?v=9b55729bcf";
+import {renderFolio} from "./cedent-folio.js?v=bb4b9b0c11";
 
 import {issuePictures, pictureCardHTML, setupPictureCard} from "./cedent-pictures.js?v=b8268fa5bd";
 import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=4b47739a59";
@@ -50,7 +50,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=3ac50ba752`, {cache: "no-cache"}).then(response => { // stamp:news-data
+    cache.set(path, fetch(`${path}?v=99ab9131a3`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -423,7 +423,7 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
       if (end < group.length) html += ckStoryHTML(group.slice(end), plates, stories++ === 0);
       i++;
     } else {
-      // Short opinion pieces with no pictures (the Four Benches) are set two to a row on a desktop.
+      // Short opinion pieces with no pictures are set two to a row on a desktop.
       let j = i;
       while (j < groups.length && pairable(groups[j])) j++;
       if (j - i >= 2) {
@@ -469,7 +469,10 @@ function ckStoryHTML(group, plates, first) {
   const wide = body.some(([index]) => plates[index] && (plates[index].wide || plates[index].preview));
   const cols = !body.some(([, block]) => block.t === "table") && (text > 650 || ((wide || leadAt !== undefined) && text > 250));
   const bodyHTML = (leadAt === undefined ? "" : issuePlate({ ...plates[leadAt], only: "ck-d" })) + spots.map(index => issuePlate({ ...plates[index], only: "ck-d" })).join("") + blockRunHTML(body, plates, true);
-  return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div></section>`;
+  // A main story tagged with its Frameworks id ends with a link to the eight readings of it there.
+  const fw = group.map(([, block]) => block.fw).find(Boolean);
+  const fwHTML = fw ? `<p class="ck-fw"><a href="#news/frameworks/${encodeURIComponent(fw)}">How eight schools of thought read this story, in Frameworks <span aria-hidden="true">→</span></a></p>` : "";
+  return `<section class="ck-story${leadAt === undefined ? "" : " ck-has-lead"}"><div class="ck-head">${firstPlate(headHTML, first)}</div><div class="ck-body${cols ? " ck-cols" : ""}">${leadAt === undefined && !/edition-plate[^"]*ck-first/.test(headHTML) ? firstPlate(bodyHTML, first) : bodyHTML}</div>${fwHTML}</section>`;
 }
 // The first picture a phone shows in a section's first story runs the full column width (cedent-blocks.css).
 function firstPlate(html, first) {
