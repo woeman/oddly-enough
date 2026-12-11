@@ -354,7 +354,7 @@
       css.rel = "stylesheet";
       css.href = "./uplink/uplink.css?v=5aec941161";
       document.head.append(css);
-      uplinkLoading = import("./uplink/boot.js?v=d4848d8164").then(m => m.boot($("#view-work")));
+      uplinkLoading = import("./uplink/boot.js?v=eec59cb2c9").then(m => m.boot($("#view-work")));
     }
     try { await uplinkLoading; } catch (error) { uplinkLoading = null; throw error; }
     window.OddlyUplink.show(rest);
