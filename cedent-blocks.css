@@ -140,6 +140,8 @@
 .ck-back-box p, .ck-back-box dd { margin: 0 0 .55em; font-size: .95em; }
 .ck-back-box dt { font-weight: 700; }
 .ck-back-box dd { margin-left: 0; }
+.ck-back-notes { list-style: none; margin: 0; padding: 0; }
+.ck-back-notes li { margin: 0 0 .55em; font-size: .95em; }
 .ck-back-years { font-weight: 400; font-size: .85em; color: var(--ink-2, #424d62); }
 .ck-board { width: 100%; border-collapse: collapse; font-size: .88em; }
 .ck-board th { text-align: left; font: 700 .68rem/1.2 var(--label); letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid var(--rule); padding: .2em .3em; }
@@ -348,7 +350,9 @@
  /* The Back Pages: three boxes across, the mock board two columns wide. */
  .ck-back-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 2.2rem; align-items: start; }
  .ck-back-board { grid-column: span 2; }
- .ck-back-terms { grid-column: 1 / -1; }
+ .ck-back-terms, .ck-back-accounts { grid-column: 1 / -1; }
+ .ck-back-notes { columns: 3; column-gap: 2.2rem; }
+ .ck-back-notes li { break-inside: avoid; }
  .ck-back-terms dl { columns: 3; column-gap: 2.2rem; margin: 0; }
  .ck-back-terms :is(dt, dd) { break-inside: avoid; }
  .ck-back-terms dt { break-after: avoid; }
