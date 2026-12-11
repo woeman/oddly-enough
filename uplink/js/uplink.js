@@ -112,7 +112,9 @@ function chartSVG([vals, labels, title]) {
 
 // Uplink's own picture for a post (img: and alt: in uplink.txt)
 function postPicHTML(post) {
-  return `<figure class="up-photo"><img src="${esc(url(post.img))}" alt="${esc(post.alt || '')}" loading="lazy" decoding="async" width="720" height="720"></figure>`;
+  // Square by default; a post with w and h (a poster, say) keeps its own shape so nothing is cropped.
+  const sized = post.w && post.h;
+  return `<figure class="up-photo"${sized ? ` style="aspect-ratio:${+post.w}/${+post.h}"` : ''}><img src="${esc(url(post.img))}" alt="${esc(post.alt || '')}" loading="lazy" decoding="async" width="${sized ? +post.w : 720}" height="${sized ? +post.h : 720}"></figure>`;
 }
 
 function mediaHTML(post, p) {
