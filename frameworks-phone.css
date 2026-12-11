@@ -272,6 +272,7 @@
   /* The deep read in one column, as on the phone (news.css sets two columns above 860px). */
   #newsView[data-news-view="frameworks"] .fw-deep { grid-template-columns:minmax(0,1fr); }
   #newsView[data-news-view="frameworks"] :is(.fw-deep > *, .fw-concepts, .fw-sources) { grid-column:1; grid-row:auto; position:static; }
+  #newsView[data-news-view="frameworks"] :is(.fw-deep-body p, .fw-tell p) { max-width:none; }
 
   /* Type a step up from the phone */
   #newsView .pf-story b { font-size:1.5rem; }
