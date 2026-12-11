@@ -2,6 +2,7 @@
 // Publication dates are archive metadata. They are never inferred from the visitor's clock.
 import {renderFolio} from "./cedent-folio.js?v=3a3d69367b";
 
+import {artReelHTML, setupArtReel} from "./art-reel.js?v=0";
 import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=164e9f84cc";
 
 const cache = new Map();
@@ -269,6 +270,7 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   if (state.date !== "all" && !dates.includes(state.date)) state.date = "all";
   view.innerHTML = `<div class="news-desk">
     <div class="desk-banner" data-art-slot="news-dashboard-banner" data-art-size="1600x300" data-art-brief="Engraved newsroom banner in the Cedent etching style: compositors, a ticker tape, a rate chart pinned to the wall" aria-hidden="true"></div><header class="desk-dateline"><h1>Dashboard</h1><time datetime="${esc(dates[0] || "")}">${esc(dateLabel(dates[0]))}</time></header>
+    ${artReelHTML({cedentHref: latest ? `#news/cedent/${encodeURIComponent(latest.id)}` : "#news"})}
     <section class="news-dashboard desk-front" aria-label="Latest edition and headlines">
       ${latest ? teaserHTML(latest, ced, desk, current) : ""}
       ${railHTML(railItems(latest, stories, records))}
@@ -285,6 +287,7 @@ function showDashboard(view, news, ced, satire, desk, extra) {
   </div>`;
   view.querySelector("edition-figures")?.setup(desk.metrics, desk.charts, stories);
   sinceThePaper(view);
+  setupArtReel(view);
   if (latest && current) setupLeadRotator(view, desk, latest, `#news/cedent/${encodeURIComponent(latest.id)}`);
   addTabs(view, "dashboard");
   const form = view.querySelector(".news-filters");
