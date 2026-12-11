@@ -302,14 +302,18 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const start = lensState.position[memoryKey] ?? Math.max(0, focusIndex);
     const fit = entry?.fit;
     const sharp = sharpestKey(def, entry);
+    // Phones flame every thinker the takeaway names, and cross swords where two of them are sparring partners.
+    const hot = new Set(def.id === "prism" ? def.positions.map(p => p.key).filter(k => k === sharp || new RegExp(`\\b${k}\\b`).test(entry?.takeaway || "")) : []);
+    const clash = new Set([...hot].filter(k => hot.has(entry?.cards?.[k]?.spar)));
+    const marks = key => (hot.has(key) && key !== sharp && !clash.has(key) ? `<span class="pill-hot">${fitIcon("blazing")}</span>` : "") + (clash.has(key) ? '<span class="pill-clash" title="Competing views" aria-label="competing views">⚔️</span>' : "");
     view.innerHTML = `<section class="desk-work frameworks-page">
       <div class="fw-bar">
-        <details class="fw-howto"><summary aria-label="How Frameworks works"><span aria-hidden="true">i</span></summary><ol><li><b>Pick a story</b> from the top row. ⚡ gives the whole story in brief.</li><li><b>Pick a lens.</b> ${fitIcon("blazing")} marks the lenses that fit this story best, so start on the left.</li><li><b>Tap a thinker or position</b> on the picture or the buttons to read their take. ＋ opens the full version.</li></ol></details>
         <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}" title="${escape(s.title)}"${s.id === story.id ? ' aria-current="page"' : ""}><span class="fw-story-full">${escape(s.title)}</span><span class="fw-story-short" aria-hidden="true">${escape(shortName(s))}</span></a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
+        <details class="fw-story-more"><summary aria-label="All stories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></summary><div>${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}><b>${escape(shortName(s))}</b> ${escape(s.title)}</a>`).join("")}</div></details>
         <div class="fw-lens-row"><nav class="fw-lenses" aria-label="Frameworks">${defs.map(d => {
           const e = readingFor(story, d.id), c = coverage(story, d), level = e?.fit?.level;
           return `<a href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}${level ? ` class="lens-${level}" title="${escape(FIT[level]?.[0] || "")}: ${escape(e.fit.reason || "")}"` : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[d.id] || ""}</svg><strong>${escape(d.name)}</strong>${level ? fitIcon(level) : ""}${level === "frosted" ? '<span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>' : ""}${c.written < c.total ? `<em class="fw-gap" title="${c.total - c.written} readings not written">${c.written}/${c.total}</em>` : ""}</a>`;
-        }).join("")}</nav>${story.tldr ? `<button type="button" class="tldr-bolt fw-lens-more" data-tldr="${escape(story.id)}" aria-label="Every lens in brief"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button>` : ""}</div>
+        }).join("")}</nav>${story.tldr ? `<button type="button" class="tldr-bolt fw-lens-more" data-tldr="${escape(story.id)}" aria-label="Every lens in brief"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>` : ""}</div>
         <p class="fw-legend"><span>${fitIcon("blazing")}<b>Blazing</b> goes to the heart of the story</span> <span>${fitIcon("smouldering")}<b>Smouldering</b> useful but secondary</span> <span>${fitIcon("frosted")}<b>Frosted</b> a stretch</span></p>
       </div>
       ${story.tldr ? verdictStrip(story, def) : ""}
@@ -321,10 +325,10 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
           ${fit ? `<p class="lens-fit fit-${escape(fit.level)}">${fitIcon(fit.level)}<span><b>${escape(FIT[fit.level]?.[0] || fit.level)}</b> · ${escape(fit.reason)}</span></p>` : ""}
         </div>
         <div class="lens-copy">
-          <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
+          <div class="fw-eyebrow-row"><p class="news-eyebrow">${escape(def.name)} · ${escape(def.subtitle)}</p>${def.how ? `<details class="fw-info"><summary aria-label="How the ${escape(def.name)} lens works"><span aria-hidden="true">i</span></summary><div><p class="fw-info-steps-title"><b>Using Frameworks</b></p><ol class="fw-info-steps"><li><b>Pick a story</b> from the top row. ⚡ gives the whole story in brief.</li><li><b>Pick a lens.</b> ${fitIcon("blazing")} marks the lenses that fit this story best, so start on the left.</li><li><b>Tap a thinker or position</b> on the picture or the buttons to read their take. ＋ opens the full version.</li></ol><p><b>How it works.</b> ${escape(def.how)}</p><p><b>What it’s for.</b> ${escape(def.use)}</p><p class="fw-info-fit">${fitIcon("blazing")} Blazing, ${fitIcon("smouldering")} smouldering and ${fitIcon("frosted")} frosted mark how well each lens fits this story. ◆ marks a concept: tap it for where the idea comes from.</p></div></details>` : ""}</div>
           <h2 id="lensTitle" class="fw-story-title">${escape(story.title)}${story.tldr ? ` <button type="button" class="tldr-bolt tldr-bolt-title" data-tldr="${escape(story.id)}" aria-label="TL;DR: ${escape(story.title)}" title="TL;DR">⚡<span>TL;DR</span></button>` : ""}</h2>
           ${entry ? "" : `<p class="fw-missing" role="note">The ${escape(def.name)} reading for this story hasn’t been written yet, so you’re seeing the guiding questions.</p>`}
-          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span></button>`).join("")}${def.id === "prism" && entry?.takeaway ? '<button type="button" data-point="fusion" class="fw-fusion" aria-pressed="false" title="All seven thinkers at once"><span>Fusion</span></button>' : ""}</div>
+          <div class="lens-points" role="group" aria-label="${escape(def.subtitle)}">${def.positions.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="${i === start}"${p.key === sharp ? ` class="is-sharp" title="Sharpest on this story"` : ""}>${p.key === sharp ? fitIcon("blazing") : ""}<span>${escape(p.key)}</span>${marks(p.key)}</button>`).join("")}${def.id === "prism" && entry?.takeaway ? '<button type="button" data-point="fusion" class="fw-fusion" aria-pressed="false" title="All seven thinkers at once"><span>Fusion</span></button>' : ""}</div>
           <div class="lens-reading" aria-live="polite"></div>
         </div>
       </section>
@@ -332,6 +336,10 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     </section>`;
     addTabs(view, "frameworks");
     const stage = view.querySelector(".lens-stage"), deep = view.querySelector(".fw-deep");
+    stage.querySelectorAll(".fo-prism .fo-part, .fo-svg .fo-part").forEach(part => {
+      const key = def.positions[Number(part.dataset.point)]?.key, label = part.querySelector(".fo-ray-label");
+      if (label && (hot.has(key) || clash.has(key))) label.insertAdjacentHTML("beforeend", `<tspan class="fo-hot-mark"> ${clash.has(key) ? "⚔️" : "🔥"}</tspan>`);
+    });
     const select = index => {
       const position = def.positions[index];
       lensState.position[memoryKey] = index;

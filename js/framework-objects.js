@@ -52,11 +52,13 @@ function prism(def, data) {
       <stop offset="0" stop-color="var(--chart-paper)"/><stop offset=".45" stop-color="var(--glass-light)"/><stop offset="1" stop-color="var(--glass-shadow)"/>
     </linearGradient>
     <linearGradient id="foCrystal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#dcecf6" stop-opacity=".8"/><stop offset=".7" stop-color="#b9cde8" stop-opacity=".75"/><stop offset="1" stop-color="#d9c8ec" stop-opacity=".85"/></linearGradient>
+    <linearGradient id="foFan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0473f"/><stop offset=".18" stop-color="#f08a2c"/><stop offset=".34" stop-color="#f3d23a"/><stop offset=".5" stop-color="#53b36a"/><stop offset=".66" stop-color="#3a9ad6"/><stop offset=".83" stop-color="#5a5fc8"/><stop offset="1" stop-color="#9a5ac0"/></linearGradient>
     <linearGradient id="foCrystalSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb6d4"/><stop offset="1" stop-color="#6f86a9"/></linearGradient></defs>
     <path d="M6 140L110 124" class="fo-beam" pathLength="100"/>
     <path d="M140 40l14 -9 60 166 -14 9Z" class="fo-glass-side"/>
     <path d="M${apex}L${base[1]}L${base[0]}Z" class="fo-glass" fill="url(#foGlass)"/>
     <path d="M138 61l-14 38m9-10-5 14M153 47l47 130" class="fo-glass-highlight"/>
+    <path class="fo-fan" d="M170 124L252 14V232Z" fill="url(#foFan)"/>
     <g class="fo-crystal">
       <path d="M140 40l14 -9 60 166 -14 9Z" fill="url(#foCrystalSide)" class="fo-crystal-side"/>
       <path d="M140 40L200 206L80 206Z" fill="url(#foCrystal)" class="fo-crystal-face"/>
