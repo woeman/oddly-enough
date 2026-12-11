@@ -2,10 +2,10 @@ import { esc } from './js/util.js';
 
 const sections = ['signal', 'swap-orbit', 'drift'];
 
-function picture(item) {
+function picture(item, index) {
   const src = esc(item.src);
   const responsive = item.thumb
-    ? `srcset="${esc(item.thumb)} 480w, ${src} ${item.width}w" sizes="(max-width: 640px) 45vw, 295px"`
+    ? `srcset="${esc(item.thumb)} 480w, ${src} ${item.width}w" sizes="(max-width: 640px) ${index === 0 ? '94vw' : '45vw'}, 295px"`
     : '';
   return `<a href="${src}" target="_blank" rel="noopener"><img src="${esc(item.thumb || item.src)}" ${responsive} alt="${esc(item.alt)}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async"></a>`;
 }

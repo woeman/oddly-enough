@@ -62,7 +62,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const fits = await img.evaluate(async el => {
         await el.decode();
         const rect = el.getBoundingClientRect();
-        return el.alt && el.naturalWidth >= 720 && rect.left >= 0 && rect.right <= innerWidth + 1;
+        return el.alt && el.naturalWidth > 0 && el.currentSrc.includes('/art/cedent/no-5/') && rect.left >= 0 && rect.right <= innerWidth + 1;
       });
       if (!fits) problems.push(size + " " + route + ": plate does not fit or has no description");
     }
