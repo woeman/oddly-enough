@@ -1088,8 +1088,8 @@
        "The Smart Energy Council and the Property Council statements are the opening moves towards this cell. Whether Treasury moves into it will be visible in the next budget, when carve-outs either appear or do not."
       ],
       "Both defect": [
-       "Treasury cuts, the lobbies campaign, and each blames the other. Savings are announced, then eroded by carve-outs, delays and reprofiling. In this matrix that is the {{nash-equilibrium|Nash equilibrium}}: given what the other side does, neither gains by changing its own move, though both would prefer the cooperative cell.",
-       "This is the usual outcome, and the budget’s back-loading makes it more likely: savings scheduled for 2028-29 and 2029-30 give the lobbies years to campaign. Only a binding rule, which neither side controls, would move the game out of this cell."
+       "This is the cell budgets tend to settle in. Savings are announced, then eroded by carve-outs, delays and reprofiling. In this matrix that is the {{nash-equilibrium|Nash equilibrium}}: given what the other side does, neither gains by changing its own move, though both would prefer the cooperative cell.",
+       "The budget’s back-loading makes it likelier still: savings scheduled for 2028-29 and 2029-30 give the lobbies years to campaign. Only a binding rule, which neither side controls, would move the game out of this cell."
       ]
      }
     },
@@ -1592,7 +1592,7 @@
      "takeaway": "The anchor is a quiet year. Prices are set as if the weather has been tamed, and the weather has made no such promise.",
      "deep": {
       "Anchoring": [
-       "The quiet year is the anchor. An 81.8% combined ratio sets expectations that a typical year, near 90%, will not meet. Buyers anchored on the benign year demand cuts; sellers anchored on three hard years resist them. Both are adjusting from the most recent number, not from the long-run average.",
+       "The quiet year is the anchor. The 81.8% combined ratio of the first nine months has become the reference point, though a typical catastrophe year runs nearer 90%. Buyers anchored on the benign year demand cuts; sellers anchored on three hard years resist them. Both are adjusting from the most recent number, not from the long-run average.",
        "Rate on line is a second anchor. A top layer priced at 4–8% looks expensive after a year in which it did not pay, and a 20% cut feels like a correction rather than a bet."
       ],
       "Loss aversion": [
@@ -2070,7 +2070,7 @@
      "takeaway": "The vivid breach gets the headlines; the dull patch gets the result. Spend on the second before the first arrives.",
      "deep": {
       "Anchoring": [
-       "The 18,395 figure and the Sunday countdown anchor attention. The roughly 70,000 Bunnings records and about 10,000 Crown guests get less of it, because their breaches carry no deadline. A number with a clock attached feels larger than a bigger number without one.",
+       "Attention fixes on the number with a clock attached: 18,395 client IDs and a Sunday deadline. The roughly 70,000 Bunnings records and about 10,000 Crown guests get less of it, because their breaches carry no deadline. A number with a clock attached feels larger than a bigger number without one.",
        "For firms, the anchor is last year’s security budget. Spending is set by adjusting from what was spent before, not by asking what an attacker would need to be stopped."
       ],
       "Loss aversion": [
@@ -2082,7 +2082,7 @@
        "Herding also shapes disclosure. When only one ASX 200 company discloses its cyber spend, the others have little reason to be first. The herd sets the norm, and the norm is silence."
       ],
       "Availability": [
-       "A countdown clock on patients’ data is vivid and memorable; a line item for patching is not. Boards fund what they can picture, which is how a newly patched flaw can still be exploited across hundreds of servers.",
+       "Boards fund what they can picture. A ransom countdown is easy to picture; a patching schedule is not, which is how a newly patched flaw can still be exploited across hundreds of servers.",
        "Cass Sunstein’s {{probability-neglect|probability neglect}} adds a twist: when an outcome is emotionally vivid, people respond to the possibility rather than the probability. That can push firms to over-react after a breach and under-prepare before one."
       ]
      }

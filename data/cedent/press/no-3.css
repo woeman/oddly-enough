@@ -860,3 +860,8 @@ details.jfold[open]>summary .j-fold{display:inline}
 
 .agate-list .nm{flex:0 1 auto;min-width:0}
 @media print{details.jfold>summary{display:none}details.jfold::details-content{content-visibility:visible;display:contents}}
+
+/* The sprite URL resolves from this issue stylesheet, like its other press art. */
+#p6 .plate .strip {
+  --strip: url("../../../art/cedent/original-strip-3.webp");
+}
