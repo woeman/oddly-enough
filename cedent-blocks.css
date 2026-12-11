@@ -23,6 +23,10 @@
 .edition-plate img { display: block; --cap: 22rem; aspect-ratio: var(--w, 4) / var(--h, 3); width: min(100%, calc(var(--cap) * var(--w, 4) / var(--h, 3))); height: auto; margin-inline: auto; }
 .edition-plate.wide img { --cap: 29rem; }
 .edition-plate figcaption { font: italic .86rem/1.4 var(--serif); margin-top: .45rem; }
+/* A story's lead (title) picture runs the full width of the story column under its headline, in the thin
+   engraved double frame: a hairline round the picture and a second rule just outside it. */
+.block-edition .edition-plate.lead { clear: both; margin: 1.1rem 0 1.5rem; }
+.block-edition .ck-story .edition-plate.lead img, .block-edition .edition-plate.lead img { width: calc(100% - 12px); max-width: none; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 5px; }
 .ck-table { overflow-x: auto; }
 /* A small plate that leads straight into a table sits centred above it rather than squeezing it. */
 .ck-table table { border-collapse: collapse; width: 100%; }
@@ -186,6 +190,8 @@
     headline and the summary, framed like a front-page plate. */
  .block-edition > .ck-story:first-child .edition-plate:first-of-type img { --cap: 40rem; width: calc(100% - 12px); }
  .block-edition > .ck-story:first-child .edition-plate:first-of-type { margin: .9rem 0 1.2rem; }
+ .block-edition .ck-story .edition-plate.lead img { --cap: 40rem; width: calc(100% - 12px); }
+ .block-edition .ck-story .edition-plate.lead { margin: .9rem 0 1.2rem; }
  /* Tables of figures: a little smaller, so each rate stays on one line. */
  .ck-table table { font-size: .9em; }
  .ck-table :is(td,th) { padding: .35em .3em; }

@@ -173,6 +173,14 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       }).catch(() => null);
       if (lead && (lead[0] < lead[1] * .9 || lead[2] !== "solid")) problems.push(`${size} ${route}: the lead picture is not a full-width framed plate (${Math.round(lead[0])} of ${Math.round(lead[1])}px, outline ${lead[2]})`);
     }
+    // Each story's lead (title) picture runs the width of its story, framed, on a desktop and a phone.
+    const leads = await folio.locator(".edition-plate.lead").evaluateAll(figs => figs.map(fig => {
+      const img = fig.querySelector("img"), story = fig.closest(".ck-story") || fig.parentElement;
+      return [img.getBoundingClientRect().width, story.getBoundingClientRect().width, getComputedStyle(img).outlineStyle, img.getAttribute("src")];
+    }));
+    for (const [w, of, outline, src] of leads)
+      if (w < of * .9 || outline !== "solid") problems.push(`${size} ${route}: lead picture ${src} is not full width in its frame (${Math.round(w)} of ${Math.round(of)}px, outline ${outline})`);
+    if (pageNo === 1 && leads.length !== 6) problems.push(`${size} ${route}: expected 6 lead pictures on the front page, found ${leads.length}`);
     const cardArt = await folio.locator(".ck-brief").evaluateAll(cards => cards.filter(card => !card.querySelector(":scope > .ck-brief-head > .edition-plate")).length);
     if (cardArt) problems.push(`${size} ${route}: ${cardArt} card(s) do not open with their picture`);
     await folio.locator("img").evaluateAll(async images => {

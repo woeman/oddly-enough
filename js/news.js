@@ -336,6 +336,8 @@ function issuePlate(plate, caption = "", beside = false) {
     const src = esc(plate.src), preview = esc(plate.preview);
     return `<figure class="edition-plate wide"><a href="${src}" target="_blank" rel="noopener"><img src="${preview}" srcset="${preview} 720w, ${src} ${plate.width}w" sizes="(max-width: 760px) 94vw, 720px" width="${plate.width}" height="${plate.height}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}" loading="lazy" decoding="async"></a></figure>`;
   }
+  // A lead plate is a story's title picture: full column width under the headline, in a thin double frame.
+  if (plate.lead) return `<figure class="edition-plate lead"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" style="--w:${Number(plate.width) || 16};--h:${Number(plate.height) || 9}" alt="${esc(plate.alt)}" decoding="async">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
   return `<figure class="edition-plate ${plate.wide ? "wide" : "spot"}${beside ? " beside" : ""}"><img src="${esc(plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" style="--w:${Number(plate.width) || 4};--h:${Number(plate.height) || 3}" alt="${esc(plate.alt)}">${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
 }
 
@@ -361,7 +363,7 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
   const brief = group => {
     const art = group.filter(([index]) => plates[index]);
     const text = group.map(([, block]) => block.x || "").join(" ").replace(/<[^>]+>/g, "");
-    return art.length === 1 && !plates[art[0][0]].wide && !plates[art[0][0]].preview && text.length <= 700 &&
+    return art.length === 1 && !plates[art[0][0]].wide && !plates[art[0][0]].preview && !plates[art[0][0]].lead && text.length <= 700 &&
       !group.some(([, block]) => ["h3", "table", "art"].includes(block.t));
   };
   // A section banner (an h2 that introduces the next kicker or headline) stays in the reading column.
@@ -378,7 +380,7 @@ function blocksHTML(blocks, plates = null, mailbag = "") {
     return `<section class="ck-brief${small ? "" : " ck-wide"}"><div class="ck-brief-head">${issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
   };
   // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
-  const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview) &&
+  const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview && !plates[index].lead) &&
     !groups[i].some(([, block]) => ["h3", "art"].includes(block.t) || colophon(block)) && groups[i][0][1].t !== "k");
   // Market figures first, then the satire (overheard quotes, letters, laments), each as its own set of cards.
   const market = group => {

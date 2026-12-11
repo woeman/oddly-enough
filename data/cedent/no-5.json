@@ -519,6 +519,13 @@
    ],
    "plates": {
     "1": {
+     "src": "art/cedent/lead-bank/lead-markets-crash.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: traders in top hats tumble down a grand marble staircase in a storm of loose papers and banknotes.",
+     "lead": true
+    },
+    "3": {
      "src": "art/cedent/no-5/p1-b1.webp",
      "width": 508,
      "height": 508,
@@ -545,6 +552,13 @@
      "height": 508,
      "alt": "A crowned chip merchant peers through a jeweller’s loupe at a stack of circular promissory notes."
     },
+    "28": {
+     "src": "art/cedent/lead-bank/lead-government-budget.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: a flustered official in spectacles wobbles on a tightrope across a packed debating chamber, juggling money bags.",
+     "lead": true
+    },
     "31": {
      "src": "art/slots/cedent-05-myefo-couch.webp",
      "width": 560,
@@ -560,12 +574,26 @@
      "alt": "A tradeswoman studies her renewal letter on a suburban verandah. Across the solar-panelled roofs, a neighbour is up a ladder fixing his gutter.",
      "wide": true
     },
+    "40": {
+     "src": "art/cedent/lead-bank/lead-insurance-catastrophe.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: a grim gentleman in a top hat clutches a ledger and a broken umbrella as a storm lashes the seafront.",
+     "lead": true
+    },
     "43": {
      "src": "art/slots/cedent-05-reinsurers-sale.webp",
      "width": 860,
      "height": 645,
      "alt": "Three men in top hats pass along a lit bomb marked RISK. The last carries another on his back under a sign reading RETRO, and a small man labelled YOU stands behind him. Caption: The Chain of Custody.",
      "wide": true
+    },
+    "50": {
+     "src": "art/cedent/lead-bank/lead-inflation.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: giant blank price tags hang from the iron roof of a market hall, dwarfing a small shopper below.",
+     "lead": true
     },
     "53": {
      "src": "art/slots/cedent-05-cpi-tomato.webp",
@@ -575,10 +603,24 @@
      "wide": true
     },
     "59": {
+     "src": "art/cedent/lead-bank/lead-rates-rise.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: robed officials strain to turn a giant iron wheel among huge gears while a crowd below looks on.",
+     "lead": true
+    },
+    "61": {
      "src": "art/cedent/no-5/p1-b59.webp",
      "width": 508,
      "height": 508,
      "alt": "A Japanese yen coin faints onto a tiny chaise longue while two central bankers crank a giant interest-rate jack."
+    },
+    "64": {
+     "src": "art/cedent/lead-bank/lead-cyber-attack.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: clerks scramble up ladders around a towering filing cabinet in a vaulted hall as drawers fly open and papers scatter.",
+     "lead": true
     },
     "66": {
      "src": "art/slots/cedent-05-ransom-clock.webp",
