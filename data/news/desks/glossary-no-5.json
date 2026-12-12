@@ -1,0 +1,31 @@
+{
+  "about": "The day's glossary and quote for the NEWS dashboard. Each term is a phrase that appears in the stories of data/news/desk.json for the same edition; the definitions are the paper's own satirical opinion, not reporting. Shown only when \"edition\" matches desk.json.",
+  "edition": "no-5",
+  "glossary": [
+    {
+      "term": "complex circular financing arrangements",
+      "story": "margin-call",
+      "define": "A supplier lending to the customer who buys its goods, so that the revenue walks round the block and comes home calling itself demand. Treasury noticed, which is what officials do instead of being alarmed."
+    },
+    {
+      "term": "tough but necessary decisions",
+      "story": "myefo",
+      "define": "Savings found by cancelling things other people were relying on, announced by someone whose own pay is unaffected. “Tough” describes the recipient, “necessary” describes the press release, and $300m this year describes the courage."
+    },
+    {
+      "term": "benign natural catastrophe year",
+      "story": "renewals",
+      "define": "Twelve months in which the sky declined to fall on anyone. The reinsurers bank the profit as brilliance, hand back 15% as generosity, and file the next hurricane under surprise."
+    },
+    {
+      "term": "we take your privacy seriously",
+      "story": "cyber",
+      "define": "The sentence a company posts to patients after losing their data, thereby proving it was taken seriously, in the sense that somebody took it. Seriousness is not itemised in the cyber budget, which only one ASX 200 company will put a number on."
+    }
+  ],
+  "quote": {
+    "text": "Confidence is the one asset that cannot be audited, which is why it was pledged as collateral.",
+    "story": "margin-call",
+    "note": "Cedent No. 5 · The Crown, on animal spirits"
+  }
+}
