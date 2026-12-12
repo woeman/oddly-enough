@@ -106,7 +106,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/smith.webp"
         },
         {
           "key": "Marx",
@@ -174,7 +175,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/marx.webp"
         },
         {
           "key": "Keynes",
@@ -247,7 +249,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/keynes.webp"
         },
         {
           "key": "Hayek",
@@ -316,7 +319,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/hayek.webp"
         },
         {
           "key": "Friedman",
@@ -385,7 +389,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/friedman.webp"
         },
         {
           "key": "North",
@@ -453,7 +458,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/north.webp"
         },
         {
           "key": "Buchanan",
@@ -521,7 +527,8 @@
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
-          }
+          },
+          "portrait": "art/frameworks/thinkers/buchanan.webp"
         }
       ],
       "how": "Seven economists, each from a different school, each with one big idea. Every ray asks what that idea predicts about the story.",

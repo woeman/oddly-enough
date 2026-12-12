@@ -1460,3 +1460,13 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .fw-primer-body dd { margin: .15rem 0 0; line-height: 1.5; }
 #newsView .fw-primer-body ul { margin: 0; padding-left: 1.1rem; }
 #newsView .fw-primer-by { color: var(--news-muted); font: italic .85rem/1.4 Georgia, serif !important; }
+
+/* Thinker portraits (ChatGPT engravings, art/frameworks/thinkers/). Desktop only (1024px and up): below that
+   they stay hidden and, being lazy, are never fetched, so the phone layout is unchanged. */
+#newsView :is(.pf-portrait, .fw-primer-portrait) { display: none; }
+@media (min-width: 1024px) {
+  #newsView .pf-reading .pf-portrait { display: block; float: right; width: 104px; height: 104px; margin: 0 0 .5rem 1rem; border-radius: 50%; object-fit: cover; border: 2px solid var(--pf-brass, var(--news-amber)); }
+  #newsView .pf-reading .pf-deep-link { clear: right; }
+  #newsView .fw-primer-portrait { display: block; float: left; width: 160px; height: 160px; margin: .25rem 1.3rem .7rem 0; border: 1px solid var(--news-line); border-radius: 6px; }
+  #newsView .fw-primer-body h3 { clear: left; }
+}

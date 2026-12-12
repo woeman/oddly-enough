@@ -44,7 +44,7 @@ export const phoneTitle = (def, info) => `<div class="pf-title"><h2>${esc(def.na
 
 // Category label and title for the reading under the instrument.
 export function phoneHeading(def, position, data) {
-  if (position.school) return {cat: position.school, title: position.full || position.key, life: position.life};
+  if (position.school) return {cat: position.school, title: position.full || position.key, life: position.life, portrait: position.portrait};
   if (def.id === "game") return {cat: "Selected outcome", title: outcomeName(position.key, data)};
   if (def.id === "spectrum") return {cat: "Political position", title: position.key};
   if (def.id === "macro") return {cat: position.key + " · Illustrative scenario", title: position.question};
@@ -53,7 +53,7 @@ export function phoneHeading(def, position, data) {
 
 export function phoneReading({def, position, data, body, deepOpen, deepLabel}) {
   const h = phoneHeading(def, position, data);
-  return `<p class="pf-cat">${esc(h.cat)}</p><h3 class="pf-h">${esc(h.title)}${h.life ? ` <span>${esc(h.life)}</span>` : ""}</h3>${body}<button type="button" class="pf-deep-link" data-label="${esc(deepLabel)}" aria-expanded="${deepOpen}">${deepOpen ? "Hide" : "Read"} ${esc(deepLabel)} <span aria-hidden="true">→</span></button>`;
+  return `${h.portrait ? `<img class="pf-portrait" src="${esc(h.portrait)}" alt="" width="104" height="104" loading="lazy">` : ""}<p class="pf-cat">${esc(h.cat)}</p><h3 class="pf-h">${esc(h.title)}${h.life ? ` <span>${esc(h.life)}</span>` : ""}</h3>${body}<button type="button" class="pf-deep-link" data-label="${esc(deepLabel)}" aria-expanded="${deepOpen}">${deepOpen ? "Hide" : "Read"} ${esc(deepLabel)} <span aria-hidden="true">→</span></button>`;
 }
 
 const players = data => data?.players || [{name: "A", cooperate: "Cooperate", defect: "Act alone"}, {name: "B", cooperate: "Cooperate", defect: "Act alone"}];
