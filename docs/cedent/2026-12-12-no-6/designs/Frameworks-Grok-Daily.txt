@@ -1,0 +1,34 @@
+FRAMEWORKS  /  DAILY BULLETS  /  PROPOSED EDITORIAL BRIEF
+
+Use one approved Cedent story per run. Supply its id, article, reporting cutoff, sources and corrections, plus data/news/frameworks.json. This is a drafting format for review. The published reader and its current deep-read checks still expect the longer format. Never overwrite the live desk with this draft.
+
+For each position in the definitions file write three plain Australian English sentences, each at most 20 words. Use the same field names every day.
+
+• reading — What does this perspective see? Give the specific mechanism or choice. Hedge an inference.
+• evidence — Which dated, sourced fact actually supports that reading? Keep the unit, population and timing intact.
+• test — What observation could change the judgement? For a value judgement, identify the opposing principle or cost.
+
+Return one JSON object with storyId and lenses. Use each exact lens id, then each exact position key, then the three fields above. Give each lens a fit of blazing, smouldering or frosted, a one-sentence reason, and a list of source references from the supplied article. Reuse the original source identifiers. Make no new factual claims without a checked source. For a weak fit say what the evidence cannot resolve and what would be needed. Never make up a motive to fill a field.
+
+Apply these eight checks while writing.
+
+1. Spectrum. Name the priority, the action and who pays. Keep the middle positions in good faith. Label the two extreme positions as invented satire and identify the rhetorical tell separately.
+2. Prism. Use one recognisable concept from that thinker. Test its prediction against a rival thinker. Never invent quotations.
+3. Ethos. Identify the decision-maker, the party at risk and the strongest competing duty or consequence.
+4. Signal. Trace the event through a specific channel to an exposed party. Identify where transmission might stop.
+5. Macro. Name the economy, horizon and scale. Distinguish fiscal policy, monetary policy and a change in one price.
+6. Geopol. Separate an actor’s goal from its actual power. Name the constraint or approval still required.
+7. Game. Explain a feasible move and the incentive to switch while holding the other player’s choice fixed. Match the payoff matrix. Label hypothetical models.
+8. Behav. Identify the observed behaviour and the best ordinary explanation. Give a test that separates the two.
+
+Example of one position only, under lenses.behav.positions.Herding
+
+{
+  "reading": "Sydney investors may have copied Wall Street’s selling.",
+  "evidence": "The ASX 200 fell 2.44% on Friday after Thursday’s US sell-off.",
+  "test": "Did firms with little exposure to the same news fall just as sharply, then recover without fresh news?"
+}
+
+Check eight lenses and 32 positions against the supplied definitions. Keep the same level of uncertainty throughout. Remove repeated boilerplate. Preserve source links, diagrams and thinker biographies separately. Do not generate 32 daily essays. Ask for a separately commissioned long read only when the evidence warrants one. If a core fact cannot be verified, return HOLD and name the unresolved fact.
+
+Suggested display for review: show Reading first under the selected position. Expand Evidence and Test below it on tap. Keep longer historical readings accessible. The renderer, importer and checks need to recognise the new format before publication.
