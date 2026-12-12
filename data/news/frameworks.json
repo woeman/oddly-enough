@@ -225,7 +225,65 @@
           "school": "Public choice (Virginia School)",
           "tag": "Public choice · politics without romance",
           "emblem": "ballot",
-          "idea": "Politics without romance: officials and voters respond to incentives like everyone else."
+          "idea": "Politics without romance: officials and voters respond to incentives like everyone else.",
+          "primer": {
+            "read": [
+              "James Buchanan treated politics as a form of exchange rather than as a contest between public-spirited officials and selfish private actors. In The Calculus of Consent (1962), written with Gordon Tullock, he applied the tools of economic analysis to collective decision-making. Individuals, he argued, pursue their own interests in the voting booth and in the legislature just as they do in the market. The difference is that political choices are made under different rules and produce different external costs.",
+              "Markets, for Buchanan, coordinate activity through voluntary exchange. When property rights are clear and transaction costs are low, private agreements can internalise many externalities. Government enters when collective action can reduce the sum of decision-making costs and external costs below the level that pure private action would produce. The optimal voting rule is not fixed at simple majority; it depends on the issue. For decisions that impose high costs on the minority, a higher threshold of agreement is preferable. Buchanan and Tullock showed that rational individuals, uncertain about their future positions, would choose constitutional rules that protect them against exploitation. This constitutional stage is distinct from the ordinary politics that follows once the rules are set.",
+              "Voters, in this framework, are not omniscient guardians of the public interest. Information is costly, so most voters remain rationally ignorant about the details of policy. Organised groups that stand to gain concentrated benefits invest in lobbying, while the costs are spread thinly across taxpayers. Log-rolling, trading votes across issues, can produce packages of spending that no single majority would endorse on its merits. The result is a systematic bias toward larger government and toward programmes that redistribute toward well-organised constituencies. Buchanan and Richard Wagner later examined the fiscal consequences of this bias in Democracy in Deficit (1977), arguing that Keynesian ideas had removed earlier constraints on deficit finance and allowed politicians to spend without immediate tax increases.",
+              "Government itself is not a benevolent maximiser of social welfare. Bureaucrats seek larger budgets, legislators seek re-election, and interest groups seek rents. Buchanan called this “politics without romance.” In The Limits of Liberty (1975) he examined the constitutional contract that individuals would accept to escape the costs of anarchy while limiting the power of the protective and productive state. Once that contract is in place, ordinary politics operates inside its rules. When the rules are weak or can be changed too easily, the state expands beyond the functions individuals would have agreed to at the constitutional stage. The protective state enforces rights; the productive state supplies public goods; both must be constrained if liberty is to be preserved.",
+              "Crises, on this reading, often reveal the consequences of earlier constitutional choices. A fiscal crisis may result less from an unexpected shock than from the accumulation of deficit-financed spending that majorities found convenient in ordinary politics. A financial crisis may be deepened by regulations that protected particular industries or by monetary institutions that lacked credible constraints. Buchanan would look at whether the rules governing taxation, spending, and monetary policy were designed to bind future majorities or whether they left those majorities free to shift costs onto others. The absence of a balanced-budget rule, for example, allows current voters to enjoy benefits while postponing the tax burden."
+            ],
+            "markets": "Buchanan would read a week of share prices, oil moves, interest-rate changes and currency shifts as evidence about the stability of the rules that constrain government. A sharp equity decline after an election that promises higher spending would be seen as markets pricing the expected rise in future taxes or regulation. An oil-price spike that triggers new subsidies would illustrate concentrated benefits for producers and dispersed costs for consumers. Interest-rate cuts that accommodate larger deficits would signal the absence of binding fiscal or monetary constraints. Currency depreciation linked to rising public debt would be interpreted as a loss of confidence that current majorities will honour the intertemporal budget constraint. Across all four markets the focus remains on whether the constitutional rules still limit the ability of organised interests and politicians to shift costs onto others.",
+            "takeaway": "Politics is best understood as exchange under rules; government failure arises when those rules allow self-interested actors to impose costs on others.",
+            "concepts": [
+              {
+                "name": "Politics as exchange",
+                "gist": "Collective decisions analysed as agreements among self-interested individuals seeking mutual advantage.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "External costs",
+                "gist": "Costs imposed on individuals by collective decisions they oppose.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Log-rolling",
+                "gist": "Trading votes across issues, so that spending packages pass which no single majority would back on their merits.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Constitutional stage",
+                "gist": "The prior choice of rules under which ordinary politics will later operate.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Politics without romance",
+                "gist": "The rejection of the assumption that public officials systematically pursue the public interest.",
+                "work": "Politics without Romance (lecture)",
+                "year": "1979"
+              }
+            ],
+            "reading": [
+              {
+                "title": "The Calculus of Consent (with Gordon Tullock)",
+                "year": "1962"
+              },
+              {
+                "title": "The Limits of Liberty",
+                "year": "1975"
+              },
+              {
+                "title": "Democracy in Deficit (with Richard Wagner)",
+                "year": "1977"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         }
       ],
       "how": "Seven economists, each from a different school, each with one big idea. Every ray asks what that idea predicts about the story.",
