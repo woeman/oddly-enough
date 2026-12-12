@@ -218,7 +218,7 @@ class CedentFolio extends HTMLElement {
       const last = units[units.length - 1];
       const size = length(el);
       if (el.matches(".ck-mailbag, .ck-reading") && last) { last.push(el); continue; }
-      if (headed(el) && size < 60) { banner.push(el); continue; }
+      if ((headed(el) && size < 60) || el.matches(".ck-opener")) { banner.push(el); continue; }
       if (last && !banner.length && small(el) && !headed(el)) { last.push(el); continue; }
       if (last && !banner.length && chain && (small(el) || el.matches(".ck-briefs-figures")) &&
         last.reduce((sum, u) => sum + length(u), 0) + size < 1700) { last.push(el); chain = small(el); continue; }

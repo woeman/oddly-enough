@@ -12,6 +12,12 @@ That writes `art-briefs/no-N.md`: a table of every picture slot (fixed file name
 each picture's subject from Grok's ART note where there is one, otherwise from the story's kicker,
 headline, deck and first paragraph. Paste that box into ChatGPT as it stands.
 
+A full edition has about 40 slots: five main story pictures, a square for every market card (12 to
+15), every Shop Floor and Penthouse brief, the section heads, the satire and the Colophon. When the
+list is over 20 pictures, paste it in two goes (the first 20, then the rest) and ask ChatGPT for the
+same branch both times. A slot that already has its picture keeps its file name; a new slot never
+reuses a name that belongs to another picture.
+
 The prompt it makes always has this shape (the numbered list is filled in from the edition):
 
 ```text

@@ -45,7 +45,14 @@ ed.pages.forEach((page, pi) => {
     if (end < 0) end = blocks.length;
     if (kind !== "art" && blocks.slice(bi + 1, end).some(x => x.t === "art")) return;
     const has = j => plates[j] && existsSync(join(root, plates[j].src || "-"));
-    const done = kind === "art" ? has(bi) : Array.from({ length: Math.min(end, bi + 4) - bi }, (_, k) => bi + k).some(has) || has(bi - 1);
+    const near4 = kind === "art" ? [bi] : [...Array.from({ length: Math.min(end, bi + 4) - bi }, (_, k) => bi + k), bi - 1];
+    const hit = near4.find(has);
+    const done = hit !== undefined;
+    // A drawn slot keeps the file it already has (block numbers move when text is added); a new slot never
+    // takes the name of a file that exists for another picture.
+    let file = `art/cedent/no-${n}/p${pi + 1}-b${bi}.webp`;
+    if (done) file = plates[hit].src;
+    else for (let k = 2; existsSync(join(root, file)); k++) file = `art/cedent/no-${n}/p${pi + 1}-b${bi}-${k}.webp`;
     // what the picture is about: the ART note's scene, or the kicker, headline, deck and first paragraph
     const near = blocks.slice(Math.max(0, bi - 1), bi + 6);
     const kicker = plain(blocks[bi - 1]?.t === "k" ? blocks[bi - 1].x : "");
@@ -61,7 +68,7 @@ ed.pages.forEach((page, pi) => {
       title: kind === "art" ? plain(b.id) : kind === "note" ? "The Colophon" : head || "The Colophon",
       subject,
       caption: kind === "art" ? plain(b.x) : "",
-      file: `art/cedent/no-${n}/p${pi + 1}-b${bi}.webp`,
+      file,
       done,
     });
   });
