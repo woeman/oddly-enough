@@ -234,10 +234,13 @@ body.observatory .dock.modes .dock-more, #newsView .fw-bar .fw-story-short, #new
   #todayView .today-kicker { font-size:12px !important; }
 
   /* News dashboard: picture, headline, the paper, headline list and the figures. */
-  #newsView :is(.lead-rotator figcaption,.news-teaser > .news-eyebrow,.news-cedent-cta-kicker,.news-cedent-cta-meta,.news-rail-desc,.news-rail-item .news-eyebrow) { display:none; }
+  #newsView :is(.lead-rotator figcaption,.news-cedent-cta-kicker,.news-cedent-cta-meta,.news-rail-desc,.news-rail-item .news-eyebrow) { display:none; }
   #newsView .news-teaser h2 { font-size:19px !important; line-height:1.25; margin:.5rem 0; }
   #newsView .news-cedent-cta { padding:.6rem .9rem; }
   #newsView .news-rail-item { padding-block:.45rem; }
+  /* The headline list is part of the page on a phone, not a box that scrolls on its own; the date shows. */
+  #newsView .news-rail-list { max-height:none; overflow:visible; -webkit-mask-image:none; mask-image:none; padding-bottom:.3rem; }
+  #newsView .news-teaser > .news-eyebrow { margin:.35rem 0 0; font-size:11px; }
   #newsView[data-news-view="dashboard"]:not([data-phone-more="open"]) :is(.fig-chart,.fig-chart-caption,.fig-table,.figure-source,.fig-links,.fig-gauge-note,.news-glossary-wrap,.news-desk ~ section,.news-desk ~ *:not(.phone-more):not(.news-tabs)) { display:none; }
 }
 

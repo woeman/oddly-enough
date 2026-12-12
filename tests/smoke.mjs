@@ -118,7 +118,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const labels = await folio.locator(".ck-label").evaluateAll(els => els.length && els.every(el => getComputedStyle(el).display === "block"));
       if (!labels) problems.push(size + " " + route + ": Chaser and Sources labels run into their text");
       // A name on one line is no taller than one line of its row's other cells would allow.
-      const broken = await folio.locator(".ck-table tr > :first-child").evaluateAll(cells => cells.filter(cell => {
+      const broken = await folio.locator(".ck-table:not(.ck-prices) tr:not(.ck-group) > :first-child").evaluateAll(cells => cells.filter(cell => {
         const range = document.createRange(); range.selectNodeContents(cell);
         const rects = [...range.getClientRects()].filter(r => r.width > 1);
         // A second line starts below the bottom of the first; the raised ● sits within the first.
@@ -314,6 +314,20 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     const back = await folio.locator(".ck-turn-count").textContent().catch(() => "");
     if (!new RegExp("^" + total + " of " + total).test(back)) problems.push(`${size} ${route}: Previous from the next section did not open this section's last story (${back})`);
     await folio.screenshot({path: join(SHOTS, size + "-cedent-paged.png")});
+    // The Closing Bell's price table fits the screen without scrolling sideways, and its group labels run across it.
+    await page.evaluate(() => localStorage.setItem("cedent-read-mode", "scroll"));
+    route = "#news/cedent/no-6/3";
+    await page.goto(base + route);
+    await folio.locator(".folio-pager span").filter({hasText: "3 / 3"}).waitFor();
+    const fit = await folio.locator(".ck-prices").evaluateAll(tables => tables.map(t => [t.scrollWidth, t.clientWidth, t.querySelectorAll("tr.ck-group").length]));
+    if (!fit.length || fit.some(([wide, room]) => wide > room + 1) || !fit[0][2]) problems.push(`${size} ${route}: the price table does not fit the screen or lost its group labels (${JSON.stringify(fit)})`);
+    // Every market card on the front page has a picture: no empty frames.
+    route = "#news/cedent/no-6/1";
+    await page.goto(base + route);
+    await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    const bare = await folio.locator(".ck-briefs-figures .ck-brief.ck-noart").evaluateAll(cards => cards.map(card => card.textContent.trim().slice(0, 20)));
+    if (bare.length) problems.push(`${size} ${route}: market card(s) without a picture: ${bare.join(" | ")}`);
+    await page.evaluate(() => localStorage.removeItem("cedent-read-mode"));
   }
   route = "#uplink";
   await page.goto(base + route);

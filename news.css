@@ -1288,6 +1288,10 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .news-rail-item { padding: .55rem .1rem .6rem; }
 #newsView .news-rail-headline { font-size: .98rem; }
 #newsView .news-rail-desc { display: block; margin-top: .2rem; color: var(--news-muted); font: italic .82rem/1.35 Georgia, serif; }
+/* Earlier stories sit under their own fold, after today's. */
+#newsView .news-rail-earlier-wrap { margin-top: .3rem; border-top: 1px solid var(--news-line); }
+#newsView .news-rail-earlier > summary { display: flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: .4rem .1rem; cursor: pointer; color: var(--news-amber); font: 650 10px/1.5 ui-monospace, "Courier New", monospace; letter-spacing: .13em; text-transform: uppercase; }
+#newsView .news-rail-earlier > ol { list-style: none; margin: 0; padding: 0; }
 /* One obvious way into the full paper */
 #newsView .desk-front .news-teaser h2 { margin-bottom: .9rem; }
 #newsView .news-cedent-cta {
