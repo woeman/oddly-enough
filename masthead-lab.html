@@ -15,7 +15,7 @@
   .seg button { min-height:34px; padding:0 11px; border:0; color:inherit; background:transparent; font:600 13px/1 system-ui,sans-serif; cursor:pointer; }
   .seg button[aria-pressed="true"] { color:#24262b; background:#f3ede2; }
   select { min-height:34px; border:1px solid #6b6a66; border-radius:7px; color:inherit; background:#24262b; font:600 13px system-ui,sans-serif; padding:0 8px; }
-  main { padding:14px; display:grid; gap:18px; }
+  main { padding:14px; display:grid; gap:18px; grid-template-columns:repeat(auto-fill,minmax(var(--card-min,300px),1fr)); align-items:start; }
   .mast { margin:0; padding:10px 10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); }
   .mast h2 { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:0 0 8px; font:600 18px/1.2 Georgia,serif; }
   .mast h2 small { font:500 12px/1.2 system-ui,sans-serif; color:var(--muted); }
@@ -27,7 +27,8 @@
   .frame iframe { position:absolute; top:0; left:0; border:0; transform-origin:0 0; pointer-events:none; }
   @media (max-width:760px) {
     main { padding:10px; }
-    .row { grid-template-columns:repeat(var(--cols,1),86%); overflow-x:auto; scroll-snap-type:x mandatory; }
+    main { grid-template-columns:minmax(0,1fr); }
+    .row { grid-template-columns:repeat(var(--cols,1),var(--col-w,86%)); overflow-x:auto; scroll-snap-type:x mandatory; }
     .shot { scroll-snap-align:start; }
   }
 </style></head>
@@ -83,6 +84,8 @@
       if (select) select.value = value;
     }
     observer.disconnect();
+    const single = state.feed !== 'all';
+    lab.style.setProperty('--card-min', !single ? '100%' : state.device === 'phone' ? '300px' : '560px');
     lab.textContent = '';
     const shown = state.feed === 'all' ? Object.keys(feeds) : [state.feed];
     for (const [id, name, note] of mastheads) {
@@ -93,10 +96,11 @@
       const row = document.createElement('div');
       row.className = 'row';
       row.style.setProperty('--cols', state.device === 'desktop' && shown.length > 1 ? 2 : shown.length);
+      if (shown.length === 1) row.style.setProperty('--col-w', '100%');
       for (const feed of shown) {
         const shot = document.createElement('figure');
         shot.className = 'shot';
-        shot.innerHTML = '<figcaption>'+feeds[feed]+'</figcaption><div class="frame"><iframe loading="lazy" tabindex="-1" title="'+name+' above '+feeds[feed]+'"></iframe></div>';
+        shot.innerHTML = '<figcaption>'+feeds[feed]+'</figcaption><div class="frame"><iframe loading="lazy" scrolling="no" tabindex="-1" title="'+name+' above '+feeds[feed]+'"></iframe></div>';
         shot.querySelector('iframe').src = url(id, feed);
         row.append(shot);
       }
