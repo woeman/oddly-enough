@@ -572,6 +572,104 @@ function storiesHTML(pages, section, id) {
   return `<nav class="ck-stories" aria-label="Stories in this edition"><details><summary><span class="ck-stories-label">Stories</span><span class="ck-stories-now">${esc(section.shortTitle || section.title)}</span></summary><ol class="ck-stories-list">${groups}</ol></details><a class="ck-resume" hidden></a></nav>`;
 }
 
+// A section's front page: the lead story, the prices, the other stories in short, a Frameworks example, a
+// quote and what else is in the section, each a tap away from the full story. An edition may write its own
+// front (page.front: short headlines, teasers, the lens example, dates to watch); without one, the front is
+// drawn from the section's own headlines, decks and pictures.
+function frontHTML(section, route) {
+  const blocks = section.blocks || [], plates = section.plates || {}, front = section.front || {};
+  const at = i => blocks[i] || {};
+  const plain = x => plainText(String(x || "").replace(/<span\b[^>]*class="real"[^>]*>●<\/span>/g, "").replace(/●/g, "")).replace(/&amp;/g, "&");
+  const head = x => plain(cleanHead(x)).replace(/\s+·\s.*$/, "").trim();
+  const firstSentence = x => (plain(x).match(/^.*?[.!?](?=\s|$)/) || [plain(x)])[0];
+  const link = i => `${route}/block-${i}" data-jump="block-${i}`;
+  const isHead = b => ["h2", "h3"].includes(b.t);
+  // The story that a heading starts runs to the next h2 or h3.
+  const span = i => { let j = i + 1; while (j < blocks.length && !isHead(blocks[j]) && blocks[j].t !== "k") j++; return [i, j]; };
+  const kickerOf = i => at(i - 1).t === "k" ? head(at(i - 1).x) : "";
+  const deckOf = i => { const [a, b] = span(i); for (let k = a + 1; k < b; k++) if (blocks[k].t === "deck") return blocks[k].x; return ""; };
+  const plateOf = (i, wide = true) => {
+    const [a, b] = span(i);
+    for (let k = a; k < b; k++) if (plates[k] && (wide || !plates[k].wide)) return [k, plates[k]];
+    for (let k = a; k < b; k++) if (plates[k]) return [k, plates[k]];
+    return [-1, null];
+  };
+  const img = (plate, cls, eager = false) => plate ? `<img class="${cls}" src="${esc(plate.preview || plate.src)}" width="${esc(plate.width)}" height="${esc(plate.height)}" alt="${esc(plate.alt || "")}"${eager ? "" : ' loading="lazy"'} decoding="async">` : "";
+  const used = new Set();
+  const stories = blocks.map((b, i) => [i, b]).filter(([, b]) => b.t === "h3");
+  const tiles = blocks.map((b, i) => [i, b]).filter(([i, b]) => b.t === "h2" && /class="real"/.test(b.x || "") && at(i + 1).t === "s");
+  let html = "";
+
+  // The lead.
+  const leadAt = front.lead?.block ?? (stories.find(([, b]) => b.fw) || blocks.map((b, i) => [i, b]).find(([i, b]) => isHead(b) && !tiles.some(([t]) => t === i)) || [])[0];
+  if (leadAt === undefined) return "";
+  used.add(leadAt);
+  const L = front.lead || {};
+  const [plateAt, leadPlate] = plateOf(leadAt);
+  const caption = L.caption ?? (at(plateAt).t === "art" ? plain(at(plateAt).x) : "");
+  const fw = at(leadAt).fw;
+  html += `<article class="ckf-lead"><div class="ckf-lead-copy"><p class="ckf-kicker">${esc(L.kicker || kickerOf(leadAt) || section.shortTitle || "")}</p><h2 class="ckf-lead-title">${esc(L.headline || head(at(leadAt).x))}</h2>${(L.deck || deckOf(leadAt)) ? `<p class="ckf-deck">${esc(L.deck || plain(deckOf(leadAt)))}</p>` : ""}<p class="ckf-actions"><a class="ckf-read" href="${link(leadAt)}">Read the story <span aria-hidden="true">→</span></a>${fw ? `<a class="ckf-fw" href="#news/frameworks/${encodeURIComponent(fw)}">Frameworks</a>` : ""}</p></div>${leadPlate ? `<figure class="ckf-lead-art">${img(leadPlate, "", true)}${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}</figure>` : ""}</article>`;
+
+  // Four prices.
+  const priceNames = front.prices || tiles.slice(0, 4).map(([, b]) => head(b.x));
+  const prices = priceNames.map(name => tiles.find(([, b]) => head(b.x).toLowerCase() === String(name).toLowerCase())).filter(Boolean);
+  if (prices.length) html += `<ul class="ckf-prices" aria-label="Prices at the close">${prices.map(([i, b]) => `<li><a href="${link(i)}"><span class="ckf-price-name">${esc(head(b.x))}</span> <span class="ckf-price">${String(at(i + 1).x || "").replace(/<(?!\/?span\b)[^>]+>/g, "")}</span></a></li>`).join("")}</ul>`;
+
+  // Elsewhere: the other stories, each in a line or two.
+  const elsewhere = front.elsewhere || stories.filter(([i, b]) => b.fw && i !== leadAt).slice(0, 4).map(([i]) => ({block: i}));
+  if (elsewhere.length) {
+    html += `<section class="ckf-elsewhere"><h2 class="ckf-rule">${esc(front.elsewhereTitle || (section.n === 1 ? "Elsewhere today" : "Also in the news"))}</h2><ol>${elsewhere.map(item => {
+      used.add(item.block);
+      const [, plate] = plateOf(item.block, false);
+      return `<li><a href="${link(item.block)}">${img(plate, "ckf-thumb")}<span class="ckf-kicker">${esc(item.kicker || kickerOf(item.block).split("·").pop().trim())}</span><span class="ckf-title">${esc(item.headline || head(at(item.block).x))}</span><span class="ckf-teaser">${esc(item.teaser || firstSentence(deckOf(item.block)))}</span></a></li>`;
+    }).join("")}</ol></section>`;
+  }
+
+  // A worked example, with its sums drawn as one bar.
+  if (front.sum) {
+    const S = front.sum, total = S.parts.reduce((sum, [, v]) => sum + Number(v), 0) || 1;
+    used.add(S.block);
+    const [, plate] = plateOf(S.block, false);
+    html += `<section class="ckf-sum"><a class="ckf-sum-copy" href="${link(S.block)}">${img(plate, "ckf-thumb")}<span class="ckf-kicker">${esc(S.kicker || "Worked example · illustrative")}</span><span class="ckf-title">${esc(S.title || head(at(S.block).x))}</span><span class="ckf-teaser">${esc(S.text || "")}</span></a><figure class="ckf-bar"><figcaption>${esc(S.caption || "")}</figcaption><div class="ckf-bar-track" role="img" aria-label="${esc(S.parts.map(([label, v]) => `${label} ${v}${S.unit || ""}`).join(", "))}">${S.parts.map(([label, v], k) => `<span class="ckf-bar-part ckf-p${k}" style="flex:${Number(v)}"></span>`).join("")}</div><ul class="ckf-bar-key">${S.parts.map(([label, v], k) => `<li><span class="ckf-dot ckf-p${k}"></span>${esc(label)} ${esc(S.prefix || "")}${esc(String(v))}${esc(S.unit || "")}</li>`).join("")}</ul>${S.ratio ? `<p class="ckf-bar-note">${esc(S.ratio)}</p>` : ""}</figure></section>`;
+  }
+
+  // A run of briefs: one featured, two more, and a count.
+  if (front.briefs) {
+    const B = front.briefs, items = B.items || [];
+    html += `<section class="ckf-briefs"><h2 class="ckf-rule">${esc(B.title || "Briefs")}${B.count ? `<a class="ckf-count" href="${link(B.block ?? items[0]?.block)}">${esc(String(B.count))} briefs</a>` : ""}</h2><ol>${items.map((item, k) => {
+      used.add(item.block);
+      const [, plate] = k === 0 ? plateOf(item.block, false) : [-1, null];
+      return `<li${k === 0 ? ' class="ckf-featured"' : ""}><a href="${link(item.block)}">${img(plate, "ckf-thumb")}<span class="ckf-kicker">${esc(item.kicker || "")}</span><span class="ckf-title">${esc(item.headline || head(at(item.block).x))}</span><span class="ckf-teaser">${esc(item.teaser || firstSentence(at(item.block + 1).x))}</span></a></li>`;
+    }).join("")}</ol></section>`;
+  }
+
+  // One Frameworks reading, set out as reading, evidence and test.
+  const lens = front.lens;
+  const quoteAt = front.quote?.block ?? blocks.findIndex((b, i) => b.t === "li" && /<q>/.test(b.x || "") && /overheard/i.test(blocks.slice(0, i).reverse().find(h => h.t === "h2")?.x || ""));
+  const quoteHead = quoteAt >= 0 ? [...blocks.keys()].slice(0, quoteAt).reverse().find(k => blocks[k].t === "h2") : undefined;
+  const quote = quoteAt >= 0 ? (() => {
+    used.add(quoteHead);
+    const q = String(at(quoteAt).x || "").match(/<q>([\s\S]*?)<\/q>/)?.[1] || at(quoteAt).x, who = String(at(quoteAt).x || "").match(/<span>([\s\S]*?)<\/span>/)?.[1] || "";
+    return `<figure class="ckf-quote"><a href="${link(quoteHead)}">${img(plates[quoteHead], "ckf-thumb")}<span class="ckf-kicker">${esc(head(at(quoteHead).x))}</span><blockquote>${esc(plain(q))}</blockquote>${who ? `<figcaption>${esc(plain(who).replace(/\s*·\s*invented$/, ""))}</figcaption>` : ""}</a></figure>`;
+  })() : "";
+  const lensHTML = lens ? `<section class="ckf-lens"><p class="ckf-kicker">${esc(lens.label || "Frameworks")}</p><h2 class="ckf-title">${esc(lens.question)}</h2><ul>${[["Reading", lens.reading], ["Evidence", lens.evidence], ["Test", lens.test]].filter(([, v]) => v).map(([k, v]) => `<li><b>${k}.</b> ${esc(v)}</li>`).join("")}</ul><a class="ckf-more" href="#news/frameworks/${encodeURIComponent(lens.story)}/${encodeURIComponent(lens.lens)}">Compare all eight lenses <span aria-hidden="true">→</span></a></section>` : "";
+  if (lensHTML || quote) html += `<div class="ckf-pair">${lensHTML}${quote}</div>`;
+
+  // Dates to watch and the paper's own record.
+  if (front.dates || front.record) {
+    const R = front.record;
+    if (R) used.add(R.block);
+    html += `<div class="ckf-pair">${R ? `<section class="ckf-record"><a href="${link(R.block)}"><span class="ckf-kicker">${esc(R.kicker || "The Record")}</span><span class="ckf-title">${esc(R.headline || head(at(R.block).x))}</span><span class="ckf-teaser">${esc(R.teaser || "")}</span></a></section>` : ""}${front.dates ? `<section class="ckf-dates"><p class="ckf-kicker">Dates to watch</p><dl>${front.dates.map(([when, what]) => `<dt>${esc(when)}</dt><dd>${esc(what)}</dd>`).join("")}</dl></section>` : ""}</div>`;
+  }
+
+  // Everything else in the section, by name.
+  const also = (front.also || blocks.map((b, i) => [i, b]).filter(([i, b]) => (b.t === "h2" || (b.t === "h3" && !b.fw)) && !used.has(i) && i !== leadAt && !tiles.some(([t]) => t === i) && !/^(sources|inside today)/i.test(head(b.x))).slice(0, 4).map(([i]) => i))
+    .filter(i => !used.has(i) || (front.also || []).includes(i));
+  if (tiles.length > 4 && !(front.also || []).length && !also.includes(tiles[0][0])) also.unshift(tiles[0][0]);
+  if (also.length) html += `<nav class="ckf-also" aria-label="Also in this section"><p class="ckf-kicker">${esc(front.alsoTitle || "Also in this section")}</p><ul>${also.map(i => `<li><a href="${link(i)}">${esc(i === tiles[0]?.[0] && !(front.alsoNames || {})[i] ? "The market board" : (front.alsoNames || {})[i] || head(at(i).x))}</a></li>`).join("")}</ul></nav>`;
+  return `<section class="ck-front" aria-label="${esc(section.title || "Section")} front page">${html}</section>`;
+}
+
 // House style (editorial/cedent-style.md): headings carry no "satire" or "voices invented" labels. The
 // Colophon says once what is invented; each overheard speaker keeps their own "invented" tag.
 function cleanHead(x) {
@@ -844,7 +942,7 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
         const backPages = backPagesHTML(extras, metadata.dateISO || metadata.id);
         const backAt = Math.max(0, edition.pages.findIndex(pg => (pg.blocks || []).some(colophon)));
         const backPage = edition.pages.some(pg => (pg.blocks || []).some(colophon)) ? backAt : edition.pages.length - 1;
-        for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "", `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}</div>`;
+        for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${frontHTML(section, `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "", `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}</div>`;
         for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);

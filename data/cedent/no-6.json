@@ -907,6 +907,68 @@
      "height": 800,
      "alt": "A crown at a writing desk, quill in hand, buried in sealed envelopes."
     }
+   },
+   "front": {
+    "lead": {
+     "block": 6,
+     "kicker": "Wall Street · Friday close"
+    },
+    "prices": [
+     "S&P 500",
+     "Nasdaq",
+     "ASX 200",
+     "Brent crude"
+    ],
+    "elsewhere": [
+     {
+      "block": 25,
+      "kicker": "Oil",
+      "headline": "The barrel falls. The bowser waits.",
+      "teaser": "Brent settled at US$84.77, its lowest since August. Petrol prices follow crude with a lag."
+     },
+     {
+      "block": 44,
+      "kicker": "Australia",
+      "headline": "Sydney gets Thursday’s bad news on Friday",
+      "teaser": "The ASX 200 lost 2.44%, its worst day since March. Miners and banks led the fall."
+     },
+     {
+      "block": 64,
+      "kicker": "Cyber",
+      "headline": "Woolworths’ online shop stays shut",
+      "teaser": "The stores are open. Online orders are off, and staff are logging chicken temperatures by hand."
+     },
+     {
+      "block": 92,
+      "kicker": "Washington",
+      "headline": "The Fed raises rates again",
+      "teaser": "A 12–0 vote took the target range to 4 to 4.25%. What might that mean for borrowing in Australia?"
+     }
+    ],
+    "lens": {
+     "story": "asx",
+     "lens": "behav",
+     "label": "Frameworks · Behav",
+     "question": "Did Sydney follow the crowd?",
+     "reading": "Sydney investors may have copied Wall Street’s selling.",
+     "evidence": "The ASX 200 fell 2.44% on Friday after Thursday’s US sell-off.",
+     "test": "Did firms with little exposure to the same news fall just as sharply, then recover without fresh news?"
+    },
+    "quote": {
+     "block": 160
+    },
+    "also": [
+     110,
+     164,
+     170,
+     173
+    ],
+    "alsoNames": {
+     "110": "The market board",
+     "164": "The Battler’s Lament",
+     "170": "Quote of the day",
+     "173": "Letters to the Crown"
+    }
    }
   },
   {
@@ -1389,6 +1451,68 @@
    },
    "art": {
     "desk": "art/cedent/no-6/p2-b0.webp"
+   },
+   "front": {
+    "lead": {
+     "block": 9,
+     "kicker": "The Penthouse · 1 January renewals",
+     "headline": "If cover gets cheaper, why might your bill still go up?",
+     "deck": "Reinsurers expect to cut catastrophe prices by 10–15% on 1 January. Home premiums are another matter: IAG still sees a high single-digit rate need, and Suncorp expects its total reinsurance bill to rise."
+    },
+    "sum": {
+     "block": 37,
+     "title": "The Sum, Slowly",
+     "text": "For every dollar of premium earned, 70 cents goes to claims and 20 to expenses. The remaining 10 cents is underwriting profit.",
+     "caption": "Where the $100m goes",
+     "prefix": "$",
+     "unit": "m",
+     "parts": [
+      [
+       "Claims",
+       70
+      ],
+      [
+       "Expenses",
+       20
+      ],
+      [
+       "Profit",
+       10
+      ]
+     ],
+     "ratio": "Combined ratio 90%: ($70m + $20m) ÷ $100m"
+    },
+    "briefs": {
+     "title": "The Shop Floor",
+     "count": 12,
+     "block": 54,
+     "items": [
+      {
+       "block": 86,
+       "kicker": "Queensland · Flood cover",
+       "headline": "The levee was built in 2011. The flood maps have just caught up."
+      },
+      {
+       "block": 77,
+       "kicker": "Home insurance"
+      },
+      {
+       "block": 89,
+       "kicker": "Superannuation"
+      }
+     ]
+    },
+    "also": [
+     28,
+     31,
+     34
+    ],
+    "alsoTitle": "Further reading",
+    "alsoNames": {
+     "28": "Catastrophe bonds",
+     "31": "Swiss Re’s 2027 target",
+     "34": "The rating agencies"
+    }
    }
   },
   {
@@ -2093,6 +2217,50 @@
    },
    "art": {
     "desk": "art/cedent/no-6/p3-b0.webp"
+   },
+   "front": {
+    "lead": {
+     "block": 0,
+     "kicker": "Markets · Friday 11 December",
+     "headline": "The Closing Bell",
+     "deck": "The Nasdaq gained 1.09% on Friday but still ended the week 2.48% lower. In Sydney, the ASX 200 lost 3.13% over the week."
+    },
+    "record": {
+     "block": 92,
+     "kicker": "The Record",
+     "headline": "The Crown’s Confessional",
+     "teaser": "What we could not confirm, and left out: a copper settlement and Friday’s Comex gold settlement among them."
+    },
+    "dates": [
+     [
+      "1 Jan",
+      "Reinsurance renewals"
+     ],
+     [
+      "26–27 Jan",
+      "US Federal Reserve meeting"
+     ],
+     [
+      "9 Feb",
+      "Reserve Bank of Australia meeting"
+     ]
+    ],
+    "elsewhere": [
+     {
+      "block": 102,
+      "kicker": "The Nightcap",
+      "headline": "The shopping list",
+      "teaser": "The Crown goes over the week once the bell has rung in New York."
+     }
+    ],
+    "elsewhereTitle": "After the bell",
+    "also": [
+     3
+    ],
+    "alsoTitle": "End matter",
+    "alsoNames": {
+     "3": "Sources · 87 entries"
+    }
    }
   }
  ]

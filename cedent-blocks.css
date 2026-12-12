@@ -4,7 +4,7 @@
    section's lead picture runs the full column width. Labels, quotes and tables are set the same way every time. */
 .edition-intro, .block-edition { max-width: 76ch; margin-inline: auto; }
 .edition-intro { text-align: center; border-block-end: 3px double var(--rule); font-style: italic; }
-.block-edition { display: flow-root; color: var(--ink); container-type: inline-size; }
+.block-edition { display: flow-root; color: var(--ink); container-type: inline-size; font-size: calc(100% * var(--ck-scale, 1)); }
 .block-edition :is(h2,h3,.ck-kicker) { clear: both; }
 .block-edition :is(h2,h3) { line-height: 1.12; text-wrap: pretty; margin: 1em 0 .35em; }
 .block-edition h2 { font-size: clamp(1.65rem,3.4vw,2.6rem); }
@@ -234,8 +234,8 @@
  .ck-story .edition-plate figcaption { margin-top: .75rem; }
  /* The first story of a section is its lead: its picture runs the full width of the column, between the
     headline and the summary, framed like a front-page plate. */
- .block-edition > .ck-story:first-child .edition-plate.ck-first img { --cap: 40rem; width: calc(100% - 12px); }
- .block-edition > .ck-story:first-child .edition-plate.ck-first { margin: .9rem 0 1.2rem; }
+ .block-edition > :is(.ck-story:first-child, .ck-front + .ck-story) .edition-plate.ck-first img { --cap: 40rem; width: calc(100% - 12px); }
+ .block-edition > :is(.ck-story:first-child, .ck-front + .ck-story) .edition-plate.ck-first { margin: .9rem 0 1.2rem; }
  .block-edition .ck-story .edition-plate.lead img { --cap: 40rem; width: calc(100% - 12px); }
  .block-edition .ck-story .edition-plate.lead { margin: .9rem 0 1.2rem; }
  /* Tables of figures: a little smaller, so each rate stays on one line. */
@@ -294,12 +294,12 @@
 @media (min-width: 1024px) {
  .block-edition .ck-m { display: none !important; }
  .block-edition, .ck-story, .ck-mailbag, .ck-colophon { max-width: none; }
- .block-edition { font-size: 1.01rem; }
+ .block-edition { font-size: calc(1.01rem * var(--ck-scale, 1)); }
  .block-edition p { line-height: 1.58; margin-bottom: .9em; }
 
  /* Stories are divided by a rule, not by a kicker's line. */
  .ck-story { display: flow-root; margin: 1.6rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--rule); }
- .block-edition > .ck-story:first-child, .ck-pair > .ck-story { border-top: 0; margin-top: 0; padding-top: 0; }
+ .block-edition > :is(.ck-story:first-child, .ck-front + .ck-story), .ck-pair > .ck-story { border-top: 0; margin-top: 0; padding-top: 0; }
  .ck-kicker { border-top: 0; padding-top: 0; margin: 0 0 .35rem; color: var(--rust, #812d3a); text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; }
  .block-edition :is(h2,h3) { margin: .15em 0 .3em; letter-spacing: -.015em; }
  .block-edition h3.ck-title { font-size: clamp(1.85rem,2.5vw,2.45rem); line-height: 1.08; }
@@ -484,4 +484,109 @@
  .ck-briefs-figures .ck-brief-rest { margin-top: 0; }
  .ck-briefs-figures .ck-brief .ck-s { font-size: 1.35rem; margin: 0 0 .3rem; white-space: nowrap; }
  .ck-briefs-figures .ck-brief p:not(.ck-s) { font-size: .93rem; line-height: 1.45; }
+}
+
+/* The bar under the masthead (js/cedent-folio.js): Contents, the numbered sections, Aa (reading settings) and a
+   bookmark. On a phone it shows the date instead of the sections, and the row under it turns the section. */
+.folio.blocks .folio-bar { display: flex; align-items: center; gap: .6rem; min-height: 46px; padding: 0 clamp(10px,2vw,30px); border-bottom: 1px solid var(--rule); font-family: var(--label); }
+.folio.blocks .folio-bar .section-tabs { flex: 1; border-bottom: 0; gap: clamp(10px,2.6vw,42px); }
+.folio-bar button, .folio-bar .bar-mark { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 44px; min-height: 44px; padding: 0 .4rem; border: 0; background: transparent; color: var(--ink); font: 600 13px/1 var(--label); cursor: pointer; text-decoration: none; }
+.folio-bar .bar-icon { font-size: 18px; }
+.folio-bar .bar-aa { font: 700 17px/1 var(--serif); }
+.folio-bar .bar-aa[aria-expanded="true"] { color: var(--rust); box-shadow: inset 0 -3px var(--rust); }
+.folio-bar .bar-mark[hidden] { display: none; }
+.folio-bar .bar-date { display: none; flex: 1; text-align: center; font: 600 12px/1.2 var(--label); letter-spacing: .06em; }
+.section-tabs .tab-no { color: var(--rust); font-weight: 700; margin-right: .1em; }
+.aa-panel { display: grid; gap: .7rem; padding: .9rem clamp(12px,3vw,42px); border-bottom: 1px solid var(--rule); background: var(--paper-2); font-family: var(--label); }
+.aa-panel[hidden] { display: none; }
+.aa-panel .ck-mode { margin: 0; }
+.aa-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font: 600 .8rem/1.2 var(--label); }
+.aa-row > span { margin-right: .2rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rust); }
+.aa-row button { min-height: 36px; min-width: 44px; padding: .35rem .8rem; border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 999px; background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.aa-panel .edition-intro { max-width: none; margin: .2rem 0 0; padding: .6rem 0 0; border-block-end: 0; border-top: 1px solid var(--hair); text-align: left; }
+.sec-pager { display: none; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 4px; border-bottom: 1px solid var(--rule); font: 13px/1.2 var(--label); }
+.sec-pager a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--ink); text-decoration: none; font-size: 20px; }
+.sec-pager span { text-align: center; }
+.sec-pager b { color: var(--rust); margin-right: .3em; }
+@media (max-width: 720px) {
+ .folio.blocks .dateline, .folio.blocks .mobile-sections, .folio.blocks .folio-bar .section-tabs, .folio-bar .bar-label { display: none; }
+ .folio-bar .bar-date { display: block; }
+ .sec-pager { display: flex; }
+}
+
+/* A section's front page (js/news.js frontHTML): its lead, four prices, the other stories in a line or two,
+   and smaller modules, all linking into the section. Phones stack it; wider screens set it in columns. */
+.ck-front { clear: both; margin: 0 auto 1.6rem; color: var(--ink); }
+.ck-front a { text-decoration: none; color: inherit; }
+.ck-front :is(.ckf-kicker) { display: block; margin: 0 0 .3rem; font: 700 .72rem/1.35 var(--label); letter-spacing: .1em; text-transform: uppercase; color: var(--rust); }
+.ck-front .ckf-title { display: block; margin: 0 0 .3rem; font: 700 1.14rem/1.2 var(--serif); letter-spacing: -.005em; }
+.ck-front .ckf-teaser { display: block; font-size: .93rem; line-height: 1.45; color: var(--ink-2); }
+.ck-front .ckf-rule { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 1.6rem 0 .8rem; padding-top: .6rem; border-top: 3px double var(--rule); font: 700 .8rem/1.3 var(--label); letter-spacing: .14em; text-transform: uppercase; }
+.ck-front .ckf-count { font-weight: 600; letter-spacing: .06em; color: var(--rust); }
+.ck-front ol, .ck-front ul { list-style: none; margin: 0; padding: 0; }
+.ck-front img { display: block; height: auto; }
+.ck-front .ckf-thumb { width: 84px; height: 84px; object-fit: cover; box-shadow: 0 0 0 1px var(--hair); }
+.ckf-lead { display: grid; gap: 1rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--rule); }
+.ck-front .ckf-lead-title { margin: .1rem 0 .55rem; font: 700 clamp(1.75rem,5.4vw,3.1rem)/1.06 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
+.ck-front .ckf-deck { margin: 0 0 1rem; font: italic 1.08rem/1.45 var(--serif); color: var(--ink-2); }
+.ckf-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
+.ck-front .ckf-actions a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--ink); border-radius: 4px; font: 600 .86rem/1 var(--label); letter-spacing: .04em; }
+.ck-front .ckf-actions .ckf-read { background: var(--ink); color: var(--paper); }
+.ckf-lead-art { margin: 0; }
+.ckf-lead-art img { width: calc(100% - 12px); margin: 6px auto; box-shadow: 0 0 0 1px var(--ink); outline: 1px solid var(--ink); outline-offset: 5px; }
+.ckf-lead-art figcaption { margin-top: .6rem; font: italic .84rem/1.4 var(--serif); color: var(--ink-2); }
+.ckf-prices { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); border-bottom: 1px solid var(--rule); }
+.ckf-prices li { min-width: 0; border-bottom: 1px solid var(--hair); }
+.ckf-prices li:nth-child(odd) { border-right: 1px solid var(--hair); }
+.ckf-prices a { display: grid; gap: .15rem; padding: .7rem .8rem; min-height: 44px; }
+.ckf-price-name { font: 700 .72rem/1.3 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.ckf-price { font: 600 1.02rem/1.3 var(--serif); overflow-wrap: normal; }
+.ckf-elsewhere li, .ckf-briefs li { border-bottom: 1px solid var(--hair); }
+.ckf-elsewhere a, .ckf-briefs a, .ckf-sum-copy { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "kicker thumb" "title thumb" "teaser thumb"; column-gap: .9rem; align-content: start; padding: .8rem 0; }
+.ck-front :is(.ckf-elsewhere, .ckf-briefs, .ckf-sum) .ckf-thumb { grid-area: thumb; align-self: start; }
+.ck-front :is(.ckf-elsewhere, .ckf-briefs, .ckf-sum) .ckf-kicker { grid-area: kicker; }
+.ck-front :is(.ckf-elsewhere, .ckf-briefs, .ckf-sum) .ckf-title { grid-area: title; }
+.ck-front :is(.ckf-elsewhere, .ckf-briefs, .ckf-sum) .ckf-teaser { grid-area: teaser; }
+.ckf-sum { display: grid; gap: .6rem; margin-top: 1.2rem; padding-top: .6rem; border-top: 3px double var(--rule); }
+.ckf-bar { margin: 0 0 .4rem; }
+.ckf-bar figcaption { margin-bottom: .4rem; font: 700 .72rem/1.3 var(--label); letter-spacing: .08em; text-transform: uppercase; }
+.ckf-bar-track { display: flex; height: 18px; border: 1px solid var(--ink); }
+.ckf-p0 { background: var(--ink); }
+.ckf-p1 { background: var(--rust); }
+.ckf-p2 { background: #b59a67; }
+.ckf-bar-key { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .5rem !important; font: .84rem/1.3 var(--label); }
+.ckf-dot { display: inline-block; width: .7em; height: .7em; margin-right: .35em; vertical-align: -.05em; }
+.ck-front .ckf-bar-note { margin: .45rem 0 0; font: italic .9rem/1.4 var(--serif); }
+.ckf-pair { display: grid; gap: 1.2rem; margin-top: 1.4rem; }
+.ckf-lens, .ckf-record, .ckf-dates, .ckf-quote { min-width: 0; margin: 0; padding: 1rem 1.1rem; border: 1px solid var(--hair); background: color-mix(in srgb, var(--paper-2) 55%, transparent); }
+.ck-front .ckf-lens .ckf-title { font-size: 1.2rem; }
+.ckf-lens li { margin: .45rem 0; font-size: .95rem; line-height: 1.45; }
+.ckf-lens b { font-family: var(--label); letter-spacing: .04em; color: var(--rust); }
+.ck-front .ckf-more { display: inline-flex; align-items: center; min-height: 44px; font: 600 .84rem/1 var(--label); color: var(--rust); }
+.ckf-quote a { display: block; }
+.ckf-quote .ckf-thumb { float: right; width: 64px; height: 64px; margin: 0 0 .5rem .8rem; }
+.ckf-quote blockquote { margin: .2rem 0 .5rem; font: italic 1.2rem/1.38 var(--serif); }
+.ckf-quote figcaption { font: 600 .8rem/1.3 var(--label); color: var(--ink-2); }
+.ckf-dates dl { display: grid; grid-template-columns: auto minmax(0,1fr); gap: .45rem .9rem; margin: .2rem 0 0; }
+.ck-front .ckf-dates dt { font: 700 .82rem/1.4 var(--label); color: var(--rust); white-space: nowrap; }
+.ck-front .ckf-dates dd { margin: 0; font-size: .93rem; line-height: 1.4; }
+.ckf-also { margin-top: 1.4rem; padding-top: .7rem; border-top: 1px solid var(--rule); }
+.ckf-also ul { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ckf-also a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 .9rem; border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 999px; font: 600 .84rem/1.2 var(--label); }
+.ck-front a:hover .ckf-title, .ck-front .ckf-also a:hover { color: var(--rust); }
+@media (min-width: 720px) {
+ .ckf-prices { grid-template-columns: repeat(4, minmax(0,1fr)); }
+ .ckf-prices li { border-right: 1px solid var(--hair); }
+ .ckf-prices li:last-child { border-right: 0; }
+ .ckf-pair { grid-template-columns: repeat(2, minmax(0,1fr)); }
+ .ckf-pair > :only-child { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+ .ckf-lead { grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap: 2.4rem; align-items: center; }
+ .ckf-elsewhere ol, .ckf-briefs ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem,1fr)); gap: 0 1.6rem; }
+ .ckf-elsewhere li, .ckf-briefs li { border-bottom: 0; }
+ .ckf-elsewhere a, .ckf-briefs a { grid-template-columns: minmax(0,1fr); grid-template-areas: "thumb" "kicker" "title" "teaser"; row-gap: .1rem; padding: 0 0 .8rem; }
+ .ck-front :is(.ckf-elsewhere, .ckf-briefs) .ckf-thumb { width: 100%; height: auto; aspect-ratio: 3 / 2; margin-bottom: .55rem; }
+ .ckf-briefs .ckf-featured { grid-row: span 2; }
+ .ckf-sum { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 2rem; align-items: center; }
 }

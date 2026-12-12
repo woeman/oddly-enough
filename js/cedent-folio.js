@@ -25,7 +25,15 @@ class CedentFolio extends HTMLElement {
     const pageIndex = issue.pages.indexOf(page);
     const prev = issue.pages[pageIndex-1], next = issue.pages[pageIndex+1];
     const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
-    const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
+    const blocksEd = issue.pages.some(p => p.blocks);
+    const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+(blocksEd?'<span class="tab-no">'+String(p.n).padStart(2,"0")+'</span> ':'')+esc(sectionName(p))+'</a>').join("");
+    // Block editions: one bar under the masthead with Contents, the sections, Aa (reading settings) and a
+    // bookmark back to where you were. On a phone it shows the date instead of the sections, and a row under
+    // it turns the section.
+    const shortDate = issue.dateISO ? new Intl.DateTimeFormat("en-AU",{weekday:"short",day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(issue.dateISO+"T00:00:00Z")).replace(/,/g,"") : (issue.date||"");
+    const bar = '<div class="folio-bar"><button type="button" class="bar-contents" aria-label="Contents"><span class="bar-icon" aria-hidden="true">☰</span><span class="bar-label">Contents</span></button><span class="bar-date">'+esc(shortDate)+' · '+esc(issue.no)+'</span><nav class="section-tabs" aria-label="Sections">'+links+'</nav><button type="button" class="bar-aa" aria-expanded="false" aria-controls="aaPanel" aria-label="Reading settings">Aa</button><a class="bar-mark" hidden aria-label="Back to where you were reading" title="Back to where you were reading"><svg viewBox="0 0 12 16" width="12" height="16" aria-hidden="true"><path d="M1 1h10v14L6 11 1 15z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>'+
+      '<div class="aa-panel" id="aaPanel" hidden><div class="aa-row aa-size" role="group" aria-label="Text size"><span>Text</span><button type="button" data-size="-1" aria-label="Smaller text">A−</button><button type="button" data-size="0">Reset</button><button type="button" data-size="1" aria-label="Larger text">A+</button></div></div>'+
+      '<nav class="sec-pager" aria-label="Sections"><a href="'+(prev?route(prev.n):'#news')+'" aria-label="'+esc(prev?sectionName(prev):'News desk')+'">←</a><span><b>'+page.n+' / '+issue.pages.length+'</b> '+esc(sectionName(page))+'</span><a href="'+(next?route(next.n):'#news')+'" aria-label="'+esc(next?sectionName(next):'News desk')+'">→</a></nav>';
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
     const pressCSS = './data/cedent/press/'+issue.id+'.css?v=763a2053bb'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
@@ -37,10 +45,10 @@ class CedentFolio extends HTMLElement {
     const motto = String(issue.ribbon || "").split(/\s+·\s+|\s+[—–]\s+/).length > 1 ? String(issue.ribbon).split(/\s+·\s+|\s+[—–]\s+/)
       : (String(issue.ribbon || "").match(/^(.+?)\s+([A-Z][^\s]*\s+[a-z].*)$/)?.slice(1) || [String(issue.ribbon || "")]);
     root.innerHTML = '<link rel="stylesheet" href="'+sheet+'"><link rel="stylesheet" href="./cedent-folio.css?v=ab625d2cd5">'+
-      '<div class="folio'+(page.stories?' has-stories':'')+'"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
+      '<div class="folio'+(page.stories?' has-stories':'')+(blocksEd?' blocks':'')+'"><nav class="utility" aria-label="Edition controls"><a href="#news">← Oddly Enough / News</a><label>Edition <select aria-label="Cedent edition">'+volumeOptions+'</select></label></nav>'+
       '<header class="folio-mast"><div class="wing-art left"></div><div class="titlelock"><a href="'+route(1)+'" aria-label="Cedent front page">Cedent</a><span>'+esc(issue.tagline)+'</span></div><div class="wing-art right"></div></header>'+
       '<div class="dateline"><strong>'+esc(issue.no)+'</strong><time datetime="'+esc(issue.dateISO)+'">'+esc(issue.date)+'</time></div>'+
-      '<nav class="section-tabs" aria-label="Sections">'+links+'</nav>'+(page.stories||'')+'<details class="mobile-sections"><summary>'+esc(sectionName(page))+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
+      (blocksEd ? bar : '<nav class="section-tabs" aria-label="Sections">'+links+'</nav>')+(page.stories||'')+'<details class="mobile-sections"><summary>'+esc(sectionName(page))+' <span>Sections ▾</span></summary><nav aria-label="Sections">'+links+'</nav></details>'+
       '<div class="newsprint">'+(page.n===1?'':'<header class="desk-heading"><div><p>Cedent · '+esc(issue.no)+' / '+page.n+'</p><h1 tabindex="-1">'+esc(page.title)+'</h1>'+(page.blurb?'<div>'+esc(page.blurb)+'</div>':'')+'</div><img src="'+esc(deskSpot)+'" alt="" width="120" height="100"></header>')+
       (page.n === 1 && page.blocks ? '<div class="edition-intro"><p class="motto">'+motto.map((line,i)=>'<span'+(i?' class="motto-en"':'')+'>'+esc(line)+'</span>').join("")+'</p><p class="datebar">'+esc(issue.datebar)+'</p><p class="standfirst">'+esc(issue.standfirst)+'</p></div>' : '')+
       page.html+'</div><nav class="folio-pager" aria-label="Turn the page"><a href="'+(prev?route(prev.n):'#news')+'">← '+esc(prev?sectionName(prev):'News desk')+'</a><span>'+page.n+' / '+issue.pages.length+'</span><a href="'+(next?route(next.n):'#news')+'">'+esc(next?sectionName(next):'News desk')+' →</a></nav></div>';
@@ -71,6 +79,7 @@ class CedentFolio extends HTMLElement {
     const strip = root.querySelector(".ck-stories");
     if (root.querySelector(".block-edition")) this.wirePaging(root, issue, page, prev, next, anchor);
     if (strip) this.wireStories(root, strip, issue, page);
+    if (blocksEd) this.wireBar(root, issue, page);
     // A card's small picture opens whole on a tap.
     root.addEventListener("click", event => {
       const img = event.target.closest?.(".ck-brief-head img");
@@ -200,6 +209,40 @@ class CedentFolio extends HTMLElement {
   // Page-by-page reading (the default): one story, or one set of short items, on screen at a time. Swipe
   // sideways on a phone, use the arrow keys, or the Previous and Next buttons; the Stories list still jumps
   // anywhere. A reader who prefers one long page switches to scrolling, and the choice is kept on this device.
+  // The bar: Contents opens the Stories list; Aa opens the reading settings (a story at a time or the whole
+  // section, text size, and the edition's motto); the bookmark returns to the place you last read.
+  wireBar(root, issue, page) {
+    const panel = root.querySelector(".aa-panel"), aa = root.querySelector(".bar-aa");
+    const intro = root.querySelector(".edition-intro");
+    if (intro) panel.append(intro);
+    const mode = root.querySelector(".ck-mode");
+    if (mode) panel.prepend(mode);
+    const sizeKey = "cedent-text-size";
+    const setSize = n => { const v = Math.max(-2, Math.min(4, n)); this.style.setProperty("--ck-scale", String(1 + v * .08)); try { localStorage.setItem(sizeKey, String(v)); } catch {} return v; };
+    let size = setSize(Number((() => { try { return localStorage.getItem(sizeKey); } catch { return 0; } })()) || 0);
+    panel.querySelector(".aa-size").addEventListener("click", event => {
+      const b = event.target.closest("button[data-size]");
+      if (b) size = setSize(Number(b.dataset.size) ? size + Number(b.dataset.size) : 0);
+    });
+    const toggle = open => { panel.hidden = !open; aa.setAttribute("aria-expanded", String(open)); };
+    aa.addEventListener("click", () => toggle(panel.hidden));
+    root.querySelector(".bar-contents").addEventListener("click", event => {
+      const details = root.querySelector(".ck-stories details");
+      if (!details) return;
+      event.stopPropagation();
+      details.open = !details.open;
+      if (details.open) { details.scrollIntoView({block: "nearest"}); details.querySelector("summary").focus({preventScroll: true}); }
+    });
+    const place = readPlace(issue.id), mark = root.querySelector(".bar-mark");
+    if (place?.block && mark) {
+      mark.href = "#news/cedent/" + issue.id + "/" + place.page + "/" + place.block;
+      mark.hidden = String(place.page) === String(page.n) && location.hash.endsWith("/" + place.block);
+    }
+    const onKey = event => { if (event.key === "Escape" && !panel.hidden) { toggle(false); aa.focus(); } };
+    addEventListener("keydown", onKey);
+    const stop = this.stopStories;
+    this.stopStories = () => { stop?.(); removeEventListener("keydown", onKey); };
+  }
   wirePaging(root, issue, page, prev, next, anchor) {
     const edition = root.querySelector(".block-edition");
     const newsprint = root.querySelector(".newsprint");
@@ -215,6 +258,8 @@ class CedentFolio extends HTMLElement {
     const units = [];
     let banner = [], chain = false;
     for (const el of [...edition.children]) {
+      // The section's front page is always a page of its own, the first.
+      if (el.matches(".ck-front")) { units.push([el]); continue; }
       const last = units[units.length - 1];
       const size = length(el);
       if (el.matches(".ck-mailbag, .ck-reading") && last) { last.push(el); continue; }
@@ -231,6 +276,7 @@ class CedentFolio extends HTMLElement {
     const unitOf = el => units.findIndex(unit => unit.some(part => part === el || part.contains(el)));
     const clean = text => text.replace(/\s+/g, " ").trim();
     const title = unit => {
+      if (unit.some(part => part.matches(".ck-front"))) return "Front of " + sectionName(page);
       if (unit.some(part => part.matches(".ck-briefs-figures"))) return "The markets in figures";
       for (const part of unit) {
         // A headline before a section heading before a kicker, whatever order they come in.
