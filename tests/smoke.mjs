@@ -104,6 +104,33 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.locator('#newsView .pi [data-point="0"]').first().click();
   fr = await rowsSeen();
   if (!fr.satire || fr.rows !== 3) problems.push(`${size} ${route}: Far left lacks the satire label or its three points`);
+  // Every Appearance palette, light and dark: the reading's points, concept and the thinker buttons stay readable.
+  route = "#news/frameworks/wall-street/prism";
+  await page.goto(base + route);
+  await page.locator("#newsView .fr-rows").waitFor();
+  for (const palette of ["teal", "cedent", "sepia", "dusk", "sage", "lamplight", "plum", "charcoal", "signal"]) {
+    const low = await page.evaluate(palette => {
+      document.documentElement.dataset.theme = palette;
+      const ctx = document.createElement("canvas").getContext("2d", {willReadFrequently: true});
+      const rgba = colour => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = "#000"; ctx.fillStyle = colour; ctx.fillRect(0, 0, 1, 1); return [...ctx.getImageData(0, 0, 1, 1).data]; };
+      const paint = colour => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = colour; ctx.fillRect(0, 0, 1, 1); return ctx.getImageData(0, 0, 1, 1).data[3]; };
+      const ground = el => {
+        for (let e = el; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (paint(c) > 128) return rgba(c); }
+        return rgba(getComputedStyle(document.documentElement).getPropertyValue("--ground").trim() || "#fff");
+      };
+      const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }).reduce((sum, v, i) => sum + v * [.2126, .7152, .0722][i], 0);
+      const ratio = (a, b) => (Math.max(lum(a), lum(b)) + .05) / (Math.min(lum(a), lum(b)) + .05);
+      const parts = {"a point": [".pf-reading .fr-rows p", 4.5], "the concept": [".pf-reading .fr-concept p:not(.fr-k)", 4.5], "the heading": [".pf-reading .pf-h", 4.5],
+        "a thinker button": ['.pi-thinkers button[aria-pressed="false"]', 4.5], "the pressed thinker": ['.pi-thinkers button[aria-pressed="true"]', 4.5], "a point label": [".pf-reading .fr-l", 3]};
+      return Object.entries(parts).flatMap(([name, [sel, want]]) => {
+        const el = document.querySelector("#newsView " + sel);
+        if (!el) return [];
+        const got = ratio(rgba(getComputedStyle(el).color), ground(el));
+        return got < want ? [`${name} ${got.toFixed(1)}:1`] : [];
+      });
+    }, palette);
+    if (low.length) problems.push(`${size} ${route} in ${palette}: too faint to read: ${low.join(", ")}`);
+  }
   // Comics: #comics opens on the All chip, and both All and Comics carry every poster among the strips.
   route = "#comics";
   await page.goto(base + route);

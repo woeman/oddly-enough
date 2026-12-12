@@ -393,7 +393,10 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
     --pf-rule:color-mix(in srgb,var(--ui-ink) 26%,var(--ground)); --pf-label:var(--ui-accent);
     --pf-brass:#d9b56a; --pf-brass-lt:#f0d79f; --pf-maroon:#f2a59f;
     --fit-hot:#e0a878; --fit-warm:#cdbfa8; --fit-cold:#9cc0d4;
+    --pf-body:var(--ui-ink);
   }
+  /* Short-point readings: the concept box takes the raised panel, with a brighter gold rule. */
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .fr { --fr-cream:var(--ui-raised); --fr-gold:#d9b56a; }
   html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
   html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
   html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
