@@ -44,7 +44,8 @@
     },
     {
      "t": "h3",
-     "x": "Wall Street finds its feet on cheaper oil and recovering chips"
+     "x": "Wall Street finds its feet on cheaper oil and recovering chips",
+     "fw": "wall-street"
     },
     {
      "t": "deck",
@@ -93,7 +94,8 @@
     },
     {
      "t": "h3",
-     "x": "Oil falls more than five per cent after the US House votes to rein in the Iran war"
+     "x": "Oil falls more than five per cent after the US House votes to rein in the Iran war",
+     "fw": "oil"
     },
     {
      "t": "deck",
@@ -138,7 +140,8 @@
     },
     {
      "t": "h3",
-     "x": "The ASX imports Thursday’s global fall and adds some of its own"
+     "x": "The ASX imports Thursday’s global fall and adds some of its own",
+     "fw": "asx"
     },
     {
      "t": "deck",
@@ -183,7 +186,8 @@
     },
     {
      "t": "h3",
-     "x": "The cyber wave keeps coming: Woolworths is still offline and the list keeps growing"
+     "x": "The cyber wave keeps coming: Woolworths is still offline and the list keeps growing",
+     "fw": "cyber-wave"
     },
     {
      "t": "deck",
@@ -228,7 +232,8 @@
     },
     {
      "t": "h3",
-     "x": "The Fed’s chair still calls inflation too high, and markets price more hikes in 2027"
+     "x": "The Fed’s chair still calls inflation too high, and markets price more hikes in 2027",
+     "fw": "fed-2027"
     },
     {
      "t": "deck",
