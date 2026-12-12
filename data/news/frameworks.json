@@ -45,7 +45,68 @@
           "school": "Classical political economy",
           "tag": "Classical · the pin factory",
           "emblem": "pin",
-          "idea": "Division of labour and the invisible hand: self-interest, disciplined by competition, ends up serving the public."
+          "idea": "Division of labour and the invisible hand: self-interest, disciplined by competition, ends up serving the public.",
+          "primer": {
+            "read": [
+              "Adam Smith saw markets as the place where people, following their own interest under clear rules, produce more than any planner could arrange. In The Wealth of Nations (1776) he argued that the wealth of a nation is not the gold in its vaults but the annual produce of its labour. Specialisation raises that produce: a pin factory divides the work into eighteen steps and multiplies output far beyond what one worker could manage alone. The limit on specialisation is the size of the market. Where people can trade freely, the division of labour spreads.",
+              "Self-interest is channelled by competition. A baker who charges too much loses customers to the baker next door. Smith used the phrase “invisible hand” once in the book, describing how a merchant who prefers to invest at home rather than abroad is led, without intending it, to support domestic industry. He did not claim that every self-interested act benefits society. He warned that merchants and manufacturers often try to restrict entry and raise prices. Competition, not goodwill, is what keeps them in check.",
+              "Money, for Smith, is a tool that eases exchange. It is not wealth itself. He criticised the mercantilist idea that a country grows richer by hoarding gold and silver through export surpluses. Real wealth is the goods and services people can consume. Banks and credit help, but they can also create instability if they expand too far.",
+              "Government has three clear duties: defence of the realm, the administration of justice, and certain public works and institutions that private enterprise will not find profitable even though they benefit the whole society, roads, bridges, basic education for ordinary people. Beyond that, Smith favoured the “system of natural liberty”: people left free to choose their own occupations and investments, subject only to the laws of justice. He opposed most tariffs, bounties and exclusive privileges.",
+              "Crises, in Smith’s view, often follow from bad policy or from sudden interruptions in credit. He lived through the failure of the Ayr Bank in 1772, which showed how a private bank’s over-expansion could threaten the wider system. He thought a well-run banking system and the ordinary process of competition would correct most excesses without constant state direction.",
+              "Today the same logic appears in debates over trade, regulation and public infrastructure. Specialisation across borders has raised living standards for hundreds of millions of people. At the same time, Smith’s warning about concentrated business interests seeking protection remains relevant whenever large firms lobby for barriers that raise prices for everyone else. His limited list of government functions is still the starting point for arguments about what the state should and should not try to do.",
+              "He distinguished market price from natural price. Market price rises or falls with immediate supply and demand. Natural price is the sum of the ordinary rates of wages, profit and rent that must be paid to bring the good to market in the long run. Competition tends to pull market prices toward natural prices. When profits in one trade are unusually high, capital and labour move in; when they are low, they leave. This movement does not require a central authority.",
+              "He did not expect markets to be perfect. He expected them, under clear rules and open competition, to correct most errors more quickly than a government that tries to direct every investment. That expectation remains the core of the classical case for limited state intervention in the ordinary course of trade."
+            ],
+            "markets": "Smith would look first at whether prices are moving toward the long-run costs of production. A sharp rise in oil would signal either a real shortage or a temporary interruption; he would expect new supply or reduced use to bring the price back unless government barriers prevented it. Rising share prices in a few firms would raise the question of whether competition is still open or whether those firms have secured privileges. Currency moves would matter mainly as they affect the ease of trade. Interest rates would be read as the price of borrowing for productive investment. Overall he would ask whether the week’s movements reflect ordinary adjustments of supply and demand or the effects of restricted entry and special favours.",
+            "takeaway": "Markets guided by competition and clear rules of justice raise a nation’s productive capacity more reliably than detailed state direction.",
+            "concepts": [
+              {
+                "name": "Division of labour",
+                "gist": "Breaking production into specialised tasks raises output far beyond what one person can achieve alone.",
+                "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              },
+              {
+                "name": "Invisible hand",
+                "gist": "Individuals pursuing their own gain can promote an end that was no part of their intention when competition is present.",
+                "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              },
+              {
+                "name": "Natural price",
+                "gist": "The price that covers the ordinary wages, profit and rent needed to bring a good to market over the long run.",
+                "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              },
+              {
+                "name": "Mercantile system",
+                "gist": "The policy of seeking national wealth through export surpluses and restrictions on imports, which Smith argued mistakes gold for real wealth.",
+                "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              },
+              {
+                "name": "System of natural liberty",
+                "gist": "The arrangement in which people are free to pursue their own interest under the laws of justice, with government limited to defence, justice and certain public works.",
+                "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              }
+            ],
+            "reading": [
+              {
+                "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+                "year": "1776"
+              },
+              {
+                "title": "The Theory of Moral Sentiments",
+                "year": "1759"
+              },
+              {
+                "title": "Lectures on Jurisprudence",
+                "year": "1762–63 (lectures)"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         },
         {
           "key": "Marx",
@@ -75,7 +136,66 @@
           "school": "Austrian School",
           "tag": "Austrian · the knowledge problem",
           "emblem": "tag",
-          "idea": "The knowledge problem: prices gather information scattered across millions of people that no planner could ever hold."
+          "idea": "The knowledge problem: prices gather information scattered across millions of people that no planner could ever hold.",
+          "primer": {
+            "read": [
+              "Friedrich Hayek saw markets as discovery processes rather than machines that could be engineered. Prices, in his view, are signals that coordinate the dispersed knowledge of millions of people who never meet. No central planner can gather that knowledge because much of it is local, tacit and constantly changing. When governments try to direct production or set prices, they suppress the very information the economy needs to allocate resources. Hayek developed this idea most clearly in his 1945 essay ‘The Use of Knowledge in Society’ and in the broader argument of The Road to Serfdom (1944).",
+              "He argued that the move toward economic planning in the 1930s and 1940s, whether under socialism or wartime controls, risked concentrating power. Once a government decides what should be produced and in what quantities, it must also decide who gets what. That decision cannot be neutral. It requires a hierarchy of values imposed from above. Hayek pointed to the experience of interwar Europe, where economic controls expanded under both left- and right-wing governments and narrowed the space for individual choice. He did not claim that every regulation leads straight to dictatorship, but he warned that the logic of planning tends to demand more planning.",
+              "On money, Hayek was sceptical of discretionary central banking. He believed that attempts to stabilise the price level or manage the business cycle often distorted the structure of production. Easy credit encouraged investment in projects that only looked profitable because interest rates were artificially low. When the credit expansion ended, those projects had to be liquidated. This was his explanation for the boom-bust pattern of the 1920s and 1930s. Later in life he proposed competing private currencies as a way to discipline monetary authorities, though that idea remained theoretical.",
+              "Government, for Hayek, has a legitimate role in providing a framework of general rules, property, contract, and the prevention of violence, but not in directing particular outcomes. He distinguished between law (general rules that apply equally) and legislation aimed at specific results. In The Constitution of Liberty (1960) he argued that a free society needs constraints on the power of temporary majorities. The rule of law, not the pursuit of social justice through discretionary redistribution, was the safeguard.",
+              "Crises, in Hayek’s reading, are often the consequence of earlier policy errors rather than failures of the market itself. The Great Depression, he maintained, was deepened by attempts to prevent necessary adjustments in prices and wages. Today he would look at episodes such as the 2008 financial crisis or pandemic-era spending and ask whether earlier monetary and regulatory choices had encouraged excessive risk-taking or misallocated capital. He would not expect a central authority to ‘fix’ the aftermath without creating new distortions.",
+              "Hayek’s framework remains influential among those who emphasise the limits of knowledge and the value of decentralised decision-making. Critics argue that he understated the capacity of democratic governments to correct market failures and overstated the dangers of moderate intervention. Supporters reply that the knowledge problem does not disappear simply because the interveners are well-intentioned."
+            ],
+            "markets": "Hayek would treat a week of share prices, oil moves, interest-rate changes and currency shifts as fresh information about relative scarcities and shifting plans, not as noise to be smoothed by policy. A sharp rise in oil would signal that energy has become scarcer relative to other goods; the correct response is for users to economise and producers to invest, not for a government to cap the price. Falling bond yields or a weaker currency would raise the question of whether earlier monetary expansion had encouraged projects that now look less viable. He would be wary of interpreting any single week as proof that ‘the market is failing’ or that officials must intervene to restore a preferred outcome. Instead he would ask what dispersed knowledge the price movements are conveying and whether existing rules of property and contract are still allowing that knowledge to be used.",
+            "takeaway": "Markets coordinate dispersed knowledge through prices; central planning cannot replicate that process without concentrating power and losing information.",
+            "concepts": [
+              {
+                "name": "Knowledge problem",
+                "gist": "The impossibility of a central authority gathering and using all the local, tacit knowledge that individuals possess.",
+                "work": "The Use of Knowledge in Society",
+                "year": "1945"
+              },
+              {
+                "name": "Spontaneous order",
+                "gist": "Complex social patterns that emerge from individuals following general rules rather than from deliberate design.",
+                "work": "Law, Legislation and Liberty",
+                "year": "1973"
+              },
+              {
+                "name": "Rule of law",
+                "gist": "Government bound by general, abstract rules known in advance, rather than by discretionary commands aimed at particular results.",
+                "work": "The Constitution of Liberty",
+                "year": "1960"
+              },
+              {
+                "name": "Malinvestment",
+                "gist": "Capital allocated to projects that only appear profitable because of artificially low interest rates.",
+                "work": "Prices and Production",
+                "year": "1931"
+              },
+              {
+                "name": "Road to serfdom",
+                "gist": "The process by which economic planning concentrates power and gradually erodes personal and political freedom.",
+                "work": "The Road to Serfdom",
+                "year": "1944"
+              }
+            ],
+            "reading": [
+              {
+                "title": "The Road to Serfdom",
+                "year": "1944"
+              },
+              {
+                "title": "The Constitution of Liberty",
+                "year": "1960"
+              },
+              {
+                "title": "Law, Legislation and Liberty (3 volumes)",
+                "year": "1973–79"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         },
         {
           "key": "Friedman",
@@ -105,7 +225,65 @@
           "school": "Public choice (Virginia School)",
           "tag": "Public choice · politics without romance",
           "emblem": "ballot",
-          "idea": "Politics without romance: officials and voters respond to incentives like everyone else."
+          "idea": "Politics without romance: officials and voters respond to incentives like everyone else.",
+          "primer": {
+            "read": [
+              "James Buchanan treated politics as a form of exchange rather than as a contest between public-spirited officials and selfish private actors. In The Calculus of Consent (1962), written with Gordon Tullock, he applied the tools of economic analysis to collective decision-making. Individuals, he argued, pursue their own interests in the voting booth and in the legislature just as they do in the market. The difference is that political choices are made under different rules and produce different external costs.",
+              "Markets, for Buchanan, coordinate activity through voluntary exchange. When property rights are clear and transaction costs are low, private agreements can internalise many externalities. Government enters when collective action can reduce the sum of decision-making costs and external costs below the level that pure private action would produce. The optimal voting rule is not fixed at simple majority; it depends on the issue. For decisions that impose high costs on the minority, a higher threshold of agreement is preferable. Buchanan and Tullock showed that rational individuals, uncertain about their future positions, would choose constitutional rules that protect them against exploitation. This constitutional stage is distinct from the ordinary politics that follows once the rules are set.",
+              "Voters, in this framework, are not omniscient guardians of the public interest. Information is costly, so most voters remain rationally ignorant about the details of policy. Organised groups that stand to gain concentrated benefits invest in lobbying, while the costs are spread thinly across taxpayers. Log-rolling, trading votes across issues, can produce packages of spending that no single majority would endorse on its merits. The result is a systematic bias toward larger government and toward programmes that redistribute toward well-organised constituencies. Buchanan and Richard Wagner later examined the fiscal consequences of this bias in Democracy in Deficit (1977), arguing that Keynesian ideas had removed earlier constraints on deficit finance and allowed politicians to spend without immediate tax increases.",
+              "Government itself is not a benevolent maximiser of social welfare. Bureaucrats seek larger budgets, legislators seek re-election, and interest groups seek rents. Buchanan called this “politics without romance.” In The Limits of Liberty (1975) he examined the constitutional contract that individuals would accept to escape the costs of anarchy while limiting the power of the protective and productive state. Once that contract is in place, ordinary politics operates inside its rules. When the rules are weak or can be changed too easily, the state expands beyond the functions individuals would have agreed to at the constitutional stage. The protective state enforces rights; the productive state supplies public goods; both must be constrained if liberty is to be preserved.",
+              "Crises, on this reading, often reveal the consequences of earlier constitutional choices. A fiscal crisis may result less from an unexpected shock than from the accumulation of deficit-financed spending that majorities found convenient in ordinary politics. A financial crisis may be deepened by regulations that protected particular industries or by monetary institutions that lacked credible constraints. Buchanan would look at whether the rules governing taxation, spending, and monetary policy were designed to bind future majorities or whether they left those majorities free to shift costs onto others. The absence of a balanced-budget rule, for example, allows current voters to enjoy benefits while postponing the tax burden."
+            ],
+            "markets": "Buchanan would read a week of share prices, oil moves, interest-rate changes and currency shifts as evidence about the stability of the rules that constrain government. A sharp equity decline after an election that promises higher spending would be seen as markets pricing the expected rise in future taxes or regulation. An oil-price spike that triggers new subsidies would illustrate concentrated benefits for producers and dispersed costs for consumers. Interest-rate cuts that accommodate larger deficits would signal the absence of binding fiscal or monetary constraints. Currency depreciation linked to rising public debt would be interpreted as a loss of confidence that current majorities will honour the intertemporal budget constraint. Across all four markets the focus remains on whether the constitutional rules still limit the ability of organised interests and politicians to shift costs onto others.",
+            "takeaway": "Politics is best understood as exchange under rules; government failure arises when those rules allow self-interested actors to impose costs on others.",
+            "concepts": [
+              {
+                "name": "Politics as exchange",
+                "gist": "Collective decisions analysed as agreements among self-interested individuals seeking mutual advantage.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "External costs",
+                "gist": "Costs imposed on individuals by collective decisions they oppose.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Log-rolling",
+                "gist": "Trading votes across issues, so that spending packages pass which no single majority would back on their merits.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Constitutional stage",
+                "gist": "The prior choice of rules under which ordinary politics will later operate.",
+                "work": "The Calculus of Consent",
+                "year": "1962"
+              },
+              {
+                "name": "Politics without romance",
+                "gist": "The rejection of the assumption that public officials systematically pursue the public interest.",
+                "work": "Politics without Romance (lecture)",
+                "year": "1979"
+              }
+            ],
+            "reading": [
+              {
+                "title": "The Calculus of Consent (with Gordon Tullock)",
+                "year": "1962"
+              },
+              {
+                "title": "The Limits of Liberty",
+                "year": "1975"
+              },
+              {
+                "title": "Democracy in Deficit (with Richard Wagner)",
+                "year": "1977"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         }
       ],
       "how": "Seven economists, each from a different school, each with one big idea. Every ray asks what that idea predicts about the story.",

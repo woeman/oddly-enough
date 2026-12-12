@@ -14,7 +14,7 @@
     "The Penthouse & The Shop Floor",
     "Markets & The Record"
    ],
-   "words": 10362,
+   "words": 11847,
    "lead": "Wall Street finds its feet on cheaper oil and recovering chips",
    "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-6.html",
    "topics": [
@@ -37,28 +37,28 @@
      "summary": "Brent settled at $84.77 and fell 7.5% on the week after the US House voted to rein in the Iran war.",
      "reason": "Cheaper oil helps inflation and household budgets, and takes the war premium out of energy shares.",
      "page": 1,
-     "anchor": "block-17"
+     "anchor": "block-25"
     },
     {
      "title": "The ASX’s 2.44% fall",
      "summary": "The ASX 200 closed at 8,874.80 on Friday, led down by materials and financials, with only two of eleven sectors higher.",
      "reason": "Australian super funds and investors carry the global sell-off a day late, on the morning of the mid-year budget update.",
      "page": 1,
-     "anchor": "block-27"
+     "anchor": "block-44"
     },
     {
      "title": "The cyber wave",
      "summary": "Woolworths is still offline, and Bunnings, Australia Post, Boost Juice, NAB, Monash IVF and the Attorney-General’s Department have all reported attacks.",
      "reason": "Many breaches from one wave test insurers’ cyber books and companies’ duty of care for personal data.",
      "page": 1,
-     "anchor": "block-37"
+     "anchor": "block-64"
     },
     {
      "title": "The Fed and 2027",
      "summary": "The Fed raised to 4–4.25% on 9 December, its chair still calls inflation too high, and the next meeting is 26–27 January.",
      "reason": "Higher US rates feed through to the dollar, borrowing costs and the RBA’s next decision on 9 February.",
      "page": 1,
-     "anchor": "block-47"
+     "anchor": "block-92"
     }
    ]
   },

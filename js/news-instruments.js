@@ -401,6 +401,13 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
         return `<div id="concept-${id}"><dt>${escape(c.name)}</dt><dd>${escape(c.gist)}<span class="fw-origin">From ${conceptOrigin(c)}${safeSource(c.url) ? ` · <a href="${safeSource(c.url)}" target="_blank" rel="noopener noreferrer">Read ↗</a>` : ""}</span></dd></div>`;
       }).join("")}</dl></aside>`);
       deep.insertAdjacentHTML("beforeend", `<aside class="fw-sources"><h3>Sources &amp; further reading</h3><ul><li><a href="${story.href}">Cedent ${escape(edition.no)}: ${escape(story.title)}</a> <span>· the story as published</span></li>${sources.map(s => `<li>${safeSource(s.url) ? `<a href="${safeSource(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>` : escape(s.label)}${s.note ? ` <span>· ${escape(s.note)}</span>` : ""}</li>`).join("")}</ul></aside>`);
+      const primer = position.primer;
+      if (primer?.read?.length) deep.insertAdjacentHTML("beforeend", `<details class="fw-primer"><summary><span class="news-eyebrow">Meet the thinker</span> <b>${escape(position.full || position.key)}</b> <span>${escape(position.life || "")} · about ${Math.max(1, Math.round(primer.read.join(" ").split(/\s+/).length / 220))} min</span></summary>
+        <div class="fw-primer-body">${primer.takeaway ? `<p class="fw-primer-take">${escape(primer.takeaway)}</p>` : ""}${primer.read.map(p => `<p>${escape(p)}</p>`).join("")}
+        ${primer.markets ? `<h3>How ${escape(position.key)} would read a week of markets</h3><p>${escape(primer.markets)}</p>` : ""}
+        ${primer.concepts?.length ? `<h3>${primer.concepts.length} ideas to know</h3><dl>${primer.concepts.map(c => `<div><dt>${escape(c.name)}</dt><dd>${escape(c.gist)} <span class="fw-origin">${escape(c.work)}, ${escape(c.year)}</span></dd></div>`).join("")}</dl>` : ""}
+        ${primer.reading?.length ? `<h3>Read next</h3><ul>${primer.reading.map(r => `<li><i>${escape(r.title)}</i> (${escape(r.year)})</li>`).join("")}</ul>` : ""}
+        ${primer.by ? `<p class="fw-primer-by">${escape(primer.by)}</p>` : ""}</div></details>`);
     };
     // Fusion: every Prism thinker at once, built from the takeaway and each reading's first sentence.
     const plain = text => String(text || "").replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, (m, id, shown) => shown || concepts[id]?.name || id);

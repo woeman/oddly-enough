@@ -1,0 +1,54 @@
+{
+  "name": "Thorstein Veblen",
+  "school": "Institutional economics",
+  "dates": "1857\u20131929",
+  "long_read": "Thorstein Veblen looked at markets not as neutral arenas where prices clear supply and demand, but as arenas shaped by habits, status, and the evolution of institutions. Born on a Norwegian immigrant farm in Wisconsin in 1857, he came of age in the United States of the late nineteenth century, when rapid industrialisation produced both great fortunes and sharp social distinctions. His central insight, developed most fully in The Theory of the Leisure Class (1899), was that much economic behaviour is driven by the desire to signal relative position rather than by the simple pursuit of material comfort.\n\nIn Veblen\u2019s account, once a society accumulates surplus, a leisure class emerges that demonstrates its superiority by wasting time and goods in ways that others can see. Conspicuous leisure\u2014hunting, sport, fine manners, learning languages that have no industrial use\u2014shows that one need not work. Conspicuous consumption does the same with goods: the more wasteful or ornamental the item, the clearer the signal of wealth. These practices are not mere vanity; they set the standards of reputability that lower classes emulate. What begins as the taste of the rich becomes the conventional standard of decency for everyone else. Veblen traced this pattern from feudal Europe into industrial America, arguing that the institutions of ownership and display had outlived their earlier functions and now channelled productive effort into status competition.\n\nHe saw markets themselves as institutions that reflect these habits. Prices do not simply measure scarcity; they also reflect the prestige attached to certain goods and the business strategies of owners who control productive capacity without necessarily understanding or performing the work. In The Theory of Business Enterprise (1904) he distinguished the machine process\u2014the technical, coordinated work of engineers and operatives\u2014from the business enterprise, whose goal is pecuniary gain. The businessman may sabotage production, restrict output, or manipulate credit if doing so raises the value of his assets. Crises, in this view, arise less from any inherent tendency of markets to clear and more from the mismatch between the productive capacity of industry and the financial calculations of those who own it. The panics of the 1890s and the uneven boom of the early twentieth century supplied him with contemporary illustrations.\n\nGovernment, for Veblen, was not an external corrector of market failure so much as another institutional arena in which the same habits of status and predation operated. He was sceptical of both laissez-faire celebration of markets and simple calls for state ownership. Later writings, including The Engineers and the Price System (1921), suggested that technical experts rather than either business owners or traditional politicians might better align production with community needs, though he offered no detailed blueprint. His scepticism about the efficiency of existing institutions was rooted in evolutionary thinking: institutions that once served a purpose can persist and obstruct later adaptation.\n\nToday Veblen\u2019s lens remains useful for reading markets in which status goods dominate. A sharp rise in the prices of luxury watches, limited-edition sneakers, or prime coastal property can be read less as a pure signal of scarcity and more as intensified competition for positional goods. When share prices of consumer-brand companies rise on news of celebrity endorsements or social-media virality while underlying production capacity is unchanged, a Veblenian reading would note the gap between pecuniary valuation and industrial usefulness. Oil-price spikes that enrich traders more than they alter the physical flow of energy, or currency moves that reward speculative positioning rather than changes in real trade, would similarly be seen as the business enterprise extracting gains from the machine process. Crises\u2014whether the financial turmoil of 2008 or more recent bouts of asset inflation\u2014appear, from this angle, as moments when the institutional habits of conspicuous finance outrun the capacity of the productive system they claim to coordinate. Veblen did not claim that markets never allocate resources usefully; he argued that the institutions surrounding them systematically divert effort toward display and predation, and that understanding those institutions is necessary if one is to judge how markets actually perform.\n\nExpanding further: Veblen\u2019s evolutionary perspective drew on the idea that institutions are habits of thought and action that persist because they are familiar, not because they remain the most effective. In the late nineteenth-century United States he observed the rise of large corporations and the growing separation between those who owned capital and those who managed the technical details of production. The trust movement and the battles over railroad rates illustrated, for him, how business strategy could override the efficient use of industrial capacity. During the First World War and the immediate post-war years he watched governments intervene in production and then withdraw, leaving the same institutional patterns in place. He argued that the price system itself had become a vehicle for pecuniary gain rather than a pure coordinator of useful work.\n\nIn contemporary markets the same distinction appears when technology firms achieve high valuations on the basis of user attention and network effects while the underlying engineering work is performed by salaried staff. A week in which energy stocks rise on geopolitical headlines, while renewable-capacity additions continue at a steady pace, would be read by Veblen as the business enterprise capitalising on scarcity signals rather than as a pure reflection of industrial advance. Currency volatility that rewards hedge funds while leaving exporters\u2019 real margins unchanged fits the same pattern: pecuniary calculation detaches from the machine process. He would treat government responses\u2014interest-rate decisions, bailouts, or industrial policy\u2014as further institutional moves that may either reinforce status competition or, less often, align ownership with technical capability. The lasting value of his approach is the insistence that markets cannot be understood apart from the habits of emulation and the institutional separation of ownership from production that shape what prices ultimately measure.",
+  "takeaway": "Markets and prices are shaped by status competition and institutional habits of wasteful display as much as by scarcity and productive need.",
+  "concepts": [
+    {
+      "name": "Conspicuous consumption",
+      "definition": "The purchase and display of goods mainly to signal wealth and status rather than to meet material needs.",
+      "source": "The Theory of the Leisure Class",
+      "year": 1899
+    },
+    {
+      "name": "Conspicuous leisure",
+      "definition": "The visible non-productive use of time that demonstrates freedom from the necessity of work.",
+      "source": "The Theory of the Leisure Class",
+      "year": 1899
+    },
+    {
+      "name": "Pecuniary emulation",
+      "definition": "The drive to match or exceed the consumption standards of those higher in the social scale.",
+      "source": "The Theory of the Leisure Class",
+      "year": 1899
+    },
+    {
+      "name": "Machine process",
+      "definition": "The coordinated technical organisation of production by engineers and workers, distinct from ownership for profit.",
+      "source": "The Theory of Business Enterprise",
+      "year": 1904
+    },
+    {
+      "name": "Business enterprise",
+      "definition": "The pursuit of pecuniary gain by owners who may restrict or manipulate production to raise asset values.",
+      "source": "The Theory of Business Enterprise",
+      "year": 1904
+    }
+  ],
+  "how_they_read_markets": "A week of rising share prices in luxury-goods and social-media companies, alongside steady oil prices and a stronger currency, would strike Veblen as intensified pecuniary emulation rather than improved industrial capacity. The price moves signal successful status competition and business strategy, not necessarily greater usefulness of the underlying machine process. Interest-rate changes that enrich financial intermediaries while leaving real production schedules unchanged would be read as the business enterprise extracting gains from credit manipulation. He would look past the headline numbers to the habits of display and predation they reveal.",
+  "further_reading": [
+    {
+      "title": "The Theory of the Leisure Class",
+      "year": 1899
+    },
+    {
+      "title": "The Theory of Business Enterprise",
+      "year": 1904
+    },
+    {
+      "title": "The Engineers and the Price System",
+      "year": 1921
+    }
+  ]
+}

@@ -47,7 +47,7 @@ edition that misses one of these is not ready; fill it from real reporting, neve
 | --- | --- |
 | Main stories (front page) | Five, each 450 to 800 words in 8 to 14 paragraphs |
 | Each main story holds | What happened with the figures; the background (why it happened); what it means for insurers and for an ordinary reader's super, mortgage or bills; what comes next, with dates; one or two cross-heads; a Chaser; Sources |
-| Market board (front page) | At least 12 sourced, timed figures: S&P 500, Nasdaq, Dow, ASX 200, Nikkei, Hang Seng, FTSE 100, AUD/USD, gold, Brent, iron ore, Australian 10-year; add US 10-year, VIX and bitcoin when found. Each card: price, change, the time it was taken, a linked source, one line on what moved it |
+| Market board (front page) | On a desktop the cards share one grid: a 96px picture slot (an empty frame until drawn), then name, figure and note in the same positions. At least 12 sourced, timed figures: S&P 500, Nasdaq, Dow, ASX 200, Nikkei, Hang Seng, FTSE 100, AUD/USD, gold, Brent, iron ore, Australian 10-year; add US 10-year, VIX and bitcoin when found. Each card: price, change, the time it was taken, a linked source, one line on what moved it |
 | Section openers (The Penthouse, The Shop Floor) | A line under the name and 4 to 6 "Name · value" key figures from the section, each sourced in the section |
 | The Penthouse | One full article (450 to 800 words, as above) plus at least two briefs, plus the worked example |
 | The Shop Floor | At least eight briefs, 60 to 120 words each, each with a fact and a source |
@@ -56,6 +56,9 @@ edition that misses one of these is not ready; fill it from real reporting, neve
 | Letters to the Crown | At least four letters, each with a Crown reply of two to four sentences whose facts are real and sourced |
 | The Closing Bell | Every figure on the board, plus the week's moves, bond yields and the dollar against yen, euro, pound and yuan |
 | The Confessional | Every figure looked for and left out, every place sources disagreed, and what is coming next |
+| The Nightcap (invented, labelled) | 300 to 450 words: an opening line, "The week in five lines" (five `li`, each a real figure from the edition), two or three paragraphs of the Crown's reflection, "What the Crown will watch" with dates, and a one-line sign-off. Its picture follows the opening line so it sits beside the text on a desktop |
+| The Colophon | Three paragraphs (who Cedent is for and how the edition was checked; what is invented and how the pictures are made; the edition in numbers: words, stories, briefs, cards, sources, pictures drawn and still to draw), then a glossary of every technical term the edition uses, at least 25 terms, alphabetical, and the closing disclaimer line |
+| Frameworks (News desk) | Every lens has a deep read for every position (2 to 4 paragraphs, 170 to 280 words), so no position shows "still being written". See `editorial/frameworks.md` |
 
 - A figure that cannot be confirmed is left out and named in the Confessional; it is never guessed
   to fill a slot. A price taken during trading says so ("11:29am Singapore time, intraday").
@@ -79,7 +82,7 @@ More Terms (the rest of the glossary folded). The picks change with the edition'
 
 ## The Colophon glossary
 
-- Five to eight terms from that day's stories, accurate first, then savage. The definition must
+- Every technical term the edition uses (at least 25), alphabetical, accurate first, then savage. The definition must
   teach a reader what the term means; the last clause takes it apart.
 - Super derisive and satirical, never vague. Aim at the jargon and the institutions, not at readers
   or private people.

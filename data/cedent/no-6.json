@@ -2000,6 +2000,10 @@
      "x": "The Nightcap <span class=\"sample\">· invented</span>"
     },
     {
+     "t": "p",
+     "x": "The Crown pours a small one, settles into the good chair and goes over the week, as it does every Saturday once the bell has rung in New York. The Nightcap is invented, the Crown’s own musing; every figure in it is real and comes from this edition."
+    },
+    {
      "t": "art",
      "x": "The Crown has finished for the day.",
      "id": "cedent-06-nightcap",
@@ -2009,12 +2013,56 @@
      "status": "placeholder"
     },
     {
+     "t": "h5",
+     "x": "The week in five lines"
+    },
+    {
+     "t": "li",
+     "x": "<b>Wall Street:</b> every index lost ground. The Dow fell 3.48%, the S&amp;P 500 3.16% and the Nasdaq 2.48%, Friday’s bounce notwithstanding."
+    },
+    {
+     "t": "li",
+     "x": "<b>Rates:</b> the RBA held at 4.85% on Tuesday; the Fed raised to 4 to 4.25% on Wednesday, twelve votes to none."
+    },
+    {
+     "t": "li",
+     "x": "<b>Oil:</b> Brent settled at US$84.77 on Friday, down 7.5% on the week and at its lowest since August, after the House voted on the Iran war."
+    },
+    {
+     "t": "li",
+     "x": "<b>Sydney:</b> the ASX 200 fell 2.44% on Friday and 3.13% on the week, and the dollar ended at 64.94 US cents."
+    },
+    {
+     "t": "li",
+     "x": "<b>The hackers:</b> Woolworths’ online shop, shut since Tuesday, was still shut on Friday, and the list of breached names grew by the day."
+    },
+    {
      "t": "p",
-     "x": "The Crown pours a small one. The chips came back a little, the oil went a long way down, and the rates are still where the bankers left them. The subjects will still buy their prawns, in person, with cash if they are wise. The Crown will be back on Monday, with whatever is left. <i>Invented.</i>"
+     "x": "It was a week in which the people who set the price of money and the people who set the price of oil pulled in opposite directions, and the subjects stood in the middle holding a shopping list. The Fed made borrowing dearer to cool prices; the House vote made fuel cheaper and did some of the cooling for free. The Crown notes that only one of these was planned."
+    },
+    {
+     "t": "p",
+     "x": "The chips deserve a word. A single paused building site in West Virginia was enough to take three per cent off Wall Street on Thursday, and a good night’s sleep was enough to put four per cent back on the chipmakers on Friday. Nothing about the chips changed in between. What changed was who felt brave. The Crown has seen braver markets, and also calmer ones, and prefers the calmer."
+    },
+    {
+     "t": "p",
+     "x": "The supermarket deserves two. Fourteen million records gone, online orders refunded, roast chickens checked by hand, and the stores still open and still selling prawns. The Crown finds this oddly reassuring. The computers can fall over; the cash register and the person behind it carry on. A kingdom could do worse than remember which of the two it relies on."
+    },
+    {
+     "t": "h5",
+     "x": "What the Crown will watch"
+    },
+    {
+     "t": "p",
+     "x": "Wall Street reopens at 1.30am on Tuesday, Sydney time. The ACCC’s next fuel report is due on Friday 18 December, the first chance to see whether the barrel’s fall has reached the bowser. Woolworths has given no date for its online shop. Then the quiet weeks: the reinsurance renewals on 1 January, US consumer prices on 13 January, the Fed on 26 to 27 January and the RBA on 9 February."
+    },
+    {
+     "t": "p",
+     "x": "The Crown finishes its glass, folds the papers, and leaves the candle for the cat. Back on Monday, with whatever is left."
     },
     {
      "t": "note",
-     "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The Crown supplied the facts and the jokes, and left fourteen notes for the engraver. Invented in this edition are the letters, the overheard lines, the worked loss-ratio example and the Nightcap; the ideologies argue it out in Frameworks.</p> <dl><div><dt>Loss ratio</dt><dd>Claims incurred divided by premium earned: in the Crown’s invented example, 70%. Below 100% the insurer keeps some of your money; above it, it discovers the phrase “unprecedented event”.</dd></div><div><dt>Combined ratio</dt><dd>The loss ratio plus the expense ratio: in the invented example, 90%. Under 100% is an underwriting profit, celebrated in Bermuda with the solemnity of men returning one sock.</dd></div><div><dt>Attachment point</dt><dd>The size of loss at which a reinsurance layer starts to pay. Set high enough, it is a promise to help that is never asked for, which is the reinsurer’s favourite kind.</dd></div><div><dt>Cyber insurance</dt><dd>Cover for when the computers stop or the data walks out. Less than 1% of cyber risk is insured, says one reinsurer, so the rest is self-insured by people who did not know they had a policy.</dd></div><div><dt>Brent</dt><dd>The benchmark price for North Sea crude, and so for much of the world’s oil. It rises on wars, falls on votes, and is reported to two decimal places as if anyone knew.</dd></div><div><dt>Federal funds rate</dt><dd>The overnight rate US banks charge each other, which the Fed now targets at 4–4.25%. Raised to cool prices, described by the people raising it as “restrictive”, and by the people paying it in other words.</dd></div></dl> <p class=\"colophon\">Written with AI from the sources listed. Not financial advice.</p>"
+     "x": "<h2>The Colophon <span>how this edition was made, and a glossary of every term in it</span></h2>\n<p>Cedent is a newspaper with one reader in mind: someone who wants to understand money, risk and the people who pass risk on, in the time it takes to drink a coffee. This edition was read, written and checked on Saturday morning, 12 December 2026, Sydney time, from the sources listed on this page. Every real figure carries a ● and the time it was taken; every main story links its sources; and what could not be confirmed is set out in the Crown’s Confessional rather than printed as fact.</p>\n<p>Some of it is invented, and says so: the letters and the Crown’s replies, the overheard lines, the laments, the worked loss-ratio example in the Penthouse, the Nightcap and everything on the Back Pages. The jokes are the Crown’s own. The engravings are drawn for the edition from a written brief, one picture per story and card; a frame with no picture is one still waiting for the engraver. The eight schools of thought argue each main story out in Frameworks, on the News desk.</p>\n<p>This edition runs to about 11,800 words: five main stories of 700 to 800 words each, two Penthouse briefs and a worked example, twelve Shop Floor briefs, a market board of fifteen cards, the Closing Bell, 87 sources, and 28 engravings, with 11 more to come.</p>\n<dl>\n<div><dt>ACCC</dt><dd>The Australian Competition and Consumer Commission, which among other things publishes a weekly report on petrol and diesel prices. The one government report that motorists read with feeling.</dd></div>\n<div><dt>Attachment point</dt><dd>The size of loss at which a reinsurance layer starts to pay. Set high enough, it is a promise to help that is never asked for, which is the reinsurer’s favourite kind.</dd></div>\n<div><dt>AUD/USD</dt><dd>How many US dollars one Australian dollar buys, here at the Reserve Bank’s 4pm rate: 64.94 US cents on Friday. Lower means dearer imports and cheaper Australian exports.</dd></div>\n<div><dt>Balanced option</dt><dd>The default mix in most superannuation funds: mostly shares, Australian and overseas, with some bonds and property. Balanced in the sense that it falls on both sides of the Pacific at once.</dd></div>\n<div><dt>Brent</dt><dd>The benchmark price for North Sea crude, and so for much of the world’s oil. It rises on wars, falls on votes, and is reported to two decimal places as if anyone knew.</dd></div>\n<div><dt>Business interruption cover</dt><dd>Insurance for the income a business loses while it cannot operate. Whether switching yourself off counts is, as Woolworths may find, a question for the policy wording.</dd></div>\n<div><dt>Cash rate</dt><dd>The Reserve Bank’s overnight interest rate, 4.85% after Tuesday’s hold. Variable mortgage rates follow it; fixed rates follow the bond market.</dd></div>\n<div><dt>Catastrophe bond</dt><dd>A bond that pays investors a high interest rate unless a named disaster happens, in which case they lose some or all of their money to the insurer. Gambling, but with actuaries.</dd></div>\n<div><dt>Combined ratio</dt><dd>The loss ratio plus the expense ratio. Under 100% is an underwriting profit, celebrated in Bermuda with the solemnity of men returning one sock.</dd></div>\n<div><dt>Core inflation</dt><dd>Inflation with food and energy prices taken out, because they jump about. US core prices rose 2.9% over the year to November.</dd></div>\n<div><dt>Correction</dt><dd>Market slang for a fall of ten per cent from a recent high. The S&amp;P 500 ended the week about 9.6% below its October peak, short of a correction by a rounding error.</dd></div>\n<div><dt>CPI</dt><dd>The consumer price index: the price of a basket of everyday goods and services, tracked month by month. US annual CPI inflation was 3.7% in November.</dd></div>\n<div><dt>Cyber insurance</dt><dd>Cover for when the computers stop or the data walks out. Less than 1% of cyber risk is insured, says one reinsurer, so the rest is self-insured by people who did not know they had a policy.</dd></div>\n<div><dt>Denial-of-service attack</dt><dd>Flooding a website or app with junk traffic until real customers cannot get in. Nothing is stolen; NAB’s customers simply could not bank online for about five hours.</dd></div>\n<div><dt>Federal funds rate</dt><dd>The overnight rate US banks charge each other, which the Fed now targets at 4 to 4.25%. Raised to cool prices; described by the people raising it in calm words, and by the people paying it in others.</dd></div>\n<div><dt>FOMC</dt><dd>The Federal Open Market Committee, the twelve voting officials who set US interest rates. It meets eight times a year and is read, word by word, by everyone else.</dd></div>\n<div><dt>Gross debt</dt><dd>Everything the Commonwealth owes, before subtracting what it owns. Treasury forecasts $1,026 billion by June 2027, a number best read sitting down.</dd></div>\n<div><dt>Hedged and unhedged</dt><dd>A hedged overseas investment is protected from currency moves; an unhedged one is not. This week a falling Australian dollar softened overseas losses for unhedged funds, a rare kindness.</dd></div>\n<div><dt>Iron ore futures</dt><dd>Contracts to buy or sell iron ore at a set price later, traded in Singapore. Australia’s biggest export, priced by people who will never touch a tonne of it.</dd></div>\n<div><dt>Loss aversion</dt><dd>The finding, by Daniel Kahneman and Amos Tversky in 1979, that a loss hurts about twice as much as an equal gain pleases. Explains the switch to cash after a bad Friday.</dd></div>\n<div><dt>Loss ratio</dt><dd>Claims incurred divided by premium earned. Below 100% the insurer keeps some of your money; above it, it discovers the phrase “unprecedented event”.</dd></div>\n<div><dt>MYEFO</dt><dd>The Mid-Year Economic and Fiscal Outlook: the budget’s December sequel, in which Treasury updates May’s numbers. Released when you are buying prawns, on purpose.</dd></div>\n<div><dt>Nasdaq Composite</dt><dd>A US share index of more than three thousand companies, heavy with technology. When people say the chips moved the market, they usually mean the Nasdaq.</dd></div>\n<div><dt>Neocloud</dt><dd>A company that owns data centres full of AI chips and rents the computing power out. The newest link in the AI funding chain, and so the first to feel a lender’s hesitation.</dd></div>\n<div><dt>PCE inflation</dt><dd>The Fed’s preferred measure of inflation, based on what households actually spend. Fed officials expect it to fall from 3.7% this year to 2.4% in 2027.</dd></div>\n<div><dt>Reinsurance</dt><dd>Insurance for insurers. A reinsurer takes part of an insurer’s risk in return for part of its premium, so that one bad storm does not sink one company.</dd></div>\n<div><dt>Russell 2000</dt><dd>An index of two thousand smaller US companies. It fell 4.57% this week, because small companies borrow more and feel dearer money first.</dd></div>\n<div><dt>S&amp;P 500</dt><dd>An index of five hundred large US companies, weighted by size. The scoreboard most of the world’s pension funds are measured against, whether they like it or not.</dd></div>\n<div><dt>S&amp;P/ASX 200</dt><dd>The two hundred largest companies on the Australian Securities Exchange, weighted by size. Heavy with banks and miners, which is why it fell 2.44% on Friday.</dd></div>\n<div><dt>Settlement price</dt><dd>The official closing price of a futures contract for the day, which is what the oil figures in this edition are.</dd></div>\n<div><dt>Spot price</dt><dd>The price for delivery now rather than later. Gold’s spot price ended Friday at US$3,725.9 an ounce.</dd></div>\n<div><dt>Treasury yield</dt><dd>The interest rate the US government pays to borrow, which moves as its bonds are bought and sold. The ten-year yield closed at 4.88%, and much of the world’s borrowing is priced off it.</dd></div>\n<div><dt>Underlying cash deficit</dt><dd>How much more the Commonwealth spends than it collects in a year, leaving out some one-off items. Forecast at $25.1 billion this year, then larger.</dd></div>\n<div><dt>VIX</dt><dd>Wall Street’s fear gauge: what traders pay to insure against big swings in the S&amp;P 500 over the next month. Fell 11.2% on Friday to 23.29; lower means calmer.</dd></div>\n<div><dt>War premium</dt><dd>The extra a buyer pays for oil because of what might happen to supply, rather than what already has. It shrank this week as Washington voted.</dd></div>\n<div><dt>War-risk cover</dt><dd>Marine insurance for ships sailing near a conflict, charged per voyage as a share of the ship’s hull value. It falls more slowly than the oil price, because claims take longer to stop than votes take to count.</dd></div>\n<div><dt>WTI</dt><dd>West Texas Intermediate, the US benchmark crude. It settled at US$77.20 on Friday, usually a few dollars below Brent.</dd></div>\n</dl>\n<p class=\"colophon\">Written with AI from the sources listed. Not financial advice.</p>"
     }
    ],
    "plates": {
@@ -2030,13 +2078,13 @@
      "height": 800,
      "alt": "A crown reads a newspaper in a leather armchair, surrounded by stacks of papers."
     },
-    "103": {
+    "104": {
      "src": "art/cedent/no-6/p3-b27.webp",
      "width": 800,
      "height": 800,
      "alt": "A sleepy crown rests on folded newspapers beside a brandy glass and a low candle."
     },
-    "105": {
+    "117": {
      "src": "art/cedent/no-6/p3-b29.webp",
      "width": 800,
      "height": 800,
