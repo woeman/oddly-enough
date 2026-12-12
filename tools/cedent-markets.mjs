@@ -70,7 +70,7 @@ async function rba() {
     if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
     return /^\d{4}-\d\d-\d\d$/.test(text) ? text : "";
   };
-  const points = rows.map(row => [iso(row[0] || ""), Number(row[column])]).filter(([date, v]) => date && Number.isFinite(v) && date >= since);
+  const points = rows.filter(row => (row[column] ?? "") !== "").map(row => [iso(row[0] || ""), Number(row[column])]).filter(([date, v]) => date && Number.isFinite(v) && date >= since);
   if (!points.length) throw new Error(`no dated rows (sample: ${rows.slice(11, 13).map(r => r.slice(0, column + 1).join("|")).join(" / ")})`);
   return points;
 }
