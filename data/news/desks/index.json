@@ -1,0 +1,59 @@
+{
+ "about": "Every edition with Frameworks readings, newest first. Written by tools/cedent-daily.mjs.",
+ "desks": [
+  {
+   "edition": "no-6",
+   "no": "No. 6",
+   "date": "Saturday 12 December 2026",
+   "dateISO": "2026-12-12",
+   "file": "data/news/desk.json",
+   "stories": [
+    {
+     "id": "wall-street",
+     "title": "Wall Street steadies"
+    },
+    {
+     "id": "oil",
+     "title": "Oil falls on a House vote"
+    },
+    {
+     "id": "asx",
+     "title": "The ASX’s 2.44% fall"
+    },
+    {
+     "id": "cyber-wave",
+     "title": "The cyber wave"
+    },
+    {
+     "id": "fed-2027",
+     "title": "The Fed and 2027"
+    }
+   ]
+  },
+  {
+   "edition": "no-5",
+   "no": "No. 5",
+   "date": "Friday 11 December 2026",
+   "dateISO": "2026-12-11",
+   "file": "data/news/desks/no-5.json",
+   "stories": [
+    {
+     "id": "margin-call",
+     "title": "Wall Street’s AI margin call"
+    },
+    {
+     "id": "myefo",
+     "title": "MYEFO’s $13.2bn of savings"
+    },
+    {
+     "id": "renewals",
+     "title": "Reinsurers’ 15% cut at 1/1"
+    },
+    {
+     "id": "cyber",
+     "title": "2027 Dataleaks and the cyber spree"
+    }
+   ]
+  }
+ ]
+}

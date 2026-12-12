@@ -1,0 +1,506 @@
+{
+ "//": "Part 2 of Cedent No. 6 as Grok would deliver it: page 2. Write today's news, never these words.",
+ "date": "2026-12-12",
+ "page": {
+  "title": "The Penthouse & The Shop Floor",
+  "shortTitle": "The Penthouse & The Shop Floor",
+  "blurb": "Renewals and a hacked reinsurer upstairs, the cyber list in the basement, and the sum every underwriter learns first.",
+  "front": {
+   "lead": {
+    "ref": "p2-the-reinsurers-talk-terms-and",
+    "kicker": "The Penthouse · 1 January renewals",
+    "headline": "If cover gets cheaper, why might your bill still go up?",
+    "deck": "Reinsurers expect to cut catastrophe prices by 10–15% on 1 January. Home premiums are another matter: IAG still sees a high single-digit rate need, and Suncorp expects its total reinsurance bill to rise."
+   },
+   "sum": {
+    "ref": "p2-the-sum-slowly-loss-ratio",
+    "title": "The Sum, Slowly",
+    "text": "For every dollar of premium earned, 70 cents goes to claims and 20 to expenses. The remaining 10 cents is underwriting profit.",
+    "caption": "Where the $100m goes",
+    "prefix": "$",
+    "unit": "m",
+    "parts": [
+     [
+      "Claims",
+      70
+     ],
+     [
+      "Expenses",
+      20
+     ],
+     [
+      "Profit",
+      10
+     ]
+    ],
+    "ratio": "Combined ratio 90%: ($70m + $20m) ÷ $100m"
+   },
+   "briefs": {
+    "title": "The Shop Floor",
+    "count": 12,
+    "ref": "p2-briefs-from-the-floor",
+    "items": [
+     {
+      "ref": "p2-charlevilles-levee-finally-counts",
+      "kicker": "Queensland · Flood cover",
+      "headline": "The levee was built in 2011. The flood maps have just caught up."
+     },
+     {
+      "ref": "p2-the-bill-rose-nobody-said",
+      "kicker": "Home insurance"
+     },
+     {
+      "ref": "p2-default-super-cover-the-wrong",
+      "kicker": "Superannuation"
+     }
+    ]
+   },
+   "also": [
+    "p2-cat-bonds-a-record-year",
+    "p2-swiss-re-aims-lower-for",
+    "p2-the-rating-agencies-stable-with"
+   ],
+   "alsoTitle": "Further reading",
+   "alsoNames": {
+    "p2-cat-bonds-a-record-year": "Catastrophe bonds",
+    "p2-swiss-re-aims-lower-for": "Swiss Re’s 2027 target",
+    "p2-the-rating-agencies-stable-with": "The rating agencies"
+   }
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "x": "The Penthouse"
+   },
+   {
+    "t": "art",
+    "x": "",
+    "id": "cedent-06-the-penthouse",
+    "size": "800x800",
+    "scene": "A glass penthouse sits on a tower of bound insurance ledgers, a padlocked cabinet in its corner.",
+    "alt": "A glass penthouse sits on a tower of bound insurance ledgers, a padlocked cabinet in its corner."
+   },
+   {
+    "t": "p",
+    "x": "1 January renewals · cyber · plain English"
+   },
+   {
+    "t": "li",
+    "x": "The day most reinsurance renews · 1 January"
+   },
+   {
+    "t": "li",
+    "x": "Expected price cut for storm and disaster cover · 10–15%"
+   },
+   {
+    "t": "li",
+    "x": "The same cut a year ago, worldwide · 12%"
+   },
+   {
+    "t": "li",
+    "x": "Money set aside to pay reinsurance claims, 2026 · US$705bn (forecast)"
+   },
+   {
+    "t": "li",
+    "x": "Disaster bonds held by investors · US$66.4bn"
+   },
+   {
+    "t": "li",
+    "x": "Share of the world’s cyber risk that is insured · Under 1%"
+   },
+   {
+    "t": "k",
+    "x": "Reinsurance · 1 January"
+   },
+   {
+    "t": "h3",
+    "x": "The reinsurers talk terms, and Munich Re says its own cyber attack won’t touch the renewals",
+    "ref": "p2-the-reinsurers-talk-terms-and"
+   },
+   {
+    "t": "deck",
+    "x": "Brokers and analysts expect property-catastrophe prices to fall again at 1 January, by 10–15% or more. Casualty is holding. Munich Re, still restarting after a cyber attack, says the renewals are safe and that less than 1% of the world’s cyber risk is insured."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Reinsurance Desk"
+   },
+   {
+    "t": "art",
+    "x": "The layers remain. The cyber layer is new.",
+    "id": "cedent-06-layers",
+    "size": "1500x1000",
+    "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+    "scene": "A tall layer cake of paper ledgers with a small crown on top, a crack in the bottom layer and a padlock hanging from its side. Big shapes only: cake, crack, padlock, crown.",
+    "alt": "A tiered cake of bound ledgers with a crown on top, a crack in the bottom layer and a padlock on its side."
+   },
+   {
+    "t": "p",
+    "x": "On 1 January, while the subjects sleep off the prawns, much of the world’s reinsurance is renewed at once. This year the buyers hold the whip. After meetings with insurers in London, RBC Capital Markets reported on 7 December that several companies expect property-catastrophe price cuts of <span title=\"Real figure, sourced\" class=\"real\">●</span>10–15%, the gloomier ones 15–20%. TD Cowen, back from Bermuda, puts early indications at about 15%. It would be the third January cut running: Guy Carpenter’s global index fell <span title=\"Real figure, sourced\" class=\"real\">●</span>12% at 1 January 2026."
+   },
+   {
+    "t": "h5",
+    "x": "How the stack works"
+   },
+   {
+    "t": "p",
+    "x": "An insurer does not carry every storm alone. It buys reinsurance, insurance for insurers, arranged as a stack of layers. The insurer keeps the first slice of any loss, the <b>retention</b>. Each layer above starts paying at its <b>attachment point</b> and stops at its limit. IAG’s tower, renewed in January, pays for two events of up to <span title=\"Real figure, sourced\" class=\"real\">●</span>$10 billion each above a <span title=\"Real figure, sourced\" class=\"real\">●</span>$500 million retention, Artemis reported. Suncorp’s main tower, renewed on 1 July, covers losses between $500 million and $6.4 billion."
+   },
+   {
+    "t": "p",
+    "x": "Each layer is priced as a <b>rate on line</b>: premium divided by limit. A $100 million layer costing $5 million has a 5% rate on line. Low layers are hit often and cost more; high layers are rarely touched and cost less. The knife is sharpest up high, where reinsurers compete with catastrophe bonds. One market participant told TD Cowen that layers at a 4–8% rate on line could fall 20% or more, and the lower, structured layers by less."
+   },
+   {
+    "t": "p",
+    "x": "Why so cheap? Too much money, too few storms. AM Best projects dedicated reinsurance capital at a record <span title=\"Real figure, sourced\" class=\"real\">●</span>US$705 billion in 2026. Hannover Re told its investor day that early data shows “no slowdown in rate reductions”, ProgramBusiness reported on 30 November. SCOR’s chief executive, Thierry Léger, describes “overcapacity in the market, a lot of competition, pressure on prices”."
+   },
+   {
+    "t": "p",
+    "x": "Price is only half the haggle. Reinsurers have kept the higher attachment points won in 2023, TD Cowen says, but buyers now want aggregate covers, second-event covers and free reinstatements. Casualty, the liability business, is not following property down: AM Best warns that bigger jury awards keep loss costs climbing. Cyber has softened for four years; Howden Re puts its 2026 risk-adjusted rate change at <span title=\"Real figure, sourced\" class=\"real\">●</span>−5.4%."
+   },
+   {
+    "t": "p",
+    "x": "Then there is the reinsurer that got hacked. Munich Re said on 7 December it had taken all its internet-facing systems offline worldwide after cyber attacks on several group entities, hitting Munich Re, its primary insurer ERGO and its asset manager MEAG. It has not confirmed whether data was taken, SecurityWeek reports. Finance chief Andrew Buchanan told analysts a controlled restart has run since Monday and numerous applications are back, though full restoration could take considerable time. He does not expect the shutdown to affect the 1 January renewals, Reinsurance News reported on 10 December, and it is too early to assess losses."
+   },
+   {
+    "t": "p",
+    "x": "Buchanan called the cyber market “softer than we would like it to be”, and passed on his colleagues’ point: “probably less than <span title=\"Real figure, sourced\" class=\"real\">●</span>1% of all cyber risk out there is insured”, against 30–40% for major natural catastrophes. Renewal talks have broadened to terms and conditions more than last year."
+   },
+   {
+    "t": "h5",
+    "x": "What it means for your premium"
+   },
+   {
+    "t": "p",
+    "x": "Cheaper reinsurance does not mean cheaper home insurance on 2 January. The ACCC reported in June that home insurers’ reinsurance costs in northern Australia fell <span title=\"Real figure, sourced\" class=\"real\">●</span>21% in 2024–25, mostly because insurers kept more risk and the global market softened. In the same report, the average home and contents premium in the rest of Australia had risen 10%, to $2,310."
+   },
+   {
+    "t": "p",
+    "x": "IAG, whose next major renewal is 1 January, told investors in August it expects non-quota-share reinsurance costs to be “fairly stable” in FY27, while home claims inflation of about 15% leaves a home rate need in the “high single digit”. Motor is brighter, with claims inflation falling. Suncorp won better pricing on its main catastrophe cover in July but expects its total reinsurance bill to rise, because it bought new aggregate cover. Cheaper layers help insurers’ margins first and your renewal notice later, weather permitting."
+   },
+   {
+    "t": "p",
+    "x": "Next: the brokers’ 1 January reports in the first days of the new year, and final cyclone-pool rates, due by 31 December for 1 July 2027."
+   },
+   {
+    "t": "p",
+    "x": "The Crown notes that the people who insure the unexpected spent the week dealing with the expected: the computers stopped. The other 99% of cyber risk is insured by you, subject, at no charge, with no reinstatement."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b>A reinsurer that was hacked reassures you about cyber. That is called experience."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b><a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a>, 10 Dec; <a href=\"https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (RBC), 7 Dec; <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (TD Cowen), 7 Dec; <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\" rel=\"noopener noreferrer\" target=\"_blank\">SecurityWeek</a>, 9 Dec; <a href=\"https://www.reinsurancene.ws/scor-sees-stable-january-renewals-amid-pockets-of-rising-demand/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (SCOR), 3 Dec; <a href=\"https://programbusiness.com/news/hannover-re-sees-continued-property-catastrophe-rate-softening-at-jan-1-renewals/\" rel=\"noopener noreferrer\" target=\"_blank\">ProgramBusiness</a> (Hannover Re), 30 Nov; <a href=\"https://www.reinsurancene.ws/us-cyber-pricing-stabilising-but-tech-risks-and-privacy-claims-loom-howden-re/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (Howden Re), 5 Nov; <a href=\"https://www.artemis.bm/news/property-catastrophe-rates-fall-12-globally-in-the-us-and-apac-15-in-europe-guy-carpenter/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (Guy Carpenter), 31 Dec 2025; <a href=\"https://www.artemis.bm/news/iag-renews-10bn-catastrophe-reinsurance-tower-expands-quota-share-to-35/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (IAG), 6 Jan; <a href=\"https://www.artemis.bm/news/suncorp-gets-improved-reinsurance-renewal-pricing-lifts-top-of-tower-to-6-4bn/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (Suncorp), 3 Jul; <a href=\"https://www.investing.com/news/transcripts/earnings-call-transcript-iag-posts-stronger-fy-2026-results-but-shares-fall-55-93CH-4856499\" rel=\"noopener noreferrer\" target=\"_blank\">Investing.com</a> (IAG results call), 12 Aug; <a href=\"https://www.globalreinsurance.com/home/record-capital-tests-reinsurer-discipline-as-softening-goes-on-am-best/1459360.article\" rel=\"noopener noreferrer\" target=\"_blank\">Global Reinsurance</a> (AM Best), 11 Aug; <a href=\"https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-june2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">ACCC</a> insurance monitoring report, June; <a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/draft-cyclone-pool-rates-cut-premiums-for-highrisk-homes-but-raise-them-for-lowrisk-ones-591940.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a> (cyclone pool), 1 Oct"
+   },
+   {
+    "t": "h4",
+    "x": "Cat bonds: a record year, nearly",
+    "ref": "p2-cat-bonds-a-record-year"
+   },
+   {
+    "t": "p",
+    "x": "The catastrophe bond market passed <span title=\"Real figure, sourced\" class=\"real\">●</span>US$66 billion outstanding for the first time in November, reaching $66.4 billion, Artemis reported on 17 November. A cat bond lets investors take a slice of disaster risk for a fat coupon, and lose their money if the storm comes. Artemis projected 144A issuance for 2026 at almost US$25.1 billion, just above 2025’s record of almost $24.98 billion, and the outstanding market at just over $69.6 billion by year end. Cat bonds sold in the final weeks of 2026 priced lower, in line with softer reinsurance, Artemis reports. The investors are queueing to be paid less to hold more."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b><a href=\"https://www.artemis.bm/news/cat-bond-issuance-hits-20bn-at-fastest-pace-in-2026-market-size-exceeds-66bn-for-first-time/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 17 Nov; <a href=\"https://www.artemis.bm/news/144a-catastrophe-bond-issuance-set-to-break-annual-issuance-record-in-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 23 Nov"
+   },
+   {
+    "t": "h4",
+    "x": "Swiss Re aims lower for 2027",
+    "ref": "p2-swiss-re-aims-lower-for"
+   },
+   {
+    "t": "p",
+    "x": "Swiss Re guided to 2027 net income of more than <span title=\"Real figure, sourced\" class=\"real\">●</span>US$4.2 billion on 4 December, below the US$4.54 billion analysts expected, Reuters reported via MarketScreener. It now targets a combined ratio below 87% in 2027, against below 85% for 2026, and announced a US$1 billion extraordinary buyback. The shares fell 5.77% to CHF 143.80 on the day. In October, Jefferies cut the stock to underperform, expecting reinsurance price declines to run until 2030 unless a major catastrophe intervenes. Swiss Re is handing back the capital it cannot find storms for."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b><a href=\"https://www.marketscreener.com/news/reinsurer-swiss-re-s-2027-net-income-outlook-misses-expectations-ce7851d2d98ef32d\" rel=\"noopener noreferrer\" target=\"_blank\">MarketScreener (Reuters)</a>, 4 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "The rating agencies: stable, with a frown",
+    "ref": "p2-the-rating-agencies-stable-with"
+   },
+   {
+    "t": "p",
+    "x": "S&P keeps a stable outlook on global reinsurance but, Insurance Business reports, forecasts return on equity falling to <span title=\"Real figure, sourced\" class=\"real\">●</span>10–13% in 2027, from 19.1% in 2025, and expects 2027 rate cuts to match 2026’s even if large losses reach budget. Fitch projects the combined ratio rising from 88.1% in 2025 to 94.2% in 2026, Atlas Magazine reports. Moody’s and AM Best both hold stable outlooks. More than half of the 40 primary insurers Moody’s surveyed expect aggregate covers to become easier to buy at January 2027. Stable, in agency language, means the decline is orderly."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b><a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/soft-market-will-deepen-in-2027-regardless-of-losses-sandp-warns-588637.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 4 Sep; <a href=\"https://www.atlas-mag.net/en/articles/reinsurance-market-2027-outlook-rating-agencies\" rel=\"noopener noreferrer\" target=\"_blank\">Atlas Magazine</a>, 16 Nov; <a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-renewals-set-to-soften-further-moodys-warns-588322.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 2 Sep"
+   },
+   {
+    "t": "h4",
+    "x": "The Sum, Slowly · loss ratio and combined ratio <span class=\"sample\">· invented example</span>",
+    "ref": "p2-the-sum-slowly-loss-ratio"
+   },
+   {
+    "t": "p",
+    "x": "Loss ratio = claims incurred ÷ premium earned"
+   },
+   {
+    "t": "p",
+    "x": "<b>Claims incurred</b> are claims paid plus the change in reserves for claims not yet paid. <b>Premium earned</b> is the part of the premium that relates to cover already given. The <b>combined ratio</b> adds the expense ratio (expenses ÷ premium earned). Under 100% is an underwriting profit, before any investment income."
+   },
+   {
+    "t": "li",
+    "x": "Premium earned (sample) · $100m"
+   },
+   {
+    "t": "li",
+    "x": "Claims incurred (sample) · $70m → loss ratio 70%"
+   },
+   {
+    "t": "li",
+    "x": "Expenses (sample) · $20m → expense ratio 20%"
+   },
+   {
+    "t": "li",
+    "x": "Combined ratio (sample) · 90%"
+   },
+   {
+    "t": "note",
+    "x": "A 90% combined ratio leaves 10 cents of underwriting profit per dollar of premium. The Crown does not recommend it as a way to underwrite cyber in a week when the data is walking out."
+   },
+   {
+    "t": "art",
+    "x": "Claims take the biggest slice. Expenses take the next.",
+    "id": "cedent-06-loss-ratio",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A pie with a large slice labelled CLAIMS, a smaller slice labelled EXPENSES, and a tiny crown guarding the thin remaining wedge. Big shapes only.",
+    "alt": "A pie on a stand cut into a large slice marked CLAIMS and a smaller one marked EXPENSES, a crown guarding the thin wedge left over."
+   },
+   {
+    "t": "h2",
+    "x": "The Shop Floor"
+   },
+   {
+    "t": "art",
+    "x": "",
+    "id": "cedent-06-the-shop-floor",
+    "size": "800x800",
+    "scene": "A shopkeeper at a counter with a brass bell and a clipboard of pinned notes.",
+    "alt": "A shopkeeper at a counter with a brass bell and a clipboard of pinned notes."
+   },
+   {
+    "t": "p",
+    "x": "Briefs · plain English"
+   },
+   {
+    "t": "li",
+    "x": "Woolworths records · 14 million"
+   },
+   {
+    "t": "li",
+    "x": "Australia Post customers · 5 million+"
+   },
+   {
+    "t": "li",
+    "x": "Bunnings records · 70,000"
+   },
+   {
+    "t": "li",
+    "x": "ASX sectors up Friday · 2 of 11"
+   },
+   {
+    "t": "li",
+    "x": "NRMA December thefts · 33% above average"
+   },
+   {
+    "t": "li",
+    "x": "Sydney forecast, Monday · 40C"
+   },
+   {
+    "t": "h3",
+    "x": "Briefs from the Floor",
+    "ref": "p2-briefs-from-the-floor"
+   },
+   {
+    "t": "h4",
+    "x": "Woolworths: deeper than reported"
+   },
+   {
+    "t": "p",
+    "x": "Internal documents show the attack reached store systems as well as the online shop, which is still shut, The Guardian reports. About <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customer and loyalty records were affected (SBS). Business interruption, pet: the online till is closed, and the bill is still open."
+   },
+   {
+    "t": "art",
+    "x": "Even the chickens are checked.",
+    "id": "cedent-06-woolies",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A supermarket shopfront with a padlock on the door and a roast chicken under a glass dome, holding a thermometer.",
+    "alt": "A shopfront shuttered with a chain and padlock, and a roast chicken under a glass dome holding a thermometer."
+   },
+   {
+    "t": "h4",
+    "x": "Bunnings: 70,000 records"
+   },
+   {
+    "t": "p",
+    "x": "About <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records were accessed, SBS reports. The hardware is still on the shelves. The data is not."
+   },
+   {
+    "t": "art",
+    "x": "The hardware is still open. The data is not.",
+    "id": "cedent-06-bunnings",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A tradie’s apron with a small padlock on the pocket, hanging on a hook beside a sausage on a fork.",
+    "alt": "A tradie's apron with a padlock on its pocket hangs beside a sausage on a fork."
+   },
+   {
+    "t": "h4",
+    "x": "Australia Post: 5 million and the staff"
+   },
+   {
+    "t": "p",
+    "x": "More than <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million customers and 300,000 employees were affected in a separate incident, SBS reports. The mail is open; so, it turns out, was the address book."
+   },
+   {
+    "t": "art",
+    "x": "The mail is open.",
+    "id": "cedent-06-auspost",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A red post box with a padlock on the slot and letters spilling from the back.",
+    "alt": "A red post box with a padlock on its slot, letters spilling out of the back."
+   },
+   {
+    "t": "h4",
+    "x": "The Attorney-General’s Department"
+   },
+   {
+    "t": "p",
+    "x": "The department says it has been hit by a cyber attack, SBS reports, and has given no figures. The Crown notes that the department responsible for the nation’s laws now has some personal experience of breaking and entering."
+   },
+   {
+    "t": "art",
+    "x": "The door was open.",
+    "id": "cedent-06-ag",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A grand government doorway, left ajar, with a crown peering in through the gap.",
+    "alt": "A grand government doorway left ajar, a crown peering in through the gap."
+   },
+   {
+    "t": "h4",
+    "x": "Two sectors of eleven"
+   },
+   {
+    "t": "p",
+    "x": "On Friday’s ASX only utilities (<span title=\"Real figure, sourced\" class=\"real\">●</span>+0.29%) and consumer staples (<span title=\"Real figure, sourced\" class=\"real\">●</span>+0.13%) rose, The Market Online reports. When the market panics, it still pays the power bill and buys bread."
+   },
+   {
+    "t": "art",
+    "x": "The power bill and the bread stay afloat.",
+    "id": "cedent-06-sectors",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "Nine sinking lifeboats and two small boats still afloat, one carrying a light bulb and one a loaf of bread.",
+    "alt": "Nine boats sinking in rows, and two small boats afloat carrying a light bulb and a loaf of bread."
+   },
+   {
+    "t": "h4",
+    "x": "The chips come back for breakfast"
+   },
+   {
+    "t": "p",
+    "x": "Before Friday’s open in New York, Micron rose <span title=\"Real figure, sourced\" class=\"real\">●</span>3.5%, Broadcom nearly 1.6% and Nvidia 1.3%, Reuters reported, as chipmakers won back some of Thursday’s losses. The Nasdaq went on to close up 1.09%."
+   },
+   {
+    "t": "art",
+    "x": "Back up the stairs, slowly.",
+    "id": "cedent-06-chips",
+    "size": "800x800",
+    "format": "Small vignette engraving, square, cream paper, navy line.",
+    "scene": "A computer chip in a dressing gown climbing back up a staircase it fell down the night before, holding a cup of coffee.",
+    "alt": "A computer chip in a dressing gown and slippers climbs back up a staircase with a cup of coffee."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>; <a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>; <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>"
+   },
+   {
+    "t": "h4",
+    "x": "Home premiums: still double digits"
+   },
+   {
+    "t": "p",
+    "x": "General inflation is running at about 4 to 5 per cent, but the costs that drive household premiums are “often double digit”, Envest chair Colin Fagen told Insurance Business at the brokers’ convention on the Gold Coast. “Premium affordability has been a top concern for a while, but it’s getting pretty acute,” he said. The cash rate sits at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.85%, after several rises earlier this year, the RBA says. The subjects who pay the premium will note that their wages are not running double digit, and never were."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/sme/household-premium-inflation-still-running-double-digit-fagen-says-600757.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 12 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "The bill rose. Nobody said why.",
+    "ref": "p2-the-bill-rose-nobody-said"
+   },
+   {
+    "t": "p",
+    "x": "A Guardian Australia analysis finds IAG, Suncorp and QBE, about two-thirds of the market, widened their margins through the cost-of-living crisis, Insurance Business reports. ASIC found in August that no insurer in its sample explained the key factors behind its premiums. One NSW family’s home premium went from $2,893 in 2016 to $10,690 last year; its 2026 renewal quote is <span title=\"Real figure, sourced\" class=\"real\">●</span>$17,496. Suncorp says prices followed “significant inflation in claims costs”. IAG’s premium revenue rose 7.6% to $18.4 billion last financial year, while its profit fell 24.8% on natural disasters."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/property/asic-finds-no-insurer-explained-premium-rises-as-analysis-reveals-margin-expansion-600487.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 10 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "Second heatwave in a fortnight"
+   },
+   {
+    "t": "p",
+    "x": "The Bureau of Meteorology forecasts severe to extreme heatwave conditions across all of NSW and much of Victoria, South Australia and southern Queensland. Sydney could reach <span title=\"Real figure, sourced\" class=\"real\">●</span>40C on Monday 14 December, Penrith 44C on Sunday, Insurance Business reports. Fire agencies see higher bushfire potential in the Hunter and much of Victoria. Smaller, frequent fires often sit below the point where reinsurance pays, so a bad summer lands mostly on insurers’ own books. The Crown suggests the subjects check what their policy says about ember damage before the embers do."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/second-heatwave-in-a-fortnight-tests-insurers-as-heat-spreads-across-eastern-states-600834.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 11 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "Merry Christmas, says the burglar"
+   },
+   {
+    "t": "p",
+    "x": "December is the busiest month for home theft claims at NRMA Insurance, <span title=\"Real figure, sourced\" class=\"real\">●</span>33% above average, with January 24% above, Insurance Business reports. NRMA had more than 2,100 home theft claims in the year to November. Garages were the way in for 22% of break-ins where the entry point was known, ahead of windows. “Garages and sheds can be an overlooked weak spot,” said claims manager Nick Kirkovski. The subjects who keep a bicycle and a power drill behind a roller door have been warned: the roller door is not a vault."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/property/december-tops-nrma-home-theft-claims-600669.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 11 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "Charleville’s levee finally counts",
+    "ref": "p2-charlevilles-levee-finally-counts"
+   },
+   {
+    "t": "p",
+    "x": "Suncorp and Murweh Shire Council have updated Charleville’s flood maps to recognise the levee built in 2011, Insurance Business reports; the maps had not been updated since 2015. Homes moved into a lower risk band could save more than <span title=\"Real figure, sourced\" class=\"real\">●</span>$1,500 a year on average, Suncorp says, though it has not said how many. No home inside the levee has flooded since, the council says. Mayor Shaun Radnedge says the town remains exposed and wants it higher. The levee worked for fifteen years. The paperwork took nearly as long."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/suncorp-says-flood-mapping-could-save-charleville-homes-1500-a-year-600376.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 9 Dec"
+   },
+   {
+    "t": "h4",
+    "x": "Default super cover, the wrong shape",
+    "ref": "p2-default-super-cover-the-wrong"
+   },
+   {
+    "t": "p",
+    "x": "Total and permanent disability cover in super pays a lump sum for someone who will never work again, but mental ill health often comes and goes, Insurance Business reports. For some funds “well over half of the claims are mental health claims,” said Christine Cupitt of the Council of Australian Life Insurers, calling the product “a square peg in a round hole”. Claims disputes rose <span title=\"Real figure, sourced\" class=\"real\">●</span>34% to 13,748 in the year to June 2026, APRA figures compiled by MNC Actuaries show. Every worker with a default super account is paying for the peg."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/life-insurance/mental-health-claims-expose-a-design-fault-in-default-super-cover-600391.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 10 Dec"
+   }
+  ]
+ }
+}

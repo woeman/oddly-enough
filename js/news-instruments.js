@@ -2,7 +2,7 @@
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
 import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=250f546ecd";
-import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneHeading, phoneSync, fitMark} from "./phone-frameworks.js?v=74771ccfe4";
+import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneHeading, phoneSync, fitMark, editionMenu} from "./phone-frameworks.js?v=74771ccfe4";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
@@ -277,10 +277,11 @@ function weather(level) {
   return "";
 }
 
-export function showFrameworks(view, stories, edition, defs, storyId, lensId, concepts = {}) {
+export function showFrameworks(view, stories, edition, defs, storyId, lensId, concepts = {}, editionList = [], current = edition?.id) {
   view.dataset.newsView = "frameworks";
+  const editions = editionMenu(editionList, current);
   if (!stories.length || !defs.length) {
-    view.innerHTML = '<section class="desk-work"><p class="news-eyebrow">Frameworks</p><h1>Explore a story</h1><p>Framework readings will appear here when stories are selected for the desk.</p></section>';
+    view.innerHTML = `<section class="desk-work frameworks-page"><div class="pf-head">${editions}</div><p class="news-eyebrow">Frameworks</p><h1>Explore a story</h1><p>Framework readings will appear here when stories are selected for the desk.</p></section>`;
     addTabs(view, "frameworks");
     return;
   }
@@ -322,7 +323,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
     const ordered = [...defs].sort((a, b) => (fitRank[lensLevel(a.id)] ?? 1) - (fitRank[lensLevel(b.id)] ?? 1));
     const phoneInstrument = phoneObject(def, entry);
     view.innerHTML = `<section class="desk-work frameworks-page">
-      ${phoneHead({story, stories, def, ordered, level: lensLevel, short: shortName, route})}
+      ${phoneHead({story, stories, def, ordered, level: lensLevel, short: shortName, route, editions})}
       <div class="fw-bar">
         <nav class="fw-stories" aria-label="Stories">${stories.map(s => `<span class="fw-story-chip${s.id === story.id ? " is-current" : ""}"><a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}" title="${escape(s.title)}"${s.id === story.id ? ' aria-current="page"' : ""}><span class="fw-story-full">${escape(s.title)}</span><span class="fw-story-short" aria-hidden="true">${escape(shortName(s))}</span></a>${s.tldr ? `<button type="button" class="tldr-bolt" data-tldr="${escape(s.id)}" aria-label="TL;DR: ${escape(s.title)}" title="TL;DR">⚡</button>` : ""}</span>`).join("")}</nav>
         <details class="fw-story-more"><summary aria-label="All stories"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></summary><div>${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${escape(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}><b>${escape(shortName(s))}</b> ${escape(s.title)}</a>`).join("")}</div></details>

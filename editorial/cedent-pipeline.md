@@ -1,5 +1,7 @@
 # Cedent: from three drafts to a finished edition in one go
 
+> **Replaced on 12 December 2026 by the daily Cedent:** [`docs/cedent-daily/README.md`](../docs/cedent-daily/README.md). Grok now writes JSON that the site builds and publishes by itself; this page is kept for the record.
+
 Grok writes the words, ChatGPT draws the pictures, Claude puts them together. The layout is
 automatic: every edition uses one shared template (`cedent-blocks.css`, laid out by
 `js/news.js` and `js/cedent-folio.js`), so nothing is formatted by hand. For that to work, each

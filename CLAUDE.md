@@ -11,3 +11,8 @@
   and, where Playwright is available, `node tests/smoke.mjs`.
 - Artwork slots awaiting pictures are listed in `editorial/art-slots.md`; each slot in the page carries
   `data-art-slot` with its size and brief.
+- Cedent comes out daily without Claude: Grok and ChatGPT save to `incoming/cedent/<date>/` on their own
+  branches, and the "Daily Cedent" Action runs `tools/cedent-daily.mjs` to build, check and publish it
+  (`docs/cedent-daily/README.md`). A day is rebuilt only when its incoming files change. If you change the
+  page format or `data/cedent/no-6.json`, run `node tools/cedent-daily.mjs template` and
+  `node tests/cedent-daily-check.mjs`.

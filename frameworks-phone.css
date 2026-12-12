@@ -22,6 +22,16 @@
   #newsView .pf-head { display:block; position:relative; margin:4px 0 0; color:var(--pf-ink); }
   #newsView .pf-storyrow { position:relative; display:flex; align-items:center; justify-content:space-between; gap:10px; }
   #newsView .pf-story { position:static; min-width:0; }
+  /* Edition · No. 7 · 13 Dec ▾ (editionMenu): earlier Cedent editions' readings, one tap away. */
+  #newsView .pf-edition { position:static; margin:0 0 2px; }
+  #newsView .pf-edition summary { display:inline-flex; align-items:center; gap:.55rem; min-height:36px; max-width:100%; color:var(--pf-ink-2); }
+  #newsView .pf-edition b { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font:600 .9375rem/1.2 Georgia,serif; color:var(--pf-ink); }
+  #newsView .pf-edition i { flex:none; padding:.1rem .4rem; border:1px solid var(--pf-rule); border-radius:999px; font:500 .625rem/1.2 ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; font-style:normal; color:var(--pf-label); }
+  #newsView .pf-edition[open] .pf-chev { transform:rotate(180deg); }
+  #newsView .pf-menu-editions { max-height:min(60vh,420px); overflow:auto; }
+  #newsView .pf-menu-editions a { display:grid; grid-template-columns:auto 1fr; align-items:baseline; }
+  #newsView .pf-menu-editions a span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #newsView .desk-work > .pf-head:only-child, #newsView .desk-work > .pf-head:empty { display:none; }
   #newsView .pf-head summary { list-style:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
   #newsView .pf-head summary::-webkit-details-marker { display:none; }
   #newsView .pf-story summary { display:flex; align-items:center; gap:.7rem; min-height:44px; min-width:0; }

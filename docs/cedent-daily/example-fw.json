@@ -1,0 +1,727 @@
+{
+ "//": "One Frameworks story from Cedent No. 6 (wall-street), as Grok delivers it in fw-1.json. Copy the shape, never the words.",
+ "id": "wall-street",
+ "short": "Wall Street",
+ "tldr": {
+  "line": "Wall Street won back a sliver of Thursday as chips bounced and oil sank. Every index still lost the week.",
+  "verdict": "A pricing story: Behav, Signal and Prism do the work, Geopol supplies the oil, and Ethos sits on its hands.",
+  "lenses": {
+   "spectrum": "Left: owners win, savers wobble. Right: the House blinked. Centre: it’s one day.",
+   "prism": "Hayek’s prices read two pieces of news in one session. Keynes watches the nerves.",
+   "ethos": "Little moral weight, beyond whose super took the energy sector’s 4.9% hit.",
+   "signal": "A House vote moves crude, crude moves energy shares, chips move on relief.",
+   "macro": "Cheaper oil eases costs a touch. One session does not move the economy.",
+   "geopol": "Congress over war powers with Iran: the oil price took the vote seriously.",
+   "game": "Hold or sell is a stag hunt: Thursday everyone ran, Friday a few came back.",
+   "behav": "A 0.28% rise feels like a rescue only because Thursday is the anchor."
+  }
+ },
+ "frameworks": {
+  "spectrum": {
+   "summary": "Every side accepts the numbers: a small Friday gain, a losing week. They split on who the gains were for and what the oil vote meant.",
+   "positions": {
+    "Far left": [
+     "Champagne on Wall Street: the chip barons are up a few per cent before breakfast because a data-centre landlord’s wobble didn’t spread. Meanwhile the oil majors’ shareholders sulk, the airlines pocket the cheaper fuel, and the workers whose pensions were dragged through a 3% rout on Thursday are told to celebrate a 0.28% bounce. The owners trade the swings; the rest of us just ride them.",
+     "Reading: Karl Marx (1818–1883), who called shares {{fictitious-capital|fictitious capital}}, claims on future profit that swing far from the work behind them."
+    ],
+    "Centre-left": [
+     "The people who bear these swings are ordinary savers, through superannuation funds that hold the whole market. A week that cost the S&P 3.16% and the Russell 2000 4.57% is a real loss to households who made no bet on AI financing. The case for policy is steadiness: clear disclosure on how the AI build-out is funded, so one paused campus cannot move a whole market.",
+     "Reading: John Maynard Keynes (1883–1946), who likened markets to a beauty contest where investors guess what others will think, not what things are worth."
+    ],
+    "Centre": [
+     "The evidence supports neither relief nor alarm. One session won back a fraction of a 3% fall, the Dow still slipped, and all four indexes lost the week. Cheaper oil helps fuel buyers and hurts producers in roughly equal headlines. The sensible position is the dull one: hold a diversified portfolio, read Thursday and Friday together, and wait for more than one day of data before drawing a lesson."
+    ],
+    "Centre-right": [
+     "This is a market doing its job. Investors weighed fresh news on AI financing and on Iran, repriced chips up and energy down within hours, and nobody had to legislate a thing. Thursday’s fall and Friday’s partial bounce are prices absorbing information, not a failure. The worst response would be for governments to treat every rough week as a reason to intervene.",
+     "Reading: Friedrich Hayek (1899–1992), who argued that prices gather {{knowledge-problem|scattered knowledge}} no central planner could hold."
+    ],
+    "Far right": [
+     "Only on Wall Street does a vote to tie the military’s hands count as good news. A narrow House majority says no action against Iran without Congress, crude drops five per cent, and the traders cheer. The energy producers who keep the country running lose 4.9% for their loyalty, and the money pours back into chips. A nation that prices its own retreat as a rally has forgotten what security is for.",
+     "Reading: Friedrich List (1789–1846), who argued a nation must build and protect its own productive power rather than trust the market alone."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "The oil vote gives the ends something to argue about, but a market close is mostly numbers, not policy."
+   },
+   "takeaway": "All five positions accept the same tape: a fractional gain, a losing week. The ends fight over who the rally served; the centre’s answer is that one day proves very little.",
+   "rows": {
+    "Far left": {
+     "read": [
+      "Champagne for the chip barons, while workers’ pensions get dragged through every swing.",
+      "The remedy, when offered, is public ownership of the infrastructure or keeping workers’ savings out of speculation.",
+      "Super members dragged through Thursday’s 3% rout are told to celebrate a 0.28% bounce."
+     ],
+     "deep": [
+      "At its sharpest, it notes Friday clawed back just 19.60 of the 211.50 points Thursday took.",
+      "A super member owning a sliver of Nvidia ends up cast as both victim and baron, unresolved.",
+      "Its sneer targets ownership itself, so no particular wrongdoing is ever identified or fixed."
+     ],
+     "concept": "fictitious-capital"
+    },
+    "Centre-left": {
+     "read": [
+      "Ordinary savers carry these swings through super funds that hold the whole market.",
+      "Clearer disclosure of how the AI build-out is funded, so one paused campus cannot move a market.",
+      "Households who made no bet on AI lost as the S&P fell 3.16% and the Russell 2000 4.57%."
+     ],
+     "deep": [
+      "A delayed filing carried Nvidia’s warning about partners’ capital raising, one most savers will never read.",
+      "Disclosure cannot remove risk, and part of the tightening came from the Fed’s own rate rise.",
+      "Earlier disclosure could let prices adjust gradually, shortening Keynes’s beauty-contest guessing game."
+     ],
+     "concept": null
+    },
+    "Centre": {
+     "read": [
+      "Weigh the evidence and refuse to draw a big lesson from one small sample.",
+      "Hold a diversified portfolio, read Thursday and Friday together, and wait for more than a day’s data.",
+      "Cheaper oil helps fuel buyers and hurts producers in roughly equal headlines."
+     ],
+     "deep": [
+      "At best, the session shows the selling paused, not that the worry went, since every index lost the week.",
+      "Dullness can miss the start of a trend, with the S&P about 29 points short of a correction.",
+      "Since balanced super options already diversify, the dull answer asks savers to change very little."
+     ],
+     "concept": null
+    },
+    "Centre-right": {
+     "read": [
+      "Investors repriced chips up and energy down within hours, and nobody had to legislate anything.",
+      "Governments should resist treating every rough week as a reason to intervene.",
+      "Projects that cannot fund themselves at today’s price of credit wait, as Nscale’s campus did."
+     ],
+     "deep": [
+      "Scattered knowledge gathered by prices makes Nscale’s staged pause read as discipline, not failure.",
+      "Compulsory savers, as super members are, may hear “the market is doing its job” as cold.",
+      "Steadying markets after every rough week could create moral hazard, keeping gains private and sharing losses."
+     ],
+     "concept": "knowledge-problem"
+    },
+    "Far right": {
+     "read": [
+      "Only on Wall Street, this voice jeers, does a vote tying the military’s hands count as good news.",
+      "Favour domestic energy and never let a trading floor vote on national security, the voice demands.",
+      "Energy producers lost 4.9% while money poured back into chips, punished, it sneers, for their loyalty."
+     ],
+     "deep": [
+      "Its sharpest fact: Cedent’s oil report ties oil’s six per cent fall to a 213 to 208 House vote.",
+      "List made a serious case for developing industry, which this voice coarsens into a charge of disloyal markets.",
+      "Recasting disagreement as retreat turns every market move into a test of patriotism."
+     ],
+     "concept": null
+    }
+   }
+  },
+  "prism": {
+   "summary": "Hayek’s prices absorbed two pieces of news in a single session; Keynes watches the nerves behind Thursday’s fall, and North points to the rule Congress was voting on.",
+   "focus": "Hayek",
+   "positions": {
+    "Smith": [
+     "One trader’s cost is another’s revenue. Crude falling more than five per cent cost the energy sector 4.9% and gave the airlines, which buy the fuel, some relief. Specialised industries sit on opposite sides of the same price, and competition passes the change along. Smith would see nothing strange in a day where the index barely moved while its parts went in opposite directions."
+    ],
+    "Marx": [
+     "Shares are {{fictitious-capital|claims on future profit}} that trade as if the profit already existed. Thursday’s fall came from doubt over how the AI build-out will be paid for: a paused campus put a question mark over the claims. Friday’s bounce is capital deciding, for now, to keep believing. Marx would note that the owners of chips and of oil fought it out while the wage earners’ savings took the week’s losses."
+    ],
+    "Keynes": [
+     "{{animal-spirits|Animal spirits}} explain Thursday: one paused data-centre campus and the indexes fell about three per cent on fears about financing. Very little about the chips themselves changed overnight, yet on Friday Broadcom rose 8.7%, Micron 6.6% and Nvidia 1.6%. Keynes would read this as confidence swinging, not calculation, and would worry about what a few more weeks like this one do to investment plans."
+    ],
+    "Hayek": [
+     "In one session prices digested two unrelated pieces of news: a House vote on Iran and second thoughts about AI financing. Crude fell, energy shares followed, and chipmakers recovered, without anyone coordinating it. That is the {{knowledge-problem|knowledge problem}} solved in real time. Hayek would warn readers not to treat Friday’s 0.28% as a verdict, only as the latest message the price system has sent."
+    ],
+    "Friedman": [
+     "Cheaper oil is a change in one relative price, not a change in the money supply. Friedman would caution against reading a five per cent drop in crude as the end of inflation, since {{monetary-phenomenon|sustained inflation is monetary}}. It lowers fuel costs for airlines and households, and that is welcome. But the price level over years answers to the central bank, not to one session’s crude price."
+    ],
+    "North": [
+     "The day’s biggest move came from a rule about rules. The House narrowly passed a resolution to halt military action against Iran unless Congress authorises it, and crude fell more than five per cent. Markets price the {{formal-informal-institutions|rules of the game}}: who may decide on war shapes the odds of supply trouble. North would note how much hung on a narrow vote."
+    ],
+    "Buchanan": [
+     "Legislators respond to incentives like everyone else. A reading from public choice would ask what each member gained from the Iran vote: standing with voters, leverage over the executive, perhaps lower fuel prices before the next campaign. The market treated the vote as meaningful. Buchanan would add that a narrow majority is a fragile basis for anyone’s forecast, traders’ included."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "Prices absorbing political and financial news at once is exactly where these schools disagree."
+   },
+   "takeaway": "Hayek sees prices doing their work, Keynes sees moods doing it, and North sees a rule about war powers moving the oil. Friedman is the one reminding everyone that one day’s crude price is not inflation policy.",
+   "cards": {
+    "Smith": {
+     "verdict": "Unsurprised",
+     "watch": "Whether airlines pass cheaper fuel on to fares",
+     "spar": "Marx"
+    },
+    "Marx": {
+     "verdict": "Told you",
+     "watch": "Who absorbs the losses if AI financing cracks again",
+     "spar": "Hayek"
+    },
+    "Keynes": {
+     "verdict": "Nervous",
+     "watch": "Whether more data-centre projects pause",
+     "spar": "Hayek"
+    },
+    "Hayek": {
+     "verdict": "Working",
+     "watch": "Any official attempt to steady the market",
+     "spar": "Keynes"
+    },
+    "Friedman": {
+     "verdict": "Not inflation",
+     "watch": "Money growth, not the crude price",
+     "spar": "Keynes"
+    },
+    "North": {
+     "verdict": "Rules matter",
+     "watch": "What becomes of the House resolution",
+     "spar": "Buchanan"
+    },
+    "Buchanan": {
+     "verdict": "Follow votes",
+     "watch": "Members’ incentives on the next Iran vote",
+     "spar": "North"
+    }
+   },
+   "rows": {
+    "Smith": {
+     "read": [
+      "Specialised producers depend on each other, and one trader’s cost is another’s revenue.",
+      "Cheaper crude cost the energy sector 4.9% while airlines, which buy the fuel, gained.",
+      "Finance and mood drove Thursday more than production did, and that is where this lens is weakest."
+     ],
+     "deep": [
+      "The pin factory shows specialisation raising output, with prices passing changes along the chain unaided.",
+      "Marxians might reply that wage earners hold both sides through super without controlling either.",
+      "Will airlines pass cheaper fuel on in fares, as competition should push them to over time?"
+     ],
+     "concept": "prodigals-projectors"
+    },
+    "Marx": {
+     "read": [
+      "Shares are claims on future profit that trade as if the profit already existed.",
+      "Doubt over financing Nscale’s paused campus put a question mark over those claims on Thursday.",
+      "The super member who is both worker and owner sits awkwardly in a Marxian reading."
+     ],
+     "deep": [
+      "Fictitious capital can collapse faster than anything real beneath it changes when belief in the future falters.",
+      "A Hayekian reading would see credit’s price telling Nscale to wait, and Nscale waiting.",
+      "If AI financing cracks again, who absorbs the losses: the owners, or wage earners’ super?"
+     ],
+     "concept": "fictitious-capital"
+    },
+    "Keynes": {
+     "read": [
+      "When nobody knows future earnings, investors lean on mood, and animal spirits drive spending.",
+      "One paused campus knocked about three per cent off the indexes, and chips bounced the next day.",
+      "Animal spirits explain every swing afterwards but very few in advance."
+     ],
+     "deep": [
+      "Data centres are investment, the most volatile part of demand, so paused building cuts spending now.",
+      "Hayek’s followers might ask whether higher rates are simply sorting sound projects from the rest.",
+      "Do more data-centre projects pause, or does Monarch stay paused past its 23 December to 3 January shutdown?"
+     ],
+     "concept": "animal-spirits"
+    },
+    "Hayek": {
+     "read": [
+      "Prices gather scattered knowledge that no planner could hold, coordinating choices without anyone in charge.",
+      "In one session prices absorbed an Iran vote and AI financing doubts, with nobody coordinating.",
+      "The 2.9% fall on Thursday, partly reversed next day, looks like mood as well as information."
+     ],
+     "deep": [
+      "Cheap credit can lure capital into projects that pay only while money stays cheap, which Hayek called malinvestment.",
+      "Keynesians might call Friday’s swings confidence moving rather than calculation.",
+      "Does any official step in to steady the market, overriding the message prices are sending?"
+     ],
+     "concept": "knowledge-problem"
+    },
+    "Friedman": {
+     "read": [
+      "Sustained inflation is monetary, so one relative price falling differs from the price level falling.",
+      "Crude’s drop of more than five per cent cuts fuel costs for airlines and households, a welcome relative change.",
+      "Where oil feeds into wages and expectations, as past spikes did, this reading is weakest."
+     ],
+     "deep": [
+      "Ten-year yields at 4.88% and two-year at 4.74% suggest investors expect the Fed to stay firm.",
+      "A Keynesian reply would worry less about money and more about confidence as financing conditions tighten.",
+      "Money growth, not the crude price, is the gauge for where inflation settles over coming years."
+     ],
+     "concept": "monetary-phenomenon"
+    },
+    "North": {
+     "read": [
+      "Institutions are the rules of the game, and rules shape which choices pay.",
+      "Cedent’s oil report ties crude’s fall to a House resolution requiring Congress to authorise action against Iran.",
+      "Rules change over months, while the oil price moved in a day."
+     ],
+     "deep": [
+      "Disclosure rules, unclosed financing contracts and superannuation are institutions shaping who learns, and who bears losses.",
+      "Public choice, Buchanan’s school, would ask what each member gained from the vote, not just the rule.",
+      "Does the resolution become a settled rule, given the AP’s note that such votes are symbolic without the Senate?"
+     ],
+     "concept": "formal-informal-institutions"
+    },
+    "Buchanan": {
+     "read": [
+      "Legislators respond to incentives like everyone else, wanting re-election, influence and supporters’ favour.",
+      "A public-choice reading would ask what each member gained from the Iran vote, perhaps standing with voters.",
+      "Guessing at motives the facts do not show is where this lens is weakest."
+     ],
+     "deep": [
+      "A five-vote margin, with four Republicans joining the Democrats, is a fragile basis for any forecast.",
+      "North’s institutional view counters that, whatever the motives, markets still price the rule on war powers.",
+      "Members’ incentives on the next Iran vote matter, as do any calls for public help to restart Monarch."
+     ],
+     "concept": "public-choice"
+    }
+   }
+  },
+  "ethos": {
+   "summary": "A market close carries little moral freight; what there is sits with the consequences, chiefly who wore the week’s losses.",
+   "weights": {
+    "Duties": 0.25,
+    "Consequences": 0.55,
+    "Virtues": 0.2
+   },
+   "positions": {
+    "Duties": [
+     "The duty in this story is not the market’s. It sits with lawmakers: a resolution that military action against Iran needs Congress’s authorisation is a claim about duty and legitimate process. A Kantian would insist that question is settled on principle, and that whether crude falls five per cent is no part of the answer."
+    ],
+    "Consequences": [
+     "The consequences are spread unevenly. Energy shareholders lost 4.9% in a day, airlines gained room on fuel costs, and every index lost between 2.48% and 4.57% for the week. Through super, most working Australians hold a slice of all of it. A utilitarian would add up the gains and losses and find a modest net loss for the week."
+    ],
+    "Virtues": [
+     "Aristotle would look for the {{golden-mean|mean}} between panic and euphoria. Selling everything on Thursday’s three per cent fall and calling Friday’s 0.28% a recovery are the two extremes. The temperate investor reads both days together, keeps a sense of proportion, and does not need to blame anyone when the super app opens."
+    ]
+   },
+   "fit": {
+    "level": "frosted",
+    "reason": "A day of index moves is about prices, not conduct, though the war-powers vote has a moral edge."
+   },
+   "takeaway": "Ethically the day is quiet. The duty question belongs to Congress, the consequences to savers, and the virtue on offer is simply not overreacting.",
+   "rows": {
+    "Duties": {
+     "read": [
+      "The duty here sits with lawmakers, deciding legitimately who may authorise military action against Iran.",
+      "A Kantian would say that question is settled on principle, whatever happens to crude.",
+      "Nobody in the story clearly broke a duty, so this lens carries little weight here."
+     ],
+     "deep": [
+      "Kant’s categorical imperative asks whether you could will a rule for everyone, not whether it pays.",
+      "Candour is a quieter duty, and Nvidia disclosed its partners’ capital-raising delays in a delayed filing.",
+      "On a day made of prices rather than choices, it is hard to say who owed what."
+     ],
+     "concept": "categorical-imperative"
+    },
+    "Consequences": {
+     "read": [
+      "Results are what count here, so the question is who gained and who lost.",
+      "Energy shareholders lost 4.9% in a day, while airlines gained room on fuel costs.",
+      "A utilitarian tally may find a modest net loss, with every index down between 2.48% and 4.57% for the week."
+     ],
+     "deep": [
+      "Bentham’s principle of utility judges an act by whether it raises the total happiness of everyone affected.",
+      "Distribution matters too: fuel savings spread thinly, while losses concentrate on energy holders and big shareholders.",
+      "Paper losses may reverse before anyone sells, so the ledger cannot yet say who truly lost."
+     ],
+     "concept": "principle-of-utility"
+    },
+    "Virtues": {
+     "read": [
+      "Aristotle asks what a person of good character would do, seeking the mean between panic and euphoria.",
+      "Selling everything on Thursday and calling Friday’s 0.28% a recovery are the two extremes.",
+      "The temperate investor reads both days together, keeps proportion, and needs nobody to blame."
+     ],
+     "deep": [
+      "Each virtue is a mean between vices, and finding it takes practical wisdom, trained judgement.",
+      "Nscale pausing in stages rather than building on unsecured funds could count as prudence.",
+      "Little concrete guidance comes from this lens on what to hold or sell when statements arrive."
+     ],
+     "concept": "golden-mean"
+    }
+   }
+  },
+  "signal": {
+   "summary": "Two shocks ran through the market at once: a House vote on Iran travelled through crude to energy shares, and relief on AI financing travelled through chip prices.",
+   "nodes": {
+    "Event": "House Iran vote; chip relief after Thursday",
+    "Transmission": "Crude down about 6%, chip index up 4.24%",
+    "Exposure": "Energy holders, airlines, super funds"
+   },
+   "positions": {
+    "Event": [
+     "Two things happened. The US House narrowly passed a resolution to halt military action against Iran unless Congress authorises it. And after Thursday’s three per cent fall, set off by the Nvidia-backed Nscale pausing a data-centre campus in West Virginia, chipmakers bounced: Broadcom up 8.7%, Micron 6.6% and Nvidia 1.6% at the close."
+    ],
+    "Transmission": [
+     "The Iran vote travelled through the oil price: crude fell more than five per cent, cutting the expected revenue of producers, so the S&P energy sector fell 4.9%. The chip news travelled through share prices directly, lifting the tech-heavy Nasdaq 1.09%. The two channels roughly cancelled in the S&P 500, which rose only 0.28%."
+    ],
+    "Exposure": [
+     "Holders of energy shares took the hit. Airlines, which buy the fuel, gained. Chip investors recovered some of Thursday’s losses. Index investors, which includes most Australians through superannuation, own all of it at once, and for them the week matters more than the day: the S&P 500 lost 3.16% and the Russell 2000 4.57%."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "Two clear chains, from a vote to oil to energy shares and from relief to chip prices, run through one session."
+   },
+   "takeaway": "Split the index into its channels and the quiet close turns out to be two loud moves cancelling. Most savers hold both ends of that trade.",
+   "rows": {
+    "Event": {
+     "read": [
+      "Two events stand out: a narrow House vote on Iran war powers, and chipmakers bouncing after Thursday’s fall.",
+      "Chipmakers led the bounce, with Broadcom up 8.7%, Micron 6.6% and Nvidia 1.6% at the close.",
+      "The ASX took Thursday’s fall on Friday and meets Friday’s mixed close only on Monday."
+     ],
+     "deep": [
+      "Markets react to news, not facts nobody knows, so timing matters: Nscale announced its pause on Wednesday evening.",
+      "That same Wednesday the Fed raised rates, so Thursday’s fall may not trace to Nscale alone.",
+      "Next comes Nscale’s financing, expected in the first quarter of 2027, after Monday’s reopening."
+     ],
+     "concept": null
+    },
+    "Transmission": {
+     "read": [
+      "Crude fell more than five per cent after the Iran vote, while AI financing relief lifted chips.",
+      "Lower crude cut producers’ expected revenue, so the S&P energy sector fell 4.9%.",
+      "The two channels roughly cancelled, leaving the S&P 500 up only 0.28%."
+     ],
+     "deep": [
+      "AI firms rent computing, builders borrow to build, and when lenders hesitate chipmakers’ sales look less certain.",
+      "Underneath, the Fed’s 4% to 4.25% range keeps borrowing costs high, squeezing builders like Nscale.",
+      "A weaker dollar changes what US losses are worth to Australians, carrying the shock across the Pacific."
+     ],
+     "concept": "pass-through"
+    },
+    "Exposure": {
+     "read": [
+      "Holders of energy shares took the hit, the sector down 4.9%, Exxon 5.3% and Chevron 5.5%.",
+      "Airlines buying the fuel gained, United most of all at 10.8%, while chip investors recovered some ground.",
+      "Most Australians hold all of it through super, where the week’s 3.16% S&P loss matters more."
+     ],
+     "deep": [
+      "The same event can be a loss, a gain or a wash, depending on what each holder owns.",
+      "At 64.94 US cents, a weaker dollar softens overseas losses for members whose funds do not hedge.",
+      "ASX energy names on Monday matter next, though how many super members are unhedged is unreported."
+     ],
+     "concept": null
+    }
+   }
+  },
+  "macro": {
+   "summary": "Cheaper oil is a small, welcome cost shift and a losing week trims wealth a little, but one session barely moves aggregate demand or supply.",
+   "shifts": {
+    "Demand": -0.1,
+    "Supply": 0.15,
+    "Policy response": 0
+   },
+   "positions": {
+    "Demand": [
+     "A week that took 2.5% to 4.6% off the main indexes makes households and super members slightly poorer on paper, which can trim spending at the margin. Friday’s small gain claws back very little. The wealth effect of one week is modest, and nothing in the story suggests investment plans have changed yet beyond the paused campus."
+    ],
+    "Supply": [
+     "Oil is an input to nearly everything, so a fall of more than five per cent lowers costs for airlines, freight and households. If it lasted, it would nudge supply outward, the reverse of the {{oil-shocks|oil shocks}} that preceded past recessions. One day’s fall, tied to a single vote, is not yet a lasting change."
+    ],
+    "Policy response": [
+     "Nothing in this story changes policy. A sustained drop in oil would ease headline inflation over time and give central banks a little room, but a single session’s move tied to one House vote is too fragile to act on. Policymakers would wait to see whether the price holds."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "The oil fall is a genuine supply-side signal, but one trading day rarely moves the real economy."
+   },
+   "takeaway": "Cheaper oil points the right way for supply, and the losing week leans slightly against demand. Neither is big enough yet to call for a policy response.",
+   "rows": {
+    "Demand": {
+     "read": [
+      "A week that took 2.5% to 4.6% off the main indexes leaves households slightly poorer on paper.",
+      "Through the wealth effect, that may trim spending at the margin, and Friday’s gain claws back little.",
+      "No policy case yet, as nothing shows investment plans changing beyond the one paused campus."
+     ],
+     "deep": [
+      "One week’s wealth effect is modest, which is why the demand shift is only minus 0.1.",
+      "If pauses spread, the accelerator suggests investment could fall far more sharply than other spending.",
+      "Weekly wealth effects are hard to measure, so a second paused project would be the clearer signal."
+     ],
+     "concept": "accelerator"
+    },
+    "Supply": {
+     "read": [
+      "Oil fell more than five per cent, lowering costs for airlines, freight and households.",
+      "If it lasted, supply would nudge outward, the reverse of oil shocks that preceded past recessions.",
+      "One day’s fall tied to a single vote is not yet a lasting change worth acting on."
+     ],
+     "deep": [
+      "Markets guessed the winners, sending United Airlines up 10.8% while energy producers fell 4.9%.",
+      "A paused data-centre campus slowly delays new computing capacity, though from one project the effect is slight.",
+      "The supply shift stays a small 0.15 because one price fall says little about capacity."
+     ],
+     "concept": "oil-shocks"
+    },
+    "Policy response": {
+     "read": [
+      "The Fed had already raised its range to 4% to 4.25% before Friday’s session.",
+      "A sustained oil fall would ease headline inflation over time and give central banks a little room.",
+      "Policymakers would wait for weeks of data, since one session’s move tied to one vote is fragile."
+     ],
+     "deep": [
+      "Nothing in Friday’s session changes the Fed’s stance, which is why this lever sits at zero.",
+      "Monetary policy works with long and variable lags, so chasing each day’s news would leave a central bank late.",
+      "Barclays’ Emmanuel Cau said a hawkish Fed weakens the case for a year-end “Santa rally”."
+     ],
+     "concept": "long-variable-lags"
+    }
+   }
+  },
+  "geopol": {
+   "summary": "A war-powers vote in Washington moved the world oil price; the market read Congress’s leash on action against Iran as a lower risk to supply.",
+   "bearings": {
+    "Actors": "US House, the executive, Iran, oil markets",
+    "Interests": "Congress’s say on war; lower supply risk",
+    "Constraints": "A narrow majority; vote not yet final policy"
+   },
+   "positions": {
+    "Actors": [
+     "The US House is the actor that moved: it narrowly passed a resolution to halt military action against Iran unless Congress authorises it. The implied counterpart is the executive, whose freedom of action the resolution would limit. Iran is the subject of the vote, and oil traders are the audience that responded fastest."
+    ],
+    "Interests": [
+     "The House majority wants Congress to have the decisive say on military action. Markets want less risk of a supply disruption, so they read any brake on conflict with Iran as good for supply, and crude fell more than five per cent. Fuel buyers such as airlines share that interest; energy producers, whose sector fell 4.9%, do not."
+    ],
+    "Constraints": [
+     "The margin was narrow, which limits how much weight the vote can bear. A resolution passed by one chamber is a signal of intent rather than settled policy, and a {{realism|realist}} would note that states act on power and interest whatever a legislature resolves. The oil price may give back the fall if the signal weakens."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "The Iran vote drove the oil move, but the story is a market close, not a diplomatic event."
+   },
+   "takeaway": "The geopolitics arrived through a single price: crude. Markets treated a narrow House vote as lowering the risk of conflict, which is a bet on a fragile signal.",
+   "rows": {
+    "Actors": {
+     "read": [
+      "The US House moved, narrowly passing a resolution to halt action against Iran without Congress’s authorisation.",
+      "That resolution would limit the executive’s freedom of action, and oil traders responded fastest.",
+      "Iran is the subject of the vote, not a participant, while Exxon and Chevron carried the verdict."
+     ],
+     "deep": [
+      "In a market story actors hide behind a price, so this lens names them first.",
+      "Traders also weighed Israel’s new minority government led by Gadi Eisenkot, approved the same Thursday.",
+      "Senate and executive responses will decide how long the oil signal lasts."
+     ],
+     "concept": null
+    },
+    "Interests": {
+     "read": [
+      "Congress having the decisive say on military action against Iran is what the House majority wants.",
+      "Markets want less supply risk, so they read a brake on conflict as good news, and crude fell.",
+      "Interests split: fuel buyers like airlines gain, while energy producers, down 4.9%, lose."
+     ],
+     "deep": [
+      "For the House it is an interest in process and in power within Washington.",
+      "Australian energy shareholders lose from calmer oil, while Australian fuel buyers gain.",
+      "Interests explain who gains from cheaper oil better than how long it will stay cheap."
+     ],
+     "concept": null
+    },
+    "Constraints": {
+     "read": [
+      "The narrow margin limits how much weight the House vote can bear.",
+      "Passed by one chamber, a resolution signals intent rather than settled policy.",
+      "A realist would note that states act on power and interest whatever a legislature resolves."
+     ],
+     "deep": [
+      "On an earlier version, the AP noted such resolutions are symbolic unless the Senate also approves them.",
+      "The president would likely reject any limit on presidential authority, the AP also noted.",
+      "“Markets are pricing in the possibility of peace, not peace itself,” Phillip Nova’s Priyanka Sachdeva told Reuters."
+     ],
+     "concept": "realism"
+    }
+   }
+  },
+  "game": {
+   "summary": "Holding through a sell-off is a stag hunt: it pays only if others hold too, so Thursday’s rush for the exit and Friday’s tentative return are both equilibria.",
+   "players": [
+    {
+     "name": "Investor A",
+     "cooperate": "Hold",
+     "defect": "Sell"
+    },
+    {
+     "name": "Investor B",
+     "cooperate": "Hold",
+     "defect": "Sell"
+    }
+   ],
+   "payoffs": {
+    "Both cooperate": [
+     4,
+     4
+    ],
+    "A acts alone": [
+     3,
+     1
+    ],
+    "B acts alone": [
+     1,
+     3
+    ],
+    "Both defect": [
+     2,
+     2
+    ]
+   },
+   "positions": {
+    "Both cooperate": [
+     "If both investors hold, prices steady and both keep the value of their shares. This is the best outcome for each, and it is stable: neither gains by selling alone. Friday looked like a tentative move back towards it, with the chip index up 4.24% and the Nasdaq up 1.09%."
+    ],
+    "A acts alone": [
+     "A sells while B holds. A gets out near the top and avoids the worst, but leaves money on the table if prices recover; B is left holding shares into a fall. A’s second-best result, B’s worst. Thursday’s early sellers may have felt like A until Friday’s bounce."
+    ],
+    "B acts alone": [
+     "The mirror case: B sells and A holds. B takes a safe second-best, and A carries the loss. In a stag hunt, fear of being A in this cell is exactly what pushes each investor to sell first, even when holding together would be better for both."
+    ],
+    "Both defect": [
+     "Both sell, prices fall, and each gets a poor but safe result. This is also an equilibrium: once everyone expects selling, nobody wants to be the one still holding. Thursday’s three per cent fall on AI financing fears looks like this cell. {{reflexivity|Reflexivity}} makes it self-fulfilling."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "The hold-or-sell logic fits a sell-off and a rebound, though real markets have millions of players, not two."
+   },
+   "takeaway": "Both holding and both selling are stable, so expectations decide which one the market lands on. Thursday and Friday were the same game played with different moods.",
+   "rows": {
+    "Both cooperate": {
+     "read": [
+      "If Investor A and Investor B both hold, prices steady and each keeps their shares’ value.",
+      "Each holds only while trusting the other to hold, since holding pays 4 only together.",
+      "Mutual holding is a Nash equilibrium, because selling alone would pay only 3, less than 4."
+     ],
+     "deep": [
+      "Both holding earns each the top payoff of 4, the stag in Rousseau’s hunt.",
+      "Chip shares’ 4.24% rise on Friday looked like a tentative return, yet the Dow still slipped.",
+      "Nscale’s financing, expected in the first quarter of 2027, could test whether that trust survives."
+     ],
+     "concept": "nash-equilibrium"
+    },
+    "A acts alone": {
+     "read": [
+      "Investor A sells while Investor B holds, getting out early for a payoff of 3.",
+      "B is left holding shares into a fall, taking 1, its worst result.",
+      "Not an equilibrium: if B holds, A would do better holding too, at 4."
+     ],
+     "deep": [
+      "A gains only relative to being caught holding, not relative to everyone staying calm.",
+      "Anyone who sold chip shares on Thursday and stayed out missed Broadcom’s 8.7% and Micron’s 6.6% bounce.",
+      "The week still ended lower, so some early sellers may feel vindicated despite Friday’s bounce."
+     ],
+     "concept": null
+    },
+    "B acts alone": {
+     "read": [
+      "Mirror case: Investor B sells and takes a safe 3 while Investor A carries the loss at 1.",
+      "Fear of being the one left holding pushes each investor to sell first.",
+      "Also not an equilibrium, because B would have done better holding had it known A would hold."
+     ],
+     "deep": [
+      "With p the chance B holds, holding pays A 1 plus 3p, while selling pays 2 plus p.",
+      "Holding is the better bet only when p exceeds one half, so doubt tips investors toward selling.",
+      "More paused projects, or Nscale’s financing closing as expected, could shift investors’ beliefs about each other."
+     ],
+     "concept": null
+    },
+    "Both defect": {
+     "read": [
+      "When both sell, prices fall and each investor collects a poor but safe payoff of 2.",
+      "If B is selling, A does better selling too, since holding alone pays only 1.",
+      "This second equilibrium sticks, as nobody wants to be last holding, though both prefer 4."
+     ],
+     "deep": [
+      "This cell matches Thursday, when the S&P 500 lost 2.9% and the Dow almost 1,600 points.",
+      "Reflexivity makes it self-fulfilling, since falling chip shares make it harder for builders to raise money.",
+      "A slip of the last 29 points into a correction would test whether selling has become expected."
+     ],
+     "concept": "reflexivity"
+    }
+   }
+  },
+  "behav": {
+   "summary": "Anchoring on Thursday’s rout turns a 0.28% rise into a recovery, and one vivid paused campus did more to markets than its size would suggest.",
+   "strength": {
+    "Anchoring": 0.8,
+    "Loss aversion": 0.55,
+    "Herding": 0.5,
+    "Availability": 0.6
+   },
+   "positions": {
+    "Anchoring": [
+     "Thursday’s close is the anchor. Measured against a three per cent fall, a 0.28% rise sounds like finding your feet; measured against the start of the week, the S&P is still down 3.16%. The paper’s own chaser says it: chips up four per cent, the week down three. The reference point is doing most of the cheering."
+    ],
+    "Loss aversion": [
+     "Energy shareholders will feel Friday’s 4.9% loss more sharply than chip holders feel their gain, and super members will notice the losing week more than the small Friday bounce. {{loss-aversion|Loss aversion}} is why the weekly figures will shape how people feel on Monday far more than Friday’s fraction."
+    ],
+    "Herding": [
+     "Chipmakers rose together on Friday, the chip index up 4.24%, as they had fallen together on Thursday. When one paused campus moves a whole sector, investors may be following each other’s reactions as much as reading new evidence. The bounce was led by the same names that led the fall."
+    ],
+    "Availability": [
+     "A single paused data-centre campus in West Virginia helped knock about three per cent off the indexes. It is a vivid, easily recalled example, and {{availability|availability}} lets one memorable project stand in for the whole AI build-out. A narrow House vote played a similar role for oil."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "The story’s own framing, a fractional rise read as a recovery, is anchoring in plain sight."
+   },
+   "takeaway": "The Friday close is mostly a story about reference points. Judge it against the week, not against Thursday, and it reads as a pause in a loss rather than a recovery.",
+   "rows": {
+    "Anchoring": {
+     "read": [
+      "Thursday’s close is the anchor that makes a 0.28% rise sound like finding your feet.",
+      "Measured from the start of the week, the S&P 500 is still down 3.16%.",
+      "Judged against the week rather than Thursday, Friday reads as a pause in a loss."
+     ],
+     "deep": [
+      "Tversky and Kahneman showed people adjust too little from a first number, even a random one.",
+      "The correction line is another anchor, a round ten per cent with no economic meaning of its own.",
+      "How Monday is reported, and against which day, will show the anchor at work."
+     ],
+     "concept": null
+    },
+    "Loss aversion": {
+     "read": [
+      "Energy holders may feel Friday’s 4.9% loss more sharply than chip holders feel their gain.",
+      "A losing week is what members will see, with the S&P down 3.16% and the ASX over 2% lower Friday.",
+      "Sizes differ too, as the week’s losses outweigh Friday’s bounce, so gloom may need no bias."
+     ],
+     "deep": [
+      "Prospect theory finds losses weigh roughly twice as much as equal gains, judged from a reference point.",
+      "Members wondering “whom to blame” may reflect a search for a cause as much as loss pain.",
+      "December statements will show how members react to a losing week."
+     ],
+     "concept": "loss-aversion"
+    },
+    "Herding": {
+     "read": [
+      "Chipmakers rose together on Friday as they fell together on Thursday, so investors may be following each other.",
+      "The chip index fell 4.7% on Thursday and rose 4.24% on Friday, led by the same names.",
+      "Nvidia’s warning about partners’ capital raising was sector-wide news, so some common movement is justified."
+     ],
+     "deep": [
+      "Information cascades make copying rational once enough people act alike, even on thin information.",
+      "Learning, not herding, would mean moving on new facts, and Friday offered few about chip demand.",
+      "A split among chipmakers as financing news arrives would show investors judging each firm alone."
+     ],
+     "concept": "information-cascade"
+    },
+    "Availability": {
+     "read": [
+      "A single vivid campus pause in West Virginia may have stood in for the whole AI build-out.",
+      "Its pause helped knock about three per cent off the indexes on Thursday.",
+      "The article gives no count of other financed projects, so how typical Monarch is cannot be judged."
+     ],
+     "deep": [
+      "Monarch is memorable: a named site, an Nvidia-backed builder and Anthropic’s plan to spend up to $45 billion.",
+      "Oil had a vivid cause too, a narrow House vote that Cedent’s oil report ties to the fall.",
+      "Nscale’s expected financing close may draw less attention than the pause, since good news is rarely as available."
+     ],
+     "concept": "availability"
+    }
+   }
+  }
+ }
+}

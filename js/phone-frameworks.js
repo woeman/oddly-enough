@@ -19,12 +19,23 @@ const FIT_WORD = {blazing: "Blazing", smouldering: "Smouldering", frosted: "Fros
 export const fitMark = level => level ? `<svg class="pf-fit pf-fit-${level}" viewBox="0 0 10 10" role="img" aria-label="${FIT_WORD[level] || level}"><path d="M5 .9 9.1 5 5 9.1.9 5Z"/>${level === "smouldering" ? '<path class="pf-fit-half" d="M5 .9 9.1 5 5 9.1Z"/>' : ""}</svg>` : "";
 
 // Story · name ▾, Brief, the short version, then one lens strip with All lenses ▾.
-export function phoneHead({story, stories, def, ordered, level, short, route}) {
+// Edition · No. 7 · 13 Dec ▾: every Cedent edition with Frameworks readings, newest first.
+// Plain links, so choosing one loads that edition's desk through the normal route.
+export function editionMenu(editions, current) {
+  if (!Array.isArray(editions) || editions.length < 2) return "";
+  const label = e => `${e.no || e.edition}${e.date ? ` · ${e.date.replace(/^\w+ /, "").replace(/ \d{4}$/, "")}` : ""}`;
+  const here = editions.find(e => e.edition === current) || editions[0];
+  return `<details class="pf-edition"><summary aria-label="Edition: ${esc(label(here))}. Choose an earlier edition"><span class="pf-k">Edition</span><b>${esc(label(here))}</b>${editions[0].edition === here.edition ? '<i>latest</i>' : ""}${chevron}</summary>
+    <div class="pf-menu pf-menu-editions">${editions.map((e, i) => `<a href="#news/frameworks/${encodeURIComponent(e.stories[0].id)}"${e.edition === here.edition ? ' aria-current="page"' : ""}><b>${esc(label(e))}</b><span>${i === 0 ? "Latest · " : ""}${esc(e.stories.map(s => s.title).slice(0, 3).join(" · "))}</span></a>`).join("")}</div></details>`;
+}
+
+export function phoneHead({story, stories, def, ordered, level, short, route, editions = ""}) {
   const at = Math.max(0, ordered.findIndex(d => d.id === def.id));
   const from = Math.max(0, Math.min(at - 1, ordered.length - 3));
   const shown = ordered.slice(from, from + 3);
   const lensLink = d => `href="${route(story.id)}/${d.id}" data-lens="${d.id}"${d.id === def.id ? ' aria-current="page"' : ""}`;
   return `<div class="pf-head">
+    ${editions}
     <div class="pf-storyrow">
       <details class="pf-story"><summary aria-label="Story: ${esc(story.title)}. Choose another story"><span class="pf-k">Story</span><b>${esc(short(story))}</b>${chevron}</summary>
         <div class="pf-menu">${stories.map(s => `<a href="${route(s.id)}/${def.id}" data-story="${esc(s.id)}"${s.id === story.id ? ' aria-current="page"' : ""}><b>${esc(short(s))}</b><span>${esc(s.title)}</span></a>`).join("")}</div></details>
