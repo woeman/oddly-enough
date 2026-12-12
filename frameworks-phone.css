@@ -30,10 +30,11 @@
   #newsView .pf-edition[open] .pf-chev { transform:rotate(180deg); }
   #newsView .pf-menu-editions { max-height:min(60vh,420px); overflow:auto; }
   #newsView .pf-menu-editions { overflow-x:hidden; }
-  #newsView .pf-menu-editions a { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:baseline; column-gap:.6rem; }
-  #newsView .pf-menu-editions a b { white-space:nowrap; }
-  #newsView .pf-menu-editions a span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; overflow-wrap:anywhere; }
-  @media (max-width:520px) { #newsView .pf-menu-editions a { grid-template-columns:minmax(0,1fr); row-gap:.15rem; padding-block:.5rem; } }
+  /* .pf-menu-editions repeats .pf-menu so these beat the shared .pf-menu a (display:flex) rule further down. */
+  #newsView .pf-menu.pf-menu-editions a { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:baseline; column-gap:.6rem; }
+  #newsView .pf-edition .pf-menu-editions a b { overflow:visible; text-overflow:clip; white-space:nowrap; }
+  #newsView .pf-menu.pf-menu-editions a span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; overflow-wrap:anywhere; }
+  @media (max-width:520px) { #newsView .pf-menu.pf-menu-editions a { grid-template-columns:minmax(0,1fr); row-gap:.15rem; padding-block:.5rem; } }
   #newsView .desk-work > .pf-head:only-child, #newsView .desk-work > .pf-head:empty { display:none; }
   #newsView .pf-head summary { list-style:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
   #newsView .pf-head summary::-webkit-details-marker { display:none; }
