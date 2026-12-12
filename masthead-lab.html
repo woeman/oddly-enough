@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Masthead lab · Oddly Enough</title>
+<style>
+  /* A comparison page for the masthead prototypes. Each frame is the real app opened with ?preview,
+     which shows a masthead and palette without saving anything to the reader's settings. */
+  :root { color-scheme:light; --ink:#24262b; --muted:#5d6068; --line:#cfc8b8; --paper:#efe9dc; --card:#faf7f0; --accent:#7a3b2e; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:var(--paper); font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { position:sticky; top:0; z-index:5; padding:10px 14px; background:#24262bf2; color:#f3ede2; backdrop-filter:blur(6px); }
+  h1 { margin:0 0 8px; font:600 17px/1.2 Georgia,serif; letter-spacing:.01em; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; }
+  .seg { display:inline-flex; border:1px solid #6b6a66; border-radius:7px; overflow:hidden; }
+  .seg button { min-height:34px; padding:0 11px; border:0; color:inherit; background:transparent; font:600 13px/1 system-ui,sans-serif; cursor:pointer; }
+  .seg button[aria-pressed="true"] { color:#24262b; background:#f3ede2; }
+  select { min-height:34px; border:1px solid #6b6a66; border-radius:7px; color:inherit; background:#24262b; font:600 13px system-ui,sans-serif; padding:0 8px; }
+  main { padding:14px; display:grid; gap:18px; }
+  .mast { margin:0; padding:10px 10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+  .mast h2 { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:0 0 8px; font:600 18px/1.2 Georgia,serif; }
+  .mast h2 small { font:500 12px/1.2 system-ui,sans-serif; color:var(--muted); }
+  .mast h2 a { font:600 13px/1.2 system-ui,sans-serif; color:var(--accent); white-space:nowrap; }
+  .row { display:grid; gap:10px; grid-template-columns:repeat(var(--cols,1),minmax(0,1fr)); }
+  .shot { margin:0; }
+  .shot figcaption { margin:0 0 4px; color:var(--muted); font:600 11px/1.2 ui-monospace,monospace; letter-spacing:.08em; text-transform:uppercase; }
+  .frame { position:relative; overflow:hidden; border:1px solid var(--line); border-radius:6px; background:#ddd; }
+  .frame iframe { position:absolute; top:0; left:0; border:0; transform-origin:0 0; pointer-events:none; }
+  @media (max-width:760px) {
+    main { padding:10px; }
+    .row { grid-template-columns:repeat(var(--cols,1),86%); overflow-x:auto; scroll-snap-type:x mandatory; }
+    .shot { scroll-snap-align:start; }
+  }
+</style></head>
+<body>
+<header>
+  <h1>Masthead lab</h1>
+  <div class="controls">
+    <div class="seg" data-group="device"><button type="button" data-value="phone">Phone</button><button type="button" data-value="desktop">Desktop</button></div>
+    <select data-group="feed" aria-label="Feed">
+      <option value="all">All four feeds</option><option value="comics">Comics</option><option value="news">News</option>
+      <option value="uplink">Uplink</option><option value="prototypes">Prototypes</option>
+    </select>
+    <select data-group="palette" aria-label="Palette">
+      <option value="auto">Section colours</option><option value="sepia">Sepia</option><option value="dusk">Dusk</option>
+      <option value="sage">Sage</option><option value="lamplight">Lamplight</option><option value="cedent">Newspaper indigo</option>
+      <option value="teal">Deep teal</option><option value="plum">Midnight plum</option><option value="charcoal">Charcoal</option>
+    </select>
+    <div class="seg" data-group="size"><button type="button" data-value="slim">Slim</button><button type="button" data-value="full">Tall</button></div>
+  </div>
+</header>
+<main id="lab"></main>
+<script>
+(() => {
+  const mastheads = [
+    ['broadsheet','Broadsheet','Blackletter nameplate between newspaper rules'],
+    ['atelier','Atelier','Didone magazine title, italic against roman'],
+    ['marquee','Marquee','Art Deco gilt on the section colour'],
+    ['bureau','Bureau','Modernist lowercase, set tight and left'],
+    ['cedent','Observatory planet','The current painted masthead'],
+    ['fire','Matchbox','The painted fire plate']
+  ];
+  const feeds = {comics:'Comics', news:'News', uplink:'Uplink', prototypes:'Prototypes'};
+  const devices = {phone:[390,300], desktop:[1280,340]};
+  const params = new URLSearchParams(location.search);
+  const state = {device:params.get('device') || (innerWidth < 760 ? 'phone' : 'desktop'), feed:params.get('feed') || 'all',
+    palette:params.get('palette') || 'auto', size:params.get('size') || 'slim', only:params.get('only')};
+  // The app shows its AI disclaimer once per visit; the frames share this page's visit.
+  try { sessionStorage.setItem('oddly-enough-disclaimer-seen','1'); } catch { /* Frames will show it. */ }
+  const lab = document.getElementById('lab');
+  const url = (mast, feed) => './index.html?preview&mast='+mast+'&palette='+state.palette+(state.size === 'full' ? '&size=full' : '')+'#'+feed;
+  function fit(frame) {
+    const [w,h] = devices[state.device];
+    const scale = frame.clientWidth / w;
+    frame.style.height = Math.round(h * scale)+'px';
+    const iframe = frame.querySelector('iframe');
+    iframe.style.width = w+'px'; iframe.style.height = h+'px'; iframe.style.transform = 'scale('+scale+')';
+  }
+  const observer = new ResizeObserver(entries => entries.forEach(entry => fit(entry.target)));
+  function render() {
+    for (const [group, value] of Object.entries(state)) {
+      document.querySelectorAll('[data-group="'+group+'"] button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.value === value)));
+      const select = document.querySelector('select[data-group="'+group+'"]');
+      if (select) select.value = value;
+    }
+    observer.disconnect();
+    lab.textContent = '';
+    const shown = state.feed === 'all' ? Object.keys(feeds) : [state.feed];
+    for (const [id, name, note] of mastheads) {
+      if (state.only && state.only !== id) continue;
+      const card = document.createElement('section');
+      card.className = 'mast';
+      card.innerHTML = '<h2><span>'+name+' <small>'+note+'</small></span><a href="'+url(id, shown[0])+'" target="_blank" rel="noopener">Open</a></h2>';
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.style.setProperty('--cols', state.device === 'desktop' && shown.length > 1 ? 2 : shown.length);
+      for (const feed of shown) {
+        const shot = document.createElement('figure');
+        shot.className = 'shot';
+        shot.innerHTML = '<figcaption>'+feeds[feed]+'</figcaption><div class="frame"><iframe loading="lazy" tabindex="-1" title="'+name+' above '+feeds[feed]+'"></iframe></div>';
+        shot.querySelector('iframe').src = url(id, feed);
+        row.append(shot);
+      }
+      card.append(row);
+      lab.append(card);
+      card.querySelectorAll('.frame').forEach(frame => { fit(frame); observer.observe(frame); });
+    }
+    const next = new URLSearchParams(Object.entries(state).filter(([, v]) => v));
+    history.replaceState(null, '', '?'+next);
+  }
+  document.querySelector('header').addEventListener('click', event => {
+    const button = event.target.closest('[data-group] button');
+    if (!button) return;
+    state[button.parentElement.dataset.group] = button.dataset.value;
+    render();
+  });
+  document.querySelector('header').addEventListener('change', event => {
+    if (event.target.dataset.group) { state[event.target.dataset.group] = event.target.value; render(); }
+  });
+  render();
+})();
+</script>
+</body></html>
