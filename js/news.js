@@ -213,7 +213,7 @@ const firstLine = text => {
 
 // Up to fifteen headlines: the edition's own stories first, then reported stories and dispatches.
 function railItems(latest, stories, records) {
-  const items = stories.map(story => ({kicker: `Cedent ${latest.no}`, title: story.title, desc: story.tldr?.line || story.summary || "", href: story.href}));
+  const items = stories.map(story => ({kicker: `Cedent ${latest.no}`, title: story.title, desc: story.tldr?.line || story.summary || "", href: story.href, today: true}));
   for (const record of records) {
     if (record.publication === "cedent") continue;
     const item = record.item;
@@ -223,11 +223,20 @@ function railItems(latest, stories, records) {
   return items.filter(item => item.title).slice(0, 15);
 }
 
+// Today's stories (the edition's own) come first, under a count in words; older reported stories and
+// dispatches follow under "Earlier this week", folded away on a phone and open on a wider screen.
+const COUNT_WORDS = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
 function railHTML(items) {
   if (!items.length) return "";
-  return `<nav class="news-rail" aria-labelledby="newsRailTitle"><h2 id="newsRailTitle" class="news-rail-title">Headlines <span>${items.length} today · scroll</span></h2><ol class="news-rail-list" tabindex="0">${items.map(item => `<li>${item.href
+  const row = item => `<li>${item.href
     ? `<a class="news-rail-item" href="${esc(item.href)}">`
-    : `<button type="button" class="news-rail-item" data-open-record="${esc(item.record)}">`}<span class="news-type">${esc(item.kicker)}</span><span class="news-rail-headline">${esc(item.title)}</span>${item.desc ? `<span class="news-rail-desc">${esc(item.desc)}</span>` : ""}${item.href ? "</a>" : "</button>"}</li>`).join("")}</ol></nav>`;
+    : `<button type="button" class="news-rail-item" data-open-record="${esc(item.record)}">`}<span class="news-type">${esc(item.kicker)}</span><span class="news-rail-headline">${esc(item.title)}</span>${item.desc ? `<span class="news-rail-desc">${esc(item.desc)}</span>` : ""}${item.href ? "</a>" : "</button>"}</li>`;
+  const today = items.filter(item => item.today), earlier = items.filter(item => !item.today);
+  const wide = typeof matchMedia === "function" && matchMedia("(min-width: 721px)").matches;
+  const title = today.length ? `Today’s ${COUNT_WORDS[today.length] || today.length}` : "Headlines";
+  const note = today.length && earlier.length ? `+ ${earlier.length} earlier` : `${items.length} stories`;
+  const older = earlier.length ? `<li class="news-rail-earlier-wrap"><details class="news-rail-earlier"${wide || !today.length ? " open" : ""}><summary>Earlier this week · ${earlier.length}</summary><ol>${earlier.map(row).join("")}</ol></details></li>` : "";
+  return `<nav class="news-rail" aria-labelledby="newsRailTitle"><h2 id="newsRailTitle" class="news-rail-title">${esc(title)} <span>${esc(note)}</span></h2><ol class="news-rail-list" tabindex="0">${today.map(row).join("")}${older}</ol></nav>`;
 }
 
 // Terms and definitions are written text in data/news/glossary.json; each term is a phrase that
@@ -253,9 +262,9 @@ function sinceThePaper(view) {
     const updates = (feed.updates || []).filter(u => u.id && u.headline && Number.isFinite(Date.parse(u.publishedAt)))
       .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).slice(0, 3);
     host.querySelector(".dash-interim")?.remove();
-    host.insertAdjacentHTML("beforeend", `<section class="dash-interim" aria-label="Since the paper"><h3>Since the paper</h3>${updates.length
-      ? `<ul>${updates.map(u => `<li><time datetime="${esc(u.publishedAt)}">${esc(sydneyShort.format(new Date(u.publishedAt)))}</time> <a href="#news/interim/${encodeURIComponent(u.id)}">${esc(u.headline)}</a></li>`).join("")}</ul>`
-      : '<p>No updates since the morning paper.</p>'}</section>`);
+    // Nothing since the paper: show nothing, rather than an empty panel.
+    if (!updates.length) return;
+    host.insertAdjacentHTML("beforeend", `<section class="dash-interim" aria-label="Since the paper"><h3>Since the paper</h3><ul>${updates.map(u => `<li><time datetime="${esc(u.publishedAt)}">${esc(sydneyShort.format(new Date(u.publishedAt)))}</time> <a href="#news/interim/${encodeURIComponent(u.id)}">${esc(u.headline)}</a></li>`).join("")}</ul></section>`);
   }).catch(() => {});
 }
 
@@ -349,6 +358,9 @@ function issuePlate(plate, caption = "", beside = false) {
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short
 // illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
+const MARKET_ART = [[/^S&P\s*500/i, "sp500"], [/^Nasdaq/i, "nasdaq"], [/^Nikkei/i, "nikkei"], [/^Hang Seng/i, "hang-seng"],
+  [/^FTSE/i, "ftse"], [/^Gold\b/i, "gold"], [/^Iron ore/i, "iron-ore"], [/^VIX\b/i, "vix"], [/^Austral\w*\s*10/i, "au-10-year"],
+  [/^US\s*10/i, "us-10-year"], [/^Bitcoin/i, "bitcoin"]];
 function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
   // A short note that only names the table under it (the Royal Gazette of Rate Decisions) is that table's own
@@ -373,6 +385,15 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
   // A market tile (a figure heading, its price line and an as-at line) is a card even without a picture.
   const tile = group => group[0][1].t === "h2" && /class="real"/.test(group[0][1].x || "") && group.some(([, block]) => block.t === "s") &&
     group.length <= 4 && !group.some(([, block]) => ["h3", "h4", "table", "art", "li"].includes(block.t));
+  // A market card the edition drew no picture for takes the standing engraving for that market (from
+  // art/cedent/markets), so the board shows no empty frames.
+  plates = { ...plates };
+  for (const group of groups) {
+    if (!tile(group) || group.some(([index]) => plates[index])) continue;
+    const [index, block] = group[0], name = plainText(block.x).replace(/[●·].*$/, "").trim();
+    const slug = MARKET_ART.find(([pattern]) => pattern.test(name))?.[1];
+    if (slug) plates[index] = { src: `art/cedent/markets/${slug}.webp`, width: 320, height: 320, alt: `Engraving for the ${name} card` };
+  }
   const brief = group => {
     const art = group.filter(([index]) => plates[index]);
     const text = group.map(([, block]) => block.x || "").join(" ").replace(/<[^>]+>/g, "");
@@ -541,12 +562,12 @@ function storiesHTML(pages, section, id) {
     // List the stories in the order the page shows them (short cards are grouped, figures first).
     const shown = new Map();
     for (const match of String(pg.html || "").matchAll(/\bid="block-(\d+)"/g)) if (!shown.has(+match[1])) shown.set(+match[1], shown.size);
-    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || colophon(block))
+    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || block.t === "h4" || colophon(block))
       .map((item, at) => [shown.get(item[0]) ?? Infinity, at, item]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(entry => entry[2]);
     if (!items.length) return "";
     const here = pg.n === section.n;
     return `<li${here ? ' class="here"' : ""}><a class="ck-stories-page" href="#news/cedent/${encodeURIComponent(id)}/${pg.n}"${here ? ' aria-current="page"' : ""}>${esc(pg.shortTitle || pg.title)}</a><ol>${items.map(([index, block]) =>
-      `<li><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
+      `<li${block.t === "h4" ? ' class="ck-minor"' : ""}><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
   }).join("");
   return `<nav class="ck-stories" aria-label="Stories in this edition"><details><summary><span class="ck-stories-label">Stories</span><span class="ck-stories-now">${esc(section.shortTitle || section.title)}</span></summary><ol class="ck-stories-list">${groups}</ol></details><a class="ck-resume" hidden></a></nav>`;
 }
@@ -611,6 +632,23 @@ const wraps = (plate, next) => {
 const keyMark = x => String(x).replace(/^(\s*<span\b[^>]*?class=")real"/, '$1real real-key"');
 // A table cell that holds a figure ("4.00–4.25%", "2.50%") never breaks across lines.
 const figureCell = cell => /^[\s\d.,%–\-−+$¢¥€£~()/bpnmk×]*$/i.test(plainText(String(cell).replace(/<span\b[^>]*class="real"[^>]*>●<\/span>/g, ""))) && /\d/.test(cell);
+// A table of figures. A row with a single cell under a wider header ("US equities · close Fri…") is a group
+// label across the whole table, so it no longer widens the first column. A price table (its header has Last
+// and a change or % column) lets names wrap and, on a phone, hides the absolute change so it fits the screen.
+function tableHTML(block) {
+  const rows = block.rows || [], head = rows[0] || [], width = head.length;
+  const label = cell => plainText(String(cell)).trim().toLowerCase();
+  const prices = width >= 3 && head.some(cell => label(cell) === "last") && head.some(cell => /^(%|day|move|change|chg)$/.test(label(cell)));
+  const dropAt = prices && width >= 4 ? head.findIndex(cell => /^(change|chg)$/.test(label(cell))) : -1;
+  const col = k => [k === 0 ? "ck-name" : "", k === dropAt ? "ck-abs" : ""].filter(Boolean).join(" ");
+  const cls = (k, extra = "") => { const c = [col(k), extra].filter(Boolean).join(" "); return c ? ` class="${c}"` : ""; };
+  const body = rows.map((row, i) => {
+    if (i === 0) return `<tr>${row.map((cell, k) => `<th scope="col"${cls(k)}>${cell}</th>`).join("")}</tr>`;
+    if (row.length === 1 && width > 1) return `<tr class="ck-group"><th scope="rowgroup" colspan="${width}">${row[0]}</th></tr>`;
+    return `<tr>${row.map((cell, k) => `<td${cls(k, figureCell(cell) ? "ck-num" : "")}>${cell}</td>`).join("")}</tr>`;
+  }).join("");
+  return `<div class="ck-table${prices ? " ck-prices" : ""}" tabindex="0" role="region" aria-label="${prices ? "Table of prices" : "Scrollable data table"}"><table>${body}</table></div>`;
+}
 
 // The Crown's mailbag: three letters a day from the pool of reader letters (each with the Crown's plain
 // reply), chosen by the edition's date so an edition always shows the same three, and the rest folded away.
@@ -716,7 +754,7 @@ function blockRunHTML(entries, plates, inStory = false) {
     else if (block.t === "note") html += `<p class="ck-note">${labelled(block.x)}</p>`;
     else if (block.t === "s") html += `<p class="ck-s">${block.x}</p>`;
     else if (block.t === "art") html += `<figure class="ck-art"><div data-art-slot="${esc(block.id)}" data-art-size="${esc(block.size)}" data-art-brief="${esc(`${block.format || ""} ${block.scene || ""}`.trim())}" aria-hidden="true"></div>${block.x ? `<figcaption>${block.x}</figcaption>` : ""}</figure>`;
-    else if (block.t === "table") html += `<div class="ck-table" tabindex="0" role="region" aria-label="Scrollable data table"><table>${block.rows.map((row, i) => `<tr>${row.map(cell => i === 0 ? `<th scope="col">${cell}</th>` : `<td${figureCell(cell) ? ' class="ck-num"' : ""}>${cell}</td>`).join("")}</tr>`).join("")}</table></div>`;
+    else if (block.t === "table") html += tableHTML(block);
     else html += `<p>${labelled(block.x)}</p>`;
     if (plate) html += issuePlate(spot ? { ...plate, only: "ck-m" } : plate, "", wraps(plate, next));
   }

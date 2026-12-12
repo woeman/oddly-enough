@@ -70,6 +70,15 @@
 .ck-table :is(td,th):first-child { white-space: nowrap; padding-inline-end: .9em; }
 /* A figure in a table ("4.00–4.25%") stays on one line. */
 .ck-table td.ck-num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* A group label inside a table ("US equities · close Fri 11 Dec") runs across it, so it never widens the names. */
+.ck-table tr.ck-group th { white-space: normal; text-align: start; font-size: .82em; font-weight: 600; letter-spacing: .03em; padding-top: .9em; }
+/* Price tables: names may wrap, figures line up on the right. On a phone the absolute change column goes,
+   leaving the name, the last price and the % move, so the table fits without scrolling sideways. */
+.ck-prices table { min-width: 0; }
+.ck-prices :is(td,th).ck-name { white-space: normal; min-width: 6.5em; }
+.ck-prices :is(td,th):not(.ck-name) { text-align: end; }
+.ck-prices tr.ck-group th { text-align: start; }
+@media (max-width: 600px) { .ck-prices .ck-abs { display: none; } .ck-prices :is(td,th) { padding-inline: .25em; } }
 /* The ● that marks a real, sourced figure is a small raised mark, not a bullet in the sentence. */
 .block-edition .real { font-size: .55em; vertical-align: .5em; margin-inline: .12em .05em; opacity: .7; white-space: nowrap; }
 /* The masthead block: motto, its translation, the date line, then the standfirst, each on its own line. */
@@ -102,6 +111,9 @@
 .ck-stories-page { display: block; padding: .35rem 0; font: 700 .7rem/1.3 var(--label); letter-spacing: .1em; text-transform: uppercase; color: #e4c98f !important; text-decoration: none; }
 .ck-stories-list ol { margin: 0; padding: 0; list-style: none; }
 .ck-stories-list ol a { display: block; padding: .42rem 0 .42rem .7rem; border-left: 2px solid #ffffff22; color: #f7efdd !important; text-decoration: none; font: .95rem/1.3 var(--serif); }
+/* A short item under a section (a brief, The Sum, the Nightcap) is listed a step in and a size smaller. */
+.ck-stories-list ol li.ck-minor a { padding: .28rem 0 .28rem 1.4rem; font-size: .86rem; }
+.ck-stories-list ol li { break-inside: avoid; }
 .ck-stories-list ol a[aria-current] { border-left-color: #e4c98f; font-weight: bold; }
 .ck-stories-list > li:not(.here) ol a { opacity: .78; }
 .ck-resume { display: block; padding: .5rem clamp(13px,3vw,42px); border-top: 1px solid #ffffff22; color: #e4c98f !important; font: 600 .85rem/1.3 var(--label); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -464,8 +476,9 @@
  .ck-briefs-figures .ck-brief:not(.ck-wide) .ck-brief-head > :is(.edition-plate, .ck-slot) { grid-column: 1; grid-row: 1 / span 2; float: none; margin: .15rem 0 0; align-self: start; }
  .ck-briefs-figures .ck-brief:not(.ck-wide) :is(.ck-brief-title, .ck-brief-rest) { grid-column: 2; min-width: 0; }
  .ck-briefs-figures .ck-brief-head .edition-plate img { width: 96px; height: 96px; }
- .ck-slot { display: block; width: 96px; height: 96px; box-sizing: border-box; border: 1px solid var(--ink); outline: 1px solid var(--hair); outline-offset: -5px; opacity: .55;
-   background: repeating-linear-gradient(135deg, transparent 0 7px, color-mix(in srgb, var(--ink) 9%, transparent) 7px 8px); }
+  /* A market card still waiting for its picture keeps the picture's space, so the figures line up, but shows
+    no empty frame. */
+ .ck-slot { display: block; width: 96px; height: 96px; }
  .ck-briefs-figures .ck-brief-title :is(h2,h4) { font-size: 1.22rem; line-height: 1.2; margin: 0 0 .15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
  .ck-briefs-figures .ck-brief-title .ck-sub { display: inline; margin-left: .4em; font-size: .8em; font-weight: 400; font-style: italic; }
  .ck-briefs-figures .ck-brief-rest { margin-top: 0; }
