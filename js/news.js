@@ -772,13 +772,22 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
     if (!active()) return;
     if (rest[0] === "peeved") { showPeeved(view, desk.peevedEditions || [], rest[1]); return; }
     if (rest[0] === "frameworks") {
-      const edition = ced.editions.find(ed => ed.id === desk.edition);
+      // A link to an earlier edition's story opens that edition's archived desk.
+      let fw = desk;
+      if (rest[1] && !(desk.stories || []).some(s => s.id === rest[1])) {
+        for (const id of desk.earlier || []) {
+          const old = await getJSON(`./data/news/desks/${encodeURIComponent(id)}.json`).catch(() => null);
+          if (!active()) return;
+          if ((old?.stories || []).some(s => s.id === rest[1])) { fw = old; break; }
+        }
+      }
+      const edition = ced.editions.find(ed => ed.id === fw.edition);
       const [defs, concepts] = await Promise.all([
         getJSON("./data/news/frameworks.json").then(f => f.frameworks || []).catch(() => []),
         getJSON("./data/news/concepts.json").then(c => c.concepts || {}).catch(() => ({})),
       ]);
       if (!active()) return;
-      showFrameworks(view, resolveStories(desk, edition), edition, defs, rest[1], rest[2], concepts);
+      showFrameworks(view, resolveStories(fw, edition), edition, defs, rest[1], rest[2], concepts);
       return;
     }
     const newest = [...ced.editions].sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)))[0];

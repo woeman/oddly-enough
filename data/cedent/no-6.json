@@ -1,0 +1,922 @@
+{
+ "standfirst": "Money, risk & the people who pass it on. By royal command.",
+ "id": "no-6",
+ "no": "No. 6",
+ "date": "Saturday 12 December 2026",
+ "dateISO": "2026-12-12",
+ "masthead": "Cedent",
+ "tagline": "Risk, handed on daily",
+ "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
+ "datebar": "Vol. CXII · No. 6 · Saturday 12 December 2026 · Price: a little less than yesterday’s barrel",
+ "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-6.html",
+ "sourceBlobSha": "4affbe950c871f1a5c73fed1d13fc6eea7e2e33f",
+ "sourceCommit": "3b8d4c0eafbff932136ab4aa5bec44cf124f502f",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "shortTitle": "Front page",
+   "blurb": "Front page",
+   "blocks": [
+    {
+     "t": "k",
+     "x": "By Order of the Crown"
+    },
+    {
+     "t": "h2",
+     "x": "A Sixth Proclamation to Our Pitiful Human Race, Which Bought Back the Chips and Sold the Oil"
+    },
+    {
+     "t": "deck",
+     "x": "Wall Street steadied on cheaper oil and recovering chips. The ASX imported Thursday’s fall a day late. The hackers kept working. Washington voted, and the oil price fainted."
+    },
+    {
+     "t": "p",
+     "x": "We, the Crown, this twelfth day of December, proclaim that <b>Wall Street</b> closed mixed on Friday after Thursday’s three per cent fall: the S&P 500 up <span title=\"Real figure, sourced\" class=\"real\">●</span>0.28%, the Dow down <span title=\"Real figure, sourced\" class=\"real\">●</span>0.31%, the Nasdaq up <span title=\"Real figure, sourced\" class=\"real\">●</span>1.09%. Oil fell more than five per cent after the US House voted to rein in the Iran war. The <b>ASX 200</b> fell <span title=\"Real figure, sourced\" class=\"real\">●</span>2.44%, a day late to Thursday’s party and determined to make up for it. The cyber attacks continued across Australian firms and one Commonwealth department, and Woolworths is still offline. The Fed raised on Wednesday and its chair still calls inflation too high. The Crown counts the losses and pours a small one."
+    },
+    {
+     "t": "note",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures, sourced and timed · every report is sourced, with links on this page and on page 3 · only the letters, overheard lines, worked example and Nightcap are invented, and each is labelled"
+    },
+    {
+     "t": "k",
+     "x": "Markets · Wall Street"
+    },
+    {
+     "t": "h3",
+     "x": "Wall Street finds its feet on cheaper oil and recovering chips",
+     "fw": "wall-street"
+    },
+    {
+     "t": "deck",
+     "x": "The S&P rose a fraction after Thursday’s rout and the Nasdaq rose more. The Dow slipped. Energy stocks paid for the oil drop, and every index still finished the week lower."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Market Desk"
+    },
+    {
+     "t": "art",
+     "x": "Cheaper oil. Slightly less panic about the chips.",
+     "id": "cedent-06-wallstreet",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A large oil barrel with a crack leaking into a ticker tape, while a computer chip the size of a house sits half-repaired on scaffolding behind a crown. Big shapes only: barrel, chip, scaffold, crown; legible on a phone.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The S&P 500 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>7,066.17 on Friday 11 December in New York, up 19.60 points or 0.28% from Thursday’s 7,046.57. The Dow Jones Industrial Average finished at <span title=\"Real figure, sourced\" class=\"real\">●</span>48,993.88, down 154.71 points or 0.31%. The Nasdaq Composite rose 253.62 points, or 1.09%, to <span title=\"Real figure, sourced\" class=\"real\">●</span>23,587.96. The close was 4pm Eastern Time, 8am on Saturday in Sydney."
+    },
+    {
+     "t": "p",
+     "x": "The session won back a little of Thursday, when the indexes fell about three per cent on fears about how the AI build-out will be paid for, after the Nvidia-backed Nscale paused a data-centre campus in West Virginia. Chipmakers bounced before the open: Micron up 3.5%, Broadcom up nearly 1.6% and Nvidia up 1.3% in premarket trade, Reuters reported."
+    },
+    {
+     "t": "p",
+     "x": "The other half of the day was oil. Crude fell more than five per cent after the US House narrowly passed a resolution to halt military action against Iran unless Congress authorises it. The S&P energy sector fell <span title=\"Real figure, sourced\" class=\"real\">●</span>4.9%. Airlines, which buy the fuel, had less to complain about. For the week the Dow lost 3.48%, the S&P 3.16%, the Nasdaq 2.48% and the small-company Russell 2000 4.57%."
+    },
+    {
+     "t": "p",
+     "x": "The subjects who own the chips will feel better on Monday. The subjects who own the oil companies will not. The subjects who own neither will open their superannuation apps and wonder whom to blame this time."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Relative recovery is the new absolute recovery."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a> closing report, 11 Dec (US); Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>, 11 Dec"
+    },
+    {
+     "t": "k",
+     "x": "Commodities · Oil"
+    },
+    {
+     "t": "h3",
+     "x": "Oil falls more than five per cent after the US House votes to rein in the Iran war",
+     "fw": "oil"
+    },
+    {
+     "t": "deck",
+     "x": "Brent settled near $85 a barrel and lost 7.5% on the week. The war premium shrank, and the energy sector paid for it."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Commodities Desk, holding its nose"
+    },
+    {
+     "t": "art",
+     "x": "The premium comes out of the barrel.",
+     "id": "cedent-06-oil",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A large oil barrel tipping over, with a domed legislature on a hill behind it and a small crown watching the spill from a safe distance. Big shapes only: barrel, dome, spill, crown.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "February Brent settled at <span title=\"Real figure, sourced\" class=\"real\">●</span>$84.77 a barrel on Friday and January WTI at <span title=\"Real figure, sourced\" class=\"real\">●</span>$77.20, according to the STL.News closing report. Both fell sharply for the week: Brent by <span title=\"Real figure, sourced\" class=\"real\">●</span>7.5% and WTI by <span title=\"Real figure, sourced\" class=\"real\">●</span>7.2%."
+    },
+    {
+     "t": "p",
+     "x": "The trigger was Washington. The US House of Representatives narrowly approved a resolution seeking to halt military action against Iran unless Congress authorises it, Reuters reported, and traders took some of the war out of the price. In Israel, Gadi Eisenkot announced last weekend that he could form a government without Benjamin Netanyahu, Al Jazeera reported on 6 December; some reports on Friday tied the oil fall to that as well."
+    },
+    {
+     "t": "p",
+     "x": "The subjects who fill the tank will notice the difference before the subjects who own the oil shares do. The subjects who remember the last time the premium came out will wait to see whether it comes back."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The barrel is still expensive. Just less so than on Thursday."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>; <a href=\"https://www.moneycontrol.com/news/business/commodities/brent-crude-falls-5-to-85-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-14101951.html\" rel=\"noopener noreferrer\" target=\"_blank\">Moneycontrol</a>; <a href=\"https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel\" rel=\"noopener noreferrer\" target=\"_blank\">Al Jazeera</a>, 6 Dec"
+    },
+    {
+     "t": "k",
+     "x": "Australia · The ASX"
+    },
+    {
+     "t": "h3",
+     "x": "The ASX imports Thursday’s global fall and adds some of its own",
+     "fw": "asx"
+    },
+    {
+     "t": "deck",
+     "x": "The ASX 200 lost 2.44% on Friday. Materials fell nearly 4%, financials 2.8%, and only two of eleven sectors rose."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Sydney Desk"
+    },
+    {
+     "t": "art",
+     "x": "Imported pain, with local extras.",
+     "id": "cedent-06-asx",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A kangaroo in a waistcoat stares at a red board of falling share prices while a crown points across the sea at a skyline of New York towers. Big shapes only: kangaroo, board, crown, skyline.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The S&P/ASX 200 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>8,874.80 on Friday 11 December, down <span title=\"Real figure, sourced\" class=\"real\">●</span>2.44%, or about 222 points from Thursday’s 9,096.5. Materials were the worst sector, down <span title=\"Real figure, sourced\" class=\"real\">●</span>3.98%; financials fell 2.80%. Only utilities (+0.29%) and consumer staples (+0.13%) finished higher."
+    },
+    {
+     "t": "p",
+     "x": "Sydney trades before New York wakes up, so Friday’s fall was Thursday’s Wall Street rout arriving a day late, on the same morning as Canberra’s mid-year budget update. The Australian dollar was <span title=\"Real figure, sourced\" class=\"real\">●</span>0.6494 US dollars on the Reserve Bank’s 4pm rate for 11 December."
+    },
+    {
+     "t": "p",
+     "x": "The subjects with superannuation will see the red on Monday. The subjects with mortgages will note that the cash rate is still 4.85% and the next meeting is not until 9 February. The Crown notes that Sydney imports its problems from New York and then improves on them."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The ASX does not do half measures when the rest of the world is nervous."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>, 11 Dec; <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a> exchange rates; <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA statement</a>, 8 Dec"
+    },
+    {
+     "t": "k",
+     "x": "Cyber · Claims · The Basement"
+    },
+    {
+     "t": "h3",
+     "x": "The cyber wave keeps coming: Woolworths is still offline and the list keeps growing",
+     "fw": "cyber-wave"
+    },
+    {
+     "t": "deck",
+     "x": "Bunnings, Australia Post, NAB, Boost Juice, Monash IVF and the Attorney-General’s Department are on it. The Treasurer expects attacks to become “even more automated, even more aggressive, and even more frequent”."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Cyber Correspondent, password unchanged"
+    },
+    {
+     "t": "art",
+     "x": "Online is offline. The list grows.",
+     "id": "cedent-06-cyber",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A supermarket trolley locked with a giant padlock, and a crown unrolling a list of names that runs off the edge of the page. Big shapes only: trolley, padlock, scroll, crown.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "Woolworths’ online shop is still shut. About <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customer and loyalty records were affected, SBS reports. The Guardian reports that internal documents show the attack reached further than the company first said, into systems in the stores."
+    },
+    {
+     "t": "p",
+     "x": "The rest of the list, from SBS on Friday: about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records accessed; more than <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million Australia Post customers and 300,000 staff affected; about 15,000 Boost Juice customers; a denial-of-service attack that took NAB’s online banking down for hours, with no customer data taken, the bank says. Monash IVF says the financial details of 53 patients were affected, while a hacking group claims to hold information on more than 18,000. The Attorney-General’s Department says it has been hit too."
+    },
+    {
+     "t": "p",
+     "x": "Treasurer Jim Chalmers told Australians to expect cyber attacks to become “even more automated, even more aggressive, and even more frequent”. The subjects who wanted to order groceries online this weekend cannot. The subjects whose details are for sale will find out later, by email, from a company that takes their privacy seriously."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The data is out. The online store is still off. Christmas shopping will be interesting."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>, 11 Dec; <a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>, 11 Dec"
+    },
+    {
+     "t": "k",
+     "x": "The Royal Gazette · Washington"
+    },
+    {
+     "t": "h3",
+     "x": "The Fed’s chair still calls inflation too high, and markets price more hikes in 2027",
+     "fw": "fed-2027"
+    },
+    {
+     "t": "deck",
+     "x": "Wednesday’s rise took the target range to 4–4.25%, by 12 votes to none. The next meeting is 26–27 January."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Washington Correspondent"
+    },
+    {
+     "t": "art",
+     "x": "The job is not done there either.",
+     "id": "cedent-06-fed",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A large marble temple of money with a raised hand coming out of its door, and a crown checking a wall calendar with January circled. Big shapes only: temple, hand, calendar, crown.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The Federal Open Market Committee raised the target range for the federal funds rate by a quarter point to <span title=\"Real figure, sourced\" class=\"real\">●</span>4–4.25% on 9 December, by 12 votes to none. Fed Chair Kevin Warsh has said inflation remains “too high”, and on Friday investors weighed higher rates in 2027, Reuters reported."
+    },
+    {
+     "t": "p",
+     "x": "November’s consumer prices, out on Thursday, fell <span title=\"Real figure, sourced\" class=\"real\">●</span>0.1% for the month, as petrol fell, but the annual rate stayed at <span title=\"Real figure, sourced\" class=\"real\">●</span>3.7%. The next FOMC meeting is on 26–27 January 2027. The RBA, which held at 4.85% on Tuesday, meets on 9 February."
+    },
+    {
+     "t": "p",
+     "x": "The American subjects will open their accounts and wonder about the cost of money. The Australian subjects already know the feeling."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Restrictive is the word of the season on both sides of the Pacific."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC calendar</a>; <a href=\"https://www.bls.gov/cpi/news.htm\" rel=\"noopener noreferrer\" target=\"_blank\">BLS</a> CPI release; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>, 11 Dec"
+    },
+    {
+     "t": "k",
+     "x": "S&P 500, close · real · 11 Dec (US)"
+    },
+    {
+     "t": "s",
+     "x": "7,066.17"
+    },
+    {
+     "t": "s",
+     "x": "<span class=\"up\">▲ 0.28%</span> · up 19.60 points"
+    },
+    {
+     "t": "p",
+     "x": "4pm ET Friday, STL.News. A recovery of a fraction of a per cent is still a recovery, of a sort."
+    },
+    {
+     "t": "h2",
+     "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>The dollar is soft because the rest of the world is soft and so are we.</q><span>a bond trader, between coffees · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>If the chips recover any more we’ll have to invent a new reason to sell them.</q><span>an equities desk, already inventing · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Oil fell five per cent on a vote. I’ve seen committees move slower than that.</q><span>a commodities broker, impressed · invented</span>"
+    },
+    {
+     "t": "h2",
+     "x": "Dow <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "48,993.88 <span class=\"down\">▼0.31%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 154.71. Close 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+    },
+    {
+     "t": "h2",
+     "x": "ASX 200 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "8,874.80 <span class=\"down\">▼2.44%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Close Fri 11 Dec, about 222 points lower, <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>."
+    },
+    {
+     "t": "h2",
+     "x": "AUD / USD · The Cross <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "64.94¢"
+    },
+    {
+     "t": "p",
+     "x": "RBA 4pm rate, 11 Dec, <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a>. The battler is soft, in good company."
+    },
+    {
+     "t": "h2",
+     "x": "Brent crude <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "$84.77 <span class=\"down\">▼7.5% on the week</span>"
+    },
+    {
+     "t": "p",
+     "x": "February contract, settle Fri 11 Dec (US), <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+    },
+    {
+     "t": "note",
+     "x": "The Royal Gazette of Rate Decisions"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Court",
+       "Rate",
+       "Decree"
+      ],
+      [
+       "Fed <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.00–4.25%",
+       "Raised 25bp, 12–0, 9 Dec (US); next 26–27 Jan"
+      ],
+      [
+       "RBA <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.85%",
+       "Held 8 Dec; next 9 Feb"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "<a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Fed statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC calendar</a> (2027 dates tentative until confirmed); <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA statement</a>, 8 Dec."
+    },
+    {
+     "t": "h2",
+     "x": "The Battler’s Lament <span class=\"sample\">· satire; voices invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Rates are high, the online supermarket’s down and my details are probably for sale. Still, petrol’s cheaper.</q><span>a nurse in Campbelltown · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>The Fed hikes, we hold, and my super falls anyway. Fair dinkum.</q><span>a retired plumber in Geelong · invented</span>"
+    },
+    {
+     "t": "h2",
+     "x": "Quote of the Day <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "p",
+     "x": "“Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive.”"
+    },
+    {
+     "t": "note",
+     "x": "Michele Bullock, RBA Governor, media conference, 8 December 2026, <a href=\"https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA transcript</a>"
+    },
+    {
+     "t": "h2",
+     "x": "Letters to the Crown"
+    },
+    {
+     "t": "p",
+     "x": "Your highness, why does the ASX always fall more than Wall Street? <i>Puzzled, Fitzroy.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> It does not always, subject. On Friday it fell more because it was catching up on Thursday’s New York fall while New York was busy recovering, and because miners and banks, which are most of our index, are the first things sold when the world is nervous."
+    },
+    {
+     "t": "p",
+     "x": "My liege, can I still buy prawns if the supermarket is offline? <i>Hungry, Toowoomba.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Yes. The shops are open; it is the website that is shut. Bring a bag, and do not click on any email offering you a refund."
+    },
+    {
+     "t": "h2",
+     "x": "Inside Today"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">p.2</span> · <a href=\"#news/cedent/no-6/2\">The Penthouse: renewals and cyber, the loss ratio sum, the briefs</a>"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">p.3</span> · <a href=\"#news/cedent/no-6/3\">Markets, sources, the Confessional and the Colophon</a>"
+    },
+    {
+     "t": "li",
+     "x": "<span class=\"pg\">Frameworks</span> · <a href=\"#news/frameworks\">Each main story read through the lenses, from far left to far right</a>"
+    }
+   ],
+   "plates": {
+    "17": {
+     "src": "art/cedent/lead-bank/lead-gold-commodities.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: miners haul a giant glowing gold nugget up a rocky mountain track with ropes and timber levers.",
+     "lead": true
+    },
+    "27": {
+     "src": "art/cedent/lead-bank/lead-markets-crash.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: traders in top hats tumble down a grand marble staircase in a storm of loose papers and banknotes.",
+     "lead": true
+    },
+    "37": {
+     "src": "art/cedent/lead-bank/lead-cyber-attack.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: clerks scramble up ladders around a towering filing cabinet in a vaulted hall as drawers fly open and papers scatter.",
+     "lead": true
+    },
+    "47": {
+     "src": "art/cedent/lead-bank/lead-rates-rise.webp",
+     "width": 1280,
+     "height": 720,
+     "alt": "Engraved ink illustration: robed officials strain to turn a giant iron wheel among huge gears while a crowd below looks on.",
+     "lead": true
+    }
+   }
+  },
+  {
+   "n": 2,
+   "title": "The Penthouse & The Shop Floor",
+   "shortTitle": "The Penthouse & The Shop Floor",
+   "blurb": "Renewals and a hacked reinsurer upstairs, the cyber list in the basement, and the sum every underwriter learns first.",
+   "blocks": [
+    {
+     "t": "h2",
+     "x": "The Penthouse"
+    },
+    {
+     "t": "p",
+     "x": "1/1 renewals · cyber · plain English"
+    },
+    {
+     "t": "k",
+     "x": "Reinsurance · 1 January"
+    },
+    {
+     "t": "h3",
+     "x": "The reinsurers talk terms, and Munich Re says its own cyber attack won’t touch the renewals"
+    },
+    {
+     "t": "deck",
+     "x": "Renewal talks have widened from price to terms and conditions. Munich Re’s systems are coming back in stages. Its finance chief says less than 1% of the world’s cyber risk is insured."
+    },
+    {
+     "t": "by",
+     "x": "By Order of the Crown · The Crown’s Reinsurance Desk"
+    },
+    {
+     "t": "art",
+     "x": "The layers remain. The cyber layer is new.",
+     "id": "cedent-06-layers",
+     "size": "1500x1000",
+     "format": "Engraved cartoon, navy and rust on cream paper. Do not depict any real person’s likeness.",
+     "scene": "A tall layer cake of paper ledgers with a small crown on top, a crack in the bottom layer and a padlock hanging from its side. Big shapes only: cake, crack, padlock, crown.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "A reinsurance programme is a stack: the insurer keeps the first slice of any loss, and reinsurers take the layers above it, each paying only once the loss reaches its starting point. At 1 January much of the world’s stack is repriced at once, and analysts expect property-catastrophe prices to ease after a quiet year for storms."
+    },
+    {
+     "t": "p",
+     "x": "Munich Re, one of the largest reinsurers, was itself hit by a cyber attack. Its systems have been restarting in a controlled way since Monday, finance chief Andrew Buchanan said, and the company does not expect the outage to affect the 1 January renewals. Renewal talks have broadened to terms and conditions more than last year, he said. On cyber, he called the market softer than Munich Re would like, and said “probably less than <span title=\"Real figure, sourced\" class=\"real\">●</span>1% of all cyber risk out there is insured”."
+    },
+    {
+     "t": "p",
+     "x": "The Crown notes that the people who insure the unexpected are dealing with the expected: the computers stop and the data walks out. The other 99% of cyber risk is insured by you, subject, at no charge."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>A reinsurer that was hacked reassures you about cyber. That is called experience."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a>, 10 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "The Sum, Slowly · loss ratio and combined ratio <span class=\"sample\">· invented example</span>"
+    },
+    {
+     "t": "p",
+     "x": "Loss ratio = claims incurred ÷ premium earned"
+    },
+    {
+     "t": "p",
+     "x": "<b>Claims incurred</b> are claims paid plus the change in reserves for claims not yet paid. <b>Premium earned</b> is the part of the premium that relates to cover already given. The <b>combined ratio</b> adds the expense ratio (expenses ÷ premium earned). Under 100% is an underwriting profit, before any investment income."
+    },
+    {
+     "t": "li",
+     "x": "Premium earned (sample) · $100m"
+    },
+    {
+     "t": "li",
+     "x": "Claims incurred (sample) · $70m → loss ratio 70%"
+    },
+    {
+     "t": "li",
+     "x": "Expenses (sample) · $20m → expense ratio 20%"
+    },
+    {
+     "t": "li",
+     "x": "Combined ratio (sample) · 90%"
+    },
+    {
+     "t": "note",
+     "x": "A 90% combined ratio leaves 10 cents of underwriting profit per dollar of premium. The Crown does not recommend it as a way to underwrite cyber in a week when the data is walking out."
+    },
+    {
+     "t": "art",
+     "x": "Claims take the biggest slice. Expenses take the next.",
+     "id": "cedent-06-loss-ratio",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A pie with a large slice labelled CLAIMS, a smaller slice labelled EXPENSES, and a tiny crown guarding the thin remaining wedge. Big shapes only.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h2",
+     "x": "The Shop Floor"
+    },
+    {
+     "t": "p",
+     "x": "Briefs · plain English"
+    },
+    {
+     "t": "h3",
+     "x": "Briefs from the Floor"
+    },
+    {
+     "t": "h4",
+     "x": "Woolworths: deeper than reported"
+    },
+    {
+     "t": "p",
+     "x": "Internal documents show the attack reached store systems as well as the online shop, which is still shut, The Guardian reports. About <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customer and loyalty records were affected (SBS). Business interruption, pet: the online till is closed, and the bill is still open."
+    },
+    {
+     "t": "art",
+     "x": "Even the chickens are checked.",
+     "id": "cedent-06-woolies",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A supermarket shopfront with a padlock on the door and a roast chicken under a glass dome, holding a thermometer.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h4",
+     "x": "Bunnings: 70,000 records"
+    },
+    {
+     "t": "p",
+     "x": "About <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records were accessed, SBS reports. The hardware is still on the shelves. The data is not."
+    },
+    {
+     "t": "art",
+     "x": "The hardware is still open. The data is not.",
+     "id": "cedent-06-bunnings",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A tradie’s apron with a small padlock on the pocket, hanging on a hook beside a sausage on a fork.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h4",
+     "x": "Australia Post: 5 million and the staff"
+    },
+    {
+     "t": "p",
+     "x": "More than <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million customers and 300,000 employees were affected in a separate incident, SBS reports. The mail is open; so, it turns out, was the address book."
+    },
+    {
+     "t": "art",
+     "x": "The mail is open.",
+     "id": "cedent-06-auspost",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A red post box with a padlock on the slot and letters spilling from the back.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h4",
+     "x": "The Attorney-General’s Department"
+    },
+    {
+     "t": "p",
+     "x": "The department says it has been hit by a cyber attack, SBS reports, and has given no figures. The Crown notes that the department responsible for the nation’s laws now has some personal experience of breaking and entering."
+    },
+    {
+     "t": "art",
+     "x": "The door was open.",
+     "id": "cedent-06-ag",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A grand government doorway, left ajar, with a crown peering in through the gap.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h4",
+     "x": "Two sectors of eleven"
+    },
+    {
+     "t": "p",
+     "x": "On Friday’s ASX only utilities (<span title=\"Real figure, sourced\" class=\"real\">●</span>+0.29%) and consumer staples (<span title=\"Real figure, sourced\" class=\"real\">●</span>+0.13%) rose, The Market Online reports. When the market panics, it still pays the power bill and buys bread."
+    },
+    {
+     "t": "art",
+     "x": "The power bill and the bread stay afloat.",
+     "id": "cedent-06-sectors",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "Nine sinking lifeboats and two small boats still afloat, one carrying a light bulb and one a loaf of bread.",
+     "status": "placeholder"
+    },
+    {
+     "t": "h4",
+     "x": "The chips come back for breakfast"
+    },
+    {
+     "t": "p",
+     "x": "Before Friday’s open in New York, Micron rose <span title=\"Real figure, sourced\" class=\"real\">●</span>3.5%, Broadcom nearly 1.6% and Nvidia 1.3%, Reuters reported, as chipmakers won back some of Thursday’s losses. The Nasdaq went on to close up 1.09%."
+    },
+    {
+     "t": "art",
+     "x": "Back up the stairs, slowly.",
+     "id": "cedent-06-chips",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A computer chip in a dressing gown climbing back up a staircase it fell down the night before, holding a cup of coffee.",
+     "status": "placeholder"
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>; <a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>; <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>"
+    }
+   ],
+   "plates": {}
+  },
+  {
+   "n": 3,
+   "title": "Markets & The Record",
+   "shortTitle": "Markets & The Record",
+   "blurb": "The numbers, with their times; the sources, with their dates; and the Crown’s confession of everything it could not stand up.",
+   "blocks": [
+    {
+     "t": "h2",
+     "x": "The Closing Bell <span class=\"sample\">· every price is real, with the time it was taken</span>"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Instrument",
+       "Last",
+       "Change",
+       "%"
+      ],
+      [
+       "US equities · close Fri 11 Dec (US), 4pm ET <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "S&P 500",
+       "7,066.17",
+       "+19.60",
+       "+0.28%"
+      ],
+      [
+       "Dow Jones Industrial Average",
+       "48,993.88",
+       "−154.71",
+       "−0.31%"
+      ],
+      [
+       "Nasdaq Composite",
+       "23,587.96",
+       "+253.62",
+       "+1.09%"
+      ],
+      [
+       "S&P energy sector",
+       "·",
+       "·",
+       "−4.9%"
+      ],
+      [
+       "Week to Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "Dow · S&P 500 · Nasdaq",
+       "·",
+       "·",
+       "−3.48% · −3.16% · −2.48%"
+      ],
+      [
+       "Russell 2000",
+       "·",
+       "·",
+       "−4.57%"
+      ],
+      [
+       "Oil · settle Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "Brent (Feb), US$/bbl",
+       "84.77",
+       "·",
+       "−7.5% on the week"
+      ],
+      [
+       "WTI (Jan), US$/bbl",
+       "77.20",
+       "·",
+       "−7.2% on the week"
+      ],
+      [
+       "Australia · close Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "S&P/ASX 200",
+       "8,874.80",
+       "about −222",
+       "−2.44%"
+      ],
+      [
+       "Materials · Financials",
+       "·",
+       "·",
+       "−3.98% · −2.80%"
+      ],
+      [
+       "Utilities · Consumer staples",
+       "·",
+       "·",
+       "+0.29% · +0.13%"
+      ],
+      [
+       "AUD/USD, RBA 4pm, 11 Dec",
+       "0.6494",
+       "·",
+       "·"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "US closes and oil: <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>. ASX: <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>. AUD: <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA</a>. Gold and bitcoin are left out: see the Confessional."
+    },
+    {
+     "t": "h2",
+     "x": "Sources <span class=\"sample\">· the Crown’s reading list, opened this morning · outlet, headline, date</span>"
+    },
+    {
+     "t": "li",
+     "x": "<b>STL.News</b> · <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">Stock market closing report, December 11, 2026</a> · <i>11 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reuters</b> · <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">US stock futures inch lower (via Yahoo Finance)</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Moneycontrol</b> · <a href=\"https://www.moneycontrol.com/news/business/commodities/brent-crude-falls-5-to-85-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-14101951.html\" rel=\"noopener noreferrer\" target=\"_blank\">Brent crude falls 5% to $85 after US House vote</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Al Jazeera</b> · <a href=\"https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel\" rel=\"noopener noreferrer\" target=\"_blank\">Eisenkot says Israel emergency government clinched</a> · <i>6 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>The Market Online</b> · <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">Market close: ASX slides 2.44%</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reserve Bank of Australia</b> · <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Exchange rates</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reserve Bank of Australia</b> · <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">Statement by the Reserve Bank Board</a> · <i>8 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reserve Bank of Australia</b> · <a href=\"https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html\" rel=\"noopener noreferrer\" target=\"_blank\">Media conference transcript</a> · <i>8 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Federal Reserve</b> · <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC statement</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Federal Reserve</b> · <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Meeting calendars</a> · <i>opened 12 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>BLS</b> · <a href=\"https://www.bls.gov/cpi/news.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Consumer Price Index news release</a> · <i>10 Dec 2026 (US)</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>SBS News</b> · <a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">Australia’s cyber attacks explained</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>The Guardian</b> · <a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">Woolworths cyber attack greater than reported</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" rel=\"noopener noreferrer\" target=\"_blank\">Munich Re: cyber attacks will not impact Jan renewals, CFO</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Wikipedia</b> · reference pages for the thinkers in Frameworks · <i>opened 12 Dec 2026</i>"
+    },
+    {
+     "t": "p",
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Friday 11 December, New York, which is Saturday morning in Sydney. Only the letters, the overheard lines, the worked loss-ratio example and the Nightcap are invented, and each is labelled."
+    },
+    {
+     "t": "h3",
+     "x": "The Crown’s Confessional · what we could not confirm, and left out"
+    },
+    {
+     "t": "li",
+     "x": "<b>Left out, no linked source:</b> gold and bitcoin. The draft’s figures came without links, and the gold figure did not match another source, so neither card runs today."
+    },
+    {
+     "t": "li",
+     "x": "<b>Left out, not confirmed:</b> a claim that a Fed governor called for two or three more hikes on Friday (her comments on hikes we could find were from 20 November); a David Jones breach; the size of the Attorney-General’s Department breach; a claim that half the population’s data is out."
+    },
+    {
+     "t": "li",
+     "x": "<b>Not claimed:</b> that the change of government in Israel caused the oil fall; Reuters tied it to the House vote. That any breached company holds, or will claim on, cyber insurance."
+    },
+    {
+     "t": "li",
+     "x": "<b>Not available at 6am Saturday:</b> ASX futures, as the market is closed for the weekend."
+    },
+    {
+     "t": "li",
+     "x": "<b>Coming next (AEDT):</b> the 1 January reinsurance renewals; the Fed, 26–27 January (US); the RBA, 9 February 2027."
+    },
+    {
+     "t": "h4",
+     "x": "The Nightcap <span class=\"sample\">· invented</span>"
+    },
+    {
+     "t": "art",
+     "x": "The Crown has finished for the day.",
+     "id": "cedent-06-nightcap",
+     "size": "800x800",
+     "format": "Small vignette engraving, square, cream paper, navy line.",
+     "scene": "A small crown resting beside a brandy glass on a pile of folded newspapers, a candle burning low.",
+     "status": "placeholder"
+    },
+    {
+     "t": "p",
+     "x": "The Crown pours a small one. The chips came back a little, the oil went a long way down, and the rates are still where the bankers left them. The subjects will still buy their prawns, in person, with cash if they are wise. The Crown will be back on Monday, with whatever is left. <i>Invented.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The Crown supplied the facts and the jokes, and left fourteen notes for the engraver. Invented in this edition are the letters, the overheard lines, the worked loss-ratio example and the Nightcap; the ideologies argue it out in Frameworks.</p> <dl><div><dt>Loss ratio</dt><dd>Claims incurred divided by premium earned: in the Crown’s invented example, 70%. Below 100% the insurer keeps some of your money; above it, it discovers the phrase “unprecedented event”.</dd></div><div><dt>Combined ratio</dt><dd>The loss ratio plus the expense ratio: in the invented example, 90%. Under 100% is an underwriting profit, celebrated in Bermuda with the solemnity of men returning one sock.</dd></div><div><dt>Attachment point</dt><dd>The size of loss at which a reinsurance layer starts to pay. Set high enough, it is a promise to help that is never asked for, which is the reinsurer’s favourite kind.</dd></div><div><dt>Cyber insurance</dt><dd>Cover for when the computers stop or the data walks out. Less than 1% of cyber risk is insured, says one reinsurer, so the rest is self-insured by people who did not know they had a policy.</dd></div><div><dt>Brent</dt><dd>The benchmark price for North Sea crude, and so for much of the world’s oil. It rises on wars, falls on votes, and is reported to two decimal places as if anyone knew.</dd></div><div><dt>Federal funds rate</dt><dd>The overnight rate US banks charge each other, which the Fed now targets at 4–4.25%. Raised to cool prices, described by the people raising it as “restrictive”, and by the people paying it in other words.</dd></div></dl> <p class=\"colophon\">Written with AI from the sources listed. Not financial advice.</p>"
+    }
+   ],
+   "plates": {}
+  }
+ ]
+}
