@@ -6,7 +6,7 @@ import {resolveStories} from "./news-instruments.js?v=eef9b7c0eb";
 
 const esc = s => String(s ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const getJSON = async path => {
-  const response = await fetch(path + "?v=d31f8ed8bb", {cache: "no-cache"}); // stamp:news-data
+  const response = await fetch(path + "?v=dfaf49bbb7", {cache: "no-cache"}); // stamp:news-data
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
 };

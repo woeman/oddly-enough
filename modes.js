@@ -341,7 +341,7 @@
   async function showNews(rest) {
     const requestedHash = location.hash;
     const isCurrent = () => current === "news" && location.hash === requestedHash;
-    const {showNews: renderNews} = await import("./js/news.js?v=ce87472aec");
+    const {showNews: renderNews} = await import("./js/news.js?v=da8a687f95");
     if (isCurrent()) await renderNews(views.news, rest, {isCurrent});
   }
 
