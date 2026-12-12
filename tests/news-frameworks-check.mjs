@@ -86,6 +86,26 @@ for (const story of stories) {
     for (const {key} of def.positions) if (!entry.deep?.[key]?.length) warnings.push(`${where} › ${key}: no deep read yet`);
     for (const k of Object.keys(entry.deep || {})) if (!def.positions.some(p => p.key === k)) errors.push(`${where}: deep read for unknown position "${k}"`);
     for (const text of [entry.summary, entry.takeaway, ...Object.values(entry.positions || {}).flat(), ...Object.values(entry.deep || {}).flat()]) if (text) conceptRefs(text, where);
+    // The short format (three visible points and three Deep Read points per position). Optional for older
+    // stories, but once a lens has it, every position must have all six, each one short sentence.
+    if (entry.rows) {
+      if (!Array.isArray(def.rows) || def.rows.length !== 6) errors.push(`${def.id}: frameworks.json needs six "rows" labels`);
+      for (const {key} of def.positions) {
+        const r = entry.rows[key];
+        if (!r) { errors.push(`${where} › ${key}: no short points (rows) while other positions have them`); continue; }
+        for (const part of ["read", "deep"]) {
+          if (!Array.isArray(r[part]) || r[part].length !== 3 || !r[part].every(t => typeof t === "string" && t.trim())) { errors.push(`${where} › ${key}: rows.${part} needs three sentences`); continue; }
+          r[part].forEach((t, i) => {
+            const n = t.split(/\s+/).filter(Boolean).length;
+            if (n > 24) errors.push(`${where} › ${key} › ${def.rows?.[part === "read" ? i : i + 3] || part}: ${n} words; keep each point to one short sentence (at most 20)`);
+            else if (n > 20) warnings.push(`${where} › ${key} › ${def.rows?.[part === "read" ? i : i + 3] || part}: ${n} words; aim for 20 or fewer`);
+            if (/\{\{|<[a-z]/i.test(t)) errors.push(`${where} › ${key}: rows hold plain sentences, no concept markers or HTML`);
+          });
+        }
+        if (r.concept != null && !concepts[r.concept]) errors.push(`${where} › ${key}: rows.concept "${r.concept}" is not in data/news/concepts.json`);
+      }
+      for (const k of Object.keys(entry.rows)) if (!def.positions.some(p => p.key === k)) errors.push(`${where}: rows for unknown position "${k}"`);
+    }
     checkObject(def.id, entry, where, def);
   }
 }

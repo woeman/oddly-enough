@@ -56,7 +56,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.goto(base + route);
   await page.locator("#newsView .pf-head").waitFor();
   const fw = await page.evaluate(() => {
-    const parts = [".pf-head", ".pf-title", ".lens-object", ".pf-reading"];
+    const parts = [".pf-head", ".pf-title", ".pi-wrap", ".pf-reading"];
     const shown = sel => { const el = document.querySelector("#newsView " + sel); return Boolean(el && el.getClientRects().length && getComputedStyle(el).visibility !== "hidden"); };
     const box = document.querySelector("#newsView .frameworks-page").getBoundingClientRect();
     return {phone: parts.every(shown), old: [".fw-bar", ".fw-verdict", ".fw-eyebrow-row", ".lens-reading"].filter(shown),
@@ -67,6 +67,38 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (fw.tops.some((top, i) => !(top >= (i ? fw.tops[i - 1] : -Infinity)))) problems.push(`${size} ${route}: story row, lens title, picture and reading are not stacked in order (${fw.tops.join(", ")})`);
   if (size === "desktop" && (fw.width > 800 || Math.abs(fw.centre) > 4)) problems.push(`${size} ${route}: the Frameworks column is ${fw.width}px wide and ${fw.centre}px off centre (want at most 800px, centred)`);
   await page.screenshot({path: join(SHOTS, `${size}-frameworks-prism.png`)});
+  // Short-point readings (No. 6 onwards): three numbered points, a concept, a closed Deep Read
+  // of three more, the crystal's thinker buttons, Fusion's seven tests and the satire label.
+  route = "#news/frameworks/wall-street/prism";
+  await page.goto(base + route);
+  await page.locator("#newsView .fr-rows").waitFor();
+  const rowsSeen = async () => page.evaluate(() => {
+    const q = sel => document.querySelector("#newsView .pf-reading " + sel);
+    return {rows: document.querySelectorAll("#newsView .pf-reading .fr-rows li").length, concept: Boolean(q(".fr-concept")),
+      deepOpen: Boolean(q(".fr-deep")?.open), title: q(".pf-h")?.textContent || "", tests: document.querySelectorAll("#newsView .pf-reading .fr-tests li").length,
+      satire: Boolean(q(".fr-satire")), rays: document.querySelectorAll("#newsView .pi-rays li").length,
+      overflow: document.documentElement.scrollWidth - innerWidth};
+  });
+  let fr = await rowsSeen();
+  if (fr.rows !== 3 || !fr.concept || fr.deepOpen || fr.rays !== 7) problems.push(`${size} ${route}: short-point reading wrong (points ${fr.rows}, concept ${fr.concept}, Deep Read open ${fr.deepOpen}, rays ${fr.rays})`);
+  await page.locator("#newsView .fr-deep summary").click();
+  const deepPoints = await page.locator("#newsView .fr-deep li").evaluateAll(els => els.filter(el => el.getClientRects().length).length);
+  if (deepPoints !== 3) problems.push(`${size} ${route}: Deep Read opened to ${deepPoints} points, want 3`);
+  await page.locator('#newsView .pi-thinkers button[data-point="1"]').click();
+  fr = await rowsSeen();
+  if (!/Marx/.test(fr.title) || fr.rows !== 3) problems.push(`${size} ${route}: the Marx button opened "${fr.title}" with ${fr.rows} points`);
+  if (await page.locator('#newsView .pi-rays li[data-point="1"].is-on').count() !== 1) problems.push(`${size} ${route}: the Marx ray is not lit`);
+  await page.locator('#newsView .pi-thinkers button[data-point="fusion"]').click();
+  fr = await rowsSeen();
+  if (fr.tests !== 7) problems.push(`${size} ${route}: Fusion shows ${fr.tests} tests, want 7`);
+  if (fr.overflow > 2) problems.push(`${size} ${route}: page is ${fr.overflow}px wider than the screen`);
+  await page.screenshot({path: join(SHOTS, `${size}-frameworks-rows.png`)});
+  route = "#news/frameworks/wall-street/spectrum";
+  await page.goto(base + route);
+  await page.locator("#newsView .pf-reading").waitFor();
+  await page.locator('#newsView .pi [data-point="0"]').first().click();
+  fr = await rowsSeen();
+  if (!fr.satire || fr.rows !== 3) problems.push(`${size} ${route}: Far left lacks the satire label or its three points`);
   // Comics: #comics opens on the All chip, and both All and Comics carry every poster among the strips.
   route = "#comics";
   await page.goto(base + route);

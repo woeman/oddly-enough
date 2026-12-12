@@ -87,6 +87,68 @@
   /* The last line clears the dock and the phone's home bar. */
   #newsView[data-news-view="frameworks"] .frameworks-page { padding-bottom:calc(1.5rem + env(safe-area-inset-bottom)); }
 
+  /* ---------- Short-point readings (editions with entry.rows) ---------- */
+  #newsView .fr { --fr-cream:#faf3e2; --fr-green:#153734; --fr-gold:#bc955b; }
+  #newsView .fr-head { display:flow-root; }
+  #newsView .fr-head .pf-h { margin-bottom:.35rem; }
+  #newsView .fr-satire { margin:.35rem 0 .2rem; padding:.45rem .65rem; border:1px solid var(--pf-maroon); border-left-width:4px; color:#3b2a28; font:400 .875rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  #newsView .fr-satire b { display:block; margin-bottom:.15rem; color:var(--pf-maroon); font:700 .6875rem/1.2 ui-monospace,monospace; letter-spacing:.16em; text-transform:uppercase; }
+  #newsView .fr-rows { list-style:none; margin:.6rem 0 1rem; padding:0; }
+  #newsView .fr-rows li { display:grid; grid-template-columns:2.25rem minmax(0,1fr); column-gap:.55rem; padding:.8rem 0; border-top:1px solid var(--pf-rule); }
+  #newsView .fr-rows li:last-child { border-bottom:1px solid var(--pf-rule); }
+  #newsView .fr-n { grid-row:span 2; padding-top:.05rem; font:400 1.375rem/1 Georgia,serif; color:var(--pf-brass); }
+  #newsView .fr-l { display:block; font:600 .6875rem/1.3 ui-monospace,monospace; letter-spacing:.15em; text-transform:uppercase; color:var(--pf-maroon); }
+  #newsView :is(.fr-rows, .fr-deep) p { margin:.3rem 0 0; font:400 1.0625rem/1.5 Georgia,serif; color:#22302e; }
+  #newsView .fr-k { margin:0 0 .3rem; font:600 .6875rem/1.3 ui-monospace,monospace; letter-spacing:.15em; text-transform:uppercase; color:var(--pf-label); }
+  #newsView .fr-concept { margin:0 0 1.1rem; padding:.85rem 1rem .9rem; border:1px solid var(--fr-gold); box-shadow:inset 0 0 0 3px var(--fr-cream), inset 0 0 0 4px color-mix(in srgb,var(--fr-gold) 45%,transparent); background:var(--fr-cream); }
+  #newsView .fr-concept h4 { margin:0 0 .3rem; font:700 1.1875rem/1.2 Georgia,serif; color:var(--pf-ink); }
+  #newsView .fr-concept p:not(.fr-k) { margin:0 0 .4rem; font:400 1rem/1.5 Georgia,serif; color:#22302e; }
+  #newsView .fr-concept .fr-origin { margin:0; font:400 .875rem/1.4 Georgia,serif; color:var(--pf-ink-2); }
+  #newsView .fr-concept a { color:var(--pf-ink); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-weight:700; }
+  #newsView .fr-deep { margin:0 0 1rem; border:1px solid var(--fr-green); background:var(--pf-card); }
+  #newsView .fr-deep > summary, #newsView .fr-more > summary { list-style:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  #newsView :is(.fr-deep, .fr-more) > summary::-webkit-details-marker { display:none; }
+  #newsView .fr-deep > summary { display:flex; align-items:center; gap:.6rem; min-height:50px; padding:0 1rem; background:var(--fr-green); color:var(--fr-cream); font:700 1.0625rem/1 Georgia,serif; }
+  #newsView .fr-count { margin-left:auto; font:500 .6875rem/1 ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; color:#d8c79d; }
+  #newsView :is(.fr-deep, .fr-more)[open] > summary .pf-chev { transform:rotate(180deg); }
+  #newsView .fr-deep ol { list-style:none; margin:0; padding:.15rem 1rem .35rem; }
+  #newsView .fr-deep li { padding:.75rem 0; border-bottom:1px solid var(--pf-rule); }
+  #newsView .fr-deep li:last-child { border-bottom:0; }
+  #newsView .fr-deep .fr-l::before { content:"◆"; margin-right:.45rem; color:var(--pf-brass); letter-spacing:0; }
+  #newsView .fr-links { list-style:none; margin:0 0 .4rem; padding:0; border-top:1px solid var(--pf-rule); }
+  #newsView .fr-links > li { border-bottom:1px solid var(--pf-rule); }
+  #newsView :is(.fr-compare, .fr-more > summary, .fr-links .pf-deep-link) { display:flex; align-items:center; justify-content:space-between; gap:.6rem; width:100%; min-height:48px; padding:0; border:0; background:none; color:var(--pf-ink);
+    font:700 .9375rem/1.25 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-align:left; text-decoration:none; cursor:pointer; }
+  #newsView .fr-more > div, #newsView .fr-more > ul { padding:0 0 .8rem; }
+  #newsView .fr-more p { margin:0 0 .5rem; font:400 1rem/1.5 Georgia,serif; color:#22302e; }
+  #newsView .fr-more .fr-take { font-style:italic; }
+  #newsView .fr-more ul { display:grid; gap:.45rem; margin:0; padding:0 0 .8rem; list-style:none; font:400 .9375rem/1.45 Georgia,serif; }
+  #newsView .fr-more ul a { color:var(--pf-ink); }
+  #newsView .fr-more ul span { color:var(--pf-ink-2); }
+  #newsView .fr-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem 1rem; margin-top:.9rem; padding-top:.7rem; border-top:2px solid var(--pf-ink);
+    font:500 .6875rem/1.3 ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--pf-ink-2); }
+  #newsView .fr-foot a { display:inline-flex; align-items:center; min-height:44px; color:var(--pf-ink); font-weight:700; text-decoration:none; }
+  #newsView .fr-tests { display:grid; gap:.55rem; margin:0; padding:0; list-style:none; }
+  #newsView .fr-tests li { padding-left:.6rem; border-left:3px solid var(--ray); font:400 .9375rem/1.45 Georgia,serif; color:#22302e; }
+  #newsView .fr-tests li button { padding:0; border:0; background:none; color:var(--pf-ink); font:700 .9375rem Georgia,serif; cursor:pointer; text-decoration:underline; text-underline-offset:.18em; }
+  #newsView .fw-fusion-read .fr-k { margin-top:.4rem; }
+
+  /* ---------- Prism: the crystal and its seven rays ---------- */
+  #newsView .pi-crystal { position:relative; overflow:hidden; border-radius:3px; background:#0b0d22; }
+  #newsView .pi-crystal img { display:block; width:76%; height:auto; }
+  #newsView .pi-rays { position:absolute; inset:0 0 0 76%; margin:0; padding:0; list-style:none; border-left:1px solid rgba(226,200,143,.3); }
+  #newsView .pi-rays li { position:absolute; left:0; right:0; display:flex; align-items:center; gap:.4rem; padding:.2rem .3rem .2rem 0; transform:translateY(-50%);
+    color:#e8e1cf; font:400 clamp(.6875rem,2.9vw,1.0625rem)/1.1 Georgia,serif; white-space:nowrap; cursor:pointer; transition:background .2s, color .2s; }
+  #newsView .pi-rays i { flex:none; width:8px; height:8px; margin-left:-4.5px; border-radius:50%; background:var(--ray); box-shadow:0 0 6px var(--ray); transition:transform .2s; }
+  #newsView .pi-rays li.is-on { color:#fff8e6; font-weight:700; background:linear-gradient(90deg,color-mix(in srgb,var(--ray) 32%,transparent),transparent 90%); }
+  #newsView .pi-rays li.is-on i { transform:scale(1.5); background:#fffbe9; box-shadow:0 0 4px 1px #fff, 0 0 12px 3px var(--ray); }
+  #newsView .pi-thinkers { grid-auto-flow:row; grid-template-columns:repeat(4,minmax(0,1fr)); }
+  #newsView .pi-thinkers button { display:flex; align-items:center; justify-content:center; gap:.3rem; min-width:0; padding:0 .15rem; }
+  #newsView .pi-thinkers button i { flex:none; width:7px; height:7px; border-radius:50%; background:var(--ray); }
+  #newsView .pi-thinkers .pi-fusion i { background:conic-gradient(#ff5b4f,#ffa043,#ffd84a,#4fd07a,#4fd5f0,#6f8cff,#c780ff,#ff5b4f); }
+  #newsView .pi-thinkers button[aria-pressed="true"] i { box-shadow:0 0 0 2px var(--pf-cream); }
+  #newsView .pi-mark { font-size:.75rem; line-height:1; }
+
   /* ---------- Instruments: shared ---------- */
   #newsView .pi { color:#1e2c2a; }
   #newsView .pi-svg { display:block; width:100%; height:auto; overflow:visible; }
@@ -282,6 +344,13 @@
   #newsView .pf-h { font-size:1.75rem; }
   #newsView .lens-stage:is([data-shape="signal"],[data-shape="geopol"],[data-shape="macro"],[data-shape="behav"]) .pf-h { font-size:1.4375rem; }
   #newsView .pf-reading > p:not(.pf-cat) { font-size:1.1875rem; line-height:1.6; }
+
+  /* Short-point readings: points and concept on the left, Deep Read and links on the right. */
+  #newsView .fr { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1fr); column-gap:1.75rem; align-items:start; }
+  #newsView :is(.fr-head, .fr-foot) { grid-column:1 / -1; }
+  #newsView .fr-side { padding-top:.6rem; }
+  #newsView .pi-thinkers { grid-template-columns:repeat(8,minmax(0,1fr)); }
+  #newsView[data-news-view="frameworks"] .pi-crystal { max-width:none; }
 
   /* Pictures: drawn instruments stop growing at about one and a half times their phone size,
      centred on their panel; the Prism drawing gets a taller box than on the phone. */

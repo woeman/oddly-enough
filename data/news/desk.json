@@ -232,6 +232,73 @@
        "Its remedy is protection: favour domestic energy and never let a trading floor vote on national security.",
        "The tell: loyalty language applied to prices. “Tie the military’s hands”, “punished for their loyalty”, “a nation that prices its own retreat as a rally”, “the traders cheer”. The derision is aimed at legislators who voted for restraint, at traders, and at the very idea that a falling oil price might be good news for anyone. Disagreement is recast as retreat, and every market move becomes a test of patriotism."
       ]
+     },
+     "rows": {
+      "Far left": {
+       "read": [
+        "Champagne for the chip barons, while workers’ pensions get dragged through every swing.",
+        "The remedy, when offered, is public ownership of the infrastructure or keeping workers’ savings out of speculation.",
+        "Super members dragged through Thursday’s 3% rout are told to celebrate a 0.28% bounce."
+       ],
+       "deep": [
+        "At its sharpest, it notes Friday clawed back just 19.60 of the 211.50 points Thursday took.",
+        "A super member owning a sliver of Nvidia ends up cast as both victim and baron, unresolved.",
+        "Its sneer targets ownership itself, so no particular wrongdoing is ever identified or fixed."
+       ],
+       "concept": "fictitious-capital"
+      },
+      "Centre-left": {
+       "read": [
+        "Ordinary savers carry these swings through super funds that hold the whole market.",
+        "Clearer disclosure of how the AI build-out is funded, so one paused campus cannot move a market.",
+        "Households who made no bet on AI lost as the S&P fell 3.16% and the Russell 2000 4.57%."
+       ],
+       "deep": [
+        "A delayed filing carried Nvidia’s warning about partners’ capital raising, one most savers will never read.",
+        "Disclosure cannot remove risk, and part of the tightening came from the Fed’s own rate rise.",
+        "Earlier disclosure could let prices adjust gradually, shortening Keynes’s beauty-contest guessing game."
+       ],
+       "concept": null
+      },
+      "Centre": {
+       "read": [
+        "Weigh the evidence and refuse to draw a big lesson from one small sample.",
+        "Hold a diversified portfolio, read Thursday and Friday together, and wait for more than a day’s data.",
+        "Cheaper oil helps fuel buyers and hurts producers in roughly equal headlines."
+       ],
+       "deep": [
+        "At best, the session shows the selling paused, not that the worry went, since every index lost the week.",
+        "Dullness can miss the start of a trend, with the S&P about 29 points short of a correction.",
+        "Since balanced super options already diversify, the dull answer asks savers to change very little."
+       ],
+       "concept": null
+      },
+      "Centre-right": {
+       "read": [
+        "Investors repriced chips up and energy down within hours, and nobody had to legislate anything.",
+        "Governments should resist treating every rough week as a reason to intervene.",
+        "Projects that cannot fund themselves at today’s price of credit wait, as Nscale’s campus did."
+       ],
+       "deep": [
+        "Scattered knowledge gathered by prices makes Nscale’s staged pause read as discipline, not failure.",
+        "Compulsory savers, as super members are, may hear “the market is doing its job” as cold.",
+        "Steadying markets after every rough week could create moral hazard, keeping gains private and sharing losses."
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Far right": {
+       "read": [
+        "Only on Wall Street, this voice jeers, does a vote tying the military’s hands count as good news.",
+        "Favour domestic energy and never let a trading floor vote on national security, the voice demands.",
+        "Energy producers lost 4.9% while money poured back into chips, punished, it sneers, for their loyalty."
+       ],
+       "deep": [
+        "Its sharpest fact: Cedent’s oil report ties oil’s six per cent fall to a 213 to 208 House vote.",
+        "List made a serious case for developing industry, which this voice coarsens into a charge of disloyal markets.",
+        "Recasting disagreement as retreat turns every market move into a test of patriotism."
+       ],
+       "concept": null
+      }
      }
     },
     "prism": {
@@ -345,6 +412,99 @@
        "The lens reaches further. The Fed is also a group of officials with incentives, and Buchanan was sceptical of discretion in their hands. Here it raised rates and its chair called inflation “too high”, which public choice would read as officials guarding their credibility. And a paused campus in Mason County invites organised interests: local officials who want the construction work, developers who want cheaper finance. A reading from this position would watch for calls for public help to restart building.",
        "The lens is weakest when it guesses at motives the facts do not show. It would watch members’ incentives on the next Iran vote."
       ]
+     },
+     "rows": {
+      "Smith": {
+       "read": [
+        "Specialised producers depend on each other, and one trader’s cost is another’s revenue.",
+        "Cheaper crude cost the energy sector 4.9% while airlines, which buy the fuel, gained.",
+        "Finance and mood drove Thursday more than production did, and that is where this lens is weakest."
+       ],
+       "deep": [
+        "The pin factory shows specialisation raising output, with prices passing changes along the chain unaided.",
+        "Marxians might reply that wage earners hold both sides through super without controlling either.",
+        "Will airlines pass cheaper fuel on in fares, as competition should push them to over time?"
+       ],
+       "concept": "prodigals-projectors"
+      },
+      "Marx": {
+       "read": [
+        "Shares are claims on future profit that trade as if the profit already existed.",
+        "Doubt over financing Nscale’s paused campus put a question mark over those claims on Thursday.",
+        "The super member who is both worker and owner sits awkwardly in a Marxian reading."
+       ],
+       "deep": [
+        "Fictitious capital can collapse faster than anything real beneath it changes when belief in the future falters.",
+        "A Hayekian reading would see credit’s price telling Nscale to wait, and Nscale waiting.",
+        "If AI financing cracks again, who absorbs the losses: the owners, or wage earners’ super?"
+       ],
+       "concept": "fictitious-capital"
+      },
+      "Keynes": {
+       "read": [
+        "When nobody knows future earnings, investors lean on mood, and animal spirits drive spending.",
+        "One paused campus knocked about three per cent off the indexes, and chips bounced the next day.",
+        "Animal spirits explain every swing afterwards but very few in advance."
+       ],
+       "deep": [
+        "Data centres are investment, the most volatile part of demand, so paused building cuts spending now.",
+        "Hayek’s followers might ask whether higher rates are simply sorting sound projects from the rest.",
+        "Do more data-centre projects pause, or does Monarch stay paused past its 23 December to 3 January shutdown?"
+       ],
+       "concept": "animal-spirits"
+      },
+      "Hayek": {
+       "read": [
+        "Prices gather scattered knowledge that no planner could hold, coordinating choices without anyone in charge.",
+        "In one session prices absorbed an Iran vote and AI financing doubts, with nobody coordinating.",
+        "The 2.9% fall on Thursday, partly reversed next day, looks like mood as well as information."
+       ],
+       "deep": [
+        "Cheap credit can lure capital into projects that pay only while money stays cheap, which Hayek called malinvestment.",
+        "Keynesians might call Friday’s swings confidence moving rather than calculation.",
+        "Does any official step in to steady the market, overriding the message prices are sending?"
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Friedman": {
+       "read": [
+        "Sustained inflation is monetary, so one relative price falling differs from the price level falling.",
+        "Crude’s drop of more than five per cent cuts fuel costs for airlines and households, a welcome relative change.",
+        "Where oil feeds into wages and expectations, as past spikes did, this reading is weakest."
+       ],
+       "deep": [
+        "Ten-year yields at 4.88% and two-year at 4.74% suggest investors expect the Fed to stay firm.",
+        "A Keynesian reply would worry less about money and more about confidence as financing conditions tighten.",
+        "Money growth, not the crude price, is the gauge for where inflation settles over coming years."
+       ],
+       "concept": "monetary-phenomenon"
+      },
+      "North": {
+       "read": [
+        "Institutions are the rules of the game, and rules shape which choices pay.",
+        "Cedent’s oil report ties crude’s fall to a House resolution requiring Congress to authorise action against Iran.",
+        "Rules change over months, while the oil price moved in a day."
+       ],
+       "deep": [
+        "Disclosure rules, unclosed financing contracts and superannuation are institutions shaping who learns, and who bears losses.",
+        "Public choice, Buchanan’s school, would ask what each member gained from the vote, not just the rule.",
+        "Does the resolution become a settled rule, given the AP’s note that such votes are symbolic without the Senate?"
+       ],
+       "concept": "formal-informal-institutions"
+      },
+      "Buchanan": {
+       "read": [
+        "Legislators respond to incentives like everyone else, wanting re-election, influence and supporters’ favour.",
+        "A public-choice reading would ask what each member gained from the Iran vote, perhaps standing with voters.",
+        "Guessing at motives the facts do not show is where this lens is weakest."
+       ],
+       "deep": [
+        "A five-vote margin, with four Republicans joining the Democrats, is a fragile basis for any forecast.",
+        "North’s institutional view counters that, whatever the motives, markets still price the rule on war powers.",
+        "Members’ incentives on the next Iran vote matter, as do any calls for public help to restart Monarch."
+       ],
+       "concept": "public-choice"
+      }
      }
     },
     "ethos": {
@@ -389,6 +549,47 @@
        "The lens can also judge the firms. Nscale chose to pause construction in stages rather than build on financing it had not secured. A reading from this position could call that prudence, the practical wisdom of not overreaching, even though it frightened the market. And there is a virtue in how blame is handed out. The article ends with the Crown’s joke that subjects wondering whom to blame should try West Virginia. Taken seriously, the virtuous response is to blame no one in particular for a week of prices.",
        "The weight is low, at 0.2, because the lens offers little concrete guidance on what to hold or sell. It would watch how people behave when the December statements arrive."
       ]
+     },
+     "rows": {
+      "Duties": {
+       "read": [
+        "The duty here sits with lawmakers, deciding legitimately who may authorise military action against Iran.",
+        "A Kantian would say that question is settled on principle, whatever happens to crude.",
+        "Nobody in the story clearly broke a duty, so this lens carries little weight here."
+       ],
+       "deep": [
+        "Kant’s categorical imperative asks whether you could will a rule for everyone, not whether it pays.",
+        "Candour is a quieter duty, and Nvidia disclosed its partners’ capital-raising delays in a delayed filing.",
+        "On a day made of prices rather than choices, it is hard to say who owed what."
+       ],
+       "concept": "categorical-imperative"
+      },
+      "Consequences": {
+       "read": [
+        "Results are what count here, so the question is who gained and who lost.",
+        "Energy shareholders lost 4.9% in a day, while airlines gained room on fuel costs.",
+        "A utilitarian tally may find a modest net loss, with every index down between 2.48% and 4.57% for the week."
+       ],
+       "deep": [
+        "Bentham’s principle of utility judges an act by whether it raises the total happiness of everyone affected.",
+        "Distribution matters too: fuel savings spread thinly, while losses concentrate on energy holders and big shareholders.",
+        "Paper losses may reverse before anyone sells, so the ledger cannot yet say who truly lost."
+       ],
+       "concept": "principle-of-utility"
+      },
+      "Virtues": {
+       "read": [
+        "Aristotle asks what a person of good character would do, seeking the mean between panic and euphoria.",
+        "Selling everything on Thursday and calling Friday’s 0.28% a recovery are the two extremes.",
+        "The temperate investor reads both days together, keeps proportion, and needs nobody to blame."
+       ],
+       "deep": [
+        "Each virtue is a mean between vices, and finding it takes practical wisdom, trained judgement.",
+        "Nscale pausing in stages rather than building on unsecured funds could count as prudence.",
+        "Little concrete guidance comes from this lens on what to hold or sell when statements arrive."
+       ],
+       "concept": "golden-mean"
+      }
      }
     },
     "signal": {
@@ -433,6 +634,47 @@
        "For Australians the exposure runs mostly through superannuation. Balanced options hold overseas shares, many of them American, and for them the week matters more than the day: the S&P 500 lost 3.16% and the Russell 2000 4.57%. The ASX itself closed more than two per cent lower on Friday. Australia lists few chipmakers but does list oil and gas producers, whose American peers fell about five per cent, so Friday’s Nasdaq headline is a poor guide to Monday in Sydney. The one cushion is the currency: at 64.94 US cents, a weaker dollar softens overseas losses for members whose funds do not hedge.",
        "The lens would watch the December statements, and the ASX energy names on Monday. It is weakest at saying how many members are unhedged, which the article does not report."
       ]
+     },
+     "rows": {
+      "Event": {
+       "read": [
+        "Two events stand out: a narrow House vote on Iran war powers, and chipmakers bouncing after Thursday’s fall.",
+        "Chipmakers led the bounce, with Broadcom up 8.7%, Micron 6.6% and Nvidia 1.6% at the close.",
+        "The ASX took Thursday’s fall on Friday and meets Friday’s mixed close only on Monday."
+       ],
+       "deep": [
+        "Markets react to news, not facts nobody knows, so timing matters: Nscale announced its pause on Wednesday evening.",
+        "That same Wednesday the Fed raised rates, so Thursday’s fall may not trace to Nscale alone.",
+        "Next comes Nscale’s financing, expected in the first quarter of 2027, after Monday’s reopening."
+       ],
+       "concept": null
+      },
+      "Transmission": {
+       "read": [
+        "Crude fell more than five per cent after the Iran vote, while AI financing relief lifted chips.",
+        "Lower crude cut producers’ expected revenue, so the S&P energy sector fell 4.9%.",
+        "The two channels roughly cancelled, leaving the S&P 500 up only 0.28%."
+       ],
+       "deep": [
+        "AI firms rent computing, builders borrow to build, and when lenders hesitate chipmakers’ sales look less certain.",
+        "Underneath, the Fed’s 4% to 4.25% range keeps borrowing costs high, squeezing builders like Nscale.",
+        "A weaker dollar changes what US losses are worth to Australians, carrying the shock across the Pacific."
+       ],
+       "concept": "pass-through"
+      },
+      "Exposure": {
+       "read": [
+        "Holders of energy shares took the hit, the sector down 4.9%, Exxon 5.3% and Chevron 5.5%.",
+        "Airlines buying the fuel gained, United most of all at 10.8%, while chip investors recovered some ground.",
+        "Most Australians hold all of it through super, where the week’s 3.16% S&P loss matters more."
+       ],
+       "deep": [
+        "The same event can be a loss, a gain or a wash, depending on what each holder owns.",
+        "At 64.94 US cents, a weaker dollar softens overseas losses for members whose funds do not hedge.",
+        "ASX energy names on Monday matter next, though how many super members are unhedged is unreported."
+       ],
+       "concept": null
+      }
      }
     },
     "macro": {
@@ -477,6 +719,47 @@
        "Cheaper oil could matter in time. A sustained fall would ease headline inflation and give central banks a little room. But a single session’s drop, which the edition’s oil report ties to one House vote, is far too fragile to act on. Policymakers would wait for weeks of data. Barclays’ Emmanuel Cau made the market version of the same point: a hawkish Fed weakens the case for a year-end “Santa rally”.",
        "This lens would watch whether oil holds and whether more data-centre projects pause, since either could change the Fed’s outlook. It is weakest in a story like this one, where the policy news happened two days earlier."
       ]
+     },
+     "rows": {
+      "Demand": {
+       "read": [
+        "A week that took 2.5% to 4.6% off the main indexes leaves households slightly poorer on paper.",
+        "Through the wealth effect, that may trim spending at the margin, and Friday’s gain claws back little.",
+        "No policy case yet, as nothing shows investment plans changing beyond the one paused campus."
+       ],
+       "deep": [
+        "One week’s wealth effect is modest, which is why the demand shift is only minus 0.1.",
+        "If pauses spread, the accelerator suggests investment could fall far more sharply than other spending.",
+        "Weekly wealth effects are hard to measure, so a second paused project would be the clearer signal."
+       ],
+       "concept": "accelerator"
+      },
+      "Supply": {
+       "read": [
+        "Oil fell more than five per cent, lowering costs for airlines, freight and households.",
+        "If it lasted, supply would nudge outward, the reverse of oil shocks that preceded past recessions.",
+        "One day’s fall tied to a single vote is not yet a lasting change worth acting on."
+       ],
+       "deep": [
+        "Markets guessed the winners, sending United Airlines up 10.8% while energy producers fell 4.9%.",
+        "A paused data-centre campus slowly delays new computing capacity, though from one project the effect is slight.",
+        "The supply shift stays a small 0.15 because one price fall says little about capacity."
+       ],
+       "concept": "oil-shocks"
+      },
+      "Policy response": {
+       "read": [
+        "The Fed had already raised its range to 4% to 4.25% before Friday’s session.",
+        "A sustained oil fall would ease headline inflation over time and give central banks a little room.",
+        "Policymakers would wait for weeks of data, since one session’s move tied to one vote is fragile."
+       ],
+       "deep": [
+        "Nothing in Friday’s session changes the Fed’s stance, which is why this lever sits at zero.",
+        "Monetary policy works with long and variable lags, so chasing each day’s news would leave a central bank late.",
+        "Barclays’ Emmanuel Cau said a hawkish Fed weakens the case for a year-end “Santa rally”."
+       ],
+       "concept": "long-variable-lags"
+      }
      }
     },
     "geopol": {
@@ -521,6 +804,47 @@
        "The second constraint is dependence. Oil links producers and buyers across the world, so a political signal in Washington reaches Exxon, Chevron, United Airlines and Australia’s energy producers within hours. That dependence also binds the AI build-out: Nscale’s campus depends on lenders, and the lenders depend on financing conditions shaped by a Fed that has just raised rates to a 4% to 4.25% range. No actor in this story controls all of its own inputs.",
        "This lens would watch the next step on the resolution and whether oil holds its lower level. Its weakness is plain: as Priyanka Sachdeva of Phillip Nova told Reuters, “Markets are pricing in the possibility of peace, not peace itself,” and a realist has little to say about possibilities."
       ]
+     },
+     "rows": {
+      "Actors": {
+       "read": [
+        "The US House moved, narrowly passing a resolution to halt action against Iran without Congress’s authorisation.",
+        "That resolution would limit the executive’s freedom of action, and oil traders responded fastest.",
+        "Iran is the subject of the vote, not a participant, while Exxon and Chevron carried the verdict."
+       ],
+       "deep": [
+        "In a market story actors hide behind a price, so this lens names them first.",
+        "Traders also weighed Israel’s new minority government led by Gadi Eisenkot, approved the same Thursday.",
+        "Senate and executive responses will decide how long the oil signal lasts."
+       ],
+       "concept": null
+      },
+      "Interests": {
+       "read": [
+        "Congress having the decisive say on military action against Iran is what the House majority wants.",
+        "Markets want less supply risk, so they read a brake on conflict as good news, and crude fell.",
+        "Interests split: fuel buyers like airlines gain, while energy producers, down 4.9%, lose."
+       ],
+       "deep": [
+        "For the House it is an interest in process and in power within Washington.",
+        "Australian energy shareholders lose from calmer oil, while Australian fuel buyers gain.",
+        "Interests explain who gains from cheaper oil better than how long it will stay cheap."
+       ],
+       "concept": null
+      },
+      "Constraints": {
+       "read": [
+        "The narrow margin limits how much weight the House vote can bear.",
+        "Passed by one chamber, a resolution signals intent rather than settled policy.",
+        "A realist would note that states act on power and interest whatever a legislature resolves."
+       ],
+       "deep": [
+        "On an earlier version, the AP noted such resolutions are symbolic unless the Senate also approves them.",
+        "The president would likely reject any limit on presidential authority, the AP also noted.",
+        "“Markets are pricing in the possibility of peace, not peace itself,” Phillip Nova’s Priyanka Sachdeva told Reuters."
+       ],
+       "concept": "realism"
+      }
      }
     },
     "game": {
@@ -599,6 +923,60 @@
        "What turns this cell from bad luck into a trap is {{reflexivity|reflexivity}}, George Soros’s idea that beliefs change the very things they are trying to price. If investors sell chip shares because they fear builders cannot raise money, falling share prices make it harder for builders to raise money. The fear helps produce what it feared. Ipek Ozkardeskaya’s point about “tightening financial conditions” describes the soil that loop grows in.",
        "The game shows that Thursday and Friday were the same game played with different moods. Both outcomes are stable; expectations decide which one the market lands on. This position would watch whether the S&P 500 slips the last 29 points into a correction, which would test whether selling has become the expected move."
       ]
+     },
+     "rows": {
+      "Both cooperate": {
+       "read": [
+        "If Investor A and Investor B both hold, prices steady and each keeps their shares’ value.",
+        "Each holds only while trusting the other to hold, since holding pays 4 only together.",
+        "Mutual holding is a Nash equilibrium, because selling alone would pay only 3, less than 4."
+       ],
+       "deep": [
+        "Both holding earns each the top payoff of 4, the stag in Rousseau’s hunt.",
+        "Chip shares’ 4.24% rise on Friday looked like a tentative return, yet the Dow still slipped.",
+        "Nscale’s financing, expected in the first quarter of 2027, could test whether that trust survives."
+       ],
+       "concept": "nash-equilibrium"
+      },
+      "A acts alone": {
+       "read": [
+        "Investor A sells while Investor B holds, getting out early for a payoff of 3.",
+        "B is left holding shares into a fall, taking 1, its worst result.",
+        "Not an equilibrium: if B holds, A would do better holding too, at 4."
+       ],
+       "deep": [
+        "A gains only relative to being caught holding, not relative to everyone staying calm.",
+        "Anyone who sold chip shares on Thursday and stayed out missed Broadcom’s 8.7% and Micron’s 6.6% bounce.",
+        "The week still ended lower, so some early sellers may feel vindicated despite Friday’s bounce."
+       ],
+       "concept": null
+      },
+      "B acts alone": {
+       "read": [
+        "Mirror case: Investor B sells and takes a safe 3 while Investor A carries the loss at 1.",
+        "Fear of being the one left holding pushes each investor to sell first.",
+        "Also not an equilibrium, because B would have done better holding had it known A would hold."
+       ],
+       "deep": [
+        "With p the chance B holds, holding pays A 1 plus 3p, while selling pays 2 plus p.",
+        "Holding is the better bet only when p exceeds one half, so doubt tips investors toward selling.",
+        "More paused projects, or Nscale’s financing closing as expected, could shift investors’ beliefs about each other."
+       ],
+       "concept": null
+      },
+      "Both defect": {
+       "read": [
+        "When both sell, prices fall and each investor collects a poor but safe payoff of 2.",
+        "If B is selling, A does better selling too, since holding alone pays only 1.",
+        "This second equilibrium sticks, as nobody wants to be last holding, though both prefer 4."
+       ],
+       "deep": [
+        "This cell matches Thursday, when the S&P 500 lost 2.9% and the Dow almost 1,600 points.",
+        "Reflexivity makes it self-fulfilling, since falling chip shares make it harder for builders to raise money.",
+        "A slip of the last 29 points into a correction would test whether selling has become expected."
+       ],
+       "concept": "reflexivity"
+      }
      }
     },
     "behav": {
@@ -653,6 +1031,60 @@
        "The language of the week adds to it. Kyle Rodda’s “bloodbath” is an easily remembered word for a fall that left the S&P 500 short of a correction. And the Crown’s closing line, suggesting that savers blame West Virginia, jokes about exactly this habit: reaching for the most recent, most concrete cause. Oil had its own vivid cause: Cedent’s oil report ties Friday’s fall to Thursday’s narrow House vote on the Iran war.",
        "The rating for availability here is 0.6. This position would watch whether the next financing news, such as Nscale’s expected close in the first quarter of 2027, gets as much attention as the pause did. Good news is rarely as available as bad."
       ]
+     },
+     "rows": {
+      "Anchoring": {
+       "read": [
+        "Thursday’s close is the anchor that makes a 0.28% rise sound like finding your feet.",
+        "Measured from the start of the week, the S&P 500 is still down 3.16%.",
+        "Judged against the week rather than Thursday, Friday reads as a pause in a loss."
+       ],
+       "deep": [
+        "Tversky and Kahneman showed people adjust too little from a first number, even a random one.",
+        "The correction line is another anchor, a round ten per cent with no economic meaning of its own.",
+        "How Monday is reported, and against which day, will show the anchor at work."
+       ],
+       "concept": null
+      },
+      "Loss aversion": {
+       "read": [
+        "Energy holders may feel Friday’s 4.9% loss more sharply than chip holders feel their gain.",
+        "A losing week is what members will see, with the S&P down 3.16% and the ASX over 2% lower Friday.",
+        "Sizes differ too, as the week’s losses outweigh Friday’s bounce, so gloom may need no bias."
+       ],
+       "deep": [
+        "Prospect theory finds losses weigh roughly twice as much as equal gains, judged from a reference point.",
+        "Members wondering “whom to blame” may reflect a search for a cause as much as loss pain.",
+        "December statements will show how members react to a losing week."
+       ],
+       "concept": "loss-aversion"
+      },
+      "Herding": {
+       "read": [
+        "Chipmakers rose together on Friday as they fell together on Thursday, so investors may be following each other.",
+        "The chip index fell 4.7% on Thursday and rose 4.24% on Friday, led by the same names.",
+        "Nvidia’s warning about partners’ capital raising was sector-wide news, so some common movement is justified."
+       ],
+       "deep": [
+        "Information cascades make copying rational once enough people act alike, even on thin information.",
+        "Learning, not herding, would mean moving on new facts, and Friday offered few about chip demand.",
+        "A split among chipmakers as financing news arrives would show investors judging each firm alone."
+       ],
+       "concept": "information-cascade"
+      },
+      "Availability": {
+       "read": [
+        "A single vivid campus pause in West Virginia may have stood in for the whole AI build-out.",
+        "Its pause helped knock about three per cent off the indexes on Thursday.",
+        "The article gives no count of other financed projects, so how typical Monarch is cannot be judged."
+       ],
+       "deep": [
+        "Monarch is memorable: a named site, an Nvidia-backed builder and Anthropic’s plan to spend up to $45 billion.",
+        "Oil had a vivid cause too, a narrow House vote that Cedent’s oil report ties to the fall.",
+        "Nscale’s expected financing close may draw less attention than the pause, since good news is rarely as available."
+       ],
+       "concept": "availability"
+      }
      }
     }
    }
@@ -735,6 +1167,73 @@
        "The nationalist answer writes itself: drill it, refine it and store it here, and let other parliaments vote on whatever they like. Friedrich List made the respectable version of this case in The National System of Political Economy (1841), arguing that a nation must build its own productive powers rather than leave its essentials to foreign markets. The bar-room version drops the argument and keeps the slogan.",
        "The tell: contempt for “foreign” parliaments and for the very idea of trade, dependence described as humiliation, and a slogan offered with no cost, timetable or arithmetic attached. The sneer targets outsiders rather than any policy that could be tested."
       ]
+     },
+     "rows": {
+      "Far left": {
+       "read": [
+        "Funny how peace, or even its rumour, shows up as a loss on somebody’s books.",
+        "Somebody should ask why a war’s risk is a shareholder’s income at all.",
+        "Everyone filling a tank paid a surcharge on fear while whoever owns the oil pocketed it."
+       ],
+       "deep": [
+        "Brent went from about US$73 before the war to US$123 by the end of March, with no extra well dug.",
+        "The rant blames a faceless owning class and never mentions the supply genuinely lost.",
+        "Diesel still sits 65.1 cents above its pre-war level, and truckies are told to be patient."
+       ],
+       "concept": null
+      },
+      "Centre-left": {
+       "read": [
+        "Fuel takes a bigger bite from low-income budgets, so who pays comes first.",
+        "Policy should make sure the fall reaches the bowser as fast as rises usually do.",
+        "Diesel at 241.7 cents a litre, still 65.1 cents above pre-war, feeds into moving almost everything."
+       ],
+       "deep": [
+        "Should the ACCC’s 18 December report show the fall arriving, relief could land around Christmas.",
+        "Targeted help for diesel users or low-income drivers costs money that the next headline could take away.",
+        "Because the premium came out on a 213 to 208 vote, it could go back in."
+       ],
+       "concept": null
+      },
+      "Centre": {
+       "read": [
+        "The cause looks mixed: a narrow House vote and, some reports said, Israeli politics too.",
+        "Take the relief, watch whether the premium returns, and make no big decisions on one week’s fall.",
+        "Households still face an expensive barrel, with Brent near $85 even after the fall."
+       ],
+       "deep": [
+        "Priyanka Sachdeva summed up the centre: “Markets are pricing in the possibility of peace, not peace itself.”",
+        "Caution can harden into inertia, and wait and see is easier advice for those not running a truck.",
+        "Not all the gap is fear, since the IEA reports supply fell 2.3 million barrels a day in November."
+       ],
+       "concept": null
+      },
+      "Centre-right": {
+       "read": [
+        "The price system did its job: traders weighed a narrow vote and marked the war risk down.",
+        "Neither cheer nor legislate, since a cap or subsidy would blunt the signal in both directions.",
+        "Supply still sets the floor, so the barrel stays near $85 because the oil must come from somewhere."
+       ],
+       "deep": [
+        "Airlines win from cheaper inputs, with United Airlines up 10.8% and the JETS fund up 7.2% on Friday.",
+        "Markets price wars badly, and the same system cannot say when the shooting stops.",
+        "Hormuz war-risk cover still costs 6% to 10% of hull value despite the vote."
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Far right": {
+       "read": [
+        "Marvellous: Australian diesel now hangs on a foreign parliament’s 213 to 208 vote.",
+        "Drill it, refine it and store it here, and let other parliaments vote on whatever they like.",
+        "A country that cannot fuel itself is a customer at the counter, waiting to be told the price."
+       ],
+       "deep": [
+        "Friedrich List’s respectable version says a nation must build its own productive powers rather than rely on foreign markets.",
+        "The slogan comes with no cost, timetable or arithmetic, and treats trade itself as humiliation.",
+        "Every litre crosses somebody else’s war, where one Hormuz run costs 6% to 10% of hull value to insure."
+       ],
+       "concept": null
+      }
      }
     },
     "prism": {
@@ -848,6 +1347,99 @@
        "Buchanan would add a warning about credit and blame. If petrol prices fall around Christmas, as the ACCC’s lag implies, politicians will want to claim the relief. If the premium returns, few will own that. The incentive is to take credit for price moves that markets, not votes, mostly produced.",
        "He would watch who claims credit at the bowser. His weakness here is that a war powers resolution may be a sincere constitutional stand, and public choice can make every vote look cynical even when it is not."
       ]
+     },
+     "rows": {
+      "Smith": {
+       "read": [
+        "Competition tugs the market price back towards the natural price once a scare fades.",
+        "A Smithian reading sees Brent’s 7.49% weekly fall as that pull at work.",
+        "Some of the higher price may be real cost, since global supply fell 2.3 million barrels a day."
+       ],
+       "deep": [
+        "The natural price pays land, labour and capital at ordinary rates, and the market price floats around it.",
+        "Marx, Smith’s sparring partner, would call the windfall rent collected from everyone who needed oil.",
+        "Does Brent keep sliding towards its cost of supply while attacks near Fujairah leave routes unsettled?"
+       ],
+       "concept": null
+      },
+      "Marx": {
+       "read": [
+        "Owners of a scarce resource collect rent because others need what lies under the ground.",
+        "A Marxian reading calls the war premium rent with a danger allowance, paid by every motorist.",
+        "The article reports no producer profits, so the rent is inferred from prices alone."
+       ],
+       "deep": [
+        "In Capital volume III, rent is a claim on value produced elsewhere, not a reward for labour.",
+        "Smith would reply that part of the higher price is real cost from supply genuinely lost.",
+        "Who keeps the windfall already banked from Brent’s climb from about US$73 to US$123?"
+       ],
+       "concept": null
+      },
+      "Keynes": {
+       "read": [
+        "Under genuine uncertainty, markets lean on a convention that tomorrow will resemble today.",
+        "A Keynesian reading treats Thursday’s narrow House vote as news that shifted the convention.",
+        "Convention explains the move after the fact better than it predicts the next one."
+       ],
+       "deep": [
+        "Cheaper fuel frees household spending, though the IEA’s 2027 surplus forecast may signal soft demand worldwide.",
+        "Hayek would see scattered knowledge gathered in a price, not a fragile convention shifting.",
+        "Will the convention swing back on the next headline, putting $85 in doubt?"
+       ],
+       "concept": null
+      },
+      "Hayek": {
+       "read": [
+        "Prices compress scattered judgements into one number that everyone can act on.",
+        "A Hayekian reading says no planner could value Thursday’s news, yet Brent found out, falling US$5.41.",
+        "Prices gather opinion as well as knowledge, and opinion about a war can be wrong in unison."
+       ],
+       "deep": [
+        "War-risk insurers, who see claims directly, have not cut rates, which is local knowledge in another price.",
+        "Keynes would answer that a convention shifted, and conventions can swing back just as fast.",
+        "Does any government move to cap or subsidise fuel and override the signal?"
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Friedman": {
+       "read": [
+        "A one-off jump in one price cannot cause lasting inflation without faster money growth.",
+        "A monetarist reading treats the war premium as a relative-price shock to fuel.",
+        "An oil shock can still shift expectations, which Friedman himself saw as monetary territory."
+       ],
+       "deep": [
+        "Monetary policy acts with long and variable lags, so chasing weekly oil prices risks being late twice.",
+        "Keynes, the sparring partner, might stress the fall’s boost to household spending power instead.",
+        "Do central banks over-read the fall and ease before wages and expectations settle?"
+       ],
+       "concept": "monetary-phenomenon"
+      },
+      "North": {
+       "read": [
+        "Credible rules that limit a ruler make the future more predictable, and markets value that.",
+        "An institutionalist reading says the oil market priced the chance that Congress’s war rule might bind.",
+        "A rule written is not a rule enforced, and the AP called an earlier version symbolic without the Senate."
+       ],
+       "deep": [
+        "The formal rule was always on the books, but informal deference let the war run since 28 February.",
+        "Buchanan would ask what each member gained, rather than assume the rule itself drove the vote.",
+        "Does this, the fourth war powers resolution the House has passed this year, go any further?"
+       ],
+       "concept": "formal-informal-institutions"
+      },
+      "Buchanan": {
+       "read": [
+        "Politicians pursue their own interests, just as buyers and sellers do.",
+        "A public choice reading asks what each member gained, with the vote coming weeks after Republican midterm losses.",
+        "A war powers resolution may be a sincere constitutional stand, which public choice can miss."
+       ],
+       "deep": [
+        "A five-vote margin suggests the private calculations behind the vote were finely balanced.",
+        "North would read the vote as a written rule reasserted, valued for making war predictable.",
+        "Who claims credit at the bowser if prices fall around Christmas, and who owns a returning premium?"
+       ],
+       "concept": "public-choice"
+      }
      }
     },
     "ethos": {
@@ -892,6 +1484,47 @@
        "The same applies to the people who did well or badly. Those who profited while the premium was high should not mistake a war scare for their own skill. Policymakers should not claim credit for a price they did not set, or build budgets on Friday’s close. And the story’s last line offers a model of the virtuous reader: the subjects who remember the last time the premium came out will wait to see whether it comes back.",
        "Virtue gets the smallest weight in this lens because the story turns on a vote and a price rather than on anyone’s character. Its weakness is that “be prudent” is good advice that rarely tells you exactly what to do next."
       ]
+     },
+     "rows": {
+      "Duties": {
+       "read": [
+        "Military action should be authorised by elected representatives, not begun first and justified later.",
+        "The duty would hold even if Brent had risen, so the market’s cheer is coincidence.",
+        "A duty-based reader would distrust anyone backing the resolution mainly to lower petrol prices."
+       ],
+       "deep": [
+        "Kant asked for principles we could will everyone to follow, and Ross allowed prima facie duties to conflict.",
+        "With the fourth such resolution this year, the duty seems honoured more in argument than in practice.",
+        "Consulting Congress can be satisfied while the war goes on, and process alone cannot judge the war just."
+       ],
+       "concept": "prima-facie-duties"
+      },
+      "Consequences": {
+       "read": [
+        "Benefits and harms should be counted across everyone the price move touches.",
+        "Many small gains for drivers and freight outweigh concentrated losses for those who held the premium.",
+        "The war’s gravest consequences, for people in the region and tanker crews, are not in this price."
+       ],
+       "deep": [
+        "Bentham’s principle of utility seeks the greatest balance of benefit over harm across everyone affected.",
+        "Airlines gain too: Qantas spent A$5.32 billion on fuel in the 2024 financial year.",
+        "A fall built on expectations can reverse, so these gains may be borrowed rather than banked."
+       ],
+       "concept": "principle-of-utility"
+      },
+      "Virtues": {
+       "read": [
+        "Prudence asks for restraint in both directions.",
+        "Those who profited should not mistake a war scare for their own skill.",
+        "The prudent reader waits, as the story’s subjects do, to see whether the premium comes back."
+       ],
+       "deep": [
+        "Aristotle’s golden mean places prudence between euphoria over a 7.49% fall and cynicism refusing any relief.",
+        "Policymakers should not claim credit for a price they did not set or budget on Friday’s close.",
+        "“Be prudent” is sound advice that rarely says exactly what to do next."
+       ],
+       "concept": "golden-mean"
+      }
      }
     },
     "signal": {
@@ -936,6 +1569,47 @@
        "Motorists come next, more slowly. The ACCC’s latest report put regular unleaded at 192.0 cents a litre across the five largest cities, up 2.6 cents on the week, and diesel at 241.7 cents, still 65.1 cents above its pre-war level. If Friday’s price holds, the ACCC’s own lag points to some relief around Christmas. Diesel exposure matters well beyond private cars, because it is the fuel of trucks, farms and freight.",
        "Shipowners and their insurers sit at the other end. Their exposure is to the war itself, not to sentiment about it, and war-risk premiums remain far above their pre-war levels. The exposure that is hardest to hedge is a reversal. The story ends with the subjects who remember the last time the premium came out, waiting to see whether it comes back. This lens would watch the ACCC’s next report on 18 December for the first hard evidence."
       ]
+     },
+     "rows": {
+      "Event": {
+       "read": [
+        "On Thursday the US House narrowly passed a resolution seeking to halt military action against Iran.",
+        "The same day, Israel’s parliament approved Gadi Eisenkot’s minority government, and analysts think Eisenkot may step back from renewed strikes.",
+        "Both arrived together and Brent settled 6% lower on Friday, so each one’s share is unclear."
+       ],
+       "deep": [
+        "Read as one signal, the two made a wider war look less likely than on Wednesday.",
+        "Neither event changed a single barrel of supply, so the signal is pure expectation and can reverse.",
+        "Any new event pushing the other way would be the next thing to track."
+       ],
+       "concept": null
+      },
+      "Transmission": {
+       "read": [
+        "Traders sold part of the war premium, the insurance against tankers being hit or Hormuz disrupted.",
+        "February Brent fell US$5.41 to US$84.77 and January WTI US$4.71 to US$77.20, lowest since August.",
+        "Futures moved first because expectations live there, while wholesale fuel follows with a lag."
+       ],
+       "deep": [
+        "Pass-through to the pump takes one to two weeks in the big cities, the ACCC says.",
+        "War-risk cover barely moved, still 6% to 10% of hull value against 0.15% to 0.25% before the war.",
+        "Watch whether the gap between the futures premium and the insurance premium starts to narrow."
+       ],
+       "concept": "pass-through"
+      },
+      "Exposure": {
+       "read": [
+        "Airline investors felt it first, with United up 10.8% and the JETS fund 7.2% on Friday.",
+        "Motorists come next: unleaded averaged 192.0 cents and diesel 241.7 cents in the latest ACCC report.",
+        "Energy shareholders, by inference, lost as the premium they had been collecting shrank."
+       ],
+       "deep": [
+        "Diesel exposure reaches well beyond cars, because trucks, farms and freight all run on it.",
+        "Shipowners and insurers stay exposed to the war itself, so their premiums remain far above pre-war levels.",
+        "The ACCC’s next report on 18 December should give the first hard evidence of relief."
+       ],
+       "concept": null
+      }
      }
     },
     "macro": {
@@ -980,6 +1654,47 @@
        "But the operative word is touch. Brent at US$84.77 is still an expensive barrel, and the premium came out on a resolution that the AP noted, about an earlier version, was symbolic unless the Senate also approved it. A central bank that cut rates on one week’s oil fall could find the premium back on the next headline. A reading from this lens would expect patience: no further tightening for energy reasons, no easing either.",
        "For governments, the lesson is similar. Budgets should not count on Friday’s price, and any fuel support already in place is easier to keep than to restart. This lens would watch the ACCC’s 18 December report and the Senate. Its weakness is that it can only advise waiting, which is sound but rarely satisfying."
       ]
+     },
+     "rows": {
+      "Demand": {
+       "read": [
+        "A smaller war premium means fuel could cost households less, working like a small pay rise.",
+        "Money not spent at the bowser can be spent elsewhere, lifting demand a little.",
+        "Policy has little to act on until the lower price holds long enough to reach budgets."
+       ],
+       "deep": [
+        "Pump prices had not fallen by 9 December, with unleaded still up 2.6 cents on the week.",
+        "The IEA’s 2027 surplus of about 2.5 million barrels a day may signal soft world spending.",
+        "Relief due around Christmas lands when spending is seasonally strong, so it may be hard to see."
+       ],
+       "concept": null
+      },
+      "Supply": {
+       "read": [
+        "A shrinking war premium is the gentler opposite of an oil shock, a shock partly reversed.",
+        "Lower expected energy costs nudge the supply curve back out, easing pressure on airlines and freight.",
+        "Since no barrel was added, policy faces a cost shock only partly undone."
+       ],
+       "deep": [
+        "Brent rose from about US$73 before the war to US$123 by late March, partly physical, partly fear.",
+        "James Hamilton found sharp oil rises preceded most post-war US recessions, so the reversal matters.",
+        "Insurance at 6% to 10% of hull value is a supply cost the vote has not touched."
+       ],
+       "concept": "oil-shocks"
+      },
+      "Policy response": {
+       "read": [
+        "Energy now adds slightly less pressure to prices, easing a central bank’s dilemma.",
+        "That argues for patience rather than further tightening for energy reasons.",
+        "A premium that can return on the next headline is a poor basis for easing."
+       ],
+       "deep": [
+        "Rate changes take many months to reach spending, so central banks must judge where inflation is heading.",
+        "Governments should not count on Friday’s price, and existing fuel support is easier to keep than restart.",
+        "Tighten too hard and the slowdown deepens, ease too early and higher prices may become entrenched."
+       ],
+       "concept": null
+      }
      }
     },
     "geopol": {
@@ -1024,6 +1739,47 @@
        "The tightest constraint is at sea. Oil reaches buyers through narrow waterways, and Daniel Hynes said attacks on vessels have spread beyond Hormuz to a ship-to-ship transfer area near Fujairah. Underwriters still charge 6% to 10% of hull value for a Hormuz transit. Here the lens touches {{weaponised-interdependence|weaponised interdependence}}: the dependence of importing nations on a few chokepoints gives anyone able to threaten them leverage over prices far away.",
        "So both political developments can reverse, and the physical risk has not changed. This lens would watch the Senate and the shipping lanes. Its weakness is that it can name constraints without saying which will give first."
       ]
+     },
+     "rows": {
+      "Actors": {
+       "read": [
+        "Congress’s lower chamber sought a say over the war, while traders turned each development into a price.",
+        "Israel’s parliament approving Eisenkot’s minority government created a second centre of decision the same day.",
+        "Iran is the subject of the war but, in this story, not the mover of the price."
+       ],
+       "deep": [
+        "Behind the House stand the Senate and a president the AP said would likely reject any limit.",
+        "Those attacking vessels, active beyond Hormuz near Fujairah according to ANZ’s Daniel Hynes, remain unnamed.",
+        "A response from Tehran, or from whoever is behind the attacks at sea, could turn the story."
+       ],
+       "concept": null
+      },
+      "Interests": {
+       "read": [
+        "The House majority wants a say before the war goes any further.",
+        "Traders want to price the chance of a wider war, no more and no less.",
+        "Producers gain while the premium is high, and consumers, airlines and freight firms gain when it falls."
+       ],
+       "deep": [
+        "A realist reading, after Morgenthau, treats every move as a bid for advantage, whatever principle is claimed.",
+        "The administration’s interest, inferred from the AP’s view, is to keep control of the war’s course.",
+        "Can the House’s interest in restraint and the administration’s in control both be met, or must one give?"
+       ],
+       "concept": "realism"
+      },
+      "Constraints": {
+       "read": [
+        "A resolution passed by five votes in one chamber is a signal, not a ceasefire.",
+        "Eisenkot leads a fragile minority government that may shape choices on Iran but could also fall.",
+        "Both political developments can reverse, so the relief is provisional."
+       ],
+       "deep": [
+        "Voters constrain the administration too, with Reuters tying the vote to midterm losses over the conflict.",
+        "Chokepoints give anyone able to threaten them leverage over prices far away, as attacks near Fujairah show.",
+        "The Senate and the shipping lanes matter next, though neither says which constraint gives first."
+       ],
+       "concept": "weaponised-interdependence"
+      }
      }
     },
     "game": {
@@ -1102,6 +1858,60 @@
        "For the oil market, this is the cell in which the war premium would return fastest. Uncertainty about who controls the war would add to uncertainty about the war itself, and tanker risks near Hormuz and Fujairah would be priced higher, not lower. War-risk insurers, still charging 6% to 10% of hull value for a Hormuz transit, would have no reason to cut.",
        "The lens rates its own fit low, because the story reports one vote and not the administration’s response. Everything in this game beyond the House’s move is inference, and the next real evidence is what the Senate and the president do."
       ]
+     },
+     "rows": {
+      "Both cooperate": {
+       "read": [
+        "Each side scores 3 if the administration seeks authorisation and the House defers on the war.",
+        "Markets would welcome it, since a war that needs a vote is more predictable.",
+        "This cell is not stable, because each player can reach 4 by pressing its own advantage."
+       ],
+       "deep": [
+        "Mutual restraint ranks only second best for each player, 3 on a scale where 4 is best.",
+        "If the administration seeks authorisation, the House gains by forcing a halt, moving from 3 to 4.",
+        "Repeated dealing, or voters punishing defectors as the midterm losses hint, might make cooperation stick."
+       ],
+       "concept": "nash-equilibrium"
+      },
+      "A acts alone": {
+       "read": [
+        "Forcing a halt while the administration seeks authorisation gives the House 4 and the administration 2.",
+        "Friday’s 6% fall in Brent is consistent with traders pricing a little more of this cell.",
+        "It is one of chicken’s two Nash equilibria, though one chamber’s vote is not yet this outcome."
+       ],
+       "deep": [
+        "Congress wins the argument outright, and the administration accepts 2 rather than risk the crash’s 1.",
+        "Neither gains alone: pressing on would cut the administration to 1, and deferring would cut the House to 3.",
+        "Reaching this cell needs the Senate to act and the president to accept a limit, neither reported."
+       ],
+       "concept": null
+      },
+      "B acts alone": {
+       "read": [
+        "The administration presses on regardless while the House defers, scoring 4 against the House’s 2.",
+        "The war began on 28 February without authorisation, and earlier resolutions seem not to have changed course.",
+        "This is chicken’s other stable cell, and the game cannot say which one the players reach."
+       ],
+       "deep": [
+        "The executive keeps control of the war, and Congress settles for 2 rather than a standoff.",
+        "Here the House would drop from 2 to 1 by forcing a halt, so it prefers to swerve.",
+        "If play settles here, the premium that left the barrel on Friday has reason to return."
+       ],
+       "concept": null
+      },
+      "Both defect": {
+       "read": [
+        "Both refuse to swerve: the House forces a halt, the administration presses on, and each gets 1.",
+        "A constitutional standoff with a war still running would add doubt over who controls it.",
+        "Unlike a prisoner’s dilemma, this crash is unstable, and fear of it is what makes swerving rational."
+       ],
+       "deep": [
+        "In this cell the war premium would return fastest, and tanker risks would be priced higher.",
+        "Schelling’s brinkmanship lets a player gain by seeming willing to crash, so the other swerves first.",
+        "The next real evidence is what the Senate and the president do, since the rest is inference."
+       ],
+       "concept": "chicken"
+      }
      }
     },
     "behav": {
@@ -1156,6 +1966,60 @@
        "Availability also explains why other groups are slower to relax. Marine insurers have the clearest picture of danger in mind, with attacks on vessels intensified since late September and spreading to near Fujairah. For them, the {{availability|available}} example is a tanker hit, not a vote, which helps explain why war-risk cover remains so far above pre-war rates.",
        "For once the bias may cut in favour of caution. The story ends with the subjects who remember the last time the premium came out waiting to see whether it returns. That memory is vivid, and here it is useful. This lens would watch the next dramatic headline, in either direction, because the price is likely to follow it."
       ]
+     },
+     "rows": {
+      "Anchoring": {
+       "read": [
+        "Thursday’s price is the anchor that makes US$84.77 feel like relief.",
+        "The story’s closing line picks it: the barrel is still expensive, just less so than on Thursday.",
+        "Against the pre-war average of about US$73, the same price looks like a war still being paid for."
+       ],
+       "deep": [
+        "Tversky and Kahneman showed people adjust too little from a starting number, even an arbitrary one.",
+        "Anchoring explains how the news is felt, not why the price moved.",
+        "Compare with last week to judge household relief, and with February to judge the war’s cost."
+       ],
+       "concept": "anchoring"
+      },
+      "Loss aversion": {
+       "read": [
+        "Those holding oil, by inference, may feel the fall more than they enjoyed the premium going in.",
+        "Unleaded was still up 2.6 cents in the latest report, so motorists have not yet felt relief.",
+        "Underwriters who bear tanker losses may simply be slower to cut than traders are to sell."
+       ],
+       "deep": [
+        "Prospect theory says outcomes are judged from a reference point, and losses weigh more than equal gains.",
+        "The story gives no direct evidence of how anyone feels, so the asymmetry is inferred.",
+        "Do retail prices fall as quickly as they rose once the ACCC’s one to two week lag passes?"
+       ],
+       "concept": "loss-aversion"
+      },
+      "Herding": {
+       "read": [
+        "Traders took some war out of the price together, with Brent down 6% and WTI 5.75% in a day.",
+        "United’s 10.8% surge and the JETS fund’s 7.2% show airline shares moving as one too.",
+        "A move of that size is also what genuine new information would look like."
+       ],
+       "deep": [
+        "In an information cascade, each trader copies those before, and private knowledge stops entering the price.",
+        "Explanations crowd in after a large move, and the most dramatic one tends to win.",
+        "Whether the premium stays out once the excitement fades will show if the herd read the vote correctly."
+       ],
+       "concept": "information-cascade"
+      },
+      "Availability": {
+       "read": [
+        "A 213 to 208 House vote is vivid, while the slow arithmetic of supply is hard to picture.",
+        "This reading suggests the vivid news, not supply figures, did most of the work on Friday’s price.",
+        "For once the bias may favour caution, as those who remember the last premium leaving wait to see."
+       ],
+       "deep": [
+        "Vivid, recent events are easy to recall, so they outweigh quieter facts, as Tversky and Kahneman described.",
+        "For marine insurers the available example is a tanker hit, which may keep war-risk cover high.",
+        "Any dramatic headline next, in either direction, is likely to move the price."
+       ],
+       "concept": "availability"
+      }
      }
     }
    }
@@ -1238,6 +2102,73 @@
        "The scholarly cover is Friedrich List, the nineteenth-century German economist whose The National System of Political Economy (1841) argued that nations should build their own productive power before trusting open markets. The voice drops List’s patience and keeps only the grievance. Canberra published its mid-year update the same morning, it jeers, as if anyone abroad were reading, and it waves at gross debt of $1,026 billion as money owed to the same foreign markets. The article says nothing about who holds that debt; the voice does not ask.",
        "The tell: “orders from Manhattan”, “a quarry with a flag on it”, “strangers marking down our money”. The derision is aimed at foreign markets as an outside master and at Canberra as their servant, and every ordinary price movement is recast as a surrender of sovereignty."
       ]
+     },
+     "rows": {
+      "Far left": {
+       "read": [
+        "To this voice, the only real question is who owns the quarry, the mortgage book and workers' super.",
+        "It sneers that Wall Street sneezes and Sydney hands the bill to people who never chose the shares.",
+        "Workers' super pays, because materials and banks, the hardest hit, are where it was parked."
+       ],
+       "deep": [
+        "BHP fell 4.22% without a tonne of ore going missing, which suits its fictitious capital charge.",
+        "Its link between Treasury's savings and a 5.0% jobless forecast is the voice's inference, not the article's.",
+        "Calling Ingenia's 25.34% fall a casino recasts every price move as theft rather than a chosen risk."
+       ],
+       "concept": "fictitious-capital"
+      },
+      "Centre-left": {
+       "read": [
+        "Households carry a risk they never chose, through super in the index and mortgages without relief.",
+        "Build buffers Australia controls, and test whether the mid-year update keeps room to support jobs.",
+        "Super members and mortgage holders pay, with the cash rate at 4.85% until at least 9 February."
+       ],
+       "deep": [
+        "Hélène Rey's global financial cycle fits: the Dow fell 3.13% Thursday and Sydney fell next morning.",
+        "One Friday is not a downturn, so a buffers argument must resist spending them on one bad day.",
+        "Keeping fiscal room may be harder, since later deficits are already larger than forecast in May."
+       ],
+       "concept": "global-financial-cycle"
+      },
+      "Centre": {
+       "read": [
+        "Size the event honestly: 2.44%, about 222 points, is a bad Friday rather than an economic verdict.",
+        "Take no policy action, communicate plainly, and watch the next few sessions and the budget figures.",
+        "The real loss comes for members who switch to cash after a bad Friday, selling low and buying back high."
+       ],
+       "deep": [
+        "It was the worst day since 9 March, when the index lost 2.8%, so not the year's worst.",
+        "Patience can slide into complacency, especially if unemployment tracks Treasury's 5.0% forecast.",
+        "Separating Friday from the budget lets the $46.6 billion deficit for 2028-29 be debated on its own terms."
+       ],
+       "concept": null
+      },
+      "Centre-right": {
+       "read": [
+        "Markets priced New York's news within hours, and this view counts that as the system working.",
+        "No minister should try to talk the index back up after one bad Friday.",
+        "Miners and banks, whose earnings swing with the world, fell, while steady earners in utilities and staples held."
+       ],
+       "deep": [
+        "Copper fell 3.2% and BHP 4.22%, while insurers were quieter early, suggesting discrimination rather than blind panic.",
+        "With 178 of the top 200 stocks falling, some of Friday may have been copying, not knowing.",
+        "It adds that discipline arriving only in forecasts, with 2028-29 deficits of $46.6 billion, is not yet discipline."
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Far right": {
+       "read": [
+        "This voice cares who sets the price of the nation's quarries, and its answer is Manhattan.",
+        "It jeers at Canberra for releasing a budget update that morning, as if anyone abroad were reading.",
+        "Australian savers pay for American nerves, it says, with the dollar buying 64.94 US cents."
+       ],
+       "deep": [
+        "Its tidiest evidence is sequence: the Dow fell 3.13% on Thursday and the ASX 2.44% on Friday.",
+        "It treats $1,026 billion of gross debt as owed abroad, though the article never says who holds it.",
+        "It borrows Friedrich List's case for national productive power but drops his patience and keeps the grievance."
+       ],
+       "concept": null
+      }
      }
     },
     "prism": {
@@ -1351,6 +2282,99 @@
        "Then there is the language. Treasurer Jim Chalmers called it “the most responsible mid-year budget ever because it contains a record amount of net savings”, which the ABC put at $13.2 billion. Buchanan would not call that false, but he would note who benefits from the framing. On a day the market fell 2.44%, both sides of politics have an incentive to claim the update caused or cushioned the fall, and a policy response to one red Friday would serve headlines more than households.",
        "His weakness is cynicism: Treasury’s forecasts may simply reflect a weaker outlook. He would watch ministers claiming the update cushioned the fall."
       ]
+     },
+     "rows": {
+      "Smith": {
+       "read": [
+        "Specialisation is limited by the extent of the market, so selling to the world lets it deepen.",
+        "Australia's index leans on miners and banks that trade abroad, so it inherited the world's mood.",
+        "A Smithian reading explains why Australia is exposed but says little about how a mood crosses overnight."
+       ],
+       "deep": [
+        "The gains of trade and the exposure to trade come in the same parcel, on this view.",
+        "Marx would answer that the parcel's losses land on wage earners' super rather than on capital.",
+        "A useful test is whether materials, down 3.98% on Friday, keep leading the index down."
+       ],
+       "concept": null
+      },
+      "Marx": {
+       "read": [
+        "Shares are claims on profits not yet made, traded as if those profits already existed.",
+        "BHP lost 4.22% on Friday though its ore bodies were the same as on Thursday.",
+        "Ownership through super cuts both ways, since workers who wear the falls also collect the rises."
+       ],
+       "deep": [
+        "A Marxian reading traces a bank share to mortgages, and mortgages back to wages.",
+        "Smith would reply that open, specialised trade brings real gains along with imported losses.",
+        "Watch super balances when Monday's statements land, and whether unemployment climbs towards 5.0%."
+       ],
+       "concept": "fictitious-capital"
+      },
+      "Keynes": {
+       "read": [
+        "Investors guess what other investors will think, like judges in a newspaper beauty contest.",
+        "Every Sydney trader knew Wall Street had fallen 3.13%, so the expected fall fulfilled itself.",
+        "Confidence is hard to measure, so a Keynesian reading cannot yet show the mood will spread."
+       ],
+       "deep": [
+        "Behind the contest sit animal spirits, the spontaneous urge to act or hold back that no spreadsheet fully captures.",
+        "Hayek would answer that prices moved because information moved, not merely because mood did.",
+        "Does confidence steady by Monday, before falling super balances make households and firms hold back spending?"
+       ],
+       "concept": "animal-spirits"
+      },
+      "Hayek": {
+       "read": [
+        "Prices pass on scattered knowledge like a telecommunications system, without anyone needing the details.",
+        "Copper's 3.2% fall moved miners, while Ingenia fell 25.34% on a single bidder's letter.",
+        "If sellers simply copied New York, prices carried an echo rather than fresh information."
+       ],
+       "deep": [
+        "His 1974 Nobel lecture warned against claiming the knowledge needed to steer outcomes nobody can measure.",
+        "His sparring partner Keynes would counter that traders were guessing one another's moves in a beauty contest.",
+        "Watch for any official attempt to talk markets up, which Hayek would call a pretence of knowledge."
+       ],
+       "concept": null
+      },
+      "Friedman": {
+       "read": [
+        "Central banks should follow steady rules rather than react to every headline.",
+        "With the cash rate at 4.85% and the next meeting on 9 February, the Reserve Bank holds.",
+        "That rule looks harder to defend if unemployment rises faster than forecast."
+       ],
+       "deep": [
+        "Monetary policy works with long and variable lags, so a cut now would land after the mood passed.",
+        "Keynes would warn that a mood left alone can harden into weaker spending.",
+        "Watch the 9 February meeting, with inflation expected to stay above 3 per cent for most of 2027."
+       ],
+       "concept": "long-variable-lags"
+      },
+      "North": {
+       "read": [
+        "Institutions, the formal and informal rules of the game, shape how economies perform.",
+        "Because Sydney trades while New York sleeps, every American shock arrives as an Australian morning.",
+        "Institutions change slowly, so they explain a single Friday poorly."
+       ],
+       "deep": [
+        "A contract is an institution too: one date in Ingenia's deal with Peet was worth a quarter of the company.",
+        "Buchanan would ask what ministers gain from how the mid-year update is presented.",
+        "Watch how far Sydney follows New York next week."
+       ],
+       "concept": "formal-informal-institutions"
+      },
+      "Buchanan": {
+       "read": [
+        "Politicians and officials respond to incentives like anyone else, not as selfless guardians.",
+        "On budget-update day, each side may claim the update caused or cushioned the fall.",
+        "Treasury's forecasts may simply reflect a weaker outlook rather than political convenience."
+       ],
+       "deep": [
+        "With Richard Wagner, he argued democracies lean towards deficits because spending wins votes now.",
+        "A Keynesian might fear weakening demand, but Buchanan suspects a quick response serves headlines more than households.",
+        "Ministers may claim the update cushioned the fall, even as the 2028-29 deficit widens to $46.6 billion."
+       ],
+       "concept": "public-choice"
+      }
      }
     },
     "ethos": {
@@ -1395,6 +2419,47 @@
        "Virtue applies to institutions as well as individuals. A central bank shows it by not reacting to every mood, and the Reserve Bank’s choice to hold at 4.85% and wait until 9 February looks like the mean between rashness and neglect. A Treasurer shows it in the tone of public claims, and a virtue reader might wonder whether “the most responsible mid-year budget ever” is a temperate description.",
        "This lens holds a fifth of the weight. It would rise if Monday’s statements prompted a rush to cash."
       ]
+     },
+     "rows": {
+      "Duties": {
+       "read": [
+        "Super funds owe members an honest account of what Monday's red figures mean.",
+        "Officials owe a plain explanation, which may sit uneasily with spin on budget-update day.",
+        "No promise was broken, so this lens carries only a fifth of the weight and settles little."
+       ],
+       "deep": [
+        "W. D. Ross listed prima facie duties, such as honesty and keeping promises, each binding unless outweighed.",
+        "AVID's written notice cost Ingenia 25.34%, yet timely candour is what fidelity requires of a bidder.",
+        "Does calling it the most responsible mid-year budget ever give equal weight to 2028-29's $46.6 billion deficit?"
+       ],
+       "concept": "prima-facie-duties"
+      },
+      "Consequences": {
+       "read": [
+        "The harm is wide and thin, reaching almost everyone whose super holds miners and banks.",
+        "Many members lose a little while a few holders, such as Ingenia's, lose a lot.",
+        "Weighing small losses to many against large losses to a few is where this lens needs judgement."
+       ],
+       "deep": [
+        "Bentham's principle of utility judges a choice by its balance of benefit over harm, counting everyone affected.",
+        "Borrowers also get no relief while the cash rate stays at 4.85% until at least 9 February.",
+        "Members who switch to cash after the fall may turn a thin paper loss into a real one."
+       ],
+       "concept": "principle-of-utility"
+      },
+      "Virtues": {
+       "read": [
+        "Patience is on trial: neither panicking at a 2.44% fall nor pretending it did not happen.",
+        "Fear pulls towards selling, while a plan made in calmer weather pulls towards holding.",
+        "The temperate member reads the statement and remembers it is one week in a working life."
+       ],
+       "deep": [
+        "Aristotle described each virtue as a golden mean between two vices, found through practical wisdom.",
+        "Institutions show virtue too: the Reserve Bank holding at 4.85% looks like a mean between rashness and neglect.",
+        "If Monday's statements prompt a rush to cash, this lens would carry more than its fifth of the weight."
+       ],
+       "concept": "golden-mean"
+      }
      }
     },
     "signal": {
@@ -1451,6 +2516,47 @@
        "Insurers are exposed in a particular way. They invest premiums in bonds and some shares until claims arrive, so a week like this one shows up in their investment income rather than their underwriting. Early in Friday’s trade they were calmer than the banks, with QBE down 0.3% and Suncorp 0.4%; their closing moves were not reported.",
        "Mortgage holders are exposed by absence. Nothing changed for them on Friday: the cash rate stays at 4.85% and the Reserve Bank does not meet again until 9 February. Its warning that unemployment “has risen a bit more than expected and is projected to rise further” is the part that matters to a borrower with a job. The signal to watch is Monday’s statements, then the February decision."
       ]
+     },
+     "rows": {
+      "Event": {
+       "read": [
+        "The Dow fell 3.13% on Thursday after the Federal Reserve raised rates.",
+        "Sydney trades before New York wakes, so Friday was the first chance for local prices to respond.",
+        "Overnight, copper fell 3.2%, adding a second, commodity route into Australian shares."
+       ],
+       "deep": [
+        "Mizuho Bank blamed tighter financial conditions and doubts over AI infrastructure funding for the sell-off.",
+        "The budget update landed the same morning, but nothing in the reporting ties the fall to it.",
+        "If the next fall also starts in New York, that would support reading this event as imported."
+       ],
+       "concept": null
+      },
+      "Transmission": {
+       "read": [
+        "Global sellers marked down Australian assets that trade with the world.",
+        "Materials fell 3.98% and financials 2.80%, while utilities rose 0.29% and consumer staples 0.13%.",
+        "Index weights amplified the shock, since miners and banks dominate the ASX 200."
+       ],
+       "deep": [
+        "A miner's share price follows what it digs, so copper's fall fed into BHP's 4.22% drop.",
+        "The dollar's fall of about 1.5% to 0.6494 US dollars may soften the blow to exporters.",
+        "The test is whether these pipes stay open next week or close as copper and the dollar settle."
+       ],
+       "concept": "pass-through"
+      },
+      "Exposure": {
+       "read": [
+        "The chain ends at savings that track the index, which means almost every super member.",
+        "Pooled savings carry the fall to millions who never bought a share directly.",
+        "Mortgage holders are exposed by absence: no relief, with the cash rate at 4.85% until 9 February."
+       ],
+       "deep": [
+        "Financials lost 4.77% for the week, and the big four banks fell between 2.80% and 3.44% on Friday.",
+        "Insurers may feel it in investment income rather than underwriting, though their closing moves were not reported.",
+        "Watch Monday's statements, then the Reserve Bank's February decision on the rate borrowers pay."
+       ],
+       "concept": null
+      }
      }
     },
     "macro": {
@@ -1502,6 +2608,47 @@
        "On the fiscal side, the mid-year update set the path the same morning. Treasury forecasts an underlying cash deficit of $25.1 billion this year, or 0.8% of GDP, then $34.2 billion and $46.6 billion. Gross debt is forecast at $1,026 billion by June 2027. Nothing in that path responds to Friday, and nothing should; one day of market falls is no reason to change fiscal settings.",
        "So the lever sits at zero. The policy story only starts if unemployment rises faster than the 5.0% Treasury expects, which the Reserve Bank has already flagged as a risk."
       ]
+     },
+     "rows": {
+      "Demand": {
+       "read": [
+        "A 2.44% fall trims household wealth on paper, mostly inside super that cannot be spent for years.",
+        "The wealth effect is likely small, though shaken confidence could soften spending at the margin.",
+        "No policy move is warranted unless the falls keep coming into the new year."
+       ],
+       "deep": [
+        "Treasury already expects growth of only 1.5% this year and unemployment of 5.0% by June 2027.",
+        "If caution persists, Keynes's paradox of thrift could turn individual prudence into collective weakness.",
+        "A dollar down about 1.5% helps exporters, though falling copper prices cut miners' export earnings."
+       ],
+       "concept": "paradox-of-thrift"
+      },
+      "Supply": {
+       "read": [
+        "Nothing on the supply side changed: mines still dig, banks still lend, power still flows.",
+        "A lower share price changes the price of a claim, not a company's capacity to produce.",
+        "Because the supply curve is unmoved, there is no supply problem for policy to fix."
+       ],
+       "deep": [
+        "Shares in BHP fell 4.22% and Rio Tinto 3.37%, yet their mines dug the same ore on Friday as Thursday.",
+        "A lasting fall in the dollar could raise imported costs, with inflation forecast at 3.5% by June 2027.",
+        "One day's currency move is not a supply shock, so this lens would wait for a sustained slide."
+       ],
+       "concept": null
+      },
+      "Policy response": {
+       "read": [
+        "The monetary lever is parked, with the cash rate at 4.85% until the 9 February meeting.",
+        "Rates hold whatever the index does, and fiscal settings need no change either.",
+        "Canberra's mid-year update set the fiscal path that morning, and nothing in it responds to Friday."
+       ],
+       "deep": [
+        "Treasury forecasts a $25.1 billion deficit this year, then $34.2 billion and $46.6 billion.",
+        "The policy story only starts if unemployment rises faster than the 5.0% Treasury expects.",
+        "Cutting to soothe one Friday would work months later, against inflation above 3 per cent for most of 2027."
+       ],
+       "concept": "long-variable-lags"
+      }
      }
     },
     "geopol": {
@@ -1546,6 +2693,47 @@
        "The second constraint is the shape of the index. Materials and financials dominate, and both trade with the world. When copper fell 3.2% to US$5.51 a pound, the index followed. Sectors that sell locally, utilities and consumer staples, were the only ones to rise.",
        "The third is simply the clock. Sydney opens while New York sleeps, so American shocks arrive as Australian mornings. No minister can close a time zone. This lens would watch whether the openness that brings investment keeps importing other people’s bad days."
       ]
+     },
+     "rows": {
+      "Actors": {
+       "read": [
+        "Markets did most of the acting on Friday, while the Reserve Bank and Canberra watched.",
+        "The only government decision upstream was American: the Federal Reserve's rate rise on Wednesday.",
+        "With no state acting against another, this lens can say little about the fall."
+       ],
+       "deep": [
+        "Realists after Hans Morgenthau treat states as the main actors, but here prices carried the shock.",
+        "Arguably the day's biggest private actor was AVID, but its letter to Ingenia is corporate, not geopolitical.",
+        "Geopolitics would matter only if a state chose to act, such as through a further Fed move."
+       ],
+       "concept": null
+      },
+      "Interests": {
+       "read": [
+        "Canberra wants a calm reception for its update, and the Reserve Bank wants inflation and jobs on track.",
+        "Investors want a calmer Monday, and super funds want members to stay invested.",
+        "None of these interests clash with another country's, so the fall was nobody's policy."
+       ],
+       "deep": [
+        "The Federal Reserve's aim was domestic: bringing American inflation of 3.7% down.",
+        "Nobody in Washington set out to lower the Australian dollar, so this lens calls it spillover, not rivalry.",
+        "Friction could start if Canberra's contest over the update spills into claims of foreign blame."
+       ],
+       "concept": null
+      },
+      "Constraints": {
+       "read": [
+        "Australia keeps its capital markets open, which brings investment and imports overseas shocks quickly.",
+        "A resource-heavy index meant copper's 3.2% fall to US$5.51 a pound dragged the market down.",
+        "Sydney opens while New York sleeps, and no minister can close a time zone."
+       ],
+       "deep": [
+        "Mundell's impossible trinity says a country cannot have open capital, a fixed rate and independent monetary policy.",
+        "Australia's floating dollar absorbed part of the shock, falling about 1.5% to 0.6494 US dollars.",
+        "Hélène Rey argues open economies stay exposed to a global financial cycle, and Friday offers some evidence."
+       ],
+       "concept": "trilemma"
+      }
      }
     },
     "game": {
@@ -1624,6 +2812,60 @@
        "The model has limits. Real markets have more than two players and more than two moves, and not every seller was reacting to the other. Some sold for specific reasons, such as Ingenia’s holders after AVID’s letter, or miners’ holders after copper fell. The game describes the race, not every runner.",
        "The useful lesson is about cost. Selling first is safe for each fund and costly for all, and the cost lands on members who switch to cash after the fall and buy back higher. This lens would watch whether Monday brings more selling or a pause."
       ]
+     },
+     "rows": {
+      "Both cooperate": {
+       "read": [
+        "If both funds hold, prices may dip and recover, and neither locks in a loss.",
+        "Each fund knows that holding while the other sells means absorbing the full fall.",
+        "This best joint outcome is unstable, because selling first would lift either fund from 3 to 4."
+       ],
+       "deep": [
+        "Both holding scores 3 each, the best joint result in the matrix.",
+        "Trading anonymously, neither fund can reward the other for holding or punish it for selling.",
+        "A calmer Wall Street session could let holders coordinate by removing the reason to run."
+       ],
+       "concept": "prisoners-dilemma"
+      },
+      "A acts alone": {
+       "read": [
+        "The Sydney fund sells at the open, getting out close to Thursday's level of about 9,096.5.",
+        "The offshore fund holds and absorbs the fall in materials and financials.",
+        "This cell cannot last: the offshore fund would switch to selling, since 2 beats 1."
+       ],
+       "deep": [
+        "Selling while the rival holds earns the Sydney fund its temptation payoff of 4, and the offshore fund 1.",
+        "Every share sold needs a buyer, and in this two-player model the holding offshore fund plays that role.",
+        "Speed and proximity give the Sydney fund its edge, reacting to New York's news the moment Sydney opens."
+       ],
+       "concept": null
+      },
+      "B acts alone": {
+       "read": [
+        "Selling its Australian shares, the offshore fund gets out before the Sydney fund.",
+        "Holding on, the Sydney fund watches materials fall 3.98% and financials 2.80% on its books.",
+        "Its best reply is to sell as well, raising its payoff from 1 to 2."
+       ],
+       "deep": [
+        "The scores flip to 4 for the offshore seller and 1 for the Sydney holder.",
+        "An offshore seller may feel more tempted, since selling cuts share and currency exposure at once.",
+        "A falling dollar makes offshore selling more tempting, so this lens would watch the currency."
+       ],
+       "concept": null
+      },
+      "Both defect": {
+       "read": [
+        "Both funds sell, so neither is left holding while the other runs.",
+        "The index closed at 8,874.8, down about 222 points, with only two of eleven sectors rising.",
+        "This is the equilibrium: either fund switching to hold alone would fall from 2 to 1."
+       ],
+       "deep": [
+        "Each scores 2, though both would prefer the 3 they could have had together.",
+        "Not every seller was racing: Ingenia's holders and miners' holders had specific reasons to sell.",
+        "The cost lands on members who switch to cash after the fall and buy back higher."
+       ],
+       "concept": "nash-equilibrium"
+      }
      }
     },
     "behav": {
@@ -1678,6 +2920,60 @@
        "Availability also shapes how investors remember the day. A 25.34% fall at Ingenia or a 10.30% fall at Champion Iron is memorable; the 0.29% rise in utilities is not. The phrase worst day since March will stick longer than the index’s week, which is the figure that actually reaches super statements.",
        "The habit this lens recommends is to ask which story is merely loud. It would watch whether next week’s trading still keys off New York, or starts pricing the budget’s slower, quieter numbers."
       ]
+     },
+     "rows": {
+      "Anchoring": {
+       "read": [
+        "Thursday's close of about 9,096.5 may anchor how readers judge the 222-point fall.",
+        "Closing at 8,874.8 meant slipping below 9,000, a round number with no economic meaning.",
+        "The points figure may shape the mood more than the 2.44% percentage does."
+       ],
+       "deep": [
+        "Calling it the worst day since 9 March makes Friday sound historic, though March was worse at 2.8%.",
+        "Anchored to later years rather than May, the same budget update reads as a deterioration.",
+        "Ask what a number is being compared with, and whether another starting point changes the story."
+       ],
+       "concept": "anchoring"
+      },
+      "Loss aversion": {
+       "read": [
+        "On super statements, a 2.44% fall may feel worse than an equal rise would have felt good.",
+        "A week in which the index lost 3.13% will show up in most balanced options.",
+        "Holding to a plan avoids locking in a paper loss by switching to cash."
+       ],
+       "deep": [
+        "Kahneman and Tversky's prospect theory found losses often hurt about twice as much as equal gains please.",
+        "Professionals may show it too, since a fund selling at the open avoids the pain of holding.",
+        "Watch switching activity after statements arrive, which is where the bias does its damage."
+       ],
+       "concept": "loss-aversion"
+      },
+      "Herding": {
+       "read": [
+        "Sydney followed New York, and many sellers may have reacted to Thursday's prices, not local news.",
+        "Within Sydney, 178 of the top 200 stocks fell and only two of eleven sectors rose.",
+        "Miners fell with copper and gold, which is information, not imitation."
+       ],
+       "deep": [
+        "An information cascade can make copying rational, as later traders reasonably set aside their own signals.",
+        "Utilities rose and insurers were calmer early, so the herd was large but not blind.",
+        "Next week will show whether Sydney keeps following New York or starts pricing new local news."
+       ],
+       "concept": "information-cascade"
+      },
+      "Availability": {
+       "read": [
+        "Thursday's Wall Street rout was vivid and fresh, so it may have dominated Friday's trading.",
+        "Released that morning and harder to read, the budget update got less attention.",
+        "Quieter budget forecasts may matter more over a working life than one loud headline."
+       ],
+       "deep": [
+        "Ingenia's 25.34% fall sticks in the memory, while utilities' 0.29% rise is easily forgotten.",
+        "The rout may also have led trading because it was relevant news, not merely because it was vivid.",
+        "Watch whether next week's trading still keys off New York or starts pricing the budget's slower numbers."
+       ],
+       "concept": "availability"
+      }
      }
     }
    }
@@ -1760,6 +3056,73 @@
        "Carl Schmitt wrote in The Concept of the Political (1932) that politics begins when a people tells friend from enemy. This voice borrows him to say that a government which will not name its enemy has already surrendered and now merely administers the losses, one apology and one refund at a time. Its cure is sovereignty over data, retaliation and a state that stops forecasting and starts fighting.",
        "The tell: “a weather forecast”, “bring an umbrella, citizens”, “merely administers the losses”. The scorn is aimed at ministers and officials as cowards and clerks, and the voice demands an enemy before the facts supply one. The article names no attacker and no country; the extreme position fills that gap with an enemy of its own choosing."
       ]
+     },
+     "rows": {
+      "Far left": {
+       "read": [
+        "One supermarket farmed fourteen million records, then swore card details were safe while its own documents showed more.",
+        "Expect this crisis to be sold back to us as security contracts and fresh powers to collect even more data.",
+        "Shoppers and 300,000 postal workers carry the risk, while the only loss anyone prices is the shareholder’s."
+       ],
+       "deep": [
+        "The loyalty card was never a gift, just a pipe from checkout to marketing, and now to thieves.",
+        "Yet branding the whole response a con slides from a fair question about stored data into extremism.",
+        "Its scorn for firms and officials at once could leave nobody trusted to fix the leak."
+       ],
+       "concept": null
+      },
+      "Centre-left": {
+       "read": [
+        "Holding data earns the firm money, while losing it mostly costs people who never chose the security budget.",
+        "Minimum standards and penalties that bite would make the holder carry the risk it creates.",
+        "Today shoppers, 300,000 postal staff and IVF patients carry risks they never agreed to take on."
+       ],
+       "deep": [
+        "Following Pigou, an activity whose costs land on outsiders tends to be overdone, and data collection may be one.",
+        "Standards can become box-ticking, and the Attorney-General’s Department is itself on the list of victims.",
+        "Munich Re’s finance chief says probably under 1% of cyber risk is insured, so penalties may hit uncovered firms."
+       ],
+       "concept": "externality"
+      },
+      "Centre": {
+       "read": [
+        "Sort verified facts from document reports and attackers’ claims before writing any new law.",
+        "Prompt, verified counts in a common form would show what was taken, from whom and from which systems.",
+        "Until then the public cannot tell whether a five-hour outage or stolen pay details is the greater harm."
+       ],
+       "deep": [
+        "Tony Burke’s claim that a weakness can be found in as little as 31 minutes argues for speed.",
+        "Early counts are often wrong in both directions, so a rule demanding speed may produce confident errors.",
+        "Leaving the insurance grey zone unclear may make a firm hesitate to switch itself off at the worst moment."
+       ],
+       "concept": null
+      },
+      "Centre-right": {
+       "read": [
+        "Make crime cost the criminal, and let firms that lose customers’ data pay through liability and lost trade.",
+        "If attacks grow more automated and cheaper, the answer is surer punishment, not merely better firewalls.",
+        "Woolworths is already paying in lost trade, so the case for a new agency looks weak."
+       ],
+       "deep": [
+        "Becker’s 1968 paper holds that offending falls as the chance of being caught times the penalty rises.",
+        "Deterrence needs a known offender, and the article names none.",
+        "An attack later pinned on a foreign state could trigger war exclusions, Insurance Business notes, leaving firms less covered."
+       ],
+       "concept": null
+      },
+      "Far right": {
+       "read": [
+        "The department that runs the nation’s laws got hacked, and nobody will say who did it.",
+        "The Treasurer offers a weather forecast: attacks “even more automated, even more aggressive, and even more frequent”.",
+        "A government that cannot name its enemy merely administers the losses, one apology and refund at a time."
+       ],
+       "deep": [
+        "Even the insurance trade has a clause for foreign-state attacks, readier to imagine an enemy than cabinet.",
+        "The article names no attacker and no country, so this voice supplies an enemy of its own choosing.",
+        "Demanding retaliation before the facts arrive could aim the fight at the wrong target entirely."
+       ],
+       "concept": null
+      }
      }
     },
     "prism": {
@@ -1873,6 +3236,99 @@
        "Buchanan would also look for the organised interests that gain from a crisis: vendors with products to sell, and agencies with budgets to grow. He would expect warnings to outnumber repairs, because nobody is rewarded for the attack that never happened.",
        "His remedy is rules set in advance: budgets for government systems that cannot be quietly cut, and disclosure rules that bind officials as well as firms. His weak point is that warnings have real value, since public advice to ignore suspicious links can prevent scams. Watch money for government systems, not statements."
       ]
+     },
+     "rows": {
+      "Smith": {
+       "read": [
+        "A Smithian reading starts from the sovereign’s duty to protect every subject from the injustice of others.",
+        "Online, supermarkets, banks and the post office now do that guarding, but only as far as it pays.",
+        "Shoppers can compare prices but not security, which stays invisible until it fails."
+       ],
+       "deep": [
+        "Book V of The Wealth of Nations (1776) lists defence, then justice, then public works as the sovereign’s duties.",
+        "Friedman’s approach would simply leave the bill with the firm that set the security budget.",
+        "Who takes responsibility for protecting data, now the Attorney-General’s Department is hit too, is the thing to watch."
+       ],
+       "concept": null
+      },
+      "Marx": {
+       "read": [
+        "Loyalty cards turn ordinary shopping into raw material that the firm owns and profits from.",
+        "The gain from about 14 million records went to the firm, while the risk now sits with shoppers and staff.",
+        "Data fits awkwardly into a labour theory of value, and the attackers are not employers."
+       ],
+       "deep": [
+        "Capital (1867) argued owners take the surplus, and a modern reading applies that to data as surveillance capitalism.",
+        "Hayek’s followers would see missing information about risk, not a problem of ownership.",
+        "Watch whether the more than 300,000 Australia Post staff with exposed pay details get any redress."
+       ],
+       "concept": "surveillance-capitalism"
+      },
+      "Keynes": {
+       "read": [
+        "Investment rests on confidence, so expectations of repeated attacks may matter more than any single breach.",
+        "If online grocery orders can vanish for days, some shoppers may change habits and firms may delay online investment.",
+        "The evidence so far points to spending moving between shops, not retreating altogether."
+       ],
+       "deep": [
+        "Chapter 12 of The General Theory (1936) ties investment to animal spirits, since long-term expectations cannot be calculated.",
+        "From Hayek’s side, the fix is honest disclosure that lets premiums price the risk, not restored confidence.",
+        "Do shoppers return to ordering online once the Woolworths shop reopens, or does a share stay away?"
+       ],
+       "concept": "animal-spirits"
+      },
+      "Hayek": {
+       "read": [
+        "Prices gather scattered knowledge, but only when the information behind them reaches those setting them.",
+        "Woolworths’ account grew from one database to additional systems, leaving insurers and investors unable to price the risk.",
+        "Losses that arrive together may be hard to price however honest the data."
+       ],
+       "deep": [
+        "The Use of Knowledge in Society (1945) argues no planner can collect what prices gather.",
+        "A Keynesian reading would see a confidence problem that better numbers alone might not fix.",
+        "Revised breach counts from Woolworths and Monash IVF would show whether disclosure is improving."
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Friedman": {
+       "read": [
+        "Costs should fall on whoever made the decision, here the firm that set the security budget.",
+        "Woolworths is already paying, with its online shop shut and JP Morgan estimating about $120 million in weekly lost sales.",
+        "Shoppers cannot see a firm’s security before buying, and Australia Post staff never chose their employer’s systems."
+       ],
+       "deep": [
+        "Monetary policy has nothing to say here, but his 1970 essay put profit-making within the rules of the game.",
+        "Keynes would worry more about collapsing confidence in online trade than about where each bill lands.",
+        "Any call for public help for breached firms would test his warning about moral hazard."
+       ],
+       "concept": "moral-hazard"
+      },
+      "North": {
+       "read": [
+        "Formal rules work only as well as the informal habits that support them.",
+        "Woolworths disclosed as required, yet reported internal documents suggest the attack went further than first said.",
+        "Institutions change over decades, so this reading offers little for this week."
+       ],
+       "deep": [
+        "His 1990 book called institutions the rules of the game, formal and informal, plus how they are enforced.",
+        "Public choice, Buchanan’s school, would ask what officials gain from statements rather than what habits firms share.",
+        "Further revisions to first disclosures would show whether understating is really the habit."
+       ],
+       "concept": "formal-informal-institutions"
+      },
+      "Buchanan": {
+       "read": [
+        "Officials respond to incentives like anyone else, so assume self-interest rather than public spirit.",
+        "Forecasting attacks costs a Treasurer nothing, while fixing a department’s own systems is costly and wins no headlines.",
+        "Warnings still have real value, since advice to ignore suspicious links can prevent scams."
+       ],
+       "deep": [
+        "The Calculus of Consent (1962), with Gordon Tullock, helped found public choice, politics without romance.",
+        "Smith’s question cuts the other way: who now owns the duty of protection at all?",
+        "Money for government systems, not statements, is the measure to track after this wave."
+       ],
+       "concept": "public-choice"
+      }
      }
     },
     "ethos": {
@@ -1917,6 +3373,47 @@
        "Some conduct in the story shows character under strain. Staff kept checking roast chicken temperatures by hand and used their own phones to keep stores running, a small example of doing the job properly when the systems fail. Woolworths’ plain public advice on scams is honest and useful. Against that, a public account that the company’s own internal notice appears to outrun, and a refusal to comment, fall short of candour.",
        "This lens carries the least weight here because character is hard to judge in a firm. A virtue ethicist would watch whether each firm says plainly what it lost and what it got wrong."
       ]
+     },
+     "rows": {
+      "Duties": {
+       "read": [
+        "Holding someone’s details creates a duty of care, and telling them the truth about a loss is part of it.",
+        "The Guardian reports internal documents showing the attack reached further than Woolworths first said.",
+        "A duty-based reading weighs that gap between accounts almost as heavily as the breach itself."
+       ],
+       "deep": [
+        "Kant forbids treating people merely as a means, and collecting data for profit while trimming its protection comes close.",
+        "Saying everything at once may help attackers or hamper the police investigation.",
+        "The hard test comes when the investigation excuse expires and candour is still owed."
+       ],
+       "concept": "duty-of-care"
+      },
+      "Consequences": {
+       "read": [
+        "Count the harm: about 14 million Woolworths records, more than 5 million Australia Post customers, 300,000 staff.",
+        "Much of it is inconvenience that passes, like groceries bought in store or banking done next day.",
+        "Financial and medical-adjacent records cannot be recalled, so a consequentialist would weight those few above the many."
+       ],
+       "deep": [
+        "Bentham’s principle of utility adds up pleasures and pains, counting each person equally.",
+        "Future harm belongs in the sum too, such as scam emails borrowing familiar brands, as SBS warns.",
+        "The count stays incomplete, since the Attorney-General’s Department gives no details and the hackers’ number is unverified."
+       ],
+       "concept": null
+      },
+      "Virtues": {
+       "read": [
+        "Prudence before a breach and honesty after it are the two virtues data demands.",
+        "A reassuring statement that arrives after the records have gone fails both.",
+        "The test is whether each firm says plainly what it lost and got wrong, not what it values."
+       ],
+       "deep": [
+        "Aristotle places each virtue at a golden mean, here between paranoia and complacency, alarm and soothing.",
+        "Staff checking roast chicken temperatures by hand show character under strain, doing the job properly when systems fail.",
+        "Character is hard to judge in a firm, which is why this lens carries the least weight."
+       ],
+       "concept": "golden-mean"
+      }
      }
     },
     "signal": {
@@ -1961,6 +3458,47 @@
        "Firms are exposed through revenue. JP Morgan’s Bryan Raymond puts Woolworths’ earnings hit at $10 million to $18 million a week. Insurers are less exposed than they would be in a flood, because so little is insured: APRA counts about 28,000 insured cyber risks against more than 2.8 million trading businesses. For the few who do write cover, a wave hitting many policyholders at once is the hard case.",
        "Government is exposed as a victim, through the Attorney-General’s Department. Watch whether insurers write more cover after this, or less."
       ]
+     },
+     "rows": {
+      "Event": {
+       "read": [
+        "Woolworths disclosed a breach of about 14 million records on 4 December, and its online shop remains shut.",
+        "SBS’s list adds Bunnings, Australia Post, Boost Juice, Monash IVF, the Attorney-General’s Department and an attack on NAB.",
+        "It is less one event than a wave, which is the Treasurer’s point."
+       ],
+       "deep": [
+        "Getting the event right matters, because a misdated or mislabelled shock sends every later inference astray.",
+        "On 8 December Woolworths reported potential unauthorised activity across additional systems and shut online shopping, Big W included.",
+        "Still unknown: who is behind the attacks, what the department lost, and whether Woolworths holds cyber cover."
+       ],
+       "concept": null
+      },
+      "Transmission": {
+       "read": [
+        "Two channels run at once: outages that stop trade now, and stolen records that do harm later.",
+        "NAB’s online banking went down for about five hours, and Woolworths could not take online orders before Christmas.",
+        "Records taken, and at Monash IVF held for ransom, surface as scams and lost trust for years."
+       ],
+       "deep": [
+        "JP Morgan puts the visible outage cost at about $120 million in lost Woolworths sales a week.",
+        "Insurance barely spreads the loss, with probably under 1% of cyber risk insured, Munich Re’s finance chief says.",
+        "Which channel lasts longer, the shut systems or the leaked records, is the question to follow."
+       ],
+       "concept": null
+      },
+      "Exposure": {
+       "read": [
+        "Shoppers who cannot order groceries online this weekend feel the shock first and most visibly.",
+        "Workers and patients are exposed too: 300,000 Australia Post staff, and 53 Monash IVF patients with financial details taken.",
+        "Government is exposed as well, since the Attorney-General’s Department is itself on the list."
+       ],
+       "deep": [
+        "Very little of the risk has been passed on, so losses mostly stay where they land.",
+        "APRA counts about 28,000 insured cyber risks against more than 2.8 million trading businesses.",
+        "Whether insurers write more cover after this wave, or less, will show how exposure shifts."
+       ],
+       "concept": null
+      }
      }
     },
     "macro": {
@@ -2005,6 +3543,47 @@
        "The policy that matters is happening elsewhere. The ASD warned that hackers were exploiting a new Microsoft flaw. ASIC and APRA, with the ASD, called banks, insurers and super funds to an emergency briefing. The Privacy Commissioner is setting expectations, and police are investigating. That is regulation and enforcement, which sit outside the AD and AS picture.",
        "One question could reach the budget later. Munich Re’s finance chief says probably less than 1% of cyber risk is insured, and Insurance Business notes waves are hard to model. A reading from this lens would watch whether anyone proposes a public backstop for cyber losses; that would be a fiscal decision."
       ]
+     },
+     "rows": {
+      "Demand": {
+       "read": [
+        "A shut online shop moves spending between retailers rather than destroying it.",
+        "Shoppers locked out of Woolworths online this weekend will still buy groceries somewhere.",
+        "Nothing here points to a fall in total demand, so no demand-side lever is called for."
+       ],
+       "deep": [
+        "Much of JP Morgan’s estimated $120 million weekly sales loss is likely another shop’s gain.",
+        "Firms expecting more frequent attacks may delay online investment, and fraud may cost some households money.",
+        "A sustained loss of trust in online payments would make the demand effect larger."
+       ],
+       "concept": null
+      },
+      "Supply": {
+       "read": [
+        "Frequent, automated attacks raise the cost of trading online for every firm that does it.",
+        "Woolworths staff logged roast chicken temperatures by hand, producing less, more slowly.",
+        "The cost works like a small tax on productivity, too diffuse to see in one quarter."
+       ],
+       "deep": [
+        "With more than 20 systems down, the same workers produced less, a modest leftward shift in supply.",
+        "If Burke is right about 31 minutes, firms must spend more on defence and expect more outages.",
+        "Spread across thousands of firms, the cost should show in company accounts long before, if ever, in national output."
+       ],
+       "concept": null
+      },
+      "Policy response": {
+       "read": [
+        "No macro lever is being pulled, and none fits a security problem.",
+        "Jim Chalmers’ warning is a forecast, not a fiscal measure, and announced no spending or tax change.",
+        "Regulation and enforcement are the policies that matter, and they sit outside the AD and AS picture."
+       ],
+       "deep": [
+        "The ASD warning, the ASIC and APRA briefing and police work are the response under way.",
+        "A proposed public backstop for cyber losses would become a fiscal decision worth watching.",
+        "Tinbergen and Mundell’s assignment logic says interest rates aim at demand and inflation, not hackers."
+       ],
+       "concept": "policy-assignment"
+      }
      }
     },
     "geopol": {
@@ -2049,6 +3628,47 @@
        "There are domestic constraints as well. Firms rely on outside providers, as Boost Juice’s breach shows, so a firm’s defences are only as good as its contractors’. And a government that is itself on the list, through the Attorney-General’s Department, speaks with less authority when it tells firms to do better.",
        "Until attackers are named, the response stays domestic and defensive. Watch whether any attack is attributed, because that would change which constraints bind."
       ]
+     },
+     "rows": {
+      "Actors": {
+       "read": [
+        "The named actors are firms, a hacking group claiming Monash IVF data, the Treasurer and a victim department.",
+        "Government plays several roles at once, from Chalmers forecasting to ASIC and APRA calling an emergency briefing.",
+        "No country is named behind any attack, so a state-against-state reading is inference, not report."
+       ],
+       "deep": [
+        "The only attacker given a shape is a group that claims Monash IVF data and wants a ransom.",
+        "Police investigation and an ASD warning about a Microsoft flaw are the state’s moves so far.",
+        "Attribution would matter, since an attack pinned on a foreign state can trigger war exclusions in cyber policies."
+       ],
+       "concept": null
+      },
+      "Interests": {
+       "read": [
+        "Attackers want payment, and one group is demanding a ransom from Monash IVF.",
+        "Firms want their systems back before Christmas and their losses limited.",
+        "Government wants to protect its own systems, which the Attorney-General’s Department shows is not assured."
+       ],
+       "deep": [
+        "Morgenthau’s realism says list what each actor wants, then see where those wants collide.",
+        "Insurers want clear limits, including war exclusions for attacks attributed to a foreign state.",
+        "Naming a state may suit a government’s politics while shifting losses back onto firms that thought they were covered."
+       ],
+       "concept": "realism"
+      },
+      "Constraints": {
+       "read": [
+        "Attackers who cannot be named cannot be deterred or sanctioned directly.",
+        "That leaves defence: patching, outages and rebuilding.",
+        "A government on the victims’ list speaks with less authority when it tells firms to do better."
+       ],
+       "deep": [
+        "Snyder separated deterrence by denial, making attacks fail, from deterrence by punishment, threatening costs afterwards.",
+        "Burke’s claim that weaknesses can be found in 31 minutes suggests denial is getting harder.",
+        "Any attack attributed to a named actor would change which constraints bind."
+       ],
+       "concept": "deterrence"
+      }
      }
     },
     "game": {
@@ -2127,6 +3747,60 @@
        "What tips a stag hunt from the bad equilibrium to the good one is a shared signal that everyone sees at once. A wave of attacks reported side by side, a Treasurer’s forecast of attacks “even more automated, even more aggressive, and even more frequent”, an ASD warning and an emergency briefing for banks, insurers and super funds are exactly that kind of signal.",
        "The lens fits only partly, because the article shows no firm’s actual spending choice. Watch whether sectors adopt common standards, which would move them to the top cell together."
       ]
+     },
+     "rows": {
+      "Both cooperate": {
+       "read": [
+        "Each firm’s security spending is worth more when its suppliers and partners shut their doors too.",
+        "The firm on the list and the firms it connects to both spend, earning 4 each.",
+        "This cell is a Nash equilibrium, stable as long as each firm trusts the others to stay."
+       ],
+       "deep": [
+        "Skimping while partners spend would only drop a firm from 4 to 3, so nobody gains by leaving.",
+        "Doubt, not greed, is the danger, as in the stag hunt of Rousseau’s Discourse on Inequality (1755).",
+        "The ASIC and APRA briefing with the ASD could build that trust, if it produces common standards."
+       ],
+       "concept": "interdependent-security"
+      },
+      "A acts alone": {
+       "read": [
+        "The firm on the list chooses to skimp and hope while the firms it connects to spend.",
+        "The skimper gets 3 and its partners only 1, carrying the risk of a weak link they cannot see.",
+        "No equilibrium here: a skimper that learns its partners are spending does better moving up to 4."
+       ],
+       "deep": [
+        "Skimping earns 3, not 4, because a breach lands heavily on the firm itself, as at Woolworths.",
+        "Bunnings’ files held about 70,000 customer and supplier records, exposing suppliers through someone else’s systems.",
+        "The open question is whether this wave persuades the weakest links to start spending."
+       ],
+       "concept": null
+      },
+      "B acts alone": {
+       "read": [
+        "Here the careful firm on the list spends while those it connects to skimp and hope.",
+        "Payoffs flip to 1 for the careful firm and 3 for its partners, because attackers enter through weaker links.",
+        "This cell is unstable, since a careful firm seeing partners skimp does better, at 2, by skimping too."
+       ],
+       "deep": [
+        "Boost Juice lost about 15,000 loyalty members through an outside provider, the pattern in miniature.",
+        "If Tony Burke is right about 31 minutes, attackers can test every door and the weakest decides.",
+        "Writing security requirements into supplier contracts would let a careful firm escape this cell without giving up."
+       ],
+       "concept": null
+      },
+      "Both defect": {
+       "read": [
+        "Everyone skimps and hopes, which leaves each firm worse off than spending together would.",
+        "Each gets 2, below the 4 of mutual spending but above the 1 of spending alone.",
+        "That makes it a second Nash equilibrium, since once others skimp nobody wants to move first."
+       ],
+       "deep": [
+        "Kunreuther and Heal’s interdependent security explains the trap: linked parties each invest less and all end under-protected.",
+        "About 28,000 insured cyber risks against more than 2.8 million businesses hints at under-protection but proves nothing.",
+        "A shared signal, like this wave, the Treasurer’s forecast and the emergency briefing, could tip sectors to spending."
+       ],
+       "concept": "nash-equilibrium"
+      }
      }
     },
     "behav": {
@@ -2181,6 +3855,60 @@
        "Availability also helps explain why so little cyber risk was insured before the wave. A loss that has not happened to you, or to anyone you know, is hard to picture, so it seems unlikely. Jack Guttentag and Richard Herring called the banking version {{disaster-myopia|disaster myopia}}: the longer since the last disaster, the thinner the buffers. Less than 1% insured is consistent with that, though the article does not say why firms go without.",
        "The risk now flips: after a vivid wave, people may overrate attacks for a while, then forget again. Judge the wave by the records lost, not by how long the shop stays shut."
       ]
+     },
+     "rows": {
+      "Anchoring": {
+       "read": [
+        "The first number sticks, so Woolworths’ initial account of about 14 million records set the scale.",
+        "Monash IVF’s 53 counts patients with financial details affected, while the hackers’ more than 18,000 is an unconfirmed claim.",
+        "Readers may treat those two figures as rival totals, though they answer different questions."
+       ],
+       "deep": [
+        "Tversky and Kahneman showed in 1974 that people adjust too little from whatever figure they see first.",
+        "Burke’s contrast of two years with 31 minutes may feel sudden partly because of the starting point chosen.",
+        "Revised counts should be judged on their own terms, not against the first anchor."
+       ],
+       "concept": null
+      },
+      "Loss aversion": {
+       "read": [
+        "Firms may feel security spending as a sure loss now and a breach as only a possible one later.",
+        "About 28,000 insured cyber risks against more than 2.8 million businesses fits this, without proving the cause.",
+        "Many firms may simply misjudge the odds, which is a different mistake."
+       ],
+       "deep": [
+        "Prospect theory says people facing a sure loss often choose a gamble that might lose more or nothing.",
+        "Customers may feel a lost week of online delivery more sharply than years of convenience ever pleased them.",
+        "Security spending that rises after the wave, then fades as memories cool, would fit this bias."
+       ],
+       "concept": "loss-aversion"
+      },
+      "Herding": {
+       "read": [
+        "Firms’ statements converge on the same reassurances about what was not taken.",
+        "Woolworths says card details and passwords were safe, and NAB says no customer data was taken.",
+        "Herds can form around good choices too, such as a whole sector patching at once."
+       ],
+       "deep": [
+        "Bikhchandani, Hirshleifer and Welch showed in 1992 how copying others becomes rational once enough act alike.",
+        "Attackers converged on a new Microsoft flaw, the ASD warned, copying what is known to work.",
+        "Sector-wide fixes after the ASIC and APRA briefing would show regulators starting a useful herd."
+       ],
+       "concept": "information-cascade"
+      },
+      "Availability": {
+       "read": [
+        "A shut online shop before Christmas is impossible to miss, so it dominates public attention.",
+        "NAB’s roughly five hours offline hit every customer at once, while leaked records stay invisible until a scam email arrives.",
+        "The lasting damage may sit with the stolen data, not with how long the shop stays shut."
+       ],
+       "deep": [
+        "Vivid, recent events feel common and large, the availability heuristic Tversky and Kahneman described in 1973.",
+        "Disaster myopia may explain thin insurance, though the article does not say why firms go without.",
+        "After a vivid wave people may overrate attacks for a while, then forget again."
+       ],
+       "concept": "availability"
+      }
      }
     }
    }
@@ -2263,6 +3991,73 @@
        "Then it turns to sovereignty. Bond yields, the article notes, travel together, with the US 10-year at 4.88% and Australia’s about 4.7%. To this voice, that is proof that Australia’s mortgage rates are partly set offshore, and that the RBA’s own decision, a hold at 4.85%, is a polite fiction. The remedy offered is vague and loud: hard money, a smaller central bank, and a nation that refuses to take orders from someone else’s calendar.",
        "The tell: “twelve appointees”, “the currency bows”, “someone else’s calendar”. The target is foreign power and expert institutions as such, not a specific error in their reasoning. Every link in a global market becomes an insult to the nation, and the remedy is a slogan rather than a policy."
       ]
+     },
+     "rows": {
+      "Far left": {
+       "read": [
+        "This voice asks who owns the loans, since interest is income to lenders and a bill to borrowers.",
+        "Twelve votes to none for dearer money, and not one dissent among the guardians of other people’s mortgages.",
+        "Workers and borrowers pay, it sneers, while nobody in that room finds 4.25% too high."
+       ],
+       "deep": [
+        "Its sharpest borrowing is Marx’s claim that a reserve army of the jobless keeps wages in check.",
+        "It treats a unanimous technical vote as proof of collusion rather than agreement, which is its weakness.",
+        "Sydney households on fixed mortgages, leaned on by a 4.88% US 10-year yield, were never surveyed, it complains."
+       ],
+       "concept": "reserve-army"
+      },
+      "Centre-left": {
+       "read": [
+        "Inflation at 3.7% is a real harm, and it hits people with little bargaining power hardest.",
+        "Tightening has a case, but January’s decision should weigh how much earlier tightening is still in the pipeline.",
+        "The cure also lands on workers and borrowers, and they will not be on the committee."
+       ],
+       "deep": [
+        "Phillips’s curve suggests cooling inflation has historically come with fewer jobs, so the cost of the cure matters.",
+        "Shelter rose 0.4% and food 0.5% in November, so waiting also costs the same people.",
+        "The Fed’s projections show unemployment at 4.2% in 2027, and this view asks who those extra jobless will be."
+       ],
+       "concept": "phillips-curve"
+      },
+      "Centre": {
+       "read": [
+        "The centre sorts what is known from what is hoped before choosing a side.",
+        "Patience in both directions is defensible: no victory lap, and no promised string of hikes either.",
+        "Borrowers wanting a date may carry the uncertainty, because a conditional answer reassures nobody."
+       ],
+       "deep": [
+        "Warsh’s own test, inflation moving to the objective “clearly and at sufficient speed”, gives the centre a yardstick.",
+        "Critics note that markets want a path, and the chair has said he dislikes giving one.",
+        "If December’s CPI on 13 January shows softness spreading beyond the pump, the same logic would justify a pause."
+       ],
+       "concept": null
+      },
+      "Centre-right": {
+       "read": [
+        "Credibility comes first, because inflation at 3.7% is a tax nobody voted for.",
+        "Stay the course, since one month of cheaper petrol is not a trend and easing would squander credibility.",
+        "Savers and wage earners pay while inflation lasts, as value quietly shifts to whoever owes fixed sums."
+       ],
+       "deep": [
+        "A 12 to 0 vote tells price setters the committee will not blink, so they may build in less inflation.",
+        "If the lags are long, the Fed could overshoot, and enterprise would bear that cost first.",
+        "Tightening despite the President’s Truth Social attack has shown the Fed’s independence in public, this view argues."
+       ],
+       "concept": "monetary-phenomenon"
+      },
+      "Far right": {
+       "read": [
+        "Sovereignty first: why should twelve appointees in Washington set the price of money for Australia too?",
+        "This voice sneers that 3.7% is the bill for cheap money from the same people now playing firefighter.",
+        "The Sydney household paying for petrol absorbs a foreign decision, it fumes, as if it were weather."
+       ],
+       "deep": [
+        "Its strongest point leans on Mises, who argued that inflation is a policy choice that robs savers.",
+        "It targets foreign power and expert institutions as such, offering slogans like hard money instead of policy.",
+        "It treats yields moving together, 4.88% in the US and about 4.7% here, as proof mortgages are set offshore."
+       ],
+       "concept": null
+      }
      }
     },
     "prism": {
@@ -2376,6 +4171,99 @@
        "Public choice would also notice who is absent. The households and firms who pay the funds rate have no vote at the table and no organised voice in the room. The organised voices that do appear in the story are brokerages, each with clients and positions of its own, and a President who has publicly accused the Fed of trying to kill the economy. Public choice would expect both to lobby for the rate that suits them.",
        "Where this reading is weakest: the incentive story predicts a bias, not a decision. Inflation at 3.7% and growth at 2.9% would justify a rise even from a committee of saints, so a Buchanan reading should be held as a caution about the next step rather than a charge about this one."
       ]
+     },
+     "rows": {
+      "Smith": {
+       "read": [
+        "Smith backed a legal interest ceiling so that prodigals and projectors could not outbid sober borrowers.",
+        "A Smithian reading asks whether a rate of 4 to 4.25% falls on speculators or on steady tradesmen.",
+        "Smith wrote about commercial lenders, not central banks, and the article shows no borrowers pulling back yet."
+       ],
+       "deep": [
+        "In The Wealth of Nations he argued that uncapped interest sends money to reckless spenders and speculative schemers.",
+        "Hayek might reply that a committee setting the price of money is itself the deeper problem.",
+        "Does dearer credit reach small traders first, or does it cool the speculative end of a 2.9% expansion?"
+       ],
+       "concept": "prodigals-projectors"
+      },
+      "Marx": {
+       "read": [
+        "Marx treated interest as a slice of the surplus labour produces, so a rate change redivides it.",
+        "A Marxian reading sees borrowers, and employers who borrow to hire, paying more while lenders collect.",
+        "It struggles to explain why workers would be better off leaving 3.7% inflation, which cuts real wages, alone."
+       ],
+       "deep": [
+        "Beneath interest and profit sits the wage, which Marx thought a reserve army of the unemployed held down.",
+        "Friedman would answer that sustained inflation is a monetary phenomenon, making tightening a cure rather than a class choice.",
+        "Do wages lose ground to interest income through 2027, as unemployment moves towards the projected 4.2%?"
+       ],
+       "concept": "reserve-army"
+      },
+      "Keynes": {
+       "read": [
+        "Output and jobs depend on spending, and spending depends heavily on confidence about an uncertain future.",
+        "A Keynesian reading worries that this year’s two rises have not fully reached demand, so stacking more risks overdoing it.",
+        "With growth put at 2.9% and unemployment low, demand may genuinely be running too hot."
+       ],
+       "deep": [
+        "Keynes hoped plentiful capital would bring the euthanasia of the rentier, and rising rates reward lenders instead.",
+        "Friedman would counter that the stubborn annual 3.7%, not November’s monthly fall, is the real signal.",
+        "Do spending and hiring weaken before the Fed meets on 26 to 27 January?"
+       ],
+       "concept": "euthanasia-rentier"
+      },
+      "Hayek": {
+       "read": [
+        "Relative prices such as petrol’s 8.6% fall carry specific news, which a single averaged index blurs.",
+        "A Hayekian reading sees the most important price, the price of money, set by twelve people.",
+        "Hayek offers no practical alternative for January, only distrust of the committee that decides."
+       ],
+       "deep": [
+        "In his business-cycle work, Hayek argued that rates held too low encourage investments that later prove unsound.",
+        "Keynes might reply that confidence and spending, more than price signals, decide whether a rate rise does harm.",
+        "Does the committee react to one month’s figure, or look through it?"
+       ],
+       "concept": "knowledge-problem"
+      },
+      "Friedman": {
+       "read": [
+        "Sustained inflation is a monetary phenomenon, so a single price like petrol tells us little on its own.",
+        "A Friedman reading treats the annual 3.7% and core 2.9% as signal, and November’s petrol fall as noise.",
+        "Policy works with long and variable lags, so a committee chasing each month’s figure risks overshooting."
+       ],
+       "deep": [
+        "With Anna Schwartz in 1963, he argued that persistent inflation needs money growing faster than output.",
+        "Keynes would stress demand and confidence, worrying that further rises squeeze spending after inflation has turned.",
+        "Watch the annual rate, not the monthly one, when December’s CPI arrives on 13 January."
+       ],
+       "concept": "monetary-phenomenon"
+      },
+      "North": {
+       "read": [
+        "Institutions are the rules of the game, and outcomes depend on whether people trust those rules.",
+        "A published calendar, a recorded 12 to 0 vote and a repeated ‘too high’ all work as credible commitment.",
+        "It explains why the Fed is trusted better than whether this particular rise was right."
+       ],
+       "deep": [
+        "If borrowers and price setters believe the Fed will act, they adjust, and the Fed has to do less.",
+        "Buchanan might read the same unanimity as officials spreading blame, not an institution passing a test.",
+        "Any dissent at the 26 to 27 January meeting could be the first crack in that commitment."
+       ],
+       "concept": "credible-commitment"
+      },
+      "Buchanan": {
+       "read": [
+        "Officials respond to incentives like anyone else, wanting reappointment, respect and freedom from blame.",
+        "A rebound after a pause brings personal blame, while one rise too many spreads its cost thinly.",
+        "The incentive story predicts a bias, not a decision, since 3.7% inflation could justify a rise anyway."
+       ],
+       "deep": [
+        "Public choice, which Buchanan helped found in 1962, notes that borrowers paying the rate have no vote on it.",
+        "North might reply that the 12 to 0 vote shows an institution keeping its commitment, not dodging blame.",
+        "Watch who gets blamed if prices rebound after any pause."
+       ],
+       "concept": "public-choice"
+      }
      }
     },
     "ethos": {
@@ -2420,6 +4308,47 @@
        "There is also a virtue of candour. Warsh dislikes forward guidance and does not submit a projection of his own. A virtue reading could see that as humility about the future, or as reluctance to be held to account. Calling inflation “too high” repeatedly is a public stance, and a wise judge would admit when the facts change.",
        "The weakness of this lens is that it says little about who bears the cost. It judges the decision-maker’s character, and the households paying the rate are left out of the frame."
       ]
+     },
+     "rows": {
+      "Duties": {
+       "read": [
+        "The duty here is to the value of money, and 3.7% inflation breaks a promise to dollar holders.",
+        "Meeting it means tightening even when a month of cheap petrol makes the numbers look better.",
+        "From here, the 12 to 0 vote looks like an institution keeping its word."
+       ],
+       "deep": [
+        "‘Tighten until inflation returns to target’ can be willed as universal, while ‘ease when it gets uncomfortable’ cannot.",
+        "The Fed also owes a duty not to cause needless unemployment, and duty alone cannot say how to trade them.",
+        "The President’s Truth Social post is exactly the pressure a duty reading says must be ignored."
+       ],
+       "concept": "categorical-imperative"
+      },
+      "Consequences": {
+       "read": [
+        "Rising prices erode wages and savings, while dearer money hits borrowers, home buyers and firms needing credit.",
+        "The question is whether another quarter point removes more harm from 3.7% inflation than it adds.",
+        "After a month of falling prices, the evidence cannot yet settle that sum."
+       ],
+       "deep": [
+        "Bentham’s principle of utility counts everyone affected, which suits a decision whose whole job is weighing harms.",
+        "Harm crosses borders too, as an Australian dollar about 1.5% weaker makes imports and petrol dearer here.",
+        "If earlier rises are still working through, another may add harm without removing much inflation."
+       ],
+       "concept": "principle-of-utility"
+      },
+      "Virtues": {
+       "read": [
+        "Steadiness is the virtue on trial, a mean between easing too early and hiking regardless of the data.",
+        "Warsh’s test, inflation moving “clearly and at sufficient speed” to the objective, sits near that mean, in words.",
+        "Good judgement means admitting January’s decision is still open, which one soft month cannot settle."
+       ],
+       "deep": [
+        "Aristotle held that practical wisdom is the skill of finding the mean in a particular situation.",
+        "Candour matters too, and declining forward guidance could be humility or reluctance to be held to account.",
+        "Repeating ‘too high’ is a public stance, so a wise judge would need to admit it if the facts change."
+       ],
+       "concept": "golden-mean"
+      }
      }
     },
     "signal": {
@@ -2455,7 +4384,7 @@
       "Transmission": [
        "The transmission mechanism is the chain by which a central bank’s rate reaches the rest of the economy. The overnight rate itself touches few people directly. What travels is the expected path of rates, which sets longer market interest rates, which in turn set mortgages, business loans, bond prices and exchange rates. That is why central banks care so much about words and projections.",
        "This week shows the chain working. CME Group futures put the odds of a January rise at about 70%, with roughly even odds of a third in March. Brokerages surveyed by Reuters mostly expect two rises in 2027. By Friday the US 10-year yield was 4.88%, and investors were weighing “the prospect of higher US interest rates in 2027”. Longer yields moved because the expected path moved.",
-       "The chain then crosses borders. Money moves to where it is paid best, so when US rates rise and Australian rates stand still, the gap narrows and the Australian dollar tends to weaken. The RBA’s rate went from 0.6591 US dollars on 10 December to 0.6494 on 11 December, about 1.5% lower, helped by Thursday’s Wall Street sell-off. Bond yields travel together too, with Australia’s 10-year near 4.7%. This cross-border link is what Hélène Rey called the {{global-financial-cycle|global financial cycle}}.",
+       "The chain then crosses borders. Money moves to where it is paid best, so when US rates rise and Australian rates stand still, the gap narrows and the Australian dollar tends to weaken. The Australian dollar went from 0.6591 US dollars on 10 December to 0.6494 on 11 December, about 1.5% lower, helped by Thursday’s Wall Street sell-off. Bond yields travel together too, with Australia’s 10-year near 4.7%. This cross-border link is what Hélène Rey called the {{global-financial-cycle|global financial cycle}}.",
        "The weak link in this chain is the exchange rate, which responds to many things at once. One day’s fall cannot be pinned on the Fed alone, as the sell-off shows."
       ],
       "Exposure": [
@@ -2464,6 +4393,47 @@
        "Australia is exposed through two doors the article names. The first is the currency. A weaker Australian dollar makes imports, petrol and overseas holidays dearer, and that feeds back into Australian inflation through {{pass-through|exchange-rate pass-through}}, which the RBA then has to deal with. The second is long-term borrowing. Fixed mortgage rates follow longer-term market rates, not just the cash rate, so a firmer US yield can lean on Australian fixed rates even though the RBA held at 4.85% on 8 December. Insurers and super funds, which hold bonds, feel it in their portfolios, which means ordinary members feel it too.",
        "A reading from this position would watch the RBA on 9 February and its new Statement on Monetary Policy, and Australian fixed-rate offers in the weeks before. The weakness is measurement: the article does not show any lender changing its rates yet, so the exposure is a channel, not yet a cost."
       ]
+     },
+     "rows": {
+      "Event": {
+       "read": [
+        "On 9 December the FOMC raised its target range a quarter point to 4 to 4.25%, 12 votes to none.",
+        "The chair’s line that inflation remains ‘too high’ turned one rise into a possible series.",
+        "Because the signal was a sequence, exposure runs to every loan priced off the expected path of rates."
+       ],
+       "deep": [
+        "Alongside the rate came a firm statement, a press conference and projections where eight of 18 expect a third rise.",
+        "The next day’s CPI, down 0.1% monthly but up 3.7% annually, did nothing to soften the message.",
+        "December’s CPI on 13 January and the 26 to 27 January decision could revise the signal more than Wednesday’s rise."
+       ],
+       "concept": null
+      },
+      "Transmission": {
+       "read": [
+        "By Friday investors were weighing the prospect of higher US interest rates in 2027.",
+        "The expected path, not the overnight rate, flows into longer borrowing costs, mortgages and company debt.",
+        "November’s 3.7% annual rate gave the market no reason to price relief for borrowers."
+       ],
+       "deep": [
+        "When US rates rise and Australia’s stand still, the gap narrows and the Australian dollar tends to weaken.",
+        "Thursday’s Wall Street sell-off also helped push the Australian dollar down about 1.5%, so the Fed alone cannot explain it.",
+        "Watch CME futures, near 70% for a January rise, and whether the US 10-year stays near 4.88%."
+       ],
+       "concept": "global-financial-cycle"
+      },
+      "Exposure": {
+       "read": [
+        "Whoever has a loan, asset or price tied to the expected US rate path feels this decision.",
+        "Variable-rate borrowers, refinancers and firms rolling short-term debt are first in line in America.",
+        "Australia, where the RBA held at 4.85% on 8 December, is exposed through its currency and long-term borrowing."
+       ],
+       "deep": [
+        "A weaker Australian dollar makes imports and petrol dearer, feeding Australian inflation through exchange-rate pass-through.",
+        "The article shows no lender changing its rates yet, so the exposure is a channel, not yet a cost.",
+        "Watch the RBA on 9 February, its new Statement on Monetary Policy, and Australian fixed-rate offers beforehand."
+       ],
+       "concept": "pass-through"
+      }
      }
     },
     "macro": {
@@ -2508,6 +4478,47 @@
        "Across the Pacific the RBA held at 4.85% on 8 December, saying inflation “will remain above 3 per cent for most of 2027”. Its cash rate sits above the Fed’s range for now. Holding while the Fed tightens is itself a policy choice, and it has consequences through the currency, so the RBA’s lever is not as free as it looks.",
        "The calendar sets the delay on the next move: US December CPI on 13 January, the Fed on 26 to 27 January, and the RBA on 9 February with a new Statement on Monetary Policy. The weakness of this lens is that it shows direction, not size."
       ]
+     },
+     "rows": {
+      "Demand": {
+       "read": [
+        "Higher policy rates, and the prospect of more in 2027, lean on borrowing, spending and investment.",
+        "Aggregate demand shifts left as borrowing costs more and firms put off projects that no longer clear the hurdle.",
+        "This week’s rise and the two more projected for 2027 aim to bring 3.7% inflation down."
+       ],
+       "deep": [
+        "Core prices up 0.2% and shelter 0.4% in November hint that demand pressures have not gone away.",
+        "Projected unemployment of 4.2% in 2027 suggests the Fed expects only a modest slowdown.",
+        "For Australia, a weaker dollar helps exports but makes imports dearer, both likely second-order effects."
+       ],
+       "concept": null
+      },
+      "Supply": {
+       "read": [
+        "Petrol fell 8.6% and energy 4.6% in November, pulling consumer prices down 0.1% for the month.",
+        "Cheaper energy shifts supply favourably for a while, trimming costs for transport, freight and many businesses.",
+        "Annual inflation stayed at 3.7%, so a central bank tends to look straight through a cheap tank of petrol."
+       ],
+       "deep": [
+        "Food rose 0.5% and shelter 0.4%, suggesting the stickier inflation lies where cheap petrol cannot reach.",
+        "Energy prices can reverse quickly, and oil price shocks have long pushed inflation both up and down.",
+        "A weaker Australian dollar makes imported petrol dearer, which could undo some of the relief here."
+       ],
+       "concept": "oil-shocks"
+      },
+      "Policy response": {
+       "read": [
+        "Washington pulled the lever towards tightening, a quarter point to 4 to 4.25%, the Fed’s second rise of 2026.",
+        "Warsh set a test for stopping rather than a date, with the median official at 4.6% by end 2027.",
+        "The RBA held at 4.85% on 8 December, with the next calls on 26 to 27 January and 9 February."
+       ],
+       "deep": [
+        "A December rise may take many months to show its full effect, given long and variable lags.",
+        "The RBA expects inflation to remain above 3 per cent for most of 2027.",
+        "Holding while the Fed tightens has consequences through the currency, so the RBA’s lever is less free than it looks."
+       ],
+       "concept": "long-variable-lags"
+      }
      }
     },
     "geopol": {
@@ -2552,6 +4563,47 @@
        "The RBA faces tighter constraints. It held at 4.85% on 8 December with inflation expected above 3% for most of 2027. Its currency fell about 1.5% in a day, and long bond yields moved with American ones, US 10-year at 4.88% and Australia’s about 4.7%. Hélène Rey’s {{global-financial-cycle|global financial cycle}} describes exactly this: financial conditions abroad that follow Washington whatever the local central bank decides.",
        "A reading from this lens would watch the RBA on 9 February. The weakness is that the article reports a single week, and one week of currency moves cannot measure how tight the constraint really is."
       ]
+     },
+     "rows": {
+      "Actors": {
+       "read": [
+        "The FOMC sets the world’s most-watched rate, and the RBA sets Australia’s cash rate.",
+        "The Fed’s choice reaches every market priced in dollars, and Australia’s currency and bond yields moved with Washington.",
+        "Central banks act at arm’s length, so governments appear only at the edge of this story."
+       ],
+       "deep": [
+        "The Committee raised anyway after President Trump wrote on Truth Social that the Fed was trying to kill the economy.",
+        "Global investors, from futures traders to brokerages, price both banks and had moved bond and currency markets by Friday.",
+        "Control is real on both sides but unequal, and the RBA’s 9 February meeting is the next test."
+       ],
+       "concept": null
+      },
+      "Interests": {
+       "read": [
+        "American price stability is the Fed’s interest, and nothing in its mandate asks it to weigh the Australian dollar.",
+        "US rates help steer global capital, so the Fed’s choice shapes the RBA’s room to move.",
+        "Realism was built for states, not independent central banks, so the fit is only partial."
+       ],
+       "deep": [
+        "A realist reading says the larger power need not weigh the smaller one’s interests at all.",
+        "The RBA cannot ask the Fed to slow down, so its only choice is how to respond.",
+        "The Australian dollar fell from 0.6591 to 0.6494 US dollars in a day, raising import costs the RBA must handle."
+       ],
+       "concept": "realism"
+      },
+      "Constraints": {
+       "read": [
+        "Each bank is bound by its own data and calendar, with the Fed next deciding on 26 to 27 January.",
+        "When US rates rise, Australian markets tend to feel it whatever the RBA decides.",
+        "Annual inflation at 3.7%, core at 2.9% and growth projected at 2.9% leave the Fed little room to pause."
+       ],
+       "deep": [
+        "Under the policy trilemma, Australia’s floating dollar buys rate independence, but the currency absorbs the pressure.",
+        "After the President’s public attack, a quick Fed reversal could look like surrender, a reading here might add.",
+        "One week of currency moves cannot measure how tight Australia’s constraint really is, so watch 9 February."
+       ],
+       "concept": "global-financial-cycle"
+      }
      }
     },
     "game": {
@@ -2630,6 +4682,60 @@
        "The cost of this cell is the over-tightening. Borrowers in both countries pay more than a coordinated outcome would require, and with US 10-year yields at 4.88% and Australia’s near 4.7%, fixed mortgage rates can climb even before the RBA acts.",
        "Prisoner’s dilemmas are escaped through repeated play, trust or a referee. Central banks have none of these with each other, so a reading from this position would expect the pull towards this cell to continue. The RBA gives its answer on 9 February."
       ]
+     },
+     "rows": {
+      "Both cooperate": {
+       "read": [
+        "If the Fed pauses and the RBA holds, borrowers in both countries get relief and markets settle.",
+        "Each scores 3, better than the 2 each gets when both hike.",
+        "It does not last, because each bank does better by hiking whatever the other does."
+       ],
+       "deep": [
+        "Holding while the other hikes scores just 1, so fear of being left exposed undermines this cell.",
+        "A Fed pause at 3.7% inflation risks credibility, while an RBA hold invites imported inflation if the Fed hikes.",
+        "Only a shared commitment could sustain it, and nothing in the article suggests any coordination."
+       ],
+       "concept": "prisoners-dilemma"
+      },
+      "A acts alone": {
+       "read": [
+        "The Fed hikes again while the RBA holds, the Fed’s best cell at 4 and the RBA’s worst at 1.",
+        "This is roughly where things stand: the Fed at 4 to 4.25%, the RBA held at 4.85%.",
+        "It is unstable, since a weaker Australian dollar imports inflation through pass-through, pushing the RBA to respond."
+       ],
+       "deep": [
+        "The Fed gets tighter conditions at home and a stronger dollar that makes imports cheaper for Americans.",
+        "The RBA’s rate still sits above the Fed’s range, which cushions the squeeze and may let it hold a while.",
+        "Watch for any sign of the RBA shifting towards a hike when it meets on 9 February."
+       ],
+       "concept": "pass-through"
+      },
+      "B acts alone": {
+       "read": [
+        "The RBA hikes while the Fed pauses, scoring the RBA 4 and leaving the Fed 1.",
+        "Australia would take the lead on inflation and strengthen its currency, while the Fed looked soft.",
+        "Like its mirror it is unstable, since the Fed, left as the softer bank, would want to hike."
+       ],
+       "deep": [
+        "A wider rate gap would tend to lift the Australian dollar and cheapen imports, which is the RBA’s temptation.",
+        "Nothing in the story points this way, with futures putting about 70% odds on a January Fed rise.",
+        "A Fed pause first might need December’s CPI on 13 January to show softness spreading beyond petrol."
+       ],
+       "concept": null
+      },
+      "Both defect": {
+       "read": [
+        "Both hike, each protecting itself, and together they tighten more than either strictly needs.",
+        "Each scores 2, worse than mutual pausing but better than the 1 from holding while the other hikes.",
+        "This is the Nash equilibrium: once each expects the other to hike, hiking is its best reply."
+       ],
+       "deep": [
+        "Borrowers in both countries pay more than a coordinated outcome would require, even before the RBA acts.",
+        "Markets already price the Fed’s half, with about 70% odds of a January rise and a 4.6% median for 2027.",
+        "Repeated play, trust or a referee could escape the trap, but central banks have none of these with each other."
+       ],
+       "concept": "nash-equilibrium"
+      }
      }
     },
     "behav": {
@@ -2684,6 +4790,60 @@
        "Shelter and food work the other way. Rents and groceries rose 0.4% and 0.5% in the month, and they are vivid too, so households may hold two impressions at once: petrol is cheap, but the shopping is dearer. The article’s line that a cheap tank of petrol is good news a central bank looks straight through is, in effect, a warning against availability.",
        "For Australians, the vivid number this week was the dollar. A fall to 0.6494 US dollars is easy to notice when booking travel. A reading from this lens would caution that a single day’s exchange rate is a poor guide to the trend."
       ]
+     },
+     "rows": {
+      "Anchoring": {
+       "read": [
+        "Readers may anchor on whichever figure comes first, November’s 0.1% monthly fall or the 3.7% annual rate.",
+        "Warsh said inflation “has remained too high” a day before the soft monthly print, keeping attention on the goal.",
+        "The Fed’s own anchor is neither figure but 2% inflation on the PCE measure."
+       ],
+       "deep": [
+        "Repeating ‘too high’ may stop people building 3.7% into wages and prices, so the Fed has less to do.",
+        "Anchors are hard to observe directly, and the article shows markets moving, not what individuals believe.",
+        "Watch which number the press leads with when December’s CPI arrives on 13 January."
+       ],
+       "concept": "anchoring"
+      },
+      "Loss aversion": {
+       "read": [
+        "Borrowers may feel a rise in repayments more sharply than an equal saving at the pump.",
+        "The 12 to 0 vote fits a committee that fears easing too early more than one rise too many.",
+        "The article gives no direct evidence of how borrowers or officials feel, so this is an inference about motives."
+       ],
+       "deep": [
+        "Later prospect-theory estimates weigh losses at about twice equal gains, so public reaction may outrun the rate change.",
+        "A decision and market prices are all the article shows, and those could reflect plain evidence rather than fear.",
+        "Does public anger at the move exceed what a quarter point alone would justify?"
+       ],
+       "concept": "loss-aversion"
+      },
+      "Herding": {
+       "read": [
+        "Markets moved together towards more 2027 hikes, and standing apart grows costly once enough traders agree.",
+        "Brokers ranged from none to three hikes, yet six houses clustered on two, matching the Fed’s median.",
+        "Some of the shared move is simply shared evidence, so herding cannot be separated out cleanly."
+       ],
+       "deep": [
+        "Information cascades show how a crowd can be confidently wrong once copying others becomes rational.",
+        "The clustering on two hikes may be evidence, or forecasters anchoring on the same chart.",
+        "The unanimous vote may be agreement or dislike of dissent, so watch January for the first break."
+       ],
+       "concept": "information-cascade"
+      },
+      "Availability": {
+       "read": [
+        "Pump prices are the most visible there are, so petrol’s fall can feel like inflation beaten.",
+        "Petrol fell 8.6% in November, enough to pull the whole index down 0.1%.",
+        "The annual 3.7% and core 2.9% are less vivid but say more about where prices are heading."
+       ],
+       "deep": [
+        "The article’s line that a central bank looks straight through cheap petrol is, in effect, a warning against availability.",
+        "Rents up 0.4% and groceries up 0.5% are vivid too, so households may hold mixed impressions.",
+        "For Australians the vivid number was the dollar at 0.6494, and one day’s rate is a poor guide to trend."
+       ],
+       "concept": "availability"
+      }
      }
     }
    }
