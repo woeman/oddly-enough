@@ -2,6 +2,11 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (evening, last): North in, all seven thinkers done
+
+- North primer added (Prism position 5), drafted with Grok and checked: Parliament's curbs dated to after the Glorious Revolution of 1688; the Black Death east and west line cut (that argument is better known from later writers); dashes out; Rise of the Western World credited to Robert Thomas too.
+- Keynes: Grok's newer file kept in `grok-bank/`. Only its interwar paragraph (Versailles, the gold standard) and How to Pay for the War (1940) were taken; the rest repeated what was live or had slips (the rentier line, "lower bound" wording).
+
 ## 12 December 2026 (evening, later): Friedman in Meet the thinker
 
 - Friedman primer added (Prism position 4), drafted with Grok and checked: six of twelve paragraphs kept (about 510 words, repeats of the markets read cut), dashes out, Monetary History credited to Anna Schwartz too, the 1968 natural-rate paper named as his AEA address. North branch still empty.

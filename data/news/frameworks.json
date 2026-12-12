@@ -188,6 +188,7 @@
           "primer": {
             "read": [
               "John Maynard Keynes, writing in the shadow of the Great Depression, rejected the classical claim that competitive markets automatically restore full employment. In The General Theory of Employment, Interest and Money (1936) he argued that the level of employment is determined by effective demand, the point at which the aggregate demand expected by entrepreneurs equals the aggregate supply they are willing to produce. If demand at full employment is insufficient, output and employment fall until demand and supply balance again, leaving resources idle. There is no automatic mechanism that forces wages or prices to adjust quickly enough to restore full employment.",
+              "Keynes developed these ideas against the background of the interwar period. After the First World War he had criticised the Treaty of Versailles in The Economic Consequences of the Peace (1919), arguing that the reparations demanded of Germany were unpayable and would destabilise Europe. In the 1920s he opposed Britain’s return to the gold standard at the pre-war parity, warning that it would require deflation and unemployment. The General Theory generalised these concerns. The slump of the early 1930s showed that an economy could remain far below capacity for years. Bank failures, collapsing investment and falling prices reinforced one another. Keynes concluded that the classical mechanism of wage and price flexibility could not be relied upon, and that deliberate management of aggregate demand was required.",
               "Consumption depends primarily on income. Keynes described a fundamental psychological law: as income rises, consumption rises but by less than the full increase. The marginal propensity to consume is positive and less than one. This gives rise to the multiplier. An initial rise in investment or government spending raises income; part of that income is spent again, raising income further. If the marginal propensity to consume is 0.8, the multiplier is 5. Public works in the 1930s were justified on these grounds: the total employment created would exceed the employment on the projects themselves.",
               "Investment is governed by the marginal efficiency of capital (the expected rate of return over cost) compared with the rate of interest. The rate of interest is not determined by the supply of saving and the demand for investment, as classical theory held. It is determined by liquidity preference: the desire to hold money rather than less liquid assets. Money is demanded for transactions, for precaution, and for speculation. When uncertainty is high, liquidity preference rises, interest rates stay elevated, and investment is discouraged even if real resources are idle. Keynes pointed to the prolonged high unemployment of the 1930s in Britain and the United States as evidence that markets could settle at under-employment equilibrium.",
               "Government, in this framework, has a responsibility to sustain effective demand when private investment is insufficient. Fiscal policy (public works, transfers, or tax changes) can raise demand directly. Monetary policy can lower interest rates by increasing the money supply, but it may be ineffective if liquidity preference is very strong, the case later writers called the liquidity trap. Keynes supported the expansion of public investment during the Depression and later helped design the post-war international monetary system at Bretton Woods, aiming to avoid the competitive devaluations and deflationary pressures of the inter-war years.",
@@ -239,6 +240,10 @@
               {
                 "title": "The General Theory of Employment, Interest and Money",
                 "year": "1936"
+              },
+              {
+                "title": "How to Pay for the War",
+                "year": "1940"
               }
             ],
             "by": "Drafted with Grok, checked by the desk"
@@ -390,7 +395,65 @@
           "school": "New institutional economics",
           "tag": "Institutionalist · rules of the game",
           "emblem": "pawn",
-          "idea": "Institutions are the rules of the game, formal and informal, and they decide which economies grow."
+          "idea": "Institutions are the rules of the game, formal and informal, and they decide which economies grow.",
+          "primer": {
+            "read": [
+              "Douglass North argued that institutions (the formal rules, informal norms and enforcement characteristics that structure human interaction) are the fundamental determinants of long-run economic performance. In Institutions, Institutional Change and Economic Performance (1990) he defined institutions as the rules of the game and organisations as the players. When transaction costs are low, markets can realise the gains from specialisation and trade that Adam Smith described. When transaction costs are high because property rights are insecure, contracts are unenforceable or information is asymmetric, those gains remain unrealised and economies stagnate.",
+              "Markets do not exist in a vacuum. Their efficiency depends on the institutional matrix in which they operate. Secure property rights, impartial enforcement of contracts and low barriers to entry reduce the costs of exchange and encourage investment. North and Robert Thomas, in The Rise of the Western World (1973), contrasted the institutional trajectories of England and the Netherlands with those of Spain and France. In England the gradual constraint of royal power by Parliament after the Glorious Revolution of 1688 produced more secure rights and a financial revolution (the Bank of England, funded debt) that lowered the cost of capital. In Spain the crown retained discretionary power, sold offices and imposed heavy taxes; the result was slower growth despite earlier wealth from American silver.",
+              "Government is both the enforcer of the rules and a potential source of predation. North stressed that political systems have an inherent tendency to produce inefficient property rights that favour the powerful. The state is necessary to provide third-party enforcement, yet the same monopoly on force that makes enforcement possible also makes expropriation possible. Successful long-run growth therefore requires institutions that constrain the state while still allowing it to protect rights. Path dependence means that early institutional choices shape later possibilities. Once a society is on a particular trajectory, the costs of switching to another set of rules are high, and beliefs and organisations reinforce the existing matrix. This helps explain why some economies remain trapped in low-growth institutional arrangements for centuries.",
+              "Crises, in North’s framework, often reveal or accelerate institutional change, but they do not automatically produce better rules. The breakdown of central authority, hyperinflation or military defeat can open a window for reform, yet the new rules that emerge depend on the bargaining power of existing organisations and on shared beliefs about how the world works. The divergent post-communist transitions of the 1990s (rapid institutional change and growth in parts of Central Europe, prolonged stagnation and oligarchic capture elsewhere) illustrate how the same nominal shock produced different outcomes according to the pre-existing institutional and cultural matrix. A modern reader can apply the same categories to the persistence of weak property rights and high transaction costs in many developing economies, or to the way financial crises expose the gap between formal rules and their actual enforcement.",
+              "North’s later work emphasised the role of beliefs and cognition. Institutions change when relative prices change, but the direction of change is filtered through the mental models that people use to interpret the world. Culture, in this sense, is the accumulated stock of knowledge and norms that makes path dependence possible. The result is a theory in which economic performance is explained less by resource endowments or technology alone than by the evolving structure of rules that shape incentives over time."
+            ],
+            "markets": "North would read a week’s share prices, oil moves, interest rates and currency fluctuations as outcomes shaped by the prevailing institutional matrix rather than as pure reflections of real productivity or monetary conditions. A sudden fall in share prices in a country with weak contract enforcement would be examined for whether it reflected a change in the perceived security of property rights or an increase in the risk of expropriation. Rising interest rates that persist after a crisis would be interpreted as a signal that transaction costs remain high because creditors doubt the reliability of courts or the credibility of the state’s commitment not to inflate or default. Oil-price spikes would matter insofar as they alter the relative returns to different organisations and thereby create pressure for institutional change, or fail to do so because existing political structures block adaptation. Currency depreciations would be read as the market’s assessment of the sustainability of the current rules governing fiscal and monetary policy. Overall he would ask whether the week’s price signals indicated a temporary disturbance within a stable institutional framework, or a shift in the perceived costs of transacting that would alter the long-run trajectory of investment and growth.",
+            "takeaway": "Long-run economic performance is determined by institutions that reduce transaction costs and constrain predation; history matters because institutional change is path-dependent.",
+            "concepts": [
+              {
+                "name": "Institutions",
+                "gist": "The formal rules, informal norms and enforcement characteristics that structure human interaction.",
+                "work": "Institutions, Institutional Change and Economic Performance",
+                "year": "1990"
+              },
+              {
+                "name": "Transaction costs",
+                "gist": "The costs of specifying, monitoring and enforcing the agreements that underlie exchange.",
+                "work": "Institutions, Institutional Change and Economic Performance",
+                "year": "1990"
+              },
+              {
+                "name": "Path dependence",
+                "gist": "The way in which early institutional choices constrain later possibilities because of increasing returns and entrenched organisations.",
+                "work": "Institutions, Institutional Change and Economic Performance",
+                "year": "1990"
+              },
+              {
+                "name": "Property rights",
+                "gist": "The rights individuals have to the use, income and transfer of assets, whose security determines investment incentives.",
+                "work": "The Rise of the Western World (with Robert Thomas)",
+                "year": "1973"
+              },
+              {
+                "name": "Informal constraints",
+                "gist": "Norms, conventions and codes of conduct that supplement or substitute for formal rules and are slow to change.",
+                "work": "Institutions, Institutional Change and Economic Performance",
+                "year": "1990"
+              }
+            ],
+            "reading": [
+              {
+                "title": "The Rise of the Western World: A New Economic History",
+                "year": "1973"
+              },
+              {
+                "title": "Structure and Change in Economic History",
+                "year": "1981"
+              },
+              {
+                "title": "Institutions, Institutional Change and Economic Performance",
+                "year": "1990"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         },
         {
           "key": "Buchanan",
