@@ -2,6 +2,10 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (evening): thinker portraits on the phone too
+
+- Will okayed showing the thinker portraits on phones (an exception to the phone layout rule, for the portraits only). `news.css`: 72px round portrait beside the name, 104px at the top of Meet the thinker; desktop sizes unchanged.
+
 ## 12 December 2026 (evening): thinker portraits
 
 - ChatGPT's seven engraved portraits (branch `chatgpt/frameworks-portraits`, 800px PNGs) shrunk to 320px webp in `art/frameworks/thinkers/` and linked by `position.portrait` in `data/news/frameworks.json` (Prism only).
