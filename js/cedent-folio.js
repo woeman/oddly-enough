@@ -233,7 +233,8 @@ class CedentFolio extends HTMLElement {
     const title = unit => {
       if (unit.some(part => part.matches(".ck-briefs-figures"))) return "The markets in figures";
       for (const part of unit) {
-        const head = part.querySelector(".ck-title, h3, .ck-sec, h2, h4, .ck-brief-title, .ck-kicker") || (part.matches("h2, h3") ? part : null);
+        // A headline before a section heading before a kicker, whatever order they come in.
+        const head = [".ck-title, h3", ".ck-sec, h2", "h4, .ck-brief-title", ".ck-kicker"].map(sel => part.matches(sel) ? part : part.querySelector(sel)).find(Boolean);
         if (!head) continue;
         let text = clean(head.textContent).replace(/\s*●\s*/g, " ");
         if (text.length > 48 && text.includes(" · ")) text = text.split(" · ")[0];
