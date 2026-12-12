@@ -230,7 +230,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (outside.length) problems.push(`${size} ${route}: ${outside.length} block(s) run past the edge of the page: ${outside.slice(0, 4).join(" | ")}`);
     // On a phone the lead story's picture runs the width of the column, in its frame.
     if (size === "phone") {
-      const lead = await folio.locator(".block-edition > .ck-story:first-child").evaluate(story => {
+      const lead = await folio.locator(".block-edition > :is(.ck-story:first-child, .ck-front + .ck-story)").first().evaluate(story => {
         const img = story.querySelector(".edition-plate img");
         // A wide plate (a comic strip, a chart) keeps its own border; other pictures get the engraved frame.
         const framed = img && (img.closest(".edition-plate.wide") || getComputedStyle(img).outlineStyle === "solid");
@@ -266,18 +266,30 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   }
   // Page-by-page reading, the default: one story on screen, Next and the arrow key turn it, the hash follows,
   // the end of a section turns to the next one, and the switch shows the whole section again.
-  await page.evaluate(() => localStorage.removeItem("cedent-read-mode"));
+  await page.evaluate(() => { localStorage.removeItem("cedent-read-mode"); localStorage.removeItem("cedent-text-size"); });
   route = "#news/cedent/no-6/1";
   await page.goto(base + route);
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
-    const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
+    const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => (el.classList.contains("ck-front") ? "FRONT " : "") + el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
     const first = await shown();
-    if (first.length !== 1 || !/Proclamation/.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the first story alone (${JSON.stringify(first)})`);
+    if (first.length !== 1 || !/^FRONT /.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the section's front page alone (${JSON.stringify(first)})`);
+    // The front page: a lead with its picture, four prices, and Read the story opens the lead story.
+    const front = await folio.locator(".ck-front").evaluate(el => {
+      const edge = el.closest(".block-edition").getBoundingClientRect();
+      const wide = [...el.querySelectorAll("*")].filter(x => x.getClientRects().length && x.getBoundingClientRect().right > edge.right + 1).map(x => x.className || x.tagName);
+      return [!!el.querySelector(".ckf-lead-art img"), el.querySelectorAll(".ckf-prices li").length, el.querySelectorAll(".ckf-elsewhere li").length, wide.slice(0, 4)];
+    });
+    if (!front[0] || front[1] !== 4 || front[2] !== 4 || front[3].length) problems.push(`${size} ${route}: the front page is incomplete or runs past the page (${JSON.stringify(front)})`);
+    await folio.locator(".ckf-read").click();
+    const lead = await shown();
+    if (lead.length !== 1 || /^FRONT /.test(lead[0]) || !/\/block-6$/.test(await page.evaluate(() => location.hash))) problems.push(`${size} ${route}: Read the story did not open the lead story (${JSON.stringify(lead)})`);
+    await page.goto(base + route);
+    await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
     await folio.locator(".ck-turn-next").click();
     const second = await shown();
-    if (second.length !== 1 || /Proclamation/.test(second[0])) problems.push(`${size} ${route}: Next did not turn to the second story (${JSON.stringify(second)})`);
+    if (second.length !== 1 || !/Proclamation/.test(second[0])) problems.push(`${size} ${route}: Next did not turn from the front page to the first story (${JSON.stringify(second)})`);
     if (!/\/block-\d+$/.test(await page.evaluate(() => location.hash))) problems.push(`${size} ${route}: the address does not follow the story on screen`);
     await page.keyboard.press("ArrowRight");
     const third = await shown();
@@ -285,6 +297,14 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (!(await folio.locator(".ck-strip-turn button").first().isVisible())) problems.push(`${size} ${route}: the Stories strip has no Previous and Next arrows`);
     const count = await folio.locator(".ck-turn-count").textContent();
     if (!/^3 of \d+/.test(count)) problems.push(`${size} ${route}: the page turner does not count the stories (${count})`);
+    // Aa holds the reading settings: a story at a time or the whole section, and the text size.
+    await folio.locator(".bar-aa").click();
+    if (!(await folio.locator(".aa-panel .ck-mode").isVisible())) problems.push(`${size} ${route}: Aa does not show the reading settings`);
+    const sizeBefore = await folio.locator(".block-edition").evaluate(el => parseFloat(getComputedStyle(el).fontSize));
+    await folio.locator(".aa-size button[data-size='1']").click();
+    const sizeAfter = await folio.locator(".block-edition").evaluate(el => parseFloat(getComputedStyle(el).fontSize));
+    if (!(sizeAfter > sizeBefore)) problems.push(`${size} ${route}: A+ did not make the text larger (${sizeBefore} to ${sizeAfter})`);
+    await folio.locator(".aa-size button[data-size='0']").click();
     await folio.locator(".ck-mode button[data-mode=scroll]").click();
     const all = await folio.locator(".block-edition > .ck-off").count();
     if (all || await page.evaluate(() => localStorage.getItem("cedent-read-mode")) !== "scroll") problems.push(`${size} ${route}: the switch to the whole section did not show every story or was not kept`);
