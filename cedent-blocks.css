@@ -243,6 +243,15 @@
  .ck-brief-rest { margin-top: .25rem; }
  .ck-brief-rest > :last-child { margin-bottom: 0; }
  .ck-brief p { margin-bottom: .3em; line-height: 1.42; }
+ /* Words cards (letters, quotes, overheard lines, laments) have more text than figures, so on a phone the
+    picture runs as a banner across the top of the card and the words take the full width below it, instead
+    of a tall narrow column beside a thumbnail. Market cards keep their picture beside the figure. */
+ .ck-briefs-notes .ck-brief { display: block; padding-top: .8rem; }
+ .ck-briefs-notes .ck-brief .ck-brief-head { display: block; margin: 0; }
+ .ck-briefs-notes .ck-brief .ck-brief-head .edition-plate { margin: 0 0 .7rem; }
+ .ck-briefs-notes .ck-brief .ck-brief-head .edition-plate img, .ck-briefs-notes .ck-brief .ck-brief-head .edition-plate.spot img {
+   width: 100%; height: auto; max-height: 15rem; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 45%; }
+ .ck-briefs-notes .ck-brief .ck-brief-rest { margin-top: .35rem; }
  /* Leave the phone's bottom bar (56px and the safe area) in view under the open list. */
  .ck-stories-list { grid-template-columns: 1fr; max-height: calc(100dvh - var(--ck-stick, 0px) - 44px - 72px - env(safe-area-inset-bottom)); }
 }
@@ -383,3 +392,33 @@
  .ck-reading > .edition-plate img { width: 100%; }
  .ck-reading li { break-inside: avoid; }
 }
+
+/* Page-by-page reading (the default; js/cedent-folio.js wirePaging): one story, or one set of short items, at a
+   time, with a switch to read the whole section as one long page instead. */
+@media screen { .block-edition > .ck-off { display: none !important; } }
+.ck-mode { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0 0 1.1rem; font: 600 .8rem/1.2 var(--label); color: var(--ink); }
+.ck-mode > span { margin-right: .2rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rust); }
+.ck-mode button { min-height: 36px; padding: .35rem .85rem; border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 999px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.ck-mode button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.ck-turn { margin: 1.8rem 0 .4rem; padding-top: 1rem; border-top: 3px double var(--ink); font-family: var(--label); }
+.ck-turn[hidden], .ck-strip-turn[hidden] { display: none; }
+.ck-turn-count { margin: 0 0 .7rem; text-align: center; font: italic .92rem/1.3 var(--serif); color: var(--ink-2); }
+.ck-turn-row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.ck-turn-row a { display: flex; flex-direction: column; gap: .3rem; min-height: 68px; padding: .75rem .9rem; border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent); border-radius: 6px; color: var(--ink) !important; text-decoration: none !important; }
+.ck-turn-row .ck-turn-next { align-items: flex-end; text-align: right; background: var(--ink); border-color: var(--ink); color: var(--paper) !important; }
+.ck-turn-dir { font: 700 .74rem/1 var(--label); letter-spacing: .12em; text-transform: uppercase; color: var(--rust); }
+.ck-turn-next .ck-turn-dir { color: #e4c98f; }
+.ck-turn-what { font: 1rem/1.3 var(--serif); overflow-wrap: anywhere; }
+.ck-turn-hint { display: none; margin: .7rem 0 0; text-align: center; font-size: .8rem; color: var(--ink-2); }
+@media (hover: none) and (pointer: coarse) { .ck-turn-hint { display: block; } }
+/* The Stories strip carries its own arrows and the count, beside the story's name. */
+.ck-strip-turn { position: absolute; top: 0; right: clamp(4px, 2vw, 30px); height: 44px; display: flex; align-items: center; gap: .1rem; }
+.ck-strip-turn button { width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: #e4c98f; font: 1.75rem/1 var(--serif); cursor: pointer; }
+.ck-strip-turn button:hover { background: #ffffff1a; }
+.ck-strip-turn span { min-width: 2.6em; text-align: center; font: 600 .76rem/1 var(--label); color: #f7efdd; }
+.ck-paged .ck-stories summary { padding-right: 8.6rem; }
+@keyframes ck-in-next { from { opacity: .15; transform: translateX(32px); } to { opacity: 1; transform: none; } }
+@keyframes ck-in-prev { from { opacity: .15; transform: translateX(-32px); } to { opacity: 1; transform: none; } }
+.ck-in-next { animation: ck-in-next .22s ease-out; }
+.ck-in-prev { animation: ck-in-prev .22s ease-out; }
+@media print { .ck-mode, .ck-turn, .ck-strip-turn { display: none !important; } }
