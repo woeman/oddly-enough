@@ -36,7 +36,7 @@ class CedentFolio extends HTMLElement {
       '<div class="aa-panel" id="aaPanel" hidden><div class="aa-row aa-size" role="group" aria-label="Text size"><span>Text</span><button type="button" data-size="-1" aria-label="Smaller text">A−</button><button type="button" data-size="0">Reset</button><button type="button" data-size="1" aria-label="Larger text">A+</button></div></div>'+
       '<nav class="sec-pager" aria-label="Sections"><a href="'+(prev?route(prev.n):'#news')+'" aria-label="'+esc(prev?sectionName(prev):'News desk')+'">←</a><span><b>'+page.n+' / '+issue.pages.length+'</b> '+esc(sectionName(page))+'</span><a href="'+(next?route(next.n):'#news')+'" aria-label="'+esc(next?sectionName(next):'News desk')+'">→</a></nav>';
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=a60c205ba5'; // stamp:news-data
+    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=0b3695104b'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
     // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
     // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
