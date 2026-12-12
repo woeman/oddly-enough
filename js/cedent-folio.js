@@ -27,7 +27,7 @@ class CedentFolio extends HTMLElement {
     const sectionName = p => p.shortTitle || shortSections[p.n-1] || p.title;
     const links = issue.pages.map(p => '<a href="'+route(p.n)+'" '+(p.n===page.n?'aria-current="page"':'')+'>'+esc(sectionName(p))+'</a>').join("");
     const volumeOptions = archive.editions.map(e=>'<option value="'+esc(e.id)+'" '+(e.id===issue.id?'selected':'')+'>'+esc(e.no + " · " + (e.dateISO ? pickerDate.format(new Date(e.dateISO + "T00:00:00Z")) : e.date))+'</option>').join("");
-    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=1e9e650c55'; // stamp:news-data
+    const pressCSS = './data/cedent/press/'+issue.id+'.css?v=f31eff8e44'; // stamp:news-data
     const deskSpot = page.art?.desk ?? 'art/cedent/spot-'+spotNames[page.n-1]+'.webp';
     // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
     // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
