@@ -17,6 +17,8 @@ jobs:
         run: node tests/doomer-check.mjs
       - name: FRAMEWORKS readings
         run: node tests/news-frameworks-check.mjs
+      - name: Daily Cedent build (No. 6 rebuilt from its template, publishes nothing)
+        run: node tests/cedent-daily-check.mjs
       - name: Install a headless browser
         run: npm install --no-save --no-package-lock playwright@1 && npx playwright install --with-deps chromium
       - name: Smoke test every mode on phone and desktop

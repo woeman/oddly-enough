@@ -1,5 +1,7 @@
 # Cedent morning prompt: ChatGPT (the pictures)
 
+> **Replaced on 12 December 2026 by the daily Cedent:** [`docs/cedent-daily/README.md`](cedent-daily/README.md). Grok now writes JSON that the site builds and publishes by itself; this page is kept for the record.
+
 ChatGPT draws from Grok's edition, but it doesn't read Grok's file itself. Claude imports Grok's
 edition, then makes the brief:
 

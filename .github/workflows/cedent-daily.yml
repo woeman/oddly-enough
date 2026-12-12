@@ -1,0 +1,88 @@
+# The daily Cedent (tools/cedent-daily.mjs, docs/cedent-daily/README.md). Grok saves the day's words to a
+# grok/cedent-YYYY-MM-DD branch and ChatGPT saves the pictures to chatgpt/cedent-YYYY-MM-DD; this picks both
+# up, builds the edition, checks it and publishes it on main. It runs when either branch is pushed, when a
+# file lands in incoming/cedent/ on main (a web upload), and every half hour through the Sydney day as a
+# backstop. A day whose deliveries haven't changed since its last build is left alone.
+#
+# Run it by hand from the Actions tab: leave the date blank for today (Sydney), or tick "test only" to prove
+# the build in a throwaway copy of the site without publishing anything.
+name: Daily Cedent
+on:
+  push:
+    branches:
+      - "grok/cedent-*"
+      - "chatgpt/cedent-*"
+      - main
+    paths:
+      - "incoming/cedent/**"
+  schedule:
+    - cron: "5,35 18-23 * * *"
+    - cron: "5,35 0-12 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Day to build, YYYY-MM-DD (blank: today and anything newer waiting)"
+        required: false
+      test_only:
+        description: "Test only: build No. 6 and a made-up next day in a throwaway copy, publish nothing"
+        type: boolean
+        default: false
+      force:
+        description: "Rebuild even if nothing new arrived"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: cedent-daily
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Picture tools
+        run: npm install --no-save --no-package-lock sharp@0.33
+      - name: Test only
+        if: ${{ inputs.test_only }}
+        run: node tests/cedent-daily-check.mjs
+      - name: Collect today's deliveries from the grok/ and chatgpt/ branches
+        if: ${{ !inputs.test_only }}
+        run: node tools/cedent-daily.mjs collect
+      - name: Build
+        if: ${{ !inputs.test_only }}
+        env:
+          DAY: ${{ inputs.date }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          days="$DAY"
+          if [ -z "$days" ]; then days="$(node tools/cedent-daily.mjs dates)"; fi
+          if [ -z "$days" ]; then echo "Nothing waiting to build."; exit 0; fi
+          # A day that can't be published says why in incoming/cedent/<day>/REPORT.md; the others still go out.
+          for day in $days; do node tools/cedent-daily.mjs build "$day" $FORCE || echo "::warning::Cedent $day not published, see incoming/cedent/$day/REPORT.md"; done
+      - name: Check the result
+        if: ${{ !inputs.test_only }}
+        run: |
+          node tests/news-frameworks-check.mjs
+          node tools/stamp.mjs
+          node tools/stamp.mjs --refs
+      - name: Publish
+        if: ${{ !inputs.test_only }}
+        run: |
+          # Everything the build and the stamps changed, plus Grok's files and the report; ChatGPT's raw
+          # pictures stay on its branch (the site uses the converted copies in art/cedent/).
+          git add -A -- . ':!node_modules' ':!incoming'
+          for f in incoming/cedent/*/edition*.json incoming/cedent/*/fw-*.json incoming/cedent/*/REPORT.md incoming/cedent/*/.built; do
+            if [ -e "$f" ]; then git add -f "$f"; fi
+          done
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cedent: daily edition update"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

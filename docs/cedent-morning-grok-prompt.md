@@ -1,5 +1,7 @@
 # Cedent morning prompt: Grok (the words)
 
+> **Replaced on 12 December 2026 by the daily Cedent:** [`docs/cedent-daily/README.md`](cedent-daily/README.md). Grok now writes JSON that the site builds and publishes by itself; this page is kept for the record.
+
 Fill in the two blanks marked `{…}` and paste everything inside the box into Grok. The house rules
 come from `editorial/cedent-style.md` and `editorial/cedent-pipeline.md`; if those change, change
 this too.
