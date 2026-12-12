@@ -2,6 +2,12 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (evening): thinker portraits
+
+- ChatGPT's seven engraved portraits (branch `chatgpt/frameworks-portraits`, 800px PNGs) shrunk to 320px webp in `art/frameworks/thinkers/` and linked by `position.portrait` in `data/news/frameworks.json` (Prism only).
+- Desktop (1024px and up): the thinker card shows the round portrait in place of the emblem, and Meet the thinker opens with the portrait beside the takeaway. Phone layout unchanged: portraits are hidden there and, being lazy, not downloaded.
+- Market card pictures (`chatgpt/cedent-market-cards`) not landed yet.
+
 ## 12 December 2026 (evening, last): North in, all seven thinkers done
 
 - North primer added (Prism position 5), drafted with Grok and checked: Parliament's curbs dated to after the Glorious Revolution of 1688; the Black Death east and west line cut (that argument is better known from later writers); dashes out; Rise of the Western World credited to Robert Thomas too.
