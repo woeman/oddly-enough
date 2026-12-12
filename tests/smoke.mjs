@@ -104,6 +104,33 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await page.locator('#newsView .pi [data-point="0"]').first().click();
   fr = await rowsSeen();
   if (!fr.satire || fr.rows !== 3) problems.push(`${size} ${route}: Far left lacks the satire label or its three points`);
+  // Every Appearance palette, light and dark: the reading's points, concept and the thinker buttons stay readable.
+  route = "#news/frameworks/wall-street/prism";
+  await page.goto(base + route);
+  await page.locator("#newsView .fr-rows").waitFor();
+  for (const palette of ["teal", "cedent", "sepia", "dusk", "sage", "lamplight", "plum", "charcoal", "signal"]) {
+    const low = await page.evaluate(palette => {
+      document.documentElement.dataset.theme = palette;
+      const ctx = document.createElement("canvas").getContext("2d", {willReadFrequently: true});
+      const rgba = colour => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = "#000"; ctx.fillStyle = colour; ctx.fillRect(0, 0, 1, 1); return [...ctx.getImageData(0, 0, 1, 1).data]; };
+      const paint = colour => { ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = colour; ctx.fillRect(0, 0, 1, 1); return ctx.getImageData(0, 0, 1, 1).data[3]; };
+      const ground = el => {
+        for (let e = el; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (paint(c) > 128) return rgba(c); }
+        return rgba(getComputedStyle(document.documentElement).getPropertyValue("--ground").trim() || "#fff");
+      };
+      const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }).reduce((sum, v, i) => sum + v * [.2126, .7152, .0722][i], 0);
+      const ratio = (a, b) => (Math.max(lum(a), lum(b)) + .05) / (Math.min(lum(a), lum(b)) + .05);
+      const parts = {"a point": [".pf-reading .fr-rows p", 4.5], "the concept": [".pf-reading .fr-concept p:not(.fr-k)", 4.5], "the heading": [".pf-reading .pf-h", 4.5],
+        "a thinker button": ['.pi-thinkers button[aria-pressed="false"]', 4.5], "the pressed thinker": ['.pi-thinkers button[aria-pressed="true"]', 4.5], "a point label": [".pf-reading .fr-l", 3]};
+      return Object.entries(parts).flatMap(([name, [sel, want]]) => {
+        const el = document.querySelector("#newsView " + sel);
+        if (!el) return [];
+        const got = ratio(rgba(getComputedStyle(el).color), ground(el));
+        return got < want ? [`${name} ${got.toFixed(1)}:1`] : [];
+      });
+    }, palette);
+    if (low.length) problems.push(`${size} ${route} in ${palette}: too faint to read: ${low.join(", ")}`);
+  }
   // Comics: #comics opens on the All chip, and both All and Comics carry every poster among the strips.
   route = "#comics";
   await page.goto(base + route);
@@ -309,6 +336,27 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    // Market cards and the rate table open price charts; Inside Today is gone; quotes have rules between them.
+    const charts = await folio.evaluate(async el => {
+      const root = el.shadowRoot, cards = root.querySelectorAll(".ck-brief[data-market] > .ck-chart-open").length;
+      const rows = root.querySelectorAll(".ck-table .ck-chart-row").length;
+      root.querySelector('[data-market="sp500"] > .ck-chart-open')?.click();
+      for (let i = 0; i < 40 && !root.querySelector("dialog.ck-chart[open]"); i++) await new Promise(r => setTimeout(r, 100));
+      const box = root.querySelector("dialog.ck-chart[open]");
+      const result = {cards, rows, open: Boolean(box), drawn: Boolean(box?.querySelector(".ck-chart-line")), none: Boolean(box?.querySelector(".ck-chart-none")),
+        ranges: box?.querySelectorAll(".ck-chart-ranges button").length || 0, inside: [...root.querySelectorAll("h2")].some(h => /Inside Today/.test(h.textContent)),
+        ruled: [...root.querySelectorAll(".block-edition li")].filter(li => li.querySelector(":scope > q") && getComputedStyle(li).borderTopStyle === "solid").length};
+      box?.close();
+      return result;
+    });
+    if (charts.cards < 11 || charts.rows !== 2) problems.push(`${size} ${route}: expected chart buttons on every market card and both rate rows (cards ${charts.cards}, rows ${charts.rows})`);
+    if (!charts.open || !(charts.drawn ? charts.ranges === 4 : charts.none)) problems.push(`${size} ${route}: the S&P 500 chart did not open with its line and four spans (${JSON.stringify(charts)})`);
+    if (charts.inside) problems.push(`${size} ${route}: Inside Today is still on the page`);
+    if (charts.ruled < 8) problems.push(`${size} ${route}: the bond desk and lament quotes lack their dividing rules (${charts.ruled})`);
+    // The market cards share one Stories entry, so the contents stay short.
+    const markets = await folio.locator(".ck-stories-list > li.here a").evaluateAll(links => links.map(a => a.textContent.trim()));
+    if (markets.filter(name => name === "Markets overview").length !== 1 || markets.some(name => /^(S&P 500|Nasdaq|Gold|Bitcoin)\b/.test(name)))
+      problems.push(`${size} ${route}: the Stories list should hold one Markets overview entry, not one per market (${markets.length} entries)`);
     const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => (el.classList.contains("ck-front") ? "FRONT " : "") + el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
     const first = await shown();
     if (first.length !== 1 || !/^FRONT /.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the section's front page alone (${JSON.stringify(first)})`);
@@ -361,6 +409,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     route = "#news/cedent/no-6/2";
     await page.goto(base + route);
     await folio.locator(".folio-pager span").filter({hasText: "2 / 3"}).waitFor();
+    // The section heading's picture is not shown a second time in the section.
+    const repeats = await folio.evaluate(el => [...el.shadowRoot.querySelectorAll(".newsprint img")].filter(img => /p2-b0\.webp/.test(img.getAttribute("src") || "")).length);
+    if (repeats !== 1) problems.push(`${size} ${route}: the Penthouse heading picture shows ${repeats} times, want once`);
     const total = Number((await folio.locator(".ck-turn-count").textContent()).match(/of (\d+)/)[1]);
     for (let i = 1; i < total; i++) await folio.locator(".ck-turn-next").click();
     await folio.locator(".ck-turn-next").click();

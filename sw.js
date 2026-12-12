@@ -71,6 +71,7 @@ const SHELL_URLS = [
   "./art/pressman/pressman-192.png",
   "./art/pressman/pressman-48.png",
   "./js/cedent-folio.js?v=3e9fe42b8d",
+  "./js/cedent-charts.js?v=0",
   "./cedent-folio.css?v=ab625d2cd5",
   "./data/cedent/press/no-3.css?v=1f490f0549",
   "./cedent-blocks.css?v=b6114d256e",

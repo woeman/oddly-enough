@@ -590,3 +590,48 @@
  .ckf-briefs .ckf-featured { grid-row: span 2; }
  .ckf-sum { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 2rem; align-items: center; }
 }
+
+/* Price charts (js/cedent-charts.js). A market card stays clean: an invisible button covers it and opens the
+   chart; its picture and links sit above that button, so they still work. */
+.ck-brief[data-market] { position: relative; cursor: pointer; }
+.ck-brief[data-market] :is(a, img, button:not(.ck-chart-open)) { position: relative; z-index: 1; }
+.ck-chart-open { position: absolute; inset: 0; z-index: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.ck-chart-open:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.ck-brief[data-market]:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.ck-chart-row { position: static; display: inline-block; width: auto; margin-inline-start: .5em; padding: .1em .45em; border: 1px solid var(--hair);
+  border-radius: 2px; color: var(--ink); font: 700 .7rem/1.4 var(--label); letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; }
+.ck-chart-row:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+.ck-chart { width: min(94vw, 720px); max-width: none; padding: 0; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); }
+.ck-chart::backdrop { background: #0d1524b3; }
+.ck-chart-box { position: relative; padding: 1rem 1rem .8rem; --up: #1d7a45; --down: #b3392b; --trend: var(--up); }
+.ck-chart-box.is-down, .ck-chart-peek.is-down { --trend: var(--down); }
+.ck-chart-peek.is-up { --trend: #1d7a45; }
+.ck-chart-close { position: absolute; top: .3rem; right: .3rem; width: 44px; height: 44px; border: 0; background: none; color: var(--ink); font: 1.6rem/1 var(--serif); cursor: pointer; }
+.ck-chart-name { margin: 0 3rem 0 0; font: 700 .8rem/1.3 var(--label); letter-spacing: .08em; text-transform: uppercase; }
+.ck-chart-now { margin: .2rem 0 .6rem; font: 1rem/1.3 var(--serif); }
+.ck-chart-now b { font: 700 1.7rem/1.1 var(--display); margin-inline-end: .3rem; }
+.ck-chart-change { color: var(--trend); font-weight: 700; }
+.ck-chart-over { color: var(--ink-2, var(--ink)); font-style: italic; }
+.ck-chart-plot { position: relative; touch-action: pan-y; }
+.ck-chart-plot svg { display: block; width: 100%; height: clamp(180px, 42vw, 300px); overflow: visible; }
+.ck-chart-line { fill: none; stroke: var(--trend); stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ck-chart-area { fill: color-mix(in srgb, var(--trend) 14%, transparent); }
+.ck-chart-dot { fill: var(--trend); }
+.ck-chart-grid { stroke: var(--hair); stroke-width: 1; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
+.ck-chart-tick { fill: var(--ink-2, var(--ink)); font: 12px var(--label); }
+.ck-chart-cursor { stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ck-chart-read { position: absolute; top: 0; right: 0; margin: 0; padding: .15rem .4rem; background: var(--paper); border: 1px solid var(--hair); font: .8rem/1.3 var(--label); }
+.ck-chart-ranges { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: .7rem; }
+.ck-chart-ranges button { min-height: 44px; border: 1px solid var(--hair); border-radius: 2px; background: none; color: var(--ink); font: 700 .85rem/1.2 var(--label); cursor: pointer; }
+.ck-chart-ranges button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.ck-chart-ranges button:disabled { opacity: .4; cursor: default; }
+.ck-chart-source, .ck-chart-none { margin: .6rem 0 0; font: italic .8rem/1.4 var(--serif); color: var(--ink-2, var(--ink)); }
+.ck-chart-peek { position: absolute; z-index: 5; width: 240px; padding: .45rem .6rem .35rem; border: 1px solid var(--rule); background: var(--paper);
+  color: var(--ink); box-shadow: 0 6px 18px #0d152433; pointer-events: none; }
+.ck-chart-peek p { margin: 0 0 .25rem; font: .8rem/1.3 var(--label); }
+.ck-chart-peek svg { display: block; width: 100%; height: 60px; overflow: visible; }
+.ck-chart-peek .ck-chart-hint { margin: .25rem 0 0; font-style: italic; color: var(--ink-2, var(--ink)); }
+.folio { position: relative; }
+
+/* Overheard on the Bond Desk and the Lament: a fine rule between the quotes, so each voice reads on its own. */
+.block-edition li:has(> q) + li:has(> q) { border-top: 1px solid var(--hair); margin-top: .55em; padding-top: .55em; }
