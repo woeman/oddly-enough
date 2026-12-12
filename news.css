@@ -1442,3 +1442,21 @@ body.observatory[data-mode="news"]:has(cedent-folio) .observatory-mast{display:n
 #newsView .ced-body .ck-art:not(:has(.has-art)) { display: none; }
 #newsView .ced-body .ck-art figcaption { margin-top: .4rem; font: italic 14px/1.4 Georgia, serif; color: #c6d0c5; }
 #newsView .desk-front .news-teaser .lead-slot.has-art { margin-bottom: .75rem; border: 1px solid var(--news-line); }
+
+/* Meet the thinker: a Prism thinker's own long read, under the deep read */
+#newsView .fw-primer { grid-column: 1; margin-top: 1.4rem; border-top: 1px solid var(--news-line); padding-top: .9rem; }
+#newsView .fw-primer > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; }
+#newsView .fw-primer > summary::-webkit-details-marker { display: none; }
+#newsView .fw-primer > summary b { font: 700 1.25rem/1.2 Georgia, serif; }
+#newsView .fw-primer > summary > span:last-child { color: var(--news-muted); font: .8rem/1.3 ui-monospace, monospace; }
+#newsView .fw-primer > summary::after { content: "Open ▸"; margin-left: auto; color: var(--news-amber); font: 700 .74rem/1 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; }
+#newsView .fw-primer[open] > summary::after { content: "Close ▾"; }
+#newsView .fw-primer-body { margin-top: .8rem; }
+#newsView .fw-primer-body p { margin: 0 0 1rem; font: 1.04rem/1.7 Georgia, serif; max-width: 66ch; }
+#newsView .fw-primer-take { font-weight: 700 !important; border-left: 3px solid var(--news-amber); padding-left: .8rem; }
+#newsView .fw-primer-body h3 { margin: 1.3rem 0 .5rem; font: 700 .72rem/1.3 ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--news-amber); }
+#newsView .fw-primer-body dl { margin: 0; display: grid; gap: .7rem; max-width: 66ch; }
+#newsView .fw-primer-body dt { font: 700 .98rem/1.3 Georgia, serif; }
+#newsView .fw-primer-body dd { margin: .15rem 0 0; line-height: 1.5; }
+#newsView .fw-primer-body ul { margin: 0; padding-left: 1.1rem; }
+#newsView .fw-primer-by { color: var(--news-muted); font: italic .85rem/1.4 Georgia, serif !important; }

@@ -384,14 +384,14 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
   const card = i => brief(groups[i]) && !(groups[i][0][1].t === "h2" && ["k", "h3"].includes(groups[i + 1]?.[0][1].t));
   // A card shows a small picture beside its heading (tap it for the full picture), then its text,
   // so several cards fit on a phone screen.
-  const briefHTML = (group, small = true) => {
+  const briefHTML = (group, small = true, kind = "") => {
     const [artIndex] = group.find(([index]) => plates[index]) || [];
     let head = 0;
     while (head < group.length && ["k", "h2", "h4"].includes(group[head][1].t)) head++;
     if (!head) head = 1;
     const rest = artIndex === undefined ? plates : { ...plates, [artIndex]: null };
     const body = blockRunHTML(group.slice(head), rest);
-    return `<section class="ck-brief${small ? "" : " ck-wide"}${artIndex === undefined ? " ck-noart" : ""}"><div class="ck-brief-head">${artIndex === undefined ? "" : issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
+    return `<section class="ck-brief${small ? "" : " ck-wide"}${artIndex === undefined ? " ck-noart" : ""}"><div class="ck-brief-head">${artIndex === undefined ? (kind === "figures" && small ? '<span class="ck-slot ck-d" aria-hidden="true"></span>' : "") : issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
   };
   // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
   const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview && !plates[index].lead) &&
@@ -416,7 +416,7 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
       for (const [set, kind] of [[figures, "figures"], [others, "notes"]]) {
         // Full-width cards go after the small ones, so no row is left half empty before them.
         const ordered = [...set.filter(([, small]) => small), ...set.filter(([, small]) => !small)];
-        if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${ordered.map(([group, small]) => briefHTML(group, small)).join("")}</div>`;
+        if (set.length) html += `<div class="ck-briefs ck-briefs-${kind}">${ordered.map(([group, small]) => briefHTML(group, small, kind)).join("")}</div>`;
       }
       html += mail(groups.slice(i, j));
       i = j;

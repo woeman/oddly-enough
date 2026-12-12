@@ -54,8 +54,8 @@ and the front page and Colophon say once what is invented (see `editorial/cedent
 **Real figures.** Put ● (`<span class="real" title="Real figure, sourced">●</span>`) after a real,
 sourced figure. Anything invented is labelled as satire or sample.
 
-**Colophon (required, last thing on page 3):** a heading exactly `The Colophon`, a one-paragraph
-word from the Crown, a glossary of five to eight terms (`<dl>` of `<dt>` term and `<dd>`
+**Colophon (required, last thing on page 3):** a heading exactly `The Colophon`, three paragraphs
+(how the edition was made, what is invented, the edition in numbers), a glossary of every technical term the edition uses, at least 25, (`<dl>` of `<dt>` term and `<dd>`
 definition: accurate first, then super derisive), and the closing disclaimer paragraph. It is set as the edition's closing section
 and listed in the Stories menu.
 

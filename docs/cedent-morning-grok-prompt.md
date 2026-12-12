@@ -37,6 +37,8 @@ HOW MUCH (minimums; these are articles, not paragraphs)
 - Market board: at least 12 cards, each an <h2> with the name and ●, the price and change, then one line with the time it was taken, a linked source and what moved it. Cover S&P 500, Nasdaq, Dow, ASX 200, Nikkei, Hang Seng, FTSE 100, AUD/USD, gold, Brent, iron ore and the Australian 10-year yield; add the US 10-year, VIX and bitcoin when you find them. A price taken during trading says so. Leave out any you cannot confirm and say so in the Confessional; never fill a card with a guess.
 - At least four Overheard lines, four Battler's Lament lines (each a different suburb or town and job) and four Letters to the Crown, each letter with a Crown reply of two to four sentences whose facts are real and sourced.
 - The Closing Bell lists every figure on the board, plus the week's moves, bond yields and the dollar against yen, euro, pound and yuan (RBA 4pm rates).
+- The Nightcap (invented, labelled): 300 to 450 words. An opening line, an ART note, "The week in five lines" as an <h4 class="cross"> with five <li> each built on a real figure from today's edition, two or three paragraphs of the Crown's reflection on the week, "What the Crown will watch" as an <h4 class="cross"> with the coming dates, and a one-line sign-off.
+- The Colophon: three paragraphs and a glossary of at least 25 terms (see THE COLOPHON).
 
 FOR FRAMEWORKS (after the Colophon, in <section id="for-frameworks" hidden>; it is not printed in Cedent)
 - For each main story: an <h3> with the story's headline, then four takes as <p>: Far left (derisive), Centre-left (measured), Centre-right (measured), Far right (derisive), each ending "Reading: {thinker} ({dates}), {one line on the idea}". Thinkers' ideas are paraphrased, never quoted.
@@ -52,8 +54,8 @@ Where a picture goes, write an ART note: <!-- ART id="cedent-{NN}-short-name" si
 
 THE COLOPHON (last thing on page 3)
 - Heading exactly: The Colophon
-- One paragraph: a short word from the Crown, saying once what in this edition is invented.
-- A glossary (<dl>) of 5 to 8 terms from today's stories. Each definition is accurate first, so a reader learns what the term means, then super derisive and satirical in its last clause: aim at the jargon and the institutions, never at readers or private people. Example: "MYEFO: the Mid-Year Economic and Fiscal Outlook: the budget's December sequel, in which Treasury explains why May's numbers were wrong. Released when you are buying prawns, on purpose."
+- Three paragraphs: who Cedent is for and how today's edition was read and checked; what in this edition is invented, said once, and how the pictures are made; the edition in numbers (words, main stories, briefs, market cards, sources, ART notes).
+- A glossary (<dl>) of every technical term today's edition uses, at least 25, in alphabetical order. Each definition is accurate first, so a reader learns what the term means, then super derisive and satirical in its last clause: aim at the jargon and the institutions, never at readers or private people. Example: "MYEFO: the Mid-Year Economic and Fiscal Outlook: the budget's December sequel, in which Treasury explains why May's numbers were wrong. Released when you are buying prawns, on purpose."
 - The closing line: "Written with AI from the sources listed. Not financial advice."
 
 When done, reply with the file location (or the download), the word count of each main story, the number of market cards, briefs, Overheard lines, laments and letters, the number of ART notes, and anything you left out.

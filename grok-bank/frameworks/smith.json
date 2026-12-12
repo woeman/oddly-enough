@@ -1,0 +1,54 @@
+{
+  "name": "Adam Smith",
+  "school": "Classical economics",
+  "dates": "1723–1790",
+  "long_read": "Adam Smith saw markets as the place where people, following their own interest under clear rules, produce more than any planner could arrange. In The Wealth of Nations (1776) he argued that the wealth of a nation is not the gold in its vaults but the annual produce of its labour. Specialisation raises that produce: a pin factory divides the work into eighteen steps and multiplies output far beyond what one worker could manage alone. The limit on specialisation is the size of the market. Where people can trade freely, the division of labour spreads.\n\nSelf-interest is channelled by competition. A baker who charges too much loses customers to the baker next door. Smith used the phrase “invisible hand” once in the book, describing how a merchant who prefers to invest at home rather than abroad is led, without intending it, to support domestic industry. He did not claim that every self-interested act benefits society. He warned that merchants and manufacturers often try to restrict entry and raise prices. Competition, not goodwill, is what keeps them in check.\n\nMoney, for Smith, is a tool that eases exchange. It is not wealth itself. He criticised the mercantilist idea that a country grows richer by hoarding gold and silver through export surpluses. Real wealth is the goods and services people can consume. Banks and credit help, but they can also create instability if they expand too far.\n\nGovernment has three clear duties: defence of the realm, the administration of justice, and certain public works and institutions that private enterprise will not find profitable even though they benefit the whole society—roads, bridges, basic education for ordinary people. Beyond that, Smith favoured the “system of natural liberty”: people left free to choose their own occupations and investments, subject only to the laws of justice. He opposed most tariffs, bounties and exclusive privileges.\n\nCrises, in Smith’s view, often follow from bad policy or from sudden interruptions in credit. He lived through the failure of the Ayr Bank in 1772, which showed how a private bank’s over-expansion could threaten the wider system. He thought a well-run banking system and the ordinary process of competition would correct most excesses without constant state direction.\n\nToday the same logic appears in debates over trade, regulation and public infrastructure. Specialisation across borders has raised living standards for hundreds of millions of people. At the same time, Smith’s warning about concentrated business interests seeking protection remains relevant whenever large firms lobby for barriers that raise prices for everyone else. His limited list of government functions is still the starting point for arguments about what the state should and should not try to do.\n\nIn Smith's own time the pin factory was a concrete illustration. One worker drawing wire, another straightening it, a third cutting, and so on through eighteen operations, could produce tens of thousands of pins a day where a single person could make only a few. The same principle applied to agriculture, shipping and the growing trade with the colonies. Larger markets made deeper specialisation worthwhile. The Navigation Acts and other mercantilist rules limited those markets and, in Smith's view, slowed the growth of real wealth.\n\nHe distinguished market price from natural price. Market price rises or falls with immediate supply and demand. Natural price is the sum of the ordinary rates of wages, profit and rent that must be paid to bring the good to market in the long run. Competition tends to pull market prices toward natural prices. When profits in one trade are unusually high, capital and labour move in; when they are low, they leave. This movement does not require a central authority.\n\nSmith was careful about money. He accepted that a stable currency and a reliable banking system help commerce. He also noted the risks. The Ayr Bank's failure in 1772, after rapid expansion of credit, showed how private over-issue could damage confidence across the system. He favoured rules that kept banks from expanding too freely, but he did not want the state to set prices or choose which industries should grow.\n\nOn government spending he was specific. Defence requires a standing army once war becomes a matter of professional skill rather than citizen militia. Justice requires courts that are independent of the parties before them. Public works—roads, canals, harbours—can raise the productivity of the whole economy even when no private investor will build them at a profit. Education, especially for the children of the poor, falls in the same category. Beyond these, subsidies and monopolies tend to raise prices and reduce the total produce.\n\nContemporary examples follow the same pattern. Global supply chains are an extension of the division of labour across borders. When a single firm or a small group of firms obtains exclusive rights—through patents that are too broad, or through regulations that raise rivals' costs—the competitive check weakens and prices can stay high. Smith's list of legitimate government functions is still used as a benchmark when people argue about infrastructure investment or about the proper scope of industrial policy.\n\nHe did not expect markets to be perfect. He expected them, under clear rules and open competition, to correct most errors more quickly than a government that tries to direct every investment. That expectation remains the core of the classical case for limited state intervention in the ordinary course of trade.",
+  "takeaway": "Markets guided by competition and clear rules of justice raise a nation’s productive capacity more reliably than detailed state direction.",
+  "concepts": [
+    {
+      "name": "Division of labour",
+      "definition": "Breaking production into specialised tasks raises output far beyond what one person can achieve alone.",
+      "source": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    },
+    {
+      "name": "Invisible hand",
+      "definition": "Individuals pursuing their own gain can promote an end that was no part of their intention when competition is present.",
+      "source": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    },
+    {
+      "name": "Natural price",
+      "definition": "The price that covers the ordinary wages, profit and rent needed to bring a good to market over the long run.",
+      "source": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    },
+    {
+      "name": "Mercantile system",
+      "definition": "The policy of seeking national wealth through export surpluses and restrictions on imports, which Smith argued mistakes gold for real wealth.",
+      "source": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    },
+    {
+      "name": "System of natural liberty",
+      "definition": "The arrangement in which people are free to pursue their own interest under the laws of justice, with government limited to defence, justice and certain public works.",
+      "source": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    }
+  ],
+  "how_they_read_markets": "Smith would look first at whether prices are moving toward the long-run costs of production. A sharp rise in oil would signal either a real shortage or a temporary interruption; he would expect new supply or reduced use to bring the price back unless government barriers prevented it. Rising share prices in a few firms would raise the question of whether competition is still open or whether those firms have secured privileges. Currency moves would matter mainly as they affect the ease of trade. Interest rates would be read as the price of borrowing for productive investment. Overall he would ask whether the week’s movements reflect ordinary adjustments of supply and demand or the effects of restricted entry and special favours.",
+  "further_reading": [
+    {
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "year": 1776
+    },
+    {
+      "title": "The Theory of Moral Sentiments",
+      "year": 1759
+    },
+    {
+      "title": "Lectures on Jurisprudence",
+      "year": 1762
+    }
+  ]
+}

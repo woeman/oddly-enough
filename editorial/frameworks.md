@@ -80,7 +80,7 @@ Each lens entry also carries:
 
 - `fit`: `{"level": "blazing" | "smouldering" | "frosted", "reason": "one sentence"}`. Blazing means the lens explains the story; Smouldering means it adds something secondary; Frosted means it barely applies. The page opens on the best-fitting lens and dims Frosted ones.
 - `takeaway`: two or three sentences that settle what the lens shows. Shown at the end of the deep read.
-- `deep`: `{"<position>": ["para", …]}` with two to four paragraphs for every position. This is the cracking-read layer: real ideas, origins and the story's facts together.
+- `deep`: `{"<position>": ["para", …]}` with two to four paragraphs (170 to 280 words in all) for every position, required: a position without one shows "still being written". This is the cracking-read layer: real ideas, origins and the story's facts together.
 - `sources` (optional): `[{"label": "…", "url": "https://…", "note": "…"}]`. The Cedent story link is added automatically.
 
 Inside any reading, `{{concept-id}}` or `{{concept-id|shown text}}` marks a concept. The id must exist in `data/news/concepts.json` with `name`, `gist`, `who`, `work` and `year`; the validator rejects unknown ids. Add a concept only when its origin can be named accurately.
@@ -89,7 +89,7 @@ Story-level `tldr`: `{"line": "one or two sentences, under 140 characters", "ver
 
 Prism also takes `cards`: `{"<thinker>": {"verdict": "one or two words", "watch": "the next thing they'd look at", "spar": "<another Prism thinker>"}}`. These appear under the thinker card.
 
-Prism and Ethos position metadata (school, emblem, key idea, and for Ethos a sourced quote) lives in `frameworks.json`, as do each framework's `how` and `use` notes for the small info toggle.
+Prism and Ethos position metadata (school, emblem, key idea, and for Ethos a sourced quote) lives in `frameworks.json`. A Prism thinker may also carry `primer`, shown as "Meet the thinker" under every deep read for that thinker: `{"read": ["para", …], "takeaway", "markets": "how they would read a week of markets", "concepts": [{"name", "gist", "work", "year"}], "reading": [{"title", "year"}], "by"}`. Grok drafts these into `grok-bank/frameworks/<slug>.json` (fields name, school, dates, long_read, takeaway, concepts, how_they_read_markets, further_reading); check the facts and dates, cut repeats, take out dashes, then copy them in. Smith and Hayek are in; Marx, Keynes, Friedman, North and Buchanan are still to come. Thinkers with no Prism position (Veblen so far) stay in `grok-bank/` for later. Each framework's `how` and `use` notes for the small info toggle are there too.
 
 Interim items (`data/news/interim.json`) keep their single `frameworks: [{name, reading}]` list. `editorial/interim-grok.md` covers the morning desk handoff.
 

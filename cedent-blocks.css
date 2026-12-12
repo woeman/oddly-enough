@@ -453,3 +453,22 @@
  .ck-pair > .ck-story:last-child:nth-child(odd) { grid-column: 1 / -1; }
  .ck-pair .ck-body .edition-plate.ck-d.spot { width: 36%; max-width: 11rem; }
 }
+
+/* Desktop only: the market board as one grid. Every card has the same picture slot (an empty frame until its
+   engraving is drawn), and the name, figure and note all start on the same line to its right. */
+@media (min-width: 1024px) {
+ .ck-briefs-figures { row-gap: 0; align-items: stretch; }
+ .ck-briefs-figures .ck-brief:not(.ck-wide),
+ .ck-briefs-figures .ck-brief.ck-noart:not(.ck-wide) { display: grid; grid-template-columns: 96px minmax(0,1fr); grid-template-rows: auto 1fr; column-gap: 1.1rem; align-content: start; }
+ .ck-briefs-figures .ck-brief:not(.ck-wide) .ck-brief-head { display: contents; }
+ .ck-briefs-figures .ck-brief:not(.ck-wide) .ck-brief-head > :is(.edition-plate, .ck-slot) { grid-column: 1; grid-row: 1 / span 2; float: none; margin: .15rem 0 0; align-self: start; }
+ .ck-briefs-figures .ck-brief:not(.ck-wide) :is(.ck-brief-title, .ck-brief-rest) { grid-column: 2; min-width: 0; }
+ .ck-briefs-figures .ck-brief-head .edition-plate img { width: 96px; height: 96px; }
+ .ck-slot { display: block; width: 96px; height: 96px; box-sizing: border-box; border: 1px solid var(--ink); outline: 1px solid var(--hair); outline-offset: -5px; opacity: .55;
+   background: repeating-linear-gradient(135deg, transparent 0 7px, color-mix(in srgb, var(--ink) 9%, transparent) 7px 8px); }
+ .ck-briefs-figures .ck-brief-title :is(h2,h4) { font-size: 1.22rem; line-height: 1.2; margin: 0 0 .15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+ .ck-briefs-figures .ck-brief-title .ck-sub { display: inline; font-size: .8em; font-weight: 400; font-style: italic; }
+ .ck-briefs-figures .ck-brief-rest { margin-top: 0; }
+ .ck-briefs-figures .ck-brief .ck-s { font-size: 1.35rem; margin: 0 0 .3rem; white-space: nowrap; }
+ .ck-briefs-figures .ck-brief p:not(.ck-s) { font-size: .93rem; line-height: 1.45; }
+}
