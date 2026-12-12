@@ -1,11 +1,13 @@
 # Price history for Cedent's market charts (tools/cedent-markets.mjs): refreshed every weekday after
-# the US close, and whenever the tool itself changes on a branch, so a pull request carries fresh data.
+# the US close, and whenever the tool itself changes on main. It never runs on other branches, because its
+# own commit there would sit at the head of a pull request and hold that pull request's checks.
 name: Market history
 on:
   schedule:
     - cron: "30 22 * * 1-5"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - tools/cedent-markets.mjs
       - .github/workflows/markets.yml
