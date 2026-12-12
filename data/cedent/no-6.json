@@ -442,33 +442,94 @@
     }
    ],
    "plates": {
-    "17": {
-     "src": "art/cedent/lead-bank/lead-gold-commodities.webp",
-     "width": 1280,
-     "height": 720,
-     "alt": "Engraved ink illustration: miners haul a giant glowing gold nugget up a rocky mountain track with ropes and timber levers.",
-     "lead": true
+    "1": {
+     "src": "art/cedent/no-6/p1-b1.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crowned monarch on a lion-armed throne reads a long proclamation, an oil barrel tipped over and a computer chip propped against the throne."
     },
-    "27": {
-     "src": "art/cedent/lead-bank/lead-markets-crash.webp",
-     "width": 1280,
-     "height": 720,
-     "alt": "Engraved ink illustration: traders in top hats tumble down a grand marble staircase in a storm of loose papers and banknotes.",
-     "lead": true
+    "9": {
+     "src": "art/cedent/no-6/p1-b9.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A cracked oil barrel spills onto ticker tape while workmen on scaffolding patch a giant computer chip and a small crown watches through a spyglass.",
+     "wide": true
     },
-    "37": {
-     "src": "art/cedent/lead-bank/lead-cyber-attack.webp",
-     "width": 1280,
-     "height": 720,
-     "alt": "Engraved ink illustration: clerks scramble up ladders around a towering filing cabinet in a vaulted hall as drawers fly open and papers scatter.",
-     "lead": true
+    "20": {
+     "src": "art/cedent/no-6/p1-b20.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "An oil barrel rolls downhill spilling crude, a domed legislature on the hill behind, while a small crown watches from a safe rock.",
+     "wide": true
     },
-    "47": {
-     "src": "art/cedent/lead-bank/lead-rates-rise.webp",
-     "width": 1280,
-     "height": 720,
-     "alt": "Engraved ink illustration: robed officials strain to turn a giant iron wheel among huge gears while a crowd below looks on.",
-     "lead": true
+    "30": {
+     "src": "art/cedent/no-6/p1-b30.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A kangaroo in a waistcoat studies a falling chart on an easel while a crown points across the sea to a skyline of towers.",
+     "wide": true
+    },
+    "40": {
+     "src": "art/cedent/no-6/p1-b40.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A full supermarket trolley locked with a giant padlock while a crown unrolls a list that runs away across the ground.",
+     "wide": true
+    },
+    "50": {
+     "src": "art/cedent/no-6/p1-b50.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A raised hand comes out of a marble temple stacked with coins while a crown checks a wall calendar with one date circled.",
+     "wide": true
+    },
+    "60": {
+     "src": "art/cedent/no-6/p1-b60.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Two invented bond traders in bowler hats whisper behind a giant open ledger."
+    },
+    "64": {
+     "src": "art/cedent/no-6/p1-b64.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A stately old steam locomotive inching along a level track."
+    },
+    "67": {
+     "src": "art/cedent/no-6/p1-b67.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A kangaroo in a waistcoat tumbles down a short flight of stone steps."
+    },
+    "70": {
+     "src": "art/cedent/no-6/p1-b70.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A small coin with a kangaroo is lifted high on a seesaw by a heavier coin with an eagle."
+    },
+    "73": {
+     "src": "art/cedent/no-6/p1-b73.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "An oil barrel faints onto a chaise longue, hand to its brow."
+    },
+    "79": {
+     "src": "art/cedent/no-6/p1-b79.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A nurse with shopping bags smiles up at a petrol pump's dial."
+    },
+    "82": {
+     "src": "art/cedent/no-6/p1-b82.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "An angry gavel hovers over a long to-do scroll with every box unticked."
+    },
+    "85": {
+     "src": "art/cedent/no-6/p1-b85.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crown at a writing desk, quill in hand, buried in sealed envelopes."
     }
    }
   },
@@ -691,7 +752,72 @@
      "x": "<b>Sources</b><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>; <a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>; <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>"
     }
    ],
-   "plates": {}
+   "plates": {
+    "0": {
+     "src": "art/cedent/no-6/p2-b0.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A glass penthouse sits on a tower of bound insurance ledgers, a padlocked cabinet in its corner."
+    },
+    "6": {
+     "src": "art/cedent/no-6/p2-b6.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A tiered cake of bound ledgers with a crown on top, a crack in the bottom layer and a padlock on its side.",
+     "wide": true
+    },
+    "20": {
+     "src": "art/cedent/no-6/p2-b20.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A pie on a stand cut into a large slice marked CLAIMS and a smaller one marked EXPENSES, a crown guarding the thin wedge left over."
+    },
+    "21": {
+     "src": "art/cedent/no-6/p2-b21.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A shopkeeper at a counter with a brass bell and a clipboard of pinned notes."
+    },
+    "26": {
+     "src": "art/cedent/no-6/p2-b26.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A shopfront shuttered with a chain and padlock, and a roast chicken under a glass dome holding a thermometer."
+    },
+    "29": {
+     "src": "art/cedent/no-6/p2-b29.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A tradie's apron with a padlock on its pocket hangs beside a sausage on a fork."
+    },
+    "32": {
+     "src": "art/cedent/no-6/p2-b32.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A red post box with a padlock on its slot, letters spilling out of the back."
+    },
+    "35": {
+     "src": "art/cedent/no-6/p2-b35.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A grand government doorway left ajar, a crown peering in through the gap."
+    },
+    "38": {
+     "src": "art/cedent/no-6/p2-b38.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Nine boats sinking in rows, and two small boats afloat carrying a light bulb and a loaf of bread."
+    },
+    "41": {
+     "src": "art/cedent/no-6/p2-b41.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A computer chip in a dressing gown and slippers climbs back up a staircase with a cup of coffee."
+    }
+   },
+   "art": {
+    "desk": "art/cedent/no-6/p2-b0.webp"
+   }
   },
   {
    "n": 3,
@@ -916,7 +1042,35 @@
      "x": "<h2>The Colophon <span>a short word from the page, and a glossary</span></h2> <p style=\"margin-bottom:var(--s3)\">The Crown supplied the facts and the jokes, and left fourteen notes for the engraver. Invented in this edition are the letters, the overheard lines, the worked loss-ratio example and the Nightcap; the ideologies argue it out in Frameworks.</p> <dl><div><dt>Loss ratio</dt><dd>Claims incurred divided by premium earned: in the Crown’s invented example, 70%. Below 100% the insurer keeps some of your money; above it, it discovers the phrase “unprecedented event”.</dd></div><div><dt>Combined ratio</dt><dd>The loss ratio plus the expense ratio: in the invented example, 90%. Under 100% is an underwriting profit, celebrated in Bermuda with the solemnity of men returning one sock.</dd></div><div><dt>Attachment point</dt><dd>The size of loss at which a reinsurance layer starts to pay. Set high enough, it is a promise to help that is never asked for, which is the reinsurer’s favourite kind.</dd></div><div><dt>Cyber insurance</dt><dd>Cover for when the computers stop or the data walks out. Less than 1% of cyber risk is insured, says one reinsurer, so the rest is self-insured by people who did not know they had a policy.</dd></div><div><dt>Brent</dt><dd>The benchmark price for North Sea crude, and so for much of the world’s oil. It rises on wars, falls on votes, and is reported to two decimal places as if anyone knew.</dd></div><div><dt>Federal funds rate</dt><dd>The overnight rate US banks charge each other, which the Fed now targets at 4–4.25%. Raised to cool prices, described by the people raising it as “restrictive”, and by the people paying it in other words.</dd></div></dl> <p class=\"colophon\">Written with AI from the sources listed. Not financial advice.</p>"
     }
    ],
-   "plates": {}
+   "plates": {
+    "0": {
+     "src": "art/cedent/no-6/p3-b0.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crown rings a large brass bell at dusk."
+    },
+    "3": {
+     "src": "art/cedent/no-6/p3-b3.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crown reads a newspaper in a leather armchair, surrounded by stacks of papers."
+    },
+    "27": {
+     "src": "art/cedent/no-6/p3-b27.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A sleepy crown rests on folded newspapers beside a brandy glass and a low candle."
+    },
+    "29": {
+     "src": "art/cedent/no-6/p3-b29.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "An inkwell, a quill and a closed book with a crown-shaped bookmark."
+    }
+   },
+   "art": {
+    "desk": "art/cedent/no-6/p3-b0.webp"
+   }
   }
  ]
 }
