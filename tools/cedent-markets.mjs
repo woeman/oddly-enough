@@ -54,9 +54,9 @@ async function yahoo(symbol) {
   return times.map((t, i) => [day(t * 1000 + offset), closes[i]]).filter(([, v]) => Number.isFinite(v));
 }
 
-// The RBA's own table F1.1 (money market rates): the cash rate target is the column of that name.
+// The RBA's own daily table F1 (money market rates): the cash rate target is the column of that name.
 async function rba() {
-  const response = await fetch("https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv", {headers: AGENT});
+  const response = await fetch("https://www.rba.gov.au/statistics/tables/csv/f1-data.csv", {headers: AGENT});
   if (!response.ok) throw new Error(`RBA ${response.status}`);
   const rows = (await response.text()).replace(/^\uFEFF/, "").split(/\r?\n/).map(line => line.split(",").map(cell => cell.replace(/^"|"$/g, "").trim()));
   const title = rows.find(row => /^title$/i.test(row[0])) || [];
