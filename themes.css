@@ -39,6 +39,27 @@ html[data-theme="charcoal"] {
   --ui-ink:#ecebe7; --ui-muted:#c0bfba; --ui-accent:#9fc3e4; --ui-on-accent:#16202a;
   --binding:#2e3237; --chart-grid:#6e737a; --ui-scheme:dark; --chart-secondary:#e2b874;
 }
+/* Soft palettes: none uses bright white paper, and the warm dark is gentler than charcoal. */
+html[data-theme="sepia"] {
+  --ground:#e2d3b7; --ui-panel:#eee1c7; --ui-raised:#dfcfb1;
+  --ui-ink:#3b2d20; --ui-muted:#645340; --ui-accent:#784823; --ui-on-accent:#f6ead2;
+  --binding:#5a3f28; --binding-ink:#f6e6c8; --chart-grid:#ad9a7c; --chart-secondary:#3f6676;
+}
+html[data-theme="dusk"] {
+  --ground:#c9cfd6; --ui-panel:#dce1e6; --ui-raised:#cbd2da;
+  --ui-ink:#232e3b; --ui-muted:#495565; --ui-accent:#34547a; --ui-on-accent:#eef2f6;
+  --binding:#2f4259; --chart-grid:#8f9aa6; --chart-secondary:#93503f;
+}
+html[data-theme="sage"] {
+  --ground:#d3dac8; --ui-panel:#e3e8d9; --ui-raised:#d0d9c3;
+  --ui-ink:#29352a; --ui-muted:#4f5d4d; --ui-accent:#44633d; --ui-on-accent:#f1f4ea;
+  --binding:#344a33; --chart-grid:#98a58f; --chart-secondary:#8a5636;
+}
+html[data-theme="lamplight"] {
+  --ground:#2e2925; --ui-panel:#39322d; --ui-raised:#463e37;
+  --ui-ink:#e2d7c5; --ui-muted:#b8ac9a; --ui-accent:#dcb27a; --ui-on-accent:#2c2119;
+  --binding:#3e342c; --chart-grid:#7d7265; --ui-scheme:dark; --chart-secondary:#9cc0cc;
+}
 html[data-cover="cedent"] {
   --jacket:url("./art/observatory/ring-sea.webp");
   --header-focus:56%; --slim-focus:59%;
@@ -366,14 +387,14 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
 
 /* Dark reading palettes: Frameworks was drawn for paper, so its inks follow the palette instead. */
 @media screen {
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] {
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] {
     --news-amber:var(--ui-accent);
     --pf-ink:var(--ui-ink); --pf-ink-2:var(--ui-muted); --pf-cream:var(--ui-panel); --pf-card:var(--ui-panel);
     --pf-rule:color-mix(in srgb,var(--ui-ink) 26%,var(--ground)); --pf-label:var(--ui-accent);
     --pf-brass:#d9b56a; --pf-brass-lt:#f0d79f; --pf-maroon:#f2a59f;
     --fit-hot:#e0a878; --fit-warm:#cdbfa8; --fit-cold:#9cc0d4;
   }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
 }

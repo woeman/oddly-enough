@@ -3,7 +3,7 @@
   'use strict';
   const covers = {cedent:'Cedent Blue', fire:'Matchbox'};
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};
-  const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', plum:'Midnight plum', charcoal:'Charcoal (dark mode)'};
+  const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', sepia:'Sepia & parchment', dusk:'Dusk blue-grey', sage:'Soft sage', lamplight:'Lamplight (soft dark)', plum:'Midnight plum', charcoal:'Charcoal (dark mode)'};
   const sectionPalettes = {today:'brass', comics:'terracotta', news:'cedent', uplink:'signal', yohaku:'teal', doomer:'plum', 'thicker-papers':'archive'};
   const chartRoles = {primary:'First series', secondary:'Second series', paper:'Chart paper', labels:'Labels', grid:'Gridlines'};
   const scopes = {
