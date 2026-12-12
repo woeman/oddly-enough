@@ -4,7 +4,7 @@
   // Mastheads. The two painted plates keep their pictures; the rest are set in type and take their
   // colours from the reading palette. A type masthead can later carry a drawn wordmark: put its path
   // in wordmarkArt and the picture replaces the lettering (the lettering stays for the layout).
-  const covers = {cedent:'Observatory planet', fire:'Matchbox', broadsheet:'Broadsheet', atelier:'Atelier', marquee:'Marquee', bureau:'Bureau'};
+  const covers = {cedent:'Cedent Blue', fire:'Matchbox', broadsheet:'Broadsheet', atelier:'Atelier', marquee:'Marquee', bureau:'Bureau'};
   const typeCovers = new Set(['broadsheet','atelier','marquee','bureau']);
   const wordmarkArt = {broadsheet:'', atelier:'', marquee:'', bureau:''};
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};

@@ -374,13 +374,23 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await picker.getByText("Masthead", {exact:true}).click();
   const backdropSelect = picker.locator('[name="backdrop"]');
   const coverSelect = picker.locator('[name="cover"]');
-  if ((await coverSelect.locator("option").allTextContents()).join("/") !== "Cedent Blue/Matchbox" ||
+  if ((await coverSelect.locator("option").allTextContents()).join("/") !== "Cedent Blue/Matchbox/Broadsheet/Atelier/Marquee/Bureau" ||
       (await backdropSelect.locator("option").allTextContents()).join("/") !== "Soft paper/Rolling Magma")
     problems.push(size + ": wrong masthead or backdrop choices");
   await coverSelect.selectOption("cedent");
   await expectAppearance("cedent","magma");
   await backdropSelect.selectOption("paper");
   await expectAppearance("cedent","paper");
+  await coverSelect.selectOption("fire");
+  await expectAppearance("fire","paper");
+  // Type-set mastheads swap the painted plate for lettering.
+  await coverSelect.selectOption("marquee");
+  await expectAppearance("marquee","paper");
+  const typeMast = await page.evaluate(() => [document.documentElement.dataset.mastKind,
+    getComputedStyle(document.querySelector(".observatory-mast .type-mark")).display,
+    getComputedStyle(document.querySelector(".observatory-mast .cedent-wordmark")).display]);
+  if (typeMast[0] !== "type" || typeMast[1] === "none" || typeMast[2] !== "none")
+    problems.push(size + ": type masthead not shown " + typeMast);
   await coverSelect.selectOption("fire");
   await expectAppearance("fire","paper");
   await backdropSelect.selectOption("magma");
