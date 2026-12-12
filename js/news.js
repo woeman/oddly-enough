@@ -3,7 +3,7 @@
 import {renderFolio} from "./cedent-folio.js?v=3e9fe42b8d";
 
 import {issuePictures, pictureCardHTML, setupPictureCard} from "./cedent-pictures.js?v=b8268fa5bd";
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=eef9b7c0eb";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=16c7996f1c";
 
 const cache = new Map();
 const requests = new WeakMap();
@@ -50,7 +50,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=dfaf49bbb7`, {cache: "no-cache"}).then(response => { // stamp:news-data
+    cache.set(path, fetch(`${path}?v=1f490f0549`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
