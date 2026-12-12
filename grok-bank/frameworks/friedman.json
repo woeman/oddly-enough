@@ -1,54 +1,20 @@
 {
   "name": "Milton Friedman",
-  "school": "Chicago School / Monetarism",
+  "school": "Monetarist / Chicago School",
   "dates": "1912–2006",
-  "long_read": "Milton Friedman treated markets as the most effective mechanism for coordinating economic activity and for protecting individual freedom. In Capitalism and Freedom (1962) he argued that competitive capitalism is a necessary condition for political freedom. Voluntary exchange allows people to pursue their own ends without requiring agreement on values. Government, by contrast, concentrates power. When it directs production or redistributes income it must override individual choices. Friedman accepted a limited role for the state—defence, the enforcement of contracts, and the provision of a stable monetary framework—but he opposed most forms of detailed intervention. He pointed to price controls, occupational licensing and trade barriers as examples of policies that reduce both efficiency and liberty.\n\nOn money Friedman revived and restated the quantity theory. Inflation, he maintained, is always and everywhere a monetary phenomenon. Sustained rises in the price level occur when the money supply grows faster than output. In A Monetary History of the United States, 1867–1960 (1963), written with Anna Schwartz, he documented the relationship between money and economic activity over nearly a century. The most important episode was the Great Depression. Friedman and Schwartz argued that the Federal Reserve allowed the money supply to contract sharply after 1929, turning what might have been a serious recession into a prolonged catastrophe. The failure was one of policy, not of the market. Later he recommended a steady, pre-announced rate of monetary growth as a way to avoid both inflation and deflation.\n\nFriedman was sceptical of discretionary fiscal policy. He argued that the lags in recognising a problem, deciding on a response and implementing it are long and variable. By the time spending or tax changes take effect the economy may already have turned. He preferred rules to discretion. In monetary policy this meant a constant growth rate for the money supply; in fiscal policy it meant resisting the temptation to fine-tune. He also developed the permanent-income hypothesis in A Theory of the Consumption Function (1957). Households base consumption on expected long-run income rather than on current income alone. Temporary tax cuts or transfers therefore have smaller effects on spending than a simple Keynesian multiplier would predict.\n\nCrises, in Friedman’s reading, are often the result of monetary mismanagement. The depression of the 1930s, the inflation of the 1970s, and later episodes of instability could be traced to sharp changes in the growth of money. He did not deny that real shocks occur, but he maintained that stable monetary growth would prevent those shocks from being amplified into large fluctuations in output and prices. In Free to Choose (1980), written with Rose Friedman, he applied the same framework to a wider range of policy questions, arguing that market arrangements generally outperform government programmes in education, housing and welfare.\n\nFriedman’s framework remains influential among those who emphasise monetary rules, the limits of discretionary policy and the connection between economic and political freedom. Critics argue that he understated the role of financial instability and of demand shortfalls that are not primarily monetary. Supporters reply that the historical record shows repeated failures of activist policy and that stable rules reduce uncertainty. The central texts are Capitalism and Freedom (1962), A Monetary History of the United States (1963) and A Theory of the Consumption Function (1957).",
-  "takeaway": "Stable monetary growth and competitive markets are the best safeguards against both inflation and depression; detailed government intervention tends to reduce both efficiency and freedom.",
+  "long_read": "Milton Friedman revived and refined the quantity theory of money, arguing that inflation is always and everywhere a monetary phenomenon in the long run. In A Monetary History of the United States, 1867–1960 (with Anna Schwartz, 1963) he showed that major contractions in the money supply, particularly the one that accompanied the banking failures of 1930–1933, turned an ordinary recession into the Great Depression. The Federal Reserve, he concluded, had failed to act as lender of last resort and had allowed the stock of money to fall by roughly a third.\n\nMarkets, in Friedman’s account, are generally efficient at allocating resources when left free of discretionary interference. Prices and wages adjust, though not instantaneously. The demand for real money balances is a stable function of permanent income and the opportunity cost of holding money. Permanent income—the expected long-run average of income—determines consumption more reliably than current measured income. Temporary tax cuts or transfers therefore have smaller effects on spending than Keynesian models predicted, because households treat them as transitory.\n\nMoney matters primarily for nominal magnitudes. In the short run an unexpected increase in the money supply can raise output and reduce unemployment. In the long run the economy returns to the natural rate of unemployment, determined by labour-market frictions, demographics and institutions, while the price level rises. There is no stable trade-off between inflation and unemployment. Attempts to hold unemployment below the natural rate produce accelerating inflation. This was the core of Friedman’s 1968 presidential address to the American Economic Association and of his critique of the Phillips curve.\n\nGovernment, Friedman argued, should provide a stable monetary framework rather than fine-tune demand. He favoured a rule in which the money supply grows at a steady rate roughly equal to the long-run growth of real output. Discretionary fiscal and monetary policy, he claimed, usually arrives too late and too strongly, amplifying rather than damping cycles. He supported floating exchange rates, opposed wage and price controls, and argued that many regulations (occupational licensing, rent control) reduce efficiency and harm the groups they are intended to protect. The inflation of the 1970s in the United States and Britain, and the subsequent disinflations under Volcker and Thatcher, were widely read as confirmation that sustained money-supply growth determines the inflation rate.\n\nCrises, in this framework, are often the result of monetary mismanagement. The Great Depression was a monetary collapse, not a failure of free markets. Banking panics reduce the money multiplier; if the central bank does not offset the contraction, spending and prices fall. A modern reader can apply the same lens to episodes in which rapid money growth preceded high inflation (Latin America in the 1980s, Zimbabwe in the 2000s) or in which sharp monetary contractions accompanied deep recessions. Friedman did not claim that money is the only thing that matters, only that large, sustained changes in the quantity of money dominate the behaviour of nominal income and prices.",
+  "takeaway": "Inflation is a monetary phenomenon; stable, predictable growth in the money supply is the best contribution monetary policy can make to economic stability.",
   "concepts": [
-    {
-      "name": "Quantity theory of money",
-      "definition": "The proposition that the price level is determined primarily by the quantity of money relative to output.",
-      "source": "Studies in the Quantity Theory of Money",
-      "year": 1956
-    },
-    {
-      "name": "Permanent income hypothesis",
-      "definition": "Consumption depends on expected long-run income rather than on current income alone.",
-      "source": "A Theory of the Consumption Function",
-      "year": 1957
-    },
-    {
-      "name": "Natural rate of unemployment",
-      "definition": "The rate of unemployment consistent with stable inflation, determined by real factors rather than by demand.",
-      "source": "The Role of Monetary Policy",
-      "year": 1968
-    },
-    {
-      "name": "Monetary rule",
-      "definition": "A pre-announced, steady rate of growth in the money supply intended to avoid discretionary errors.",
-      "source": "A Program for Monetary Stability",
-      "year": 1960
-    },
-    {
-      "name": "Economic freedom",
-      "definition": "The ability of individuals to engage in voluntary exchange without detailed government direction of production or prices.",
-      "source": "Capitalism and Freedom",
-      "year": 1962
-    }
+    {"name": "Quantity theory of money", "definition": "The proposition that the money supply is the primary determinant of the price level in the long run.", "source": "The Quantity Theory of Money: A Restatement", "year": 1956},
+    {"name": "Permanent income hypothesis", "definition": "Consumption depends on expected long-run average income rather than current measured income.", "source": "A Theory of the Consumption Function", "year": 1957},
+    {"name": "Natural rate of unemployment", "definition": "The unemployment rate consistent with stable inflation, determined by real labour-market factors.", "source": "The Role of Monetary Policy", "year": 1968},
+    {"name": "Monetary rule", "definition": "The proposal that the central bank should target a steady growth rate of the money supply rather than exercise discretion.", "source": "A Program for Monetary Stability", "year": 1960},
+    {"name": "Expectations-augmented Phillips curve", "definition": "There is no long-run trade-off between inflation and unemployment once expectations adjust.", "source": "The Role of Monetary Policy", "year": 1968}
   ],
-  "how_they_read_markets": "Friedman would read a week of share prices, oil movements, interest rates and currency shifts primarily through the lens of monetary conditions and expectations. A sustained rise in equity prices accompanied by rapid money growth would raise the question of whether inflationary pressure was building. A sharp fall in share prices during a period of monetary contraction would be examined for signs that policy had become too tight, as in the early 1930s. Oil-price spikes would be treated as relative-price changes that monetary policy should not try to offset by expanding the money supply. Interest-rate movements would be interpreted cautiously: low rates can reflect either easy money or weak demand for credit, and the distinction matters. Currency depreciation would be viewed as the market’s response to differences in monetary growth or productivity; he would oppose attempts to peg the rate if they required large interventions. Overall he would ask whether the week’s price signals were consistent with stable monetary growth or whether they indicated a policy error that a rule would have avoided.",
+  "how_they_read_markets": "Friedman would read a week’s share prices, oil moves, interest rates and currency fluctuations primarily through the lens of monetary conditions and expectations. A sharp rise in share prices accompanied by rapid money growth would be treated as a nominal expansion that may temporarily raise real activity but will eventually appear in higher prices. Rising oil prices would be examined for whether they are being accommodated by faster money growth; if they are, the result is higher inflation rather than a lasting real contraction. Interest-rate increases that follow a period of easy money would be seen as the market anticipating future inflation or as the central bank belatedly tightening. Currency depreciations would be interpreted as the consequence of faster domestic money growth relative to trading partners, not as independent real shocks. Overall he would ask whether the week’s price signals were consistent with a stable monetary path or whether they indicated an acceleration or contraction in the quantity of money that would dominate nominal outcomes over the coming quarters.",
   "further_reading": [
-    {
-      "title": "Capitalism and Freedom",
-      "year": 1962
-    },
-    {
-      "title": "A Monetary History of the United States, 1867–1960",
-      "year": 1963
-    },
-    {
-      "title": "A Theory of the Consumption Function",
-      "year": 1957
-    }
+    {"title": "A Monetary History of the United States, 1867–1960", "year": 1963},
+    {"title": "A Theory of the Consumption Function", "year": 1957},
+    {"title": "Capitalism and Freedom", "year": 1962}
   ]
 }
