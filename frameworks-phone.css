@@ -142,7 +142,7 @@
   #newsView .pi-rays i { flex:none; width:8px; height:8px; margin-left:-4.5px; border-radius:50%; background:var(--ray); box-shadow:0 0 6px var(--ray); transition:transform .2s; }
   #newsView .pi-rays li.is-on { color:#fff8e6; font-weight:700; background:linear-gradient(90deg,color-mix(in srgb,var(--ray) 32%,transparent),transparent 90%); }
   #newsView .pi-rays li.is-on i { transform:scale(1.5); background:#fffbe9; box-shadow:0 0 4px 1px #fff, 0 0 12px 3px var(--ray); }
-  #newsView .pi-thinkers { grid-auto-flow:row; grid-template-columns:repeat(4,minmax(0,1fr)); }
+  #newsView .pi-seg.pi-thinkers { grid-auto-flow:row; grid-template-columns:repeat(4,minmax(0,1fr)); }
   #newsView .pi-thinkers button { display:flex; align-items:center; justify-content:center; gap:.3rem; min-width:0; padding:0 .15rem; }
   #newsView .pi-thinkers button i { flex:none; width:7px; height:7px; border-radius:50%; background:var(--ray); }
   #newsView .pi-thinkers .pi-fusion i { background:conic-gradient(#ff5b4f,#ffa043,#ffd84a,#4fd07a,#4fd5f0,#6f8cff,#c780ff,#ff5b4f); }
@@ -349,7 +349,6 @@
   #newsView .fr { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1fr); column-gap:1.75rem; align-items:start; }
   #newsView :is(.fr-head, .fr-foot) { grid-column:1 / -1; }
   #newsView .fr-side { padding-top:.6rem; }
-  #newsView .pi-thinkers { grid-template-columns:repeat(8,minmax(0,1fr)); }
   #newsView[data-news-view="frameworks"] .pi-crystal { max-width:none; }
 
   /* Pictures: drawn instruments stop growing at about one and a half times their phone size,
