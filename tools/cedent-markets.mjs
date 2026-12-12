@@ -58,15 +58,21 @@ async function yahoo(symbol) {
 async function rba() {
   const response = await fetch("https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv", {headers: AGENT});
   if (!response.ok) throw new Error(`RBA ${response.status}`);
-  const rows = (await response.text()).split(/\r?\n/).map(line => line.split(","));
-  const title = rows.find(row => row[0] === "Title") || [];
+  const rows = (await response.text()).replace(/^\uFEFF/, "").split(/\r?\n/).map(line => line.split(",").map(cell => cell.replace(/^"|"$/g, "").trim()));
+  const title = rows.find(row => /^title$/i.test(row[0])) || [];
   const column = title.findIndex(cell => /cash rate target/i.test(cell));
-  if (column < 1) throw new Error("RBA table has no cash rate target column");
-  const months = {Jan: "01", Feb: "02", Mar: "03", Apr: "04", May: "05", Jun: "06", Jul: "07", Aug: "08", Sep: "09", Oct: "10", Nov: "11", Dec: "12"};
-  return rows.map(row => {
-    const m = /^(\d{1,2})-(\w{3})-(\d{4})$/.exec(row[0] || "");
-    return m && months[m[2]] ? [`${m[3]}-${months[m[2]]}-${m[1].padStart(2, "0")}`, Number(row[column])] : null;
-  }).filter(point => point && Number.isFinite(point[1]) && point[0] >= since);
+  if (column < 1) throw new Error(`no cash rate target column (${rows.slice(0, 3).map(r => r.slice(0, 3).join("|")).join(" / ")})`);
+  const months = {jan: "01", feb: "02", mar: "03", apr: "04", may: "05", jun: "06", jul: "07", aug: "08", sep: "09", oct: "10", nov: "11", dec: "12"};
+  const iso = text => {
+    let m = /^(\d{1,2})[-\s/]([A-Za-z]{3})[-\s/](\d{2,4})$/.exec(text);
+    if (m && months[m[2].toLowerCase()]) return `${m[3].length === 2 ? "20" + m[3] : m[3]}-${months[m[2].toLowerCase()]}-${m[1].padStart(2, "0")}`;
+    m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(text);
+    if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+    return /^\d{4}-\d\d-\d\d$/.test(text) ? text : "";
+  };
+  const points = rows.map(row => [iso(row[0] || ""), Number(row[column])]).filter(([date, v]) => date && Number.isFinite(v) && date >= since);
+  if (!points.length) throw new Error(`no dated rows (sample: ${rows.slice(11, 13).map(r => r.slice(0, column + 1).join("|")).join(" / ")})`);
+  return points;
 }
 
 async function fred(id) {
