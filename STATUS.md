@@ -2,6 +2,11 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (evening): Marx and Keynes in Meet the thinker
+
+- "Meet the thinker" primers added for Marx and Keynes (`data/news/frameworks.json`, Prism positions 1 and 2), drafted with Grok and checked. Marx: repeated paragraphs cut to about 550 words; The German Ideology marked as written 1846, published 1932. Keynes: "liquidity trap" credited to later writers; the multiplier note credits Richard Kahn (1931). Dashes taken out of both. Grok files copied to `grok-bank/frameworks/`.
+- Friedman and North branches still empty.
+
 ## 12 December 2026 (late afternoon): Cedent refined
 
 At Will's request ("the market tab for all prices is sloppy … nightcap is almost completely empty … why is the colophon empty? … the frameworks are super duper thin").
