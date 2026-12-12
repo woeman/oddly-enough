@@ -80,6 +80,11 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       overflow: document.documentElement.scrollWidth - innerWidth};
   });
   let fr = await rowsSeen();
+  const squashed = await page.evaluate(() => {
+    const boxes = [...document.querySelectorAll("#newsView .pi-thinkers button")].map(b => b.getBoundingClientRect());
+    return boxes.some((a, i) => boxes.some((b, j) => j > i && a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1)) || boxes.some(b => b.width < 60);
+  });
+  if (squashed) problems.push(`${size} ${route}: the Prism thinker buttons overlap or are too narrow`);
   if (fr.rows !== 3 || !fr.concept || fr.deepOpen || fr.rays !== 7) problems.push(`${size} ${route}: short-point reading wrong (points ${fr.rows}, concept ${fr.concept}, Deep Read open ${fr.deepOpen}, rays ${fr.rays})`);
   await page.locator("#newsView .fr-deep summary").click();
   const deepPoints = await page.locator("#newsView .fr-deep li").evaluateAll(els => els.filter(el => el.getClientRects().length).length);
