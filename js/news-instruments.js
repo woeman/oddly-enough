@@ -373,7 +373,7 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       if (readout) readout.textContent = position.key;
       const used = new Set();
       const take = entry?.positions?.[position.key];
-      const card = position.school ? `<div class="thinker-card${position.portrait ? " has-portrait" : ""}" style="--ray:${rayInk(index)}">${position.portrait ? `<img class="thinker-portrait" src="${escape(position.portrait)}" alt="" width="88" height="88" loading="lazy">` : ""}${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
+      const card = position.school ? `<div class="thinker-card" style="--ray:${rayInk(index)}">${emblem(position.emblem)}<div><b>${escape(position.full || position.key)}</b> <span class="thinker-life">${escape(position.life || "")}</span><span class="thinker-school">${escape(position.school)}</span><span class="thinker-idea">${escape(position.idea)}</span>${position.quote ? `<blockquote class="thinker-quote">“${escape(position.quote)}”<cite>${escape(position.quoteSource || "")}</cite></blockquote>` : ""}</div></div>` : "";
       const facts = entry?.cards?.[position.key];
       const sparIndex = facts ? def.positions.findIndex(p => p.key === facts.spar) : -1;
       const factsHTML = facts ? `<dl class="thinker-facts">
