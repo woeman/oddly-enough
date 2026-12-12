@@ -334,23 +334,25 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     const state = await root.evaluate(el => [el.dataset.theme, el.dataset.cover, el.dataset.backdrop]);
     if (state.join("/") !== [palette,cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
   }
-  await expectAppearance("cedent","paper");
+  await expectAppearance("marquee","paper");
   await page.goto(base + "#prototypes/yohaku/ja/1");
   await page.locator(".yh-story").waitFor();
-  await expectAppearance("cedent","paper","teal");
+  await expectAppearance("marquee","paper","teal");
   await openThemes();
   await picker.locator('[name="palette"]').selectOption("plum");
   await picker.getByRole("button", {name:"Done"}).click();
   await page.locator('.dock a[data-mode="comics"]').click();
   await page.reload();
-  await expectAppearance("cedent","paper","plum");
+  await expectAppearance("marquee","paper","plum");
   await openThemes();
   await picker.locator('[name="palette"]').selectOption("auto");
   await picker.getByRole("button", {name:"Done"}).click();
-  await expectAppearance("cedent","paper","terracotta");
+  await expectAppearance("marquee","paper","terracotta");
   await page.goto(base + "#today");
   for (const [old,cover,backdrop] of [
-    [{theme:"cedent-inverse",colourComics:true}, "cedent","paper"],
+    [{theme:"cedent-inverse",colourComics:true}, "marquee","paper"],
+    [{cover:"cedent",backdrop:"paper"}, "marquee","paper"],
+    [{mastChoice:2,cover:"cedent",backdrop:"paper"}, "cedent","paper"],
     [{theme:"matchbox",linked:true}, "fire","paper"],
     [{theme:"magma",cover:"fire",linked:false}, "fire","magma"]
   ]) {
@@ -413,7 +415,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (await page.locator(".today-comic-art img").evaluate(el => getComputedStyle(el).filter) !== "none")
     problems.push(size + ": full-colour comic filtered");
   await page.goto(base + "?theme=cedent-inverse#news");
-  await expectAppearance("cedent","paper","cedent");
+  await expectAppearance("marquee","paper","cedent");
   const line = page.locator(".fig-line").first();
   // Phones keep the charts behind the "Charts, glossary and the archive" button.
   await page.waitForFunction(() => document.querySelector(".fig-line"));

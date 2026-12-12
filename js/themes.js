@@ -7,6 +7,10 @@
   const covers = {cedent:'Cedent Blue', fire:'Matchbox', broadsheet:'Broadsheet', atelier:'Atelier', marquee:'Marquee', bureau:'Bureau'};
   const typeCovers = new Set(['broadsheet','atelier','marquee','bureau']);
   const wordmarkArt = {broadsheet:'', atelier:'', marquee:'', bureau:''};
+  // Marquee became the house masthead on 12 December 2026. Saved choices carry mastChoice: 2 from then
+  // on, so an older saved 'cedent' (which was only the old default) moves to Marquee, while a reader who
+  // picks the planet again keeps it.
+  const houseCover = 'marquee';
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};
   const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', sepia:'Sepia & parchment', dusk:'Dusk blue-grey', sage:'Soft sage', lamplight:'Lamplight (soft dark)', plum:'Midnight plum', charcoal:'Charcoal (dark mode)'};
   const sectionPalettes = {today:'brass', comics:'terracotta', news:'cedent', uplink:'signal', yohaku:'teal', doomer:'plum', 'thicker-papers':'archive'};
@@ -58,8 +62,9 @@
       const value = saved?.charts?.cedent?.[role];
       if (hex(value)) charts.cedent[role] = value;
     }
-    const cover = typeCovers.has(saved?.cover) ? saved.cover : matchbox ? 'fire' : 'cedent';
-    return {palette:known(palettes,saved?.palette) ? saved.palette : 'auto', backdrop, cover, charts, motion:saved?.motion !== false,
+    const chosen = saved?.mastChoice === 2 && known(covers, saved?.cover);
+    const cover = chosen ? saved.cover : typeCovers.has(saved?.cover) ? saved.cover : matchbox ? 'fire' : houseCover;
+    return {mastChoice:2, palette:known(palettes,saved?.palette) ? saved.palette : 'auto', backdrop, cover, charts, motion:saved?.motion !== false,
       brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight),
       fade:level('fade',saved?.fade), expanded:saved?.expanded === true, inks:readInks(saved?.inks)};
   }
@@ -183,7 +188,7 @@
     if (oldTheme) {
       prefs.palette = 'cedent';
       prefs.backdrop = oldTheme === 'magma' ? 'magma' : 'paper';
-      prefs.cover = oldTheme === 'matchbox' ? 'fire' : 'cedent';
+      prefs.cover = oldTheme === 'matchbox' ? 'fire' : houseCover;
     }
     if (known(palettes, params.get('palette'))) prefs.palette = params.get('palette');
     if (params.has('backdrop')) prefs.backdrop = params.get('backdrop') === 'magma' ? 'magma' : 'paper';
