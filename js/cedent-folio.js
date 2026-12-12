@@ -135,7 +135,9 @@ class CedentFolio extends HTMLElement {
         if (Math.abs(top - rowTop) < 2) row.push(head);
         else if (top > rowTop) { row = [head]; rowTop = top; }
       }
-      return row.find(head => head.dataset.block === jumped) || row[0] || null;
+      // Reading a story at a time, the story on screen is the first one on the page until you scroll into it.
+      return row.find(head => head.dataset.block === jumped) || row[0] ||
+        (root.querySelector(".ck-paged") ? heads.find(head => head.getClientRects().length) : null) || null;
     };
     let shown = "", saveTimer = 0, frame = 0;
     const save = pick => {
@@ -161,6 +163,7 @@ class CedentFolio extends HTMLElement {
       saveTimer = setTimeout(() => save(current()), 350);
     };
     const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    this.refreshStory = () => { jumped = ""; onScroll(); };
     const onKey = event => { if (event.key === "Escape" && details.open) { details.open = false; details.querySelector("summary").focus(); } };
     const onOutside = event => { if (details.open && !event.composedPath().includes(strip)) details.open = false; };
     addEventListener("scroll", onScroll, {passive:true});
@@ -217,7 +220,7 @@ class CedentFolio extends HTMLElement {
       if (el.matches(".ck-mailbag, .ck-reading") && last) { last.push(el); continue; }
       if (headed(el) && size < 60) { banner.push(el); continue; }
       if (last && !banner.length && small(el) && !headed(el)) { last.push(el); continue; }
-      if (last && !banner.length && chain && (small(el) || (el.matches(".ck-briefs-figures") && last.every(u => u.querySelector(".real")))) &&
+      if (last && !banner.length && chain && (small(el) || el.matches(".ck-briefs-figures")) &&
         last.reduce((sum, u) => sum + length(u), 0) + size < 1700) { last.push(el); chain = small(el); continue; }
       units.push([...banner, el]);
       chain = small(el);
@@ -228,8 +231,9 @@ class CedentFolio extends HTMLElement {
     const unitOf = el => units.findIndex(unit => unit.some(part => part === el || part.contains(el)));
     const clean = text => text.replace(/\s+/g, " ").trim();
     const title = unit => {
+      if (unit.some(part => part.matches(".ck-briefs-figures"))) return "The markets in figures";
       for (const part of unit) {
-        const head = part.querySelector(".ck-title, h3, .ck-sec, h2, h4, .ck-brief-title") || (part.matches("h2, h3") ? part : null);
+        const head = part.querySelector(".ck-title, h3, .ck-sec, h2, h4, .ck-brief-title, .ck-kicker") || (part.matches("h2, h3") ? part : null);
         if (!head) continue;
         let text = clean(head.textContent).replace(/\s*●\s*/g, " ");
         if (text.length > 48 && text.includes(" · ")) text = text.split(" · ")[0];
@@ -284,6 +288,7 @@ class CedentFolio extends HTMLElement {
     const show = (i, dir = 0) => {
       at = Math.max(0, Math.min(units.length - 1, i));
       paint();
+      this.refreshStory?.();
       if (dir && !reduce()) for (const part of units[at]) { part.classList.remove("ck-in-next", "ck-in-prev"); void part.offsetWidth; part.classList.add(dir > 0 ? "ck-in-next" : "ck-in-prev"); }
     };
     const turn = dir => {
