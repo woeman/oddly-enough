@@ -272,7 +272,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
-    const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => el.textContent.trim().slice(0, 40)));
+    const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
     const first = await shown();
     if (first.length !== 1 || !/Proclamation/.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the first story alone (${JSON.stringify(first)})`);
     await folio.locator(".ck-turn-next").click();
