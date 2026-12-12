@@ -336,6 +336,23 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    // Market cards and the rate table open price charts; Inside Today is gone; quotes have rules between them.
+    const charts = await folio.evaluate(async el => {
+      const root = el.shadowRoot, cards = root.querySelectorAll(".ck-brief[data-market] > .ck-chart-open").length;
+      const rows = root.querySelectorAll(".ck-table .ck-chart-row").length;
+      root.querySelector('[data-market="sp500"] > .ck-chart-open')?.click();
+      for (let i = 0; i < 40 && !root.querySelector("dialog.ck-chart[open]"); i++) await new Promise(r => setTimeout(r, 100));
+      const box = root.querySelector("dialog.ck-chart[open]");
+      const result = {cards, rows, open: Boolean(box), drawn: Boolean(box?.querySelector(".ck-chart-line")), none: Boolean(box?.querySelector(".ck-chart-none")),
+        ranges: box?.querySelectorAll(".ck-chart-ranges button").length || 0, inside: [...root.querySelectorAll("h2")].some(h => /Inside Today/.test(h.textContent)),
+        ruled: [...root.querySelectorAll(".block-edition li")].filter(li => li.querySelector(":scope > q") && getComputedStyle(li).borderTopStyle === "solid").length};
+      box?.close();
+      return result;
+    });
+    if (charts.cards < 11 || charts.rows !== 2) problems.push(`${size} ${route}: expected chart buttons on every market card and both rate rows (cards ${charts.cards}, rows ${charts.rows})`);
+    if (!charts.open || !(charts.drawn ? charts.ranges === 4 : charts.none)) problems.push(`${size} ${route}: the S&P 500 chart did not open with its line and four spans (${JSON.stringify(charts)})`);
+    if (charts.inside) problems.push(`${size} ${route}: Inside Today is still on the page`);
+    if (charts.ruled < 8) problems.push(`${size} ${route}: the bond desk and lament quotes lack their dividing rules (${charts.ruled})`);
     // The market cards share one Stories entry, so the contents stay short.
     const markets = await folio.locator(".ck-stories-list > li.here a").evaluateAll(links => links.map(a => a.textContent.trim()));
     if (markets.filter(name => name === "Markets overview").length !== 1 || markets.some(name => /^(S&P 500|Nasdaq|Gold|Bitcoin)\b/.test(name)))
@@ -392,6 +409,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     route = "#news/cedent/no-6/2";
     await page.goto(base + route);
     await folio.locator(".folio-pager span").filter({hasText: "2 / 3"}).waitFor();
+    // The section heading's picture is not shown a second time in the section.
+    const repeats = await folio.evaluate(el => [...el.shadowRoot.querySelectorAll(".newsprint img")].filter(img => /p2-b0\.webp/.test(img.getAttribute("src") || "")).length);
+    if (repeats !== 1) problems.push(`${size} ${route}: the Penthouse heading picture shows ${repeats} times, want once`);
     const total = Number((await folio.locator(".ck-turn-count").textContent()).match(/of (\d+)/)[1]);
     for (let i = 1; i < total; i++) await folio.locator(".ck-turn-next").click();
     await folio.locator(".ck-turn-next").click();

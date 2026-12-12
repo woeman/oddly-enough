@@ -1,3 +1,4 @@
+import {wireMarketCharts} from "./cedent-charts.js?v=0";
 // The issue markup and charts are bundled in the edition JSON. Shadow DOM
 // keeps the newspaper's type and rules independent of the observatory app shell.
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -95,6 +96,8 @@ class CedentFolio extends HTMLElement {
       box.innerHTML = '<figure><img src="'+esc(img.currentSrc || img.src)+'" alt="'+esc(img.alt)+'">'+(img.alt ? '<figcaption>'+esc(img.alt)+'</figcaption>' : '')+'</figure>';
       box.showModal?.();
     });
+    // Market cards and the rate table open their price charts (js/cedent-charts.js).
+    wireMarketCharts(root, issue);
     const anchorOK = /^block-\d+$/.test(anchor);
     const target = anchorOK ? root.querySelector('[data-block="'+anchor+'"]') : null;
     if (target) {

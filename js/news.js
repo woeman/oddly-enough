@@ -361,6 +361,10 @@ function issuePlate(plate, caption = "", beside = false) {
 const MARKET_ART = [[/^S&P\s*500/i, "sp500"], [/^Nasdaq/i, "nasdaq"], [/^Nikkei/i, "nikkei"], [/^Hang Seng/i, "hang-seng"],
   [/^FTSE/i, "ftse"], [/^Gold\b/i, "gold"], [/^Iron ore/i, "iron-ore"], [/^VIX\b/i, "vix"], [/^Austral\w*\s*10/i, "au-10-year"],
   [/^US\s*10/i, "us-10-year"], [/^Bitcoin/i, "bitcoin"]];
+// Each market card's price history (data/cedent/markets-history.json, drawn by js/cedent-charts.js).
+const MARKET_KEYS = [...MARKET_ART, [/^Dow\b/i, "dow"], [/^ASX\s*200/i, "asx200"], [/^AUD\s*\/\s*USD/i, "audusd"], [/^Brent/i, "brent"]];
+// "Inside Today" only repeats the sections the Contents already lists, so it is left out of the page.
+const insideToday = block => block?.t === "h2" && /^Inside Today\b/i.test(plainText(block.x || ""));
 function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
   // A short note that only names the table under it (the Royal Gazette of Rate Decisions) is that table's own
@@ -382,6 +386,7 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
     if (!groups.length || heading(block, index) || spotNote(block, index) || colophon(block)) groups.push([]);
     groups[groups.length - 1].push([index, block]);
   }
+  for (let i = groups.length - 1; i >= 0; i--) if (insideToday(groups[i][0][1])) groups.splice(i, 1);
   // A market tile (a figure heading, its price line and an as-at line) is a card even without a picture.
   const tile = group => group[0][1].t === "h2" && /class="real"/.test(group[0][1].x || "") && group.some(([, block]) => block.t === "s") &&
     group.length <= 4 && !group.some(([, block]) => ["h3", "h4", "table", "art", "li"].includes(block.t));
@@ -412,7 +417,8 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
     if (!head) head = 1;
     const rest = artIndex === undefined ? plates : { ...plates, [artIndex]: null };
     const body = blockRunHTML(group.slice(head), rest);
-    return `<section class="ck-brief${small ? "" : " ck-wide"}${artIndex === undefined ? " ck-noart" : ""}"><div class="ck-brief-head">${artIndex === undefined ? (kind === "figures" && small ? '<span class="ck-slot ck-d" aria-hidden="true"></span>' : "") : issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
+    const marketKey = kind === "figures" && tile(group) ? MARKET_KEYS.find(([pattern]) => pattern.test(plainText(group[0][1].x).replace(/[●·].*$/, "").trim()))?.[1] : "";
+    return `<section class="ck-brief${small ? "" : " ck-wide"}${artIndex === undefined ? " ck-noart" : ""}"${marketKey ? ` data-market="${marketKey}"` : ""}><div class="ck-brief-head">${artIndex === undefined ? (kind === "figures" && small ? '<span class="ck-slot ck-d" aria-hidden="true"></span>' : "") : issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
   };
   // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
   const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview && !plates[index].lead) &&
@@ -563,7 +569,7 @@ function storiesHTML(pages, section, id) {
     // List the stories in the order the page shows them (short cards are grouped, figures first).
     const shown = new Map();
     for (const match of String(pg.html || "").matchAll(/\bid="block-(\d+)"/g)) if (!shown.has(+match[1])) shown.set(+match[1], shown.size);
-    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || block.t === "h4" || colophon(block))
+    const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => (block.t === "h2" || block.t === "h3" || block.t === "h4" || colophon(block)) && !insideToday(block))
       .map((item, at) => [shown.get(item[0]) ?? Infinity, at, item]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(entry => entry[2])
       // A run of market cards (a sourced figure heading over its price line) is one entry, not one per market.
       .filter(([index, block], at, list) => !(tile(pg, index, block) && at && tile(pg, ...list[at - 1])));
@@ -945,6 +951,10 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
         const backPages = backPagesHTML(extras, metadata.dateISO || metadata.id);
         const backAt = Math.max(0, edition.pages.findIndex(pg => (pg.blocks || []).some(colophon)));
         const backPage = edition.pages.some(pg => (pg.blocks || []).some(colophon)) ? backAt : edition.pages.length - 1;
+        // A section's heading already shows its desk picture (cedent-folio.js), so the same picture is not repeated below it.
+        const unrepeated = section => section.n === 1 || !section.art?.desk ? section.plates
+          : Object.fromEntries(Object.entries(section.plates || {}).filter(([, plate]) => plate?.src !== section.art.desk));
+        for (const section of edition.pages) section.plates = unrepeated(section);
         for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${frontHTML(section, `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "", `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}</div>`;
         for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
