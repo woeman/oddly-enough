@@ -2,6 +2,16 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026: masthead prototypes (PR, not merged)
+
+At Will's request ("the planet stuff is too childish. Leave it as an option but let's get some prototypes"). Will picked **Marquee**, which is now the house masthead. Readers whose saved masthead was the old default (`cedent`) move to Marquee; saved choices now carry `mastChoice: 2`, so anyone who picks the planet again keeps it. Matchbox choices are kept.
+
+- Four type-set mastheads, pickable under Theme > Masthead > Style: **Broadsheet** (blackletter between newspaper rules), **Atelier** (Didone, italic against roman), **Marquee** (Art Deco gilt on the section colour) and **Bureau** (modernist lowercase, left). The planet and Matchbox stay as options.
+- Styles live in `mastheads.css`; fonts are self-hosted OFL files in `fonts/` (credits in `fonts/README.md`). `js/themes.js` sets `data-mast-kind="type"` for these and keeps an empty `wordmarkArt` slot per style: put an image path there and the lettering is swapped for the image (`data-mark-art`, `--mark-art`).
+- `masthead-lab.html` compares every masthead above Comics, News, Uplink and Prototypes, on phone or desktop, in any palette, slim or tall. It drives `index.html?preview&mast=…&palette=…`, which applies the choice without saving it.
+
+Checks: `node tools/stamp.mjs --refs`, `node tests/news-frameworks-check.mjs`, `node tests/doomer-check.mjs` (OK). Smoke test not run here (no browser); checked in a remote browser on phone and desktop.
+
 ## 11 December 2026 (night): Cedent No. 5 stand-in descriptions and the hearing plate
 
 At Will's request. Only `data/cedent/no-5.json` and one new image changed.

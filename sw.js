@@ -12,6 +12,7 @@ const SHELL_URLS = [
   "./observatory.css?v=ae9e14a9fc",
   "./themes.css?v=75f5b45cbc",
   "./js/themes.js?v=169fc26446",
+  "./mastheads.css?v=0",
   "./js/theme-motion.js?v=2eb4b06067",
   "./art/theme-backdrops/newsprint.webp",
   "./art/theme-headers/magma.webp",

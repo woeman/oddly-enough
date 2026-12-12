@@ -1,7 +1,16 @@
 // Apply saved appearance before the first paint. Backdrops and mastheads have separate catalogues.
 (() => {
   'use strict';
-  const covers = {cedent:'Cedent Blue', fire:'Matchbox'};
+  // Mastheads. The two painted plates keep their pictures; the rest are set in type and take their
+  // colours from the reading palette. A type masthead can later carry a drawn wordmark: put its path
+  // in wordmarkArt and the picture replaces the lettering (the lettering stays for the layout).
+  const covers = {cedent:'Cedent Blue', fire:'Matchbox', broadsheet:'Broadsheet', atelier:'Atelier', marquee:'Marquee', bureau:'Bureau'};
+  const typeCovers = new Set(['broadsheet','atelier','marquee','bureau']);
+  const wordmarkArt = {broadsheet:'', atelier:'', marquee:'', bureau:''};
+  // Marquee became the house masthead on 12 December 2026. Saved choices carry mastChoice: 2 from then
+  // on, so an older saved 'cedent' (which was only the old default) moves to Marquee, while a reader who
+  // picks the planet again keeps it.
+  const houseCover = 'marquee';
   const backdrops = {paper:'Soft paper', magma:'Rolling Magma'};
   const palettes = {auto:'Follow current section', teal:'Deep teal & warm paper', cedent:'Newspaper indigo & cream', sepia:'Sepia & parchment', dusk:'Dusk blue-grey', sage:'Soft sage', lamplight:'Lamplight (soft dark)', plum:'Midnight plum', charcoal:'Charcoal (dark mode)'};
   const sectionPalettes = {today:'brass', comics:'terracotta', news:'cedent', uplink:'signal', yohaku:'teal', doomer:'plum', 'thicker-papers':'archive'};
@@ -53,7 +62,9 @@
       const value = saved?.charts?.cedent?.[role];
       if (hex(value)) charts.cedent[role] = value;
     }
-    return {palette:known(palettes,saved?.palette) ? saved.palette : 'auto', backdrop, cover:matchbox ? 'fire' : 'cedent', charts, motion:saved?.motion !== false,
+    const chosen = saved?.mastChoice === 2 && known(covers, saved?.cover);
+    const cover = chosen ? saved.cover : typeCovers.has(saved?.cover) ? saved.cover : matchbox ? 'fire' : houseCover;
+    return {mastChoice:2, palette:known(palettes,saved?.palette) ? saved.palette : 'auto', backdrop, cover, charts, motion:saved?.motion !== false,
       brightness:level('brightness',saved?.brightness), mastLight:level('mastLight',saved?.mastLight),
       fade:level('fade',saved?.fade), expanded:saved?.expanded === true, inks:readInks(saved?.inks)};
   }
@@ -62,6 +73,7 @@
   let canvas, dialog, opener, effects, loading, toggle, inkStyle;
   const controls = () => dialog.querySelector('form').elements;
   function store() {
+    if (previewOnly) return;
     try { localStorage.setItem(key, JSON.stringify(prefs)); } catch { /* Keep the in-memory choices. */ }
   }
   function setLight() {
@@ -121,6 +133,14 @@
     const animated = backdrop === 'magma';
     root.dataset.theme = prefs.palette === 'auto' ? sectionPalettes[section] : prefs.palette;
     root.dataset.cover = cover;
+    root.dataset.mastKind = typeCovers.has(cover) ? 'type' : 'art';
+    if (wordmarkArt[cover]) {
+      root.dataset.markArt = '';
+      root.style.setProperty('--mark-art', 'url("'+new URL(wordmarkArt[cover], document.baseURI).href+'")');
+    } else {
+      delete root.dataset.markArt;
+      root.style.removeProperty('--mark-art');
+    }
     root.dataset.backdrop = backdrop;
     root.dataset.stock = animated ? 'illustrated' : 'plain';
     root.dataset.mastSize = expanded ? 'full' : 'slim';
@@ -155,16 +175,27 @@
   function save() { store(); apply(); }
   const page = new URL(location.href);
   const params = page.searchParams;
-  if (['backdrop','masthead','theme','palette'].some(key => params.has(key))) {
+  // ?preview shows a masthead and palette without saving them (used by masthead-lab.html), so a
+  // comparison page never changes the reader's own choices.
+  const previewOnly = params.has('preview');
+  if (previewOnly) {
+    if (known(covers, params.get('mast'))) prefs.cover = params.get('mast');
+    if (known(palettes, params.get('palette'))) prefs.palette = params.get('palette');
+    if (params.get('size') === 'full') prefs.expanded = true;
+    prefs.backdrop = 'paper';
+  } else if (['backdrop','masthead','theme','palette'].some(key => params.has(key))) {
     const oldTheme = params.get('theme');
     if (oldTheme) {
       prefs.palette = 'cedent';
       prefs.backdrop = oldTheme === 'magma' ? 'magma' : 'paper';
-      prefs.cover = oldTheme === 'matchbox' ? 'fire' : 'cedent';
+      prefs.cover = oldTheme === 'matchbox' ? 'fire' : houseCover;
     }
     if (known(palettes, params.get('palette'))) prefs.palette = params.get('palette');
     if (params.has('backdrop')) prefs.backdrop = params.get('backdrop') === 'magma' ? 'magma' : 'paper';
-    if (params.has('masthead')) prefs.cover = ['fire','matchbox'].includes(params.get('masthead')) ? 'fire' : 'cedent';
+    if (params.has('masthead')) {
+      const mast = params.get('masthead');
+      prefs.cover = typeCovers.has(mast) ? mast : ['fire','matchbox'].includes(mast) ? 'fire' : 'cedent';
+    }
     store();
     for (const key of ['backdrop','masthead','theme','palette']) params.delete(key);
     history.replaceState(history.state, '', page);
@@ -206,8 +237,8 @@
       '<footer><label><input type="checkbox" name="motion"> Animate background</label><small class="motion-status"></small></footer>'+
       rangeControl('brightness')+'</details>'+
       '<details class="appearance-group"><summary>Masthead</summary><div class="masthead-settings">'+
-      '<div class="mast-sample" aria-hidden="true"><span></span></div>'+
-      '<label class="cover-choice">Artwork<select name="cover">'+options(covers)+'</select></label>'+
+      '<div class="mast-sample" aria-hidden="true"><span></span><span class="type-mark"><span class="tm-a">Oddly</span> <span class="tm-b">Enough</span></span></div>'+
+      '<label class="cover-choice">Style<select name="cover">'+options(covers)+'</select></label>'+
       '</div>'+
       rangeControl('mastLight')+rangeControl('fade')+'</details>'+
       '<details class="appearance-group"><summary>Text colours</summary><p>Choose an ink for the whole site or one section.</p>'+
@@ -291,7 +322,7 @@
     reducedMotion.addEventListener('change', apply);
     document.addEventListener('visibilitychange', apply);
     window.addEventListener('storage', event => {
-      if (event.key === key || event.key === null) { prefs = read(); apply(); }
+      if (!previewOnly && (event.key === key || event.key === null)) { prefs = read(); apply(); }
     });
   }, {once:true});
 })();

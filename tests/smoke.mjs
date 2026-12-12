@@ -334,23 +334,25 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     const state = await root.evaluate(el => [el.dataset.theme, el.dataset.cover, el.dataset.backdrop]);
     if (state.join("/") !== [palette,cover,backdrop].join("/")) problems.push(size + ": unexpected appearance " + state);
   }
-  await expectAppearance("cedent","paper");
+  await expectAppearance("marquee","paper");
   await page.goto(base + "#prototypes/yohaku/ja/1");
   await page.locator(".yh-story").waitFor();
-  await expectAppearance("cedent","paper","teal");
+  await expectAppearance("marquee","paper","teal");
   await openThemes();
   await picker.locator('[name="palette"]').selectOption("plum");
   await picker.getByRole("button", {name:"Done"}).click();
   await page.locator('.dock a[data-mode="comics"]').click();
   await page.reload();
-  await expectAppearance("cedent","paper","plum");
+  await expectAppearance("marquee","paper","plum");
   await openThemes();
   await picker.locator('[name="palette"]').selectOption("auto");
   await picker.getByRole("button", {name:"Done"}).click();
-  await expectAppearance("cedent","paper","terracotta");
+  await expectAppearance("marquee","paper","terracotta");
   await page.goto(base + "#today");
   for (const [old,cover,backdrop] of [
-    [{theme:"cedent-inverse",colourComics:true}, "cedent","paper"],
+    [{theme:"cedent-inverse",colourComics:true}, "marquee","paper"],
+    [{cover:"cedent",backdrop:"paper"}, "marquee","paper"],
+    [{mastChoice:2,cover:"cedent",backdrop:"paper"}, "cedent","paper"],
     [{theme:"matchbox",linked:true}, "fire","paper"],
     [{theme:"magma",cover:"fire",linked:false}, "fire","magma"]
   ]) {
@@ -374,13 +376,23 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await picker.getByText("Masthead", {exact:true}).click();
   const backdropSelect = picker.locator('[name="backdrop"]');
   const coverSelect = picker.locator('[name="cover"]');
-  if ((await coverSelect.locator("option").allTextContents()).join("/") !== "Cedent Blue/Matchbox" ||
+  if ((await coverSelect.locator("option").allTextContents()).join("/") !== "Cedent Blue/Matchbox/Broadsheet/Atelier/Marquee/Bureau" ||
       (await backdropSelect.locator("option").allTextContents()).join("/") !== "Soft paper/Rolling Magma")
     problems.push(size + ": wrong masthead or backdrop choices");
   await coverSelect.selectOption("cedent");
   await expectAppearance("cedent","magma");
   await backdropSelect.selectOption("paper");
   await expectAppearance("cedent","paper");
+  await coverSelect.selectOption("fire");
+  await expectAppearance("fire","paper");
+  // Type-set mastheads swap the painted plate for lettering.
+  await coverSelect.selectOption("marquee");
+  await expectAppearance("marquee","paper");
+  const typeMast = await page.evaluate(() => [document.documentElement.dataset.mastKind,
+    getComputedStyle(document.querySelector(".observatory-mast .type-mark")).display,
+    getComputedStyle(document.querySelector(".observatory-mast .cedent-wordmark")).display]);
+  if (typeMast[0] !== "type" || typeMast[1] === "none" || typeMast[2] !== "none")
+    problems.push(size + ": type masthead not shown " + typeMast);
   await coverSelect.selectOption("fire");
   await expectAppearance("fire","paper");
   await backdropSelect.selectOption("magma");
@@ -403,7 +415,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   if (await page.locator(".today-comic-art img").evaluate(el => getComputedStyle(el).filter) !== "none")
     problems.push(size + ": full-colour comic filtered");
   await page.goto(base + "?theme=cedent-inverse#news");
-  await expectAppearance("cedent","paper","cedent");
+  await expectAppearance("marquee","paper","cedent");
   const line = page.locator(".fig-line").first();
   // Phones keep the charts behind the "Charts, glossary and the archive" button.
   await page.waitForFunction(() => document.querySelector(".fig-line"));

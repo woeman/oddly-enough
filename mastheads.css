@@ -1,0 +1,155 @@
+/* Type-set mastheads: Broadsheet, Atelier, Marquee and Bureau.
+   js/themes.js sets html[data-cover] to the chosen masthead and html[data-mast-kind] to "type" for these
+   four ("art" for the painted Observatory planet and Matchbox plates, which keep their own rules in
+   themes.css). Every colour comes from the reading palette, so each masthead follows the section
+   (Comics, News, Uplink, Prototypes) and the soft palettes without extra rules.
+   Loaded last so it wins over themes.css, mobile.css and desktop.css.
+   A drawn wordmark can replace the lettering later: see wordmarkArt in js/themes.js. */
+
+@font-face { font-family:"OE Fraktur"; src:url("./fonts/unifraktur-cook-700.woff2") format("woff2"); font-weight:700; font-display:swap; }
+@font-face { font-family:"OE Bodoni"; src:url("./fonts/bodoni-moda.woff2") format("woff2"); font-weight:400 900; font-style:normal; font-display:swap; }
+@font-face { font-family:"OE Bodoni"; src:url("./fonts/bodoni-moda-italic.woff2") format("woff2"); font-weight:400 900; font-style:italic; font-display:swap; }
+@font-face { font-family:"OE Limelight"; src:url("./fonts/limelight.woff2") format("woff2"); font-weight:400; font-display:swap; }
+@font-face { font-family:"OE Syne"; src:url("./fonts/syne-800.woff2") format("woff2"); font-weight:800; font-display:swap; }
+
+.type-mark { display:none; }
+
+@media screen {
+  /* ---------- Shared frame ---------- */
+  html[data-mast-kind="type"] {
+    --mast-bg:var(--ui-panel); --mast-ink:var(--ui-ink); --mast-accent:var(--ui-accent);
+    --tm-scale:.56; --tm-max:8.6vw; --tm-track:0; --tm-pad:16px;
+    --mast-rule:none; --mast-rule-h:0px; --mast-texture:none;
+  }
+  html[data-mast-kind="type"] body.observatory .observatory-mast {
+    color:var(--mast-ink); background:var(--mast-bg); box-shadow:none;
+  }
+  html[data-mast-kind="type"] body.observatory .observatory-mast::before {
+    inset:0; background:var(--mast-texture); filter:none; opacity:1; mask-image:none;
+  }
+  html[data-mast-kind="type"] body.observatory .observatory-mast::after {
+    inset:auto 0 0; height:var(--mast-rule-h); background:var(--mast-rule); opacity:1;
+  }
+  html[data-mast-kind="type"] :is(.cedent-wordmark,.mast-signature .mast-subtitle) { display:none !important; }
+  html[data-mast-kind="type"][data-cover] body .mast-signature {
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:0; padding:0 var(--tm-pad) var(--mast-rule-h); color:var(--mast-ink);
+  }
+  html[data-mast-kind="type"] .type-mark {
+    display:block; position:relative; max-width:100%; white-space:nowrap;
+    font:var(--tm-font); font-size:min(calc(var(--mast-height,120px) * var(--tm-scale)),var(--tm-max));
+    letter-spacing:var(--tm-track); color:inherit; text-rendering:optimizeLegibility;
+    font-kerning:normal; font-feature-settings:"kern","liga";
+  }
+  html[data-mast-kind="type"] .mast-signature:hover .type-mark { color:var(--mast-accent); }
+  /* A drawn wordmark, when one is supplied, replaces the lettering but keeps its size. */
+  html[data-mark-art] .type-mark { color:transparent !important; background:var(--mark-art) center / contain no-repeat; }
+  html[data-mark-art] .type-mark *,html[data-mark-art] .type-mark *::after,
+  html[data-mark-art] .type-mark::before,html[data-mark-art] .type-mark::after { visibility:hidden; }
+
+  /* ---------- Broadsheet: a blackletter nameplate between newspaper rules ---------- */
+  html[data-cover="broadsheet"] {
+    --tm-font:700 1em/1 "OE Fraktur","Old English Text MT","UnifrakturMaguntia",serif;
+    --tm-scale:.62; --tm-max:9.5vw; --tm-track:.005em;
+    --mast-rule-h:6px;
+    --mast-rule:linear-gradient(to bottom,transparent 0 1px,var(--ui-ink) 1px 2px,transparent 2px 3px,var(--ui-ink) 3px 6px);
+  }
+  html[data-cover="broadsheet"] body.observatory .observatory-mast {
+    box-shadow:inset 0 1px 0 color-mix(in srgb,var(--ui-ink) 30%,transparent);
+  }
+  html[data-cover="broadsheet"] .type-mark { padding-top:.04em; }
+
+  /* ---------- Atelier: a Didone magazine title, italic against roman, with hairlines ---------- */
+  html[data-cover="atelier"] {
+    --mast-bg:var(--ground);
+    --tm-font:500 1em/1 "OE Bodoni","Bodoni 72","Didot","Bodoni MT",serif;
+    --tm-scale:.6; --tm-max:9vw; --tm-track:-.015em;
+    --mast-rule-h:5px;
+    --mast-rule:linear-gradient(to bottom,transparent 0 3px,color-mix(in srgb,var(--ui-ink) 70%,transparent) 3px 4px,transparent 4px);
+  }
+  html[data-cover="atelier"] .type-mark .tm-a { font-style:italic; color:var(--mast-accent); margin-right:.04em; }
+  html[data-cover="atelier"] .type-mark .tm-b { font-variant:normal; }
+  html[data-cover="atelier"] .type-mark::after {
+    content:""; position:absolute; left:50%; bottom:-.2em; width:1.1em; height:1px; transform:translateX(-50%);
+    background:var(--mast-accent); opacity:.85;
+  }
+
+  /* ---------- Marquee: an Art Deco title in gilt on the section's binding colour ---------- */
+  html[data-cover="marquee"] {
+    --mast-bg:var(--binding);
+    --mast-gilt:color-mix(in srgb,#dcb56c 80%,var(--binding-ink));
+    --mast-ink:var(--mast-gilt); --mast-accent:color-mix(in srgb,var(--mast-gilt) 70%,#fff);
+    --tm-font:400 1em/1 "OE Limelight","Broadway","Poiret One",serif;
+    --tm-scale:.4; --tm-max:6vw; --tm-track:.16em;
+    --mast-texture:
+      radial-gradient(ellipse 70% 120% at 50% 135%,color-mix(in srgb,var(--mast-gilt) 22%,transparent),transparent 70%),
+      repeating-conic-gradient(from -90deg at 50% 140%,color-mix(in srgb,var(--mast-gilt) 11%,transparent) 0 1.2deg,transparent 1.2deg 7deg);
+    --mast-rule-h:4px;
+    --mast-rule:linear-gradient(to bottom,var(--mast-gilt) 0 1px,var(--binding) 1px 3px,color-mix(in srgb,var(--mast-gilt) 60%,transparent) 3px 4px);
+  }
+  html[data-cover="marquee"] body.observatory .observatory-mast {
+    box-shadow:inset 0 0 0 5px var(--binding),inset 0 0 0 6px color-mix(in srgb,var(--mast-gilt) 45%,transparent);
+  }
+  html[data-cover="marquee"] .type-mark { text-transform:uppercase; margin-right:-.16em; display:flex; align-items:center; gap:.5em; }
+  html[data-cover="marquee"] .type-mark::before,
+  html[data-cover="marquee"] .type-mark::after {
+    content:""; flex:none; width:1.3em; height:.34em; margin-right:.16em;
+    border-block:1px solid currentColor; opacity:.8;
+    background:linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat;
+  }
+  html[data-cover="marquee"] .type-mark::before { margin-right:0; }
+  html[data-cover="marquee"] .type-mark .tm-a::after { content:"\25C6"; display:inline-block; margin:0 .35em 0 .4em; font-size:.42em; vertical-align:.38em; opacity:.85; }
+
+  /* ---------- Bureau: a modernist lowercase title, set tight and left, on an accent bar ---------- */
+  html[data-cover="bureau"] {
+    --tm-font:800 1em/1 "OE Syne","Helvetica Neue",Arial,sans-serif;
+    --tm-scale:.58; --tm-max:8vw; --tm-track:-.045em;
+    --mast-rule-h:5px; --mast-rule:linear-gradient(90deg,var(--ui-accent) 0 62%,var(--ui-ink) 62%);
+  }
+  html[data-cover="bureau"][data-cover] body .mast-signature { align-items:flex-start; }
+  html[data-cover="bureau"] .type-mark { text-transform:lowercase; padding-bottom:.06em; }
+  html[data-cover="bureau"] .type-mark::after { content:"."; color:var(--ui-accent); }
+
+  /* ---------- Controls on the darker plates ---------- */
+  html[data-cover="marquee"] body.observatory .mast-actions :is(a,button) {
+    color:var(--mast-gilt); background:transparent; border-color:color-mix(in srgb,var(--mast-gilt) 55%,transparent); box-shadow:none;
+  }
+  html[data-cover="marquee"] body.observatory .mast-actions :is(a,button):hover { color:var(--binding); background:var(--mast-gilt); }
+  html[data-mast-kind="type"] body.observatory .mast-toggle svg { background:var(--mast-bg); color:var(--mast-ink); }
+
+  /* ---------- Phones: the 54px strip from mobile.css ---------- */
+  @media (max-width:700px) {
+    html[data-mast-kind="type"] { --tm-pad:14px; --tm-max:11vw; }
+    html[data-cover="broadsheet"] { --tm-scale:.66; }
+    html[data-cover="marquee"] { --tm-scale:.4; --tm-max:6.2vw; }
+    /* mobile.css paints the strip in the panel colour; the type mastheads keep their own. */
+    html[data-mast-kind="type"][data-stock] body.observatory .observatory-mast { background:var(--mast-bg); }
+  }
+  @media (max-width:379px) {
+    html[data-cover="marquee"] .type-mark::before,html[data-cover="marquee"] .type-mark::after { display:none; }
+  }
+
+  /* ---------- Desktop: centred nameplates leave room for the two actions on the right ---------- */
+  @media (min-width:701px) {
+    html[data-mast-kind="type"] { --tm-pad:calc(var(--desk-gutter,40px) + 150px); }
+    html[data-cover="bureau"] { --tm-pad:var(--desk-gutter,40px); }
+    html[data-mast-kind="type"][data-mast-size="slim"] { --tm-max:56px; }
+    html[data-cover="marquee"][data-mast-size="slim"] { --tm-max:34px; }
+    html[data-mast-kind="type"][data-mast-size="full"] { --tm-pad:var(--desk-gutter,40px); }
+    html[data-cover="bureau"][data-mast-size="full"] body .mast-signature { justify-content:flex-end; padding-bottom:calc(var(--mast-rule-h) + .25em); }
+  }
+
+  /* ---------- The sample in the Appearance sheet ---------- */
+  html[data-mast-kind="type"] #theme-picker .mast-sample {
+    --mast-height:78px; display:flex; align-items:center; justify-content:center; padding:0 14px var(--mast-rule-h);
+    color:var(--mast-ink); background:var(--mast-bg);
+  }
+  html[data-mast-kind="type"] #theme-picker .mast-sample::before { background:var(--mast-texture); filter:none; opacity:1; }
+  html[data-mast-kind="type"] #theme-picker .mast-sample::after {
+    content:""; position:absolute; inset:auto 0 0; height:var(--mast-rule-h); background:var(--mast-rule);
+  }
+  html[data-mast-kind="type"] #theme-picker .mast-sample .type-mark { --tm-max:40px; z-index:1; }
+  html[data-cover="bureau"] #theme-picker .mast-sample { justify-content:flex-start; }
+  html[data-mast-kind="type"] #theme-picker .appearance-range:has(#oe-mastLight,#oe-fade) { display:none; }
+}
+@media print { .type-mark { display:none; } }
