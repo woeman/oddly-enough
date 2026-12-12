@@ -15,6 +15,7 @@ class CedentFolio extends HTMLElement {
   disconnectedCallback() {
     clearInterval(this.metricTimer);
     this.stopStories?.();
+    this.stopPaging?.();
     if (this.openPrint) window.removeEventListener("beforeprint", this.openPrint);
   }
   render(archive, issue, pageNumber, anchor) {
@@ -68,6 +69,7 @@ class CedentFolio extends HTMLElement {
     const primary = root.querySelector("h1");
     if (primary) primary.tabIndex = -1;
     const strip = root.querySelector(".ck-stories");
+    if (root.querySelector(".block-edition")) this.wirePaging(root, issue, page, prev, next, anchor);
     if (strip) this.wireStories(root, strip, issue, page);
     // A card's small picture opens whole on a tap.
     root.addEventListener("click", event => {
@@ -87,6 +89,7 @@ class CedentFolio extends HTMLElement {
     const anchorOK = /^block-\d+$/.test(anchor);
     const target = anchorOK ? root.querySelector('[data-block="'+anchor+'"]') : null;
     if (target) {
+      this.showStoryOf?.(target);
       for (let p=target.parentElement;p;p=p.parentElement) if(p.tagName==="DETAILS")p.open=true;
       target.tabIndex=-1;
       const goal = target.closest(".ck-brief") || target;
@@ -126,6 +129,7 @@ class CedentFolio extends HTMLElement {
       const line = strip.getBoundingClientRect().bottom + 16;
       let row = [], rowTop = -Infinity;
       for (const head of heads) {
+        if (!head.getClientRects().length) continue;
         const top = box(head).getBoundingClientRect().top;
         if (top > line) continue;
         if (Math.abs(top - rowTop) < 2) row.push(head);
@@ -180,6 +184,7 @@ class CedentFolio extends HTMLElement {
       if (!head) return;
       event.preventDefault();
       details.open = false;
+      this.showStoryOf?.(head);
       jumped = head.dataset.block;
       const goal = box(head);
       goal.scrollIntoView({block:"start", behavior: reduce() ? "instant" : "smooth"});
@@ -188,6 +193,173 @@ class CedentFolio extends HTMLElement {
       if ("onscrollend" in window) addEventListener("scrollend", settle, {once:true}); else setTimeout(settle, 1200);
       history.replaceState(null, "", link.getAttribute("href"));
     });
+  }
+  // Page-by-page reading (the default): one story, or one set of short items, on screen at a time. Swipe
+  // sideways on a phone, use the arrow keys, or the Previous and Next buttons; the Stories list still jumps
+  // anywhere. A reader who prefers one long page switches to scrolling, and the choice is kept on this device.
+  wirePaging(root, issue, page, prev, next, anchor) {
+    const edition = root.querySelector(".block-edition");
+    const newsprint = root.querySelector(".newsprint");
+    const modeKey = "cedent-read-mode";
+    const readMode = () => { try { return localStorage.getItem(modeKey) === "scroll" ? "scroll" : "pages"; } catch { return "pages"; } };
+    const route = n => "#news/cedent/" + issue.id + "/" + n;
+    const sectionName = p => p.shortTitle || p.title;
+    const length = el => el.textContent.replace(/\s+/g, " ").trim().length;
+    const headed = el => !!el.querySelector("h2, h3, h4, .ck-kicker, .ck-brief-title");
+    const small = el => el.matches(".ck-story") && !el.querySelector("h3") && length(el) < 450;
+    // Group the section's blocks into pages: a section banner goes with what follows it, the mailbag and
+    // the reading list go with what comes before them, and runs of short briefs share a page.
+    const units = [];
+    let banner = [], chain = false;
+    for (const el of [...edition.children]) {
+      const last = units[units.length - 1];
+      const size = length(el);
+      if (el.matches(".ck-mailbag, .ck-reading") && last) { last.push(el); continue; }
+      if (headed(el) && size < 60) { banner.push(el); continue; }
+      if (last && !banner.length && small(el) && !headed(el)) { last.push(el); continue; }
+      if (last && !banner.length && chain && (small(el) || (el.matches(".ck-briefs-figures") && last.every(u => u.querySelector(".real")))) &&
+        last.reduce((sum, u) => sum + length(u), 0) + size < 1700) { last.push(el); chain = small(el); continue; }
+      units.push([...banner, el]);
+      chain = small(el);
+      banner = [];
+    }
+    if (banner.length) units.length ? units[units.length - 1].push(...banner) : units.push(banner);
+    if (units.length < 2) return;
+    const unitOf = el => units.findIndex(unit => unit.some(part => part === el || part.contains(el)));
+    const clean = text => text.replace(/\s+/g, " ").trim();
+    const title = unit => {
+      for (const part of unit) {
+        const head = part.querySelector(".ck-title, h3, .ck-sec, h2, h4, .ck-brief-title") || (part.matches("h2, h3") ? part : null);
+        if (!head) continue;
+        let text = clean(head.textContent).replace(/\s*●\s*/g, " ");
+        if (text.length > 48 && text.includes(" · ")) text = text.split(" · ")[0];
+        if (text.length > 64) text = text.slice(0, 62).replace(/\s+\S*$/, "") + "…";
+        if (text.length >= 3) return text;
+      }
+      return "Short items";
+    };
+    // The controls: a reading-mode switch above the story, and a page turner below it.
+    edition.insertAdjacentHTML("beforebegin", '<div class="ck-mode" role="group" aria-label="How to read this section"><span>Read</span><button type="button" data-mode="pages">A story at a time</button><button type="button" data-mode="scroll">The whole section</button></div>');
+    edition.insertAdjacentHTML("afterend", '<nav class="ck-turn" aria-label="Turn the story"><p class="ck-turn-count" aria-live="polite"></p><div class="ck-turn-row"><a class="ck-turn-prev" href=""><span class="ck-turn-dir">← Previous</span><span class="ck-turn-what"></span></a><a class="ck-turn-next" href=""><span class="ck-turn-dir">Next →</span><span class="ck-turn-what"></span></a></div><p class="ck-turn-hint">Swipe sideways to turn the story.</p></nav>');
+    const switcher = root.querySelector(".ck-mode"), turner = root.querySelector(".ck-turn");
+    const count = turner.querySelector(".ck-turn-count");
+    const prevLink = turner.querySelector(".ck-turn-prev"), nextLink = turner.querySelector(".ck-turn-next");
+    // The Stories strip gets its own Previous and Next arrows, so turning never needs a scroll to the bottom.
+    const strip = root.querySelector(".ck-stories");
+    strip?.insertAdjacentHTML("beforeend", '<div class="ck-strip-turn"><button type="button" data-turn="-1" aria-label="Previous story">‹</button><span></span><button type="button" data-turn="1" aria-label="Next story">›</button></div>');
+    const stripCount = strip?.querySelector(".ck-strip-turn span");
+    const folio = root.querySelector(".folio");
+    const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let at = 0;
+    const firstBlock = unit => unit.map(part => part.matches("[data-block]") ? part : part.querySelector("[data-block]")).find(Boolean)?.dataset.block || "";
+    const offset = () => (parseFloat(getComputedStyle(this).getPropertyValue("--ck-stick")) || 0) + (strip?.offsetHeight || 0) + 6;
+    const label = (i, dir) => {
+      if (units[i]) return title(units[i]);
+      const p = dir < 0 ? prev : next;
+      return p ? (dir < 0 ? "Back to " : "On to ") + sectionName(p) : "The news desk";
+    };
+    const href = dir => {
+      const i = at + dir;
+      if (units[i]) return route(page.n) + (firstBlock(units[i]) ? "/" + firstBlock(units[i]) : "");
+      const p = dir < 0 ? prev : next;
+      return p ? route(p.n) + (dir < 0 ? "/end" : "") : "#news";
+    };
+    const paint = () => {
+      const paged = readMode() === "pages";
+      folio.classList.toggle("ck-paged", paged);
+      for (const button of switcher.querySelectorAll("button")) button.setAttribute("aria-pressed", String(button.dataset.mode === readMode()));
+      units.forEach((unit, i) => unit.forEach(part => part.classList.toggle("ck-off", paged && i !== at)));
+      turner.hidden = !paged;
+      if (strip) strip.querySelector(".ck-strip-turn").hidden = !paged;
+      count.textContent = (at + 1) + " of " + units.length + " in " + sectionName(page);
+      if (stripCount) stripCount.textContent = (at + 1) + "/" + units.length;
+      prevLink.href = href(-1); nextLink.href = href(1);
+      prevLink.querySelector(".ck-turn-what").textContent = label(at - 1, -1);
+      nextLink.querySelector(".ck-turn-what").textContent = label(at + 1, 1);
+    };
+    const toTop = () => {
+      const goal = switcher.getBoundingClientRect().top + scrollY - offset();
+      if (scrollY > goal) scrollTo({top: Math.max(0, goal), behavior: "instant"});
+    };
+    const show = (i, dir = 0) => {
+      at = Math.max(0, Math.min(units.length - 1, i));
+      paint();
+      if (dir && !reduce()) for (const part of units[at]) { part.classList.remove("ck-in-next", "ck-in-prev"); void part.offsetWidth; part.classList.add(dir > 0 ? "ck-in-next" : "ck-in-prev"); }
+    };
+    const turn = dir => {
+      if (readMode() !== "pages") return;
+      const i = at + dir;
+      if (!units[i]) { location.hash = href(dir); return; }
+      show(i, dir);
+      toTop();
+      const block = firstBlock(units[at]);
+      const place = {page: page.n, block, into: 0, at: Date.now()};
+      try { localStorage.setItem("cedent-place:" + issue.id, JSON.stringify(place)); sessionStorage.setItem("news-cedent-href", route(page.n) + (block ? "/" + block : "")); } catch {}
+      history.replaceState(null, "", route(page.n) + (block ? "/" + block : ""));
+    };
+    this.showStoryOf = el => { const i = unitOf(el); if (i >= 0 && i !== at) show(i); };
+    show(anchor === "end" ? units.length - 1 : 0);
+    if (anchor === "end") history.replaceState(null, "", route(page.n) + (firstBlock(units[at]) ? "/" + firstBlock(units[at]) : ""));
+    turner.addEventListener("click", event => {
+      const link = event.target.closest("a");
+      if (!link || readMode() !== "pages") return;
+      const dir = link === nextLink ? 1 : -1;
+      if (!units[at + dir]) return;
+      event.preventDefault();
+      turn(dir);
+    });
+    strip?.querySelector(".ck-strip-turn").addEventListener("click", event => {
+      const button = event.target.closest("button[data-turn]");
+      if (button) turn(Number(button.dataset.turn));
+    });
+    switcher.addEventListener("click", event => {
+      const button = event.target.closest("button[data-mode]");
+      if (!button || button.dataset.mode === readMode()) return;
+      // Keep the story you are on in view when switching.
+      const keep = units[at][0];
+      try { localStorage.setItem(modeKey, button.dataset.mode); } catch {}
+      if (button.dataset.mode === "pages") {
+        const line = offset() + 20;
+        const seen = units.findIndex(unit => unit.some(part => part.getBoundingClientRect().bottom > line));
+        show(seen < 0 ? at : seen);
+        toTop();
+      } else {
+        paint();
+        scrollTo({top: keep.getBoundingClientRect().top + scrollY - offset(), behavior: "instant"});
+      }
+      button.focus({preventScroll: true});
+    });
+    // Swipe left for the next story, right for the one before. A swipe on a table or other strip that
+    // scrolls sideways, or from the screen's edge (the phone's own back gesture), is left alone.
+    let start = null;
+    const sideways = el => {
+      for (let node = el; node && node !== newsprint; node = node.parentElement) {
+        if (node.scrollWidth > node.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(node).overflowX)) return true;
+      }
+      return false;
+    };
+    const onStart = event => {
+      const touch = event.touches[0];
+      start = event.touches.length === 1 && readMode() === "pages" && touch.clientX > 24 && touch.clientX < innerWidth - 24 && !sideways(event.target)
+        ? {x: touch.clientX, y: touch.clientY, t: Date.now()} : null;
+    };
+    const onEnd = event => {
+      if (!start) return;
+      const touch = event.changedTouches[0], dx = touch.clientX - start.x, dy = touch.clientY - start.y;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy) && Date.now() - start.t < 900) turn(dx < 0 ? 1 : -1);
+      start = null;
+    };
+    newsprint.addEventListener("touchstart", onStart, {passive: true});
+    newsprint.addEventListener("touchend", onEnd, {passive: true});
+    const onKey = event => {
+      if (readMode() !== "pages" || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !this.isConnected) return;
+      const focus = this.shadowRoot.activeElement || document.activeElement;
+      if (focus && /^(INPUT|SELECT|TEXTAREA)$/.test(focus.tagName)) return;
+      if (event.key === "ArrowRight") { event.preventDefault(); turn(1); }
+      if (event.key === "ArrowLeft") { event.preventDefault(); turn(-1); }
+    };
+    addEventListener("keydown", onKey);
+    this.stopPaging = () => removeEventListener("keydown", onKey);
   }
   wireMetrics(root, metrics) {
     const get=id=>root.getElementById(id);

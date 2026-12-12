@@ -88,6 +88,9 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   await kicker.waitFor();
   const [cutBy, share] = await kicker.evaluate(el => [el.scrollWidth - el.clientWidth, el.getBoundingClientRect().width / el.closest(".today-card").getBoundingClientRect().width]);
   if (cutBy > 1 || share < .8) problems.push(`${size} ${route}: Cedent label is cut off or squeezed (${cutBy}px hidden, ${Math.round(share * 100)}% of the card)`);
+  // These checks look at a whole section at once, so they read in the scrolling mode; page-by-page
+  // reading (the default) is checked after them.
+  await page.evaluate(() => localStorage.setItem("cedent-read-mode", "scroll"));
   for (const [pageNo, expected] of [[1, 2], [2, 1], [3, 1]]) {
     route = "#news/cedent/no-5/" + pageNo;
     await page.goto(base + route);
@@ -136,13 +139,21 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       // Figures in a table (the rates) stay on one line.
       const rates = await folio.locator(".ck-table td.ck-num").evaluateAll((cells, src) => { const oneLine = eval(src); return cells.filter(cell => !oneLine(cell)).map(cell => cell.textContent.trim()); }, oneLine.toString());
       if (rates.length) problems.push(`${size} ${route}: table figure(s) break across lines: ${rates.join(", ")}`);
-      // On a phone, a short card's heading and figure sit to the right of its picture, not under it.
+      // On a phone, a market card's heading and figure sit to the right of its picture, not under it.
       if (size === "phone") {
-        const under = await folio.locator(".ck-brief:not(.ck-wide)").evaluateAll(cards => cards.filter(card => {
+        const under = await folio.locator(".ck-briefs-figures .ck-brief:not(.ck-wide)").evaluateAll(cards => cards.filter(card => {
           const pic = card.querySelector(".ck-brief-head .edition-plate").getBoundingClientRect();
           return [...card.querySelectorAll(".ck-brief-title, .ck-brief-rest")].some(part => part.getBoundingClientRect().left < pic.right);
         }).map(card => card.textContent.trim().slice(0, 30)));
         if (under.length) problems.push(`${size} ${route}: card text sits under its picture: ${under.join(" | ")}`);
+        // A words card (letters, quotes, laments) puts its picture above as a banner, and its words run the full
+        // width of the card below it, not in a narrow column beside a thumbnail.
+        const squeezed = await folio.locator(".ck-briefs-notes .ck-brief").evaluateAll(cards => cards.filter(card => {
+          const pic = card.querySelector(".ck-brief-head .edition-plate img").getBoundingClientRect(), width = card.getBoundingClientRect().width;
+          const rest = card.querySelector(".ck-brief-rest")?.getBoundingClientRect();
+          return pic.width < width * .9 || (rest && (rest.top < pic.bottom - 1 || rest.width < width * .9));
+        }).map(card => card.textContent.trim().slice(0, 30)));
+        if (squeezed.length) problems.push(`${size} ${route}: words card is squeezed beside its picture: ${squeezed.join(" | ")}`);
       }
       if (!(await folio.locator(".ck-figs li").count())) problems.push(`${size} ${route}: market figures are not set as a figures list`);
       if (figs.length) problems.push(`${size} ${route}: figure row(s) wrap or are cut off: ${figs.join(" | ")}`);
@@ -150,7 +161,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       const sources = await folio.locator(".ck-sources").evaluateAll(els => [els.length, els.filter(el => el.open).length]);
       if (!sources[0] || sources[1]) problems.push(`${size} ${route}: sources are not folded into a closed toggle`);
       // Cards show a small picture beside the heading, so several fit on a screen.
-      const thumbs = await folio.locator(".ck-brief-head img").evaluateAll(imgs => imgs.filter(img => img.getBoundingClientRect().width > 130).length);
+      const thumbs = await folio.locator(size === "phone" ? ".ck-briefs-figures .ck-brief-head img" : ".ck-brief-head img").evaluateAll(imgs => imgs.filter(img => img.getBoundingClientRect().width > 130).length);
       if (thumbs) problems.push(`${size} ${route}: ${thumbs} card picture(s) are not small thumbnails`);
       // The Stories strip jumps straight to a story further down, and stays under the news tabs.
       await folio.locator(".ck-stories summary").click();
@@ -252,6 +263,57 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       await Promise.all(images.map(image => image.decode().catch(() => {})));
     });
     await folio.screenshot({path: join(SHOTS, size + "-cedent-no-5-" + pageNo + ".png")});
+  }
+  // Page-by-page reading, the default: one story on screen, Next and the arrow key turn it, the hash follows,
+  // the end of a section turns to the next one, and the switch shows the whole section again.
+  await page.evaluate(() => localStorage.removeItem("cedent-read-mode"));
+  route = "#news/cedent/no-6/1";
+  await page.goto(base + route);
+  {
+    const folio = page.locator("cedent-folio");
+    await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
+    const first = await shown();
+    if (first.length !== 1 || !/Proclamation/.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the first story alone (${JSON.stringify(first)})`);
+    await folio.locator(".ck-turn-next").click();
+    const second = await shown();
+    if (second.length !== 1 || /Proclamation/.test(second[0])) problems.push(`${size} ${route}: Next did not turn to the second story (${JSON.stringify(second)})`);
+    if (!/\/block-\d+$/.test(await page.evaluate(() => location.hash))) problems.push(`${size} ${route}: the address does not follow the story on screen`);
+    await page.keyboard.press("ArrowRight");
+    const third = await shown();
+    if (third[0] === second[0]) problems.push(`${size} ${route}: the right arrow key did not turn the story`);
+    if (!(await folio.locator(".ck-strip-turn button").first().isVisible())) problems.push(`${size} ${route}: the Stories strip has no Previous and Next arrows`);
+    const count = await folio.locator(".ck-turn-count").textContent();
+    if (!/^3 of \d+/.test(count)) problems.push(`${size} ${route}: the page turner does not count the stories (${count})`);
+    await folio.locator(".ck-mode button[data-mode=scroll]").click();
+    const all = await folio.locator(".block-edition > .ck-off").count();
+    if (all || await page.evaluate(() => localStorage.getItem("cedent-read-mode")) !== "scroll") problems.push(`${size} ${route}: the switch to the whole section did not show every story or was not kept`);
+    await folio.locator(".ck-mode button[data-mode=pages]").click();
+    if (await page.evaluate(() => localStorage.getItem("cedent-read-mode")) !== "pages") problems.push(`${size} ${route}: the switch back to a story at a time was not kept`);
+    // A picture of each page of the front page, for a look at the layout.
+    route = "#news/cedent/no-6/1";
+    await page.goto(base + route);
+    await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    const pages = Number((await folio.locator(".ck-turn-count").textContent()).match(/of (\d+)/)[1]);
+    for (let i = 0; i < pages; i++) {
+      await folio.locator(".newsprint img").evaluateAll(async images => { for (const image of images) image.loading = "eager"; await Promise.all(images.filter(image => image.getClientRects().length).map(image => image.decode().catch(() => {}))); });
+      await folio.locator(".newsprint").screenshot({path: join(SHOTS, `${size}-paged-no-6-1-${i + 1}.png`)});
+      if (i < pages - 1) await folio.locator(".ck-turn-next").click();
+    }
+    // From a section's last story, Next opens the next section.
+    route = "#news/cedent/no-6/2";
+    await page.goto(base + route);
+    await folio.locator(".folio-pager span").filter({hasText: "2 / 3"}).waitFor();
+    const total = Number((await folio.locator(".ck-turn-count").textContent()).match(/of (\d+)/)[1]);
+    for (let i = 1; i < total; i++) await folio.locator(".ck-turn-next").click();
+    await folio.locator(".ck-turn-next").click();
+    await folio.locator(".folio-pager span").filter({hasText: "3 / 3"}).waitFor({timeout: 5000}).catch(() => problems.push(`${size} ${route}: Next on the last story did not open the next section`));
+    // And Previous from a section's first story opens the last story of the one before.
+    await folio.locator(".ck-turn-prev").click();
+    await folio.locator(".folio-pager span").filter({hasText: "2 / 3"}).waitFor({timeout: 5000}).catch(() => problems.push(`${size} ${route}: Previous on the first story did not go back a section`));
+    const back = await folio.locator(".ck-turn-count").textContent().catch(() => "");
+    if (!new RegExp("^" + total + " of " + total).test(back)) problems.push(`${size} ${route}: Previous from the next section did not open this section's last story (${back})`);
+    await folio.screenshot({path: join(SHOTS, size + "-cedent-paged.png")});
   }
   route = "#uplink";
   await page.goto(base + route);

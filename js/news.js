@@ -351,6 +351,10 @@ function issuePlate(plate, caption = "", beside = false) {
 // illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
 function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
+  // A short note that only names the table under it (the Royal Gazette of Rate Decisions) is that table's own
+  // section heading, so it starts a section instead of reading as a footnote to the card above it.
+  blocks = blocks.map((block, index) => block.t === "note" && blocks[index + 1]?.t === "table" && !/<a\b/.test(block.x || "") &&
+    plainText(block.x).length <= 60 ? { ...block, t: "h2" } : block);
   // The Crown's mailbag (more letters, from data/cedent/letters.json) follows the edition's own letters.
   const lettersAt = mailbag ? blocks.findIndex(block => block.t === "h2" && /Letters to the Crown/i.test(block.x || "")) : -1;
   let mailed = false;
