@@ -39,6 +39,22 @@ html[data-theme="charcoal"] {
   --ui-ink:#ecebe7; --ui-muted:#c0bfba; --ui-accent:#9fc3e4; --ui-on-accent:#16202a;
   --binding:#2e3237; --chart-grid:#6e737a; --ui-scheme:dark; --chart-secondary:#e2b874;
 }
+/* Cedent's own blue, after dark: three dark palettes built on the newspaper's indigo. */
+html[data-theme="navy"] {
+  --ground:#111b2e; --ui-panel:#1a2740; --ui-raised:#253553;
+  --ui-ink:#ece6d6; --ui-muted:#b9c2d2; --ui-accent:#a3bde8; --ui-on-accent:#13203a;
+  --binding:#1d2d4d; --binding-ink:#f2e9d4; --chart-grid:#5f7090; --ui-scheme:dark; --chart-secondary:#e3b77c;
+}
+html[data-theme="midnight"] {
+  --ground:#0b111d; --ui-panel:#131b2b; --ui-raised:#1e283c;
+  --ui-ink:#e7e9ef; --ui-muted:#aab4c6; --ui-accent:#dcc184; --ui-on-accent:#1b1709;
+  --binding:#16213a; --binding-ink:#efe2c0; --chart-grid:#56637a; --ui-scheme:dark; --chart-secondary:#93b4e0;
+}
+html[data-theme="slate"] {
+  --ground:#1e2632; --ui-panel:#283240; --ui-raised:#344052;
+  --ui-ink:#e9ecf0; --ui-muted:#bfc7d2; --ui-accent:#aec7e6; --ui-on-accent:#18222f;
+  --binding:#2b3a50; --binding-ink:#eef1f5; --chart-grid:#6f7c8e; --ui-scheme:dark; --chart-secondary:#e2ab8d;
+}
 /* Soft palettes: none uses bright white paper, and the warm dark is gentler than charcoal. */
 html[data-theme="sepia"] {
   --ground:#e2d3b7; --ui-panel:#eee1c7; --ui-raised:#dfcfb1;
@@ -387,7 +403,7 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
 
 /* Dark reading palettes: Frameworks was drawn for paper, so its inks follow the palette instead. */
 @media screen {
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] {
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"],[data-theme="navy"],[data-theme="midnight"],[data-theme="slate"]) #newsView[data-news-view="frameworks"] {
     --news-amber:var(--ui-accent);
     --pf-ink:var(--ui-ink); --pf-ink-2:var(--ui-muted); --pf-cream:var(--ui-panel); --pf-card:var(--ui-panel);
     --pf-rule:color-mix(in srgb,var(--ui-ink) 26%,var(--ground)); --pf-label:var(--ui-accent);
@@ -396,8 +412,8 @@ html[data-cover="cedent"] #theme-picker .mast-sample span::after {
     --pf-body:var(--ui-ink);
   }
   /* Short-point readings: the concept box takes the raised panel, with a brighter gold rule. */
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .fr { --fr-cream:var(--ui-raised); --fr-gold:#d9b56a; }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
-  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"],[data-theme="navy"],[data-theme="midnight"],[data-theme="slate"]) #newsView[data-news-view="frameworks"] .fr { --fr-cream:var(--ui-raised); --fr-gold:#d9b56a; --fr-green:#24504a; --fr-on-green:#f4ead6; }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"],[data-theme="navy"],[data-theme="midnight"],[data-theme="slate"]) #newsView[data-news-view="frameworks"] :is(.pf-reading,.pf-reading > p:not(.pf-cat)) { color:var(--ui-ink); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"],[data-theme="navy"],[data-theme="midnight"],[data-theme="slate"]) #newsView[data-news-view="frameworks"] .pf-strip a[aria-current] { background:var(--ui-accent); color:var(--ui-on-accent); }
+  html:is([data-theme="plum"],[data-theme="signal"],[data-theme="charcoal"],[data-theme="lamplight"],[data-theme="navy"],[data-theme="midnight"],[data-theme="slate"]) #newsView[data-news-view="frameworks"] .news-tabs a[aria-current] strong { color:var(--ui-accent); }
 }

@@ -108,7 +108,7 @@
   #newsView .fr-deep { margin:0 0 1rem; border:1px solid var(--fr-green); background:var(--pf-card); }
   #newsView .fr-deep > summary, #newsView .fr-more > summary { list-style:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
   #newsView :is(.fr-deep, .fr-more) > summary::-webkit-details-marker { display:none; }
-  #newsView .fr-deep > summary { display:flex; align-items:center; gap:.6rem; min-height:50px; padding:0 1rem; background:var(--fr-green); color:var(--fr-cream); font:700 1.0625rem/1 Georgia,serif; }
+  #newsView .fr-deep > summary { display:flex; align-items:center; gap:.6rem; min-height:50px; padding:0 1rem; background:var(--fr-green); color:var(--fr-on-green,var(--fr-cream)); font:700 1.0625rem/1 Georgia,serif; }
   #newsView .fr-count { margin-left:auto; font:500 .6875rem/1 ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; color:#d8c79d; }
   #newsView :is(.fr-deep, .fr-more)[open] > summary .pf-chev { transform:rotate(180deg); }
   #newsView .fr-deep ol { list-style:none; margin:0; padding:.15rem 1rem .35rem; }

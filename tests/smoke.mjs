@@ -108,7 +108,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   route = "#news/frameworks/wall-street/prism";
   await page.goto(base + route);
   await page.locator("#newsView .fr-rows").waitFor();
-  for (const palette of ["teal", "cedent", "sepia", "dusk", "sage", "lamplight", "plum", "charcoal", "signal"]) {
+  for (const palette of ["teal", "cedent", "sepia", "dusk", "sage", "lamplight", "plum", "charcoal", "signal", "navy", "midnight", "slate"]) {
     const low = await page.evaluate(palette => {
       document.documentElement.dataset.theme = palette;
       const ctx = document.createElement("canvas").getContext("2d", {willReadFrequently: true});
@@ -331,12 +331,40 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   // Page-by-page reading, the default: one story on screen, Next and the arrow key turn it, the hash follows,
   // the end of a section turns to the next one, and the switch shows the whole section again.
   await page.evaluate(() => { localStorage.removeItem("cedent-read-mode"); localStorage.removeItem("cedent-text-size"); });
+  // Markets & The Record holds the market board: every card and the Fed and RBA rate rows open price charts,
+  // the cards share one Stories entry, and the rate table covers the other central banks too.
+  route = "#news/cedent/no-6/3";
+  await page.goto(base + route);
+  {
+    const folio = page.locator("cedent-folio");
+    await folio.locator(".folio-pager span").filter({hasText: "3 / 3"}).waitFor();
+    const board = await folio.evaluate(async el => {
+      const root = el.shadowRoot;
+      for (let i = 0; i < 40 && !root.querySelector(".ck-brief[data-market] > .ck-chart-open"); i++) await new Promise(r => setTimeout(r, 100));
+      const cards = root.querySelectorAll(".ck-brief[data-market] > .ck-chart-open").length;
+      const rows = root.querySelectorAll(".ck-table .ck-chart-row").length;
+      const banks = [...root.querySelectorAll(".ck-table tr")].filter(tr => /^(ECB|BoE|BoJ|BoC|RBNZ)\b/.test(tr.textContent.trim())).length;
+      root.querySelector('[data-market="sp500"] > .ck-chart-open')?.click();
+      for (let i = 0; i < 40 && !root.querySelector("dialog.ck-chart[open]"); i++) await new Promise(r => setTimeout(r, 100));
+      const box = root.querySelector("dialog.ck-chart[open]");
+      const result = {cards, rows, banks, open: Boolean(box), drawn: Boolean(box?.querySelector(".ck-chart-line")), none: Boolean(box?.querySelector(".ck-chart-none")),
+        ranges: box?.querySelectorAll(".ck-chart-ranges button").length || 0};
+      box?.close();
+      return result;
+    });
+    if (board.cards < 11 || board.rows !== 2) problems.push(`${size} ${route}: expected chart buttons on every market card and both rate rows (cards ${board.cards}, rows ${board.rows})`);
+    if (board.banks < 5) problems.push(`${size} ${route}: the rate table should list the other central banks (${board.banks})`);
+    if (!board.open || !(board.drawn ? board.ranges === 4 : board.none)) problems.push(`${size} ${route}: the S&P 500 chart did not open with its line and four spans (${JSON.stringify(board)})`);
+    const markets = await folio.locator(".ck-stories-list > li.here a").evaluateAll(links => links.map(a => a.textContent.trim()));
+    if (markets.filter(name => name === "Markets overview").length !== 1 || markets.some(name => /^(S&P 500|Nasdaq|Gold|Bitcoin)\b/.test(name)))
+      problems.push(`${size} ${route}: the Stories list should hold one Markets overview entry, not one per market (${markets.length} entries)`);
+  }
   route = "#news/cedent/no-6/1";
   await page.goto(base + route);
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
-    // Market cards and the rate table open price charts; Inside Today is gone; quotes have rules between them.
+    // The market board has moved to page 3; Inside Today is gone; quotes have rules between them.
     const charts = await folio.evaluate(async el => {
       const root = el.shadowRoot, cards = root.querySelectorAll(".ck-brief[data-market] > .ck-chart-open").length;
       const rows = root.querySelectorAll(".ck-table .ck-chart-row").length;
@@ -349,24 +377,19 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
       box?.close();
       return result;
     });
-    if (charts.cards < 11 || charts.rows !== 2) problems.push(`${size} ${route}: expected chart buttons on every market card and both rate rows (cards ${charts.cards}, rows ${charts.rows})`);
-    if (!charts.open || !(charts.drawn ? charts.ranges === 4 : charts.none)) problems.push(`${size} ${route}: the S&P 500 chart did not open with its line and four spans (${JSON.stringify(charts)})`);
+    if (charts.cards || charts.rows) problems.push(`${size} ${route}: the market board should now be on Markets & The Record, not the front page (cards ${charts.cards}, rows ${charts.rows})`);
     if (charts.inside) problems.push(`${size} ${route}: Inside Today is still on the page`);
     if (charts.ruled < 8) problems.push(`${size} ${route}: the bond desk and lament quotes lack their dividing rules (${charts.ruled})`);
-    // The market cards share one Stories entry, so the contents stay short.
-    const markets = await folio.locator(".ck-stories-list > li.here a").evaluateAll(links => links.map(a => a.textContent.trim()));
-    if (markets.filter(name => name === "Markets overview").length !== 1 || markets.some(name => /^(S&P 500|Nasdaq|Gold|Bitcoin)\b/.test(name)))
-      problems.push(`${size} ${route}: the Stories list should hold one Markets overview entry, not one per market (${markets.length} entries)`);
     const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => (el.classList.contains("ck-front") ? "FRONT " : "") + el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
     const first = await shown();
     if (first.length !== 1 || !/^FRONT /.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the section's front page alone (${JSON.stringify(first)})`);
-    // The front page: a lead with its picture, four prices, and Read the story opens the lead story.
+    // The front page: a lead with its picture (the prices now open Markets & The Record), and Read the story opens the lead story.
     const front = await folio.locator(".ck-front").evaluate(el => {
       const edge = el.closest(".block-edition").getBoundingClientRect();
       const wide = [...el.querySelectorAll("*")].filter(x => x.getClientRects().length && x.getBoundingClientRect().right > edge.right + 1).map(x => x.className || x.tagName);
       return [!!el.querySelector(".ckf-lead-art img"), el.querySelectorAll(".ckf-prices li").length, el.querySelectorAll(".ckf-elsewhere li").length, wide.slice(0, 4)];
     });
-    if (!front[0] || front[1] !== 4 || front[2] !== 4 || front[3].length) problems.push(`${size} ${route}: the front page is incomplete or runs past the page (${JSON.stringify(front)})`);
+    if (!front[0] || front[1] !== 0 || front[2] !== 4 || front[3].length) problems.push(`${size} ${route}: the front page is incomplete or runs past the page (${JSON.stringify(front)})`);
     await folio.locator(".ckf-read").click();
     const lead = await shown();
     if (lead.length !== 1 || /^FRONT /.test(lead[0]) || !/\/block-6$/.test(await page.evaluate(() => location.hash))) problems.push(`${size} ${route}: Read the story did not open the lead story (${JSON.stringify(lead)})`);
@@ -429,12 +452,10 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     await folio.locator(".folio-pager span").filter({hasText: "3 / 3"}).waitFor();
     const fit = await folio.locator(".ck-prices").evaluateAll(tables => tables.map(t => [t.scrollWidth, t.clientWidth, t.querySelectorAll("tr.ck-group").length]));
     if (!fit.length || fit.some(([wide, room]) => wide > room + 1) || !fit[0][2]) problems.push(`${size} ${route}: the price table does not fit the screen or lost its group labels (${JSON.stringify(fit)})`);
-    // Every market card on the front page has a picture: no empty frames.
-    route = "#news/cedent/no-6/1";
-    await page.goto(base + route);
-    await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    // Every market card on Markets & The Record has a picture: no empty frames.
     const bare = await folio.locator(".ck-briefs-figures .ck-brief.ck-noart").evaluateAll(cards => cards.map(card => card.textContent.trim().slice(0, 20)));
     if (bare.length) problems.push(`${size} ${route}: market card(s) without a picture: ${bare.join(" | ")}`);
+    if (!(await folio.locator(".ck-briefs-figures .ck-brief").count())) problems.push(`${size} ${route}: the market cards are missing from Markets & The Record`);
     await page.evaluate(() => localStorage.removeItem("cedent-read-mode"));
   }
   route = "#uplink";
@@ -698,7 +719,7 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   }
   await page.screenshot({path: join(SHOTS, `${size}-doomer-cover.png`)});
   // The soft reading palettes: each one applies and keeps body text readable; phone screenshots for a look.
-  for (const palette of ["sepia", "dusk", "sage", "lamplight", "charcoal"]) {
+  for (const palette of ["sepia", "dusk", "sage", "lamplight", "charcoal", "navy", "midnight", "slate"]) {
     if (size !== "phone") break;
     await page.setViewportSize(viewport);
     for (const view of ["#news", "#comics"]) {

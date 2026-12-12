@@ -490,214 +490,6 @@
     },
     {
      "t": "h2",
-     "x": "S&P 500 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "7,066.17 <span class=\"up\">▲0.28%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Up 19.60. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Nasdaq <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "23,587.96 <span class=\"up\">▲1.09%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Up 253.62, led by the chipmakers. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Dow <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "48,993.88 <span class=\"down\">▼0.31%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Down 154.71. Close 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
-    },
-    {
-     "t": "h2",
-     "x": "ASX 200 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "8,874.80 <span class=\"down\">▼2.44%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Down 221.7, the worst day since March. Close Fri 11 Dec, <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Nikkei 225 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "57,564.61 <span class=\"down\">▼3.8%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Down 2,249.43. Close Fri 11 Dec (Tokyo), <a href=\"https://tradingeconomics.com/japan/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>; <a href=\"https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/\" rel=\"noopener noreferrer\" target=\"_blank\">AP</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Hang Seng <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "22,227 <span class=\"down\">▼0.9%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Down about 197. Close Fri 11 Dec (Hong Kong), <a href=\"https://tradingeconomics.com/hong-kong/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
-    },
-    {
-     "t": "h2",
-     "x": "FTSE 100 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "10,790.92 <span class=\"down\">▼0.8%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Down 86.40 as oil fell. Close Fri 11 Dec (London), <a href=\"https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85/\" rel=\"noopener noreferrer\" target=\"_blank\">Share Talk</a>."
-    },
-    {
-     "t": "h2",
-     "x": "AUD / USD · The Cross <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "64.94¢ <span class=\"down\">▼1.5%</span>"
-    },
-    {
-     "t": "p",
-     "x": "RBA 4pm rate, 11 Dec, from 65.91¢ the day before. Also ¥104.98, €0.6028, £0.5032. <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Gold <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "US$3,725.9 <span class=\"up\">▲1.2%</span>"
-    },
-    {
-     "t": "p",
-     "x": "An ounce, spot, close Fri 11 Dec (US), <a href=\"https://tradingeconomics.com/commodity/gold\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat\" rel=\"noopener noreferrer\" target=\"_blank\">Kitco</a> had US$3,726.70 at 8:32am ET."
-    },
-    {
-     "t": "h2",
-     "x": "Brent crude <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "$84.77 <span class=\"down\">▼6.0%</span>"
-    },
-    {
-     "t": "p",
-     "x": "February contract, settle Fri 11 Dec (US), down $5.41 and 7.5% on the week. WTI (Jan) settled at $77.20. <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>; <a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">EnergyNow</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Iron ore <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "US$88.10 <span class=\"down\">▼1.0%</span>"
-    },
-    {
-     "t": "p",
-     "x": "A tonne, Singapore futures, at 11:29am Singapore time Fri 11 Dec, a three-week low. Intraday, not a close. <a href=\"https://dailystar.co.za/2026/12/11/iron-ore-falls-to-three-week-low-due-to-weak-demand-for-steel-in-china/\" rel=\"noopener noreferrer\" target=\"_blank\">Daily Star</a> (Bloomberg)."
-    },
-    {
-     "t": "h2",
-     "x": "VIX <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "23.29 <span class=\"down\">▼11.2%</span>"
-    },
-    {
-     "t": "p",
-     "x": "Wall Street’s fear gauge, close Fri 11 Dec (US), <a href=\"https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719\" rel=\"noopener noreferrer\" target=\"_blank\">ad-hoc-news</a>. Lower means calmer."
-    },
-    {
-     "t": "h2",
-     "x": "Australia 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "4.69% <span class=\"down\">▼0.06 pt</span>"
-    },
-    {
-     "t": "p",
-     "x": "Commonwealth bond yield, Fri 11 Dec, the lowest since early March. <a href=\"https://tradingeconomics.com/australia/government-bond-yield\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
-    },
-    {
-     "t": "h2",
-     "x": "US 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "4.88% <span class=\"down\">▼0.05 pt</span>"
-    },
-    {
-     "t": "p",
-     "x": "Treasury yield, close Fri 11 Dec (US), <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>."
-    },
-    {
-     "t": "h2",
-     "x": "Bitcoin <span title=\"Real figure, sourced\" class=\"real\">●</span>"
-    },
-    {
-     "t": "s",
-     "x": "US$46,632 <span class=\"down\">▼1.5%</span>"
-    },
-    {
-     "t": "p",
-     "x": "About 5pm ET Fri 11 Dec, <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>. It trades all weekend, so it has moved since."
-    },
-    {
-     "t": "note",
-     "x": "The Royal Gazette of Rate Decisions"
-    },
-    {
-     "t": "table",
-     "rows": [
-      [
-       "Court",
-       "Rate",
-       "Decree"
-      ],
-      [
-       "Fed <span title=\"Real figure, sourced\" class=\"real\">●</span>",
-       "4.00–4.25%",
-       "Raised 25bp, 12–0, 9 Dec (US); next 26–27 Jan"
-      ],
-      [
-       "RBA <span title=\"Real figure, sourced\" class=\"real\">●</span>",
-       "4.85%",
-       "Held 8 Dec; next 9 Feb"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "<a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Fed statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC calendar</a> (2027 dates tentative until confirmed); <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA statement</a>, 8 Dec."
-    },
-    {
-     "t": "h2",
      "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
     },
     {
@@ -859,49 +651,25 @@
      "alt": "A raised hand comes out of a marble temple stacked with coins while a crown checks a wall calendar with one date circled.",
      "wide": true
     },
-    "116": {
-     "src": "art/cedent/no-6/p1-b64.webp",
-     "width": 800,
-     "height": 800,
-     "alt": "A stately old steam locomotive inching along a level track."
-    },
-    "119": {
-     "src": "art/cedent/no-6/p1-b67.webp",
-     "width": 800,
-     "height": 800,
-     "alt": "A kangaroo in a waistcoat tumbles down a short flight of stone steps."
-    },
-    "131": {
-     "src": "art/cedent/no-6/p1-b70.webp",
-     "width": 800,
-     "height": 800,
-     "alt": "A small coin with a kangaroo is lifted high on a seesaw by a heavier coin with an eagle."
-    },
-    "137": {
-     "src": "art/cedent/no-6/p1-b73.webp",
-     "width": 800,
-     "height": 800,
-     "alt": "An oil barrel faints onto a chaise longue, hand to its brow."
-    },
-    "158": {
+    "110": {
      "src": "art/cedent/no-6/p1-b60.webp",
      "width": 800,
      "height": 800,
      "alt": "Two invented bond traders in bowler hats whisper behind a giant open ledger."
     },
-    "164": {
+    "116": {
      "src": "art/cedent/no-6/p1-b79.webp",
      "width": 800,
      "height": 800,
      "alt": "A nurse with shopping bags smiles up at a petrol pump's dial."
     },
-    "170": {
+    "122": {
      "src": "art/cedent/no-6/p1-b82.webp",
      "width": 800,
      "height": 800,
      "alt": "An angry gavel hovers over a long to-do scroll with every box unticked."
     },
-    "173": {
+    "125": {
      "src": "art/cedent/no-6/p1-b85.webp",
      "width": 800,
      "height": 800,
@@ -913,12 +681,6 @@
      "block": 6,
      "kicker": "Wall Street · Friday close"
     },
-    "prices": [
-     "S&P 500",
-     "Nasdaq",
-     "ASX 200",
-     "Brent crude"
-    ],
     "elsewhere": [
      {
       "block": 25,
@@ -955,19 +717,17 @@
      "test": "Did firms with little exposure to the same news fall just as sharply, then recover without fresh news?"
     },
     "quote": {
-     "block": 160
+     "block": 112
     },
     "also": [
-     110,
-     164,
-     170,
-     173
+     116,
+     122,
+     125
     ],
     "alsoNames": {
-     "110": "The market board",
-     "164": "The Battler’s Lament",
-     "170": "Quote of the day",
-     "173": "Letters to the Crown"
+     "116": "The Battler’s Lament",
+     "122": "Quote of the day",
+     "125": "Letters to the Crown"
     }
    }
   },
@@ -983,31 +743,31 @@
     },
     {
      "t": "p",
-     "x": "1/1 renewals · cyber · plain English"
+     "x": "1 January renewals · cyber · plain English"
     },
     {
      "t": "li",
-     "x": "Renewal date · 1 January"
+     "x": "The day most reinsurance renews · 1 January"
     },
     {
      "t": "li",
-     "x": "Property-cat cut talked of · 10–15%"
+     "x": "Expected price cut for storm and disaster cover · 10–15%"
     },
     {
      "t": "li",
-     "x": "Cut at 1 Jan 2026 (global) · 12%"
+     "x": "The same cut a year ago, worldwide · 12%"
     },
     {
      "t": "li",
-     "x": "Reinsurance capital, 2026 · US$705bn (proj.)"
+     "x": "Money set aside to pay reinsurance claims, 2026 · US$705bn (forecast)"
     },
     {
      "t": "li",
-     "x": "Cat bonds outstanding · US$66.4bn"
+     "x": "Disaster bonds held by investors · US$66.4bn"
     },
     {
      "t": "li",
-     "x": "Cyber risk insured · Under 1%"
+     "x": "Share of the world’s cyber risk that is insured · Under 1%"
     },
     {
      "t": "k",
@@ -1725,6 +1485,289 @@
     },
     {
      "t": "h2",
+     "x": "S&P 500 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "7,066.17 <span class=\"up\">▲0.28%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Up 19.60. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Nasdaq <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "23,587.96 <span class=\"up\">▲1.09%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Up 253.62, led by the chipmakers. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Dow <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "48,993.88 <span class=\"down\">▼0.31%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 154.71. Close 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+    },
+    {
+     "t": "h2",
+     "x": "ASX 200 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "8,874.80 <span class=\"down\">▼2.44%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 221.7, the worst day since March. Close Fri 11 Dec, <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Nikkei 225 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "57,564.61 <span class=\"down\">▼3.8%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 2,249.43. Close Fri 11 Dec (Tokyo), <a href=\"https://tradingeconomics.com/japan/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>; <a href=\"https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/\" rel=\"noopener noreferrer\" target=\"_blank\">AP</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Hang Seng <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "22,227 <span class=\"down\">▼0.9%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down about 197. Close Fri 11 Dec (Hong Kong), <a href=\"https://tradingeconomics.com/hong-kong/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
+    },
+    {
+     "t": "h2",
+     "x": "FTSE 100 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "10,790.92 <span class=\"down\">▼0.8%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 86.40 as oil fell. Close Fri 11 Dec (London), <a href=\"https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85/\" rel=\"noopener noreferrer\" target=\"_blank\">Share Talk</a>."
+    },
+    {
+     "t": "h2",
+     "x": "AUD / USD · The Cross <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "64.94¢ <span class=\"down\">▼1.5%</span>"
+    },
+    {
+     "t": "p",
+     "x": "RBA 4pm rate, 11 Dec, from 65.91¢ the day before. Also ¥104.98, €0.6028, £0.5032. <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Gold <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$3,725.9 <span class=\"up\">▲1.2%</span>"
+    },
+    {
+     "t": "p",
+     "x": "An ounce, spot, close Fri 11 Dec (US), <a href=\"https://tradingeconomics.com/commodity/gold\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat\" rel=\"noopener noreferrer\" target=\"_blank\">Kitco</a> had US$3,726.70 at 8:32am ET."
+    },
+    {
+     "t": "h2",
+     "x": "Brent crude <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "$84.77 <span class=\"down\">▼6.0%</span>"
+    },
+    {
+     "t": "p",
+     "x": "February contract, settle Fri 11 Dec (US), down $5.41 and 7.5% on the week. WTI (Jan) settled at $77.20. <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>; <a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">EnergyNow</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Iron ore <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$88.10 <span class=\"down\">▼1.0%</span>"
+    },
+    {
+     "t": "p",
+     "x": "A tonne, Singapore futures, at 11:29am Singapore time Fri 11 Dec, a three-week low. Intraday, not a close. <a href=\"https://dailystar.co.za/2026/12/11/iron-ore-falls-to-three-week-low-due-to-weak-demand-for-steel-in-china/\" rel=\"noopener noreferrer\" target=\"_blank\">Daily Star</a> (Bloomberg)."
+    },
+    {
+     "t": "h2",
+     "x": "VIX <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "23.29 <span class=\"down\">▼11.2%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Wall Street’s fear gauge, close Fri 11 Dec (US), <a href=\"https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719\" rel=\"noopener noreferrer\" target=\"_blank\">ad-hoc-news</a>. Lower means calmer."
+    },
+    {
+     "t": "h2",
+     "x": "Australia 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "4.69% <span class=\"down\">▼0.06 pt</span>"
+    },
+    {
+     "t": "p",
+     "x": "Commonwealth bond yield, Fri 11 Dec, the lowest since early March. <a href=\"https://tradingeconomics.com/australia/government-bond-yield\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
+    },
+    {
+     "t": "h2",
+     "x": "US 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "4.88% <span class=\"down\">▼0.05 pt</span>"
+    },
+    {
+     "t": "p",
+     "x": "Treasury yield, close Fri 11 Dec (US), <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Bitcoin <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$46,632 <span class=\"down\">▼1.5%</span>"
+    },
+    {
+     "t": "p",
+     "x": "About 5pm ET Fri 11 Dec, <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>. It trades all weekend, so it has moved since."
+    },
+    {
+     "t": "note",
+     "x": "The Royal Gazette of Rate Decisions"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Court",
+       "Rate",
+       "Decree"
+      ],
+      [
+       "Fed <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.00–4.25%",
+       "Raised 25bp, 12–0, 9 Dec (US); next 26–27 Jan"
+      ],
+      [
+       "RBA <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.85%",
+       "Held 8 Dec; next 9 Feb"
+      ],
+      [
+       "ECB · euro area <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "2.50%",
+       "Held 29 Oct; next 17 Dec"
+      ],
+      [
+       "BoE · UK <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.00%",
+       "Raised 25bp, 5 Nov; next 17 Dec"
+      ],
+      [
+       "BoJ · Japan <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "1.25%",
+       "Held 30 Oct; next 18 Dec"
+      ],
+      [
+       "BoC · Canada <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "2.75%",
+       "Raised 25bp, 9 Dec; next 27 Jan"
+      ],
+      [
+       "RBNZ · New Zealand <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "3.00%",
+       "Raised 25bp, 9 Dec; next date to be confirmed"
+      ],
+      [
+       "SNB · Switzerland <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "0.00%",
+       "Held 10 Dec; next 18 Mar"
+      ],
+      [
+       "PBoC · China (1-year LPR) <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "3.00%",
+       "Held 20 Nov; set on the 20th of each month"
+      ],
+      [
+       "RBI · India <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "6.00%",
+       "Raised 50bp, 4 Dec; next 5 Feb"
+      ],
+      [
+       "BoK · Korea <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "3.25%",
+       "Raised 25bp, 26 Nov; next date to be confirmed"
+      ],
+      [
+       "BI · Indonesia <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "6.00%",
+       "Raised 25bp, 18 Nov; next 16 Dec"
+      ],
+      [
+       "Riksbank · Sweden <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "2.00%",
+       "Raised 25bp, 4 Nov; next 16 Dec"
+      ],
+      [
+       "Norges Bank · Norway <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "4.50%",
+       "Held 5 Nov; next 17 Dec"
+      ],
+      [
+       "Banxico · Mexico <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "6.25%",
+       "Cut 25bp, 5 Nov; next date to be confirmed"
+      ],
+      [
+       "BCB · Brazil (Selic) <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "13.75%",
+       "Held 9 Dec; next 27 Jan"
+      ],
+      [
+       "SARB · South Africa <span title=\"Real figure, sourced\" class=\"real\">●</span>",
+       "7.25%",
+       "Held 19 Nov; next 28 Jan"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "<a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Fed statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC calendar</a> (2027 dates tentative until confirmed); <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA statement</a>, 8 Dec. Other central banks, from each bank’s own statement as of 12 Dec: <a href=\"https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html\" rel=\"noopener noreferrer\" target=\"_blank\">ECB</a>, <a href=\"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026\" rel=\"noopener noreferrer\" target=\"_blank\">BoE</a>, <a href=\"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">BoJ</a>, <a href=\"https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/\" rel=\"noopener noreferrer\" target=\"_blank\">BoC</a>, <a href=\"https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent\" rel=\"noopener noreferrer\" target=\"_blank\">RBNZ</a>, <a href=\"https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210\" rel=\"noopener noreferrer\" target=\"_blank\">SNB</a>, <a href=\"https://www.chinadailyhk.com/article/642965\" rel=\"noopener noreferrer\" target=\"_blank\">PBoC</a>, <a href=\"https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116\" rel=\"noopener noreferrer\" target=\"_blank\">RBI</a>, <a href=\"https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067086&menuNo=400423\" rel=\"noopener noreferrer\" target=\"_blank\">BoK</a>, <a href=\"https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">BI</a>, <a href=\"https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/policy-rate-raised-to-2-per-cent/\" rel=\"noopener noreferrer\" target=\"_blank\">Riksbank</a>, <a href=\"https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-11-05-rate/\" rel=\"noopener noreferrer\" target=\"_blank\">Norges Bank</a>, <a href=\"https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B43236252-D06E-5231-27E8-058810A86A52%7D.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Banxico</a>, <a href=\"https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">BCB</a>, <a href=\"https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november\" rel=\"noopener noreferrer\" target=\"_blank\">SARB</a>. China’s and Brazil’s rates are from news reports of the decision, as the banks’ own pages could not be read. The ECB, BoE, BoJ, Riksbank, Norges Bank and Bank Indonesia all decide between 16 and 18 December."
+    },
+    {
+     "t": "h2",
      "x": "Sources <span class=\"sample\">· the Crown’s reading list, opened this morning · outlet, headline, date</span>"
     },
     {
@@ -2196,19 +2239,43 @@
      "height": 800,
      "alt": "A crown rings a large brass bell at dusk."
     },
-    "3": {
+    "9": {
+     "src": "art/cedent/no-6/p1-b64.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A stately old steam locomotive inching along a level track."
+    },
+    "12": {
+     "src": "art/cedent/no-6/p1-b67.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A kangaroo in a waistcoat tumbles down a short flight of stone steps."
+    },
+    "24": {
+     "src": "art/cedent/no-6/p1-b70.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A small coin with a kangaroo is lifted high on a seesaw by a heavier coin with an eagle."
+    },
+    "30": {
+     "src": "art/cedent/no-6/p1-b73.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "An oil barrel faints onto a chaise longue, hand to its brow."
+    },
+    "51": {
      "src": "art/cedent/no-6/p3-b3.webp",
      "width": 800,
      "height": 800,
      "alt": "A crown reads a newspaper in a leather armchair, surrounded by stacks of papers."
     },
-    "104": {
+    "152": {
      "src": "art/cedent/no-6/p3-b27.webp",
      "width": 800,
      "height": 800,
      "alt": "A sleepy crown rests on folded newspapers beside a brandy glass and a low candle."
     },
-    "117": {
+    "165": {
      "src": "art/cedent/no-6/p3-b29.webp",
      "width": 800,
      "height": 800,
@@ -2226,7 +2293,7 @@
      "deck": "The Nasdaq gained 1.09% on Friday but still ended the week 2.48% lower. In Sydney, the ASX 200 lost 3.13% over the week."
     },
     "record": {
-     "block": 92,
+     "block": 140,
      "kicker": "The Record",
      "headline": "The Crown’s Confessional",
      "teaser": "What we could not confirm, and left out: a copper settlement and Friday’s Comex gold settlement among them."
@@ -2247,7 +2314,7 @@
     ],
     "elsewhere": [
      {
-      "block": 102,
+      "block": 150,
       "kicker": "The Nightcap",
       "headline": "The shopping list",
       "teaser": "The Crown goes over the week once the bell has rung in New York."
@@ -2255,12 +2322,20 @@
     ],
     "elsewhereTitle": "After the bell",
     "also": [
-     3
+     3,
+     51
     ],
-    "alsoTitle": "End matter",
+    "alsoTitle": "Also on this page",
     "alsoNames": {
-     "3": "Sources · 87 entries"
-    }
+     "51": "Sources · 87 entries",
+     "3": "The market board and rate decisions"
+    },
+    "prices": [
+     "S&P 500",
+     "Nasdaq",
+     "ASX 200",
+     "Brent crude"
+    ]
    }
   }
  ]
