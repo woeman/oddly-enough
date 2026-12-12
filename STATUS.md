@@ -2,6 +2,16 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (afternoon): a fuller Cedent, every week
+
+At Will's request ("I really want Cedent looking full and good and useful every week. These aren't articles, they're paragraphs.").
+
+- `data/cedent/no-6.json`: the five main stories are now full articles (about 700 to 760 words, cross-heads as `h5`). The market board went from 5 to 15 cards, each figure read from a live page with its time and source. Penthouse and Shop Floor openers now show "In this section" and "At a glance" key figures on desktop. More Penthouse and Shop Floor briefs, overheard lines, laments (invented, labelled) and letters with factual Crown replies. Closing Bell table expanded; Confessional lists what was left out (copper, Comex gold settle, iron ore close, brokers' 1 January renewal reports).
+- `js/news.js`, `cedent-blocks.css`, `js/cedent-folio.js`: cards without pictures (`ck-noart`), section openers with contents and key figures, paired briefs, `h5` cross-heads. Desktop only; phone layout unchanged.
+- Minimums for every edition are in `editorial/cedent-style.md` ("How full an edition is"), `editorial/cedent-pipeline.md` and the morning prompts in `docs/`. `tools/cedent-art-brief.mjs` no longer reuses file names; `art-briefs/no-6.md` lists 11 new market cards still to draw.
+
+Checks: `node tools/stamp.mjs --refs`, `node tests/news-frameworks-check.mjs`, `node tests/doomer-check.mjs` (OK). Smoke test not run here (no local browser); checked in a remote browser at 1440 and 500 wide.
+
 ## 12 December 2026: masthead prototypes (PR, not merged)
 
 At Will's request ("the planet stuff is too childish. Leave it as an option but let's get some prototypes"). Will picked **Marquee**, which is now the house masthead. Readers whose saved masthead was the old default (`cedent`) move to Marquee; saved choices now carry `mastChoice: 2`, so anyone who picks the planet again keeps it. Matchbox choices are kept.
