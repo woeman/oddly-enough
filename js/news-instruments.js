@@ -6,7 +6,7 @@ import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} fr
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=952dae35db";
+const NEWS_CSS = "./news.css?v=f3068c6e3f";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
