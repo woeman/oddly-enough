@@ -32,7 +32,7 @@ class CedentFolio extends HTMLElement {
     // Block editions (written as plain text and laid out here) all share one stylesheet, so a new
     // edition needs no stylesheet of its own. Hand-set editions keep their own press stylesheet.
     const blocks = issue.pages.some(p => p.blocks);
-    const sheet = blocks ? './cedent-blocks.css?v=d6395d7db3' : pressCSS;
+    const sheet = blocks ? './cedent-blocks.css?v=431fae2f5c' : pressCSS;
     // A motto written as "Latin Words English words" is set as the Latin, then its translation.
     const motto = String(issue.ribbon || "").split(/\s+·\s+|\s+[—–]\s+/).length > 1 ? String(issue.ribbon).split(/\s+·\s+|\s+[—–]\s+/)
       : (String(issue.ribbon || "").match(/^(.+?)\s+([A-Z][^\s]*\s+[a-z].*)$/)?.slice(1) || [String(issue.ribbon || "")]);
