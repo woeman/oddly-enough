@@ -3,7 +3,7 @@
 import {renderFolio} from "./cedent-folio.js?v=8a355c55ba";
 
 import {issuePictures, pictureCardHTML, setupPictureCard} from "./cedent-pictures.js?v=b8268fa5bd";
-import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=dba647d00a";
+import {resolveStories, showFrameworks, showPeeved, showInterim, addTabs, ensureNewsCSS} from "./news-instruments.js?v=134a8acd90";
 
 const cache = new Map();
 const requests = new WeakMap();
