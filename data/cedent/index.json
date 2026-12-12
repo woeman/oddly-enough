@@ -3,6 +3,66 @@
  "about": "Money, risk and the people who pass it on: the satirical reinsurance paper.",
  "editions": [
   {
+   "id": "no-6",
+   "format": "illustrated",
+   "layout": "blocks",
+   "no": "No. 6",
+   "date": "Saturday 12 December 2026",
+   "dateISO": "2026-12-12",
+   "pages": [
+    "Front page",
+    "The Penthouse & The Shop Floor",
+    "Markets & The Record"
+   ],
+   "words": 3440,
+   "lead": "Wall Street finds its feet on cheaper oil and recovering chips",
+   "sourceUrl": "https://github.com/woeman/sunday-papers/blob/main/site/library/cedent/no-6.html",
+   "topics": [
+    "economy",
+    "world",
+    "technology",
+    "insurance",
+    "politics"
+   ],
+   "briefings": [
+    {
+     "title": "Wall Street steadies",
+     "summary": "The S&P 500 rose 0.28% and the Nasdaq 1.09% on Friday as chips recovered and oil fell, though every index lost ground over the week.",
+     "reason": "A partial rebound after Thursday’s AI-financing scare shows how nervous markets still are about who pays for the build-out.",
+     "page": 1,
+     "anchor": "block-6"
+    },
+    {
+     "title": "Oil falls on a House vote",
+     "summary": "Brent settled at $84.77 and fell 7.5% on the week after the US House voted to rein in the Iran war.",
+     "reason": "Cheaper oil helps inflation and household budgets, and takes the war premium out of energy shares.",
+     "page": 1,
+     "anchor": "block-17"
+    },
+    {
+     "title": "The ASX’s 2.44% fall",
+     "summary": "The ASX 200 closed at 8,874.80 on Friday, led down by materials and financials, with only two of eleven sectors higher.",
+     "reason": "Australian super funds and investors carry the global sell-off a day late, on the morning of the mid-year budget update.",
+     "page": 1,
+     "anchor": "block-27"
+    },
+    {
+     "title": "The cyber wave",
+     "summary": "Woolworths is still offline, and Bunnings, Australia Post, Boost Juice, NAB, Monash IVF and the Attorney-General’s Department have all reported attacks.",
+     "reason": "Many breaches from one wave test insurers’ cyber books and companies’ duty of care for personal data.",
+     "page": 1,
+     "anchor": "block-37"
+    },
+    {
+     "title": "The Fed and 2027",
+     "summary": "The Fed raised to 4–4.25% on 9 December, its chair still calls inflation too high, and the next meeting is 26–27 January.",
+     "reason": "Higher US rates feed through to the dollar, borrowing costs and the RBA’s next decision on 9 February.",
+     "page": 1,
+     "anchor": "block-47"
+    }
+   ]
+  },
+  {
    "id": "no-5",
    "format": "illustrated",
    "layout": "blocks",
