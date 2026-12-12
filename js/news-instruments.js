@@ -2,11 +2,11 @@
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
 import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=250f546ecd";
-import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} from "./phone-frameworks.js?v=ac1afd9f0d";
+import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} from "./phone-frameworks.js?v=8f2a642bbc";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
-const NEWS_CSS = "./news.css?v=1aac2094bd";
+const NEWS_CSS = "./news.css?v=bc69139f20";
 export function ensureNewsCSS() {
   const links = [...document.querySelectorAll('link[rel="stylesheet"][href*="news.css"]')];
   if (links.some(link => link.getAttribute("href") === NEWS_CSS)) return;
