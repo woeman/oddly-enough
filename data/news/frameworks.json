@@ -321,7 +321,66 @@
           "school": "Chicago School monetarism",
           "tag": "Monetarist · money matters",
           "emblem": "helicopter",
-          "idea": "Inflation is always and everywhere a monetary phenomenon, and policy acts with long and variable lags."
+          "idea": "Inflation is always and everywhere a monetary phenomenon, and policy acts with long and variable lags.",
+          "primer": {
+            "read": [
+              "Milton Friedman was born in Brooklyn in 1912 and died in San Francisco in 2006. He is the leading figure of the Chicago school of economics and of modern monetarism. He received the Nobel Prize in 1976. His major works include A Theory of the Consumption Function (1957), A Monetary History of the United States (1963, with Anna Schwartz), and the popular Capitalism and Freedom (1962).",
+              "Friedman revived the quantity theory of money. In the long run, he argued, inflation is always and everywhere a monetary phenomenon: it results from money supply growing faster than output. In the short run an increase in money growth can raise output and employment, but once people adjust their expectations the effect on real variables disappears and only higher prices remain. He therefore opposed discretionary monetary policy and advocated a steady rule, roughly 3 to 5 per cent annual growth in the money stock, so that expectations could stabilise. With Schwartz he re-examined the Great Depression and concluded that the Federal Reserve had allowed the money supply to contract sharply after 1929, turning a recession into a catastrophe. The lesson was that stable money, not activist fine-tuning, was the central requirement for stability.",
+              "On consumption Friedman advanced the permanent-income hypothesis. Households base spending on their expected long-run average income, not on current receipts. Temporary tax cuts or transfers therefore have smaller effects on consumption than Keynesian models predicted. This finding undercut the case for fiscal fine-tuning and reinforced the emphasis on monetary rules.",
+              "Friedman also developed the natural-rate hypothesis. There is a rate of unemployment consistent with stable inflation, determined by real factors such as labour-market institutions and demographics. Attempts to hold unemployment below that rate by monetary expansion produce accelerating inflation, not permanently lower unemployment. The Phillips curve is vertical in the long run. This analysis anticipated the stagflation of the 1970s, when rising inflation coexisted with rising unemployment.",
+              "In Capitalism and Freedom Friedman linked economic and political liberty. He argued for floating exchange rates, the abolition of occupational licensing, education vouchers, a volunteer army and a negative income tax. Government, in his view, should enforce contracts, provide a stable monetary framework and supply a limited set of public goods, but should not attempt to manage aggregate demand or redistribute income through complex interventions. Crises, he maintained, are often the product of earlier monetary mistakes rather than inherent market failures. The appropriate response is to restore monetary stability and allow relative prices to adjust, not to expand discretionary power.",
+              "In the 1970s and 1980s his ideas influenced policy in the United States, the United Kingdom and elsewhere. Central banks moved toward greater emphasis on money-supply targets, then later toward inflation targets that still reflected the monetarist insistence on nominal anchors. The Volcker disinflation of 1979 to 1982, which accepted a sharp recession in order to break inflation expectations, was consistent with Friedman’s analysis of the natural rate and of the costs of reducing entrenched inflation. He continued to warn that once inflation expectations were anchored, attempts to exploit a short-run Phillips curve would only unanchor them again."
+            ],
+            "markets": "Friedman would read a week of market data chiefly through monetary conditions and expectations. A share-price rise accompanied by rapid money growth would be seen as potentially inflationary rather than purely real. An oil-price increase is a relative-price change that does not call for a general monetary response unless it lifts broader inflation expectations. Interest-rate movements are secondary to the growth rate of the money stock. Currency depreciation under floating rates is the market adjusting to differing national monetary policies; attempts to resist it recreate fixed-rate problems. If unemployment rises after a period of monetary tightness, he would expect it to move back toward the natural rate as expectations adjust, without requiring fiscal stimulus. The central concern is whether money growth is stable and predictable.",
+            "takeaway": "Inflation is always and everywhere a monetary phenomenon, and stable monetary rules are preferable to discretionary policy for both economic stability and individual freedom.",
+            "concepts": [
+              {
+                "name": "Quantity theory of money",
+                "gist": "The proposition that in the long run the price level is determined by the money supply.",
+                "work": "Studies in the Quantity Theory of Money",
+                "year": "1956"
+              },
+              {
+                "name": "Permanent income hypothesis",
+                "gist": "The view that consumption depends on expected long-run average income rather than current income.",
+                "work": "A Theory of the Consumption Function",
+                "year": "1957"
+              },
+              {
+                "name": "Natural rate of unemployment",
+                "gist": "The unemployment rate consistent with stable inflation, determined by real factors.",
+                "work": "The Role of Monetary Policy (address to the American Economic Association)",
+                "year": "1968"
+              },
+              {
+                "name": "Monetary rule",
+                "gist": "A commitment to steady growth in the money supply rather than discretionary adjustment.",
+                "work": "A Program for Monetary Stability",
+                "year": "1960"
+              },
+              {
+                "name": "Monetarism",
+                "gist": "The doctrine that variations in the money supply are the primary determinant of nominal income and inflation.",
+                "work": "A Monetary History of the United States (with Anna Schwartz)",
+                "year": "1963"
+              }
+            ],
+            "reading": [
+              {
+                "title": "A Theory of the Consumption Function",
+                "year": "1957"
+              },
+              {
+                "title": "Capitalism and Freedom",
+                "year": "1962"
+              },
+              {
+                "title": "A Monetary History of the United States (with Anna Schwartz)",
+                "year": "1963"
+              }
+            ],
+            "by": "Drafted with Grok, checked by the desk"
+          }
         },
         {
           "key": "North",
