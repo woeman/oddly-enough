@@ -138,7 +138,7 @@ export function wireMarketCharts(root, issue) {
     const button = event.target.closest?.(".ck-chart-open");
     if (button) { hidePeek(); show(button.dataset.market, button.dataset.name); }
   });
-  // On a desktop, resting the pointer on a card shows the last month in a small box beside it.
+  // On a desktop, resting the pointer on a card shows the last month in a small box over it.
   let peek, timer;
   const hidePeek = () => { clearTimeout(timer); if (peek) peek.hidden = true; };
   if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
@@ -155,9 +155,10 @@ export function wireMarketCharts(root, issue) {
         peek.className = `ck-chart-peek ${up ? "is-up" : "is-down"}`;
         peek.innerHTML = `<p><b>${esc(monthOnly(series) ? "Past year" : "Past month")}</b> <span class="ck-chart-change">${esc(changeText(points, series.unit))}</span></p>${chartSVG(points, {width: 220, height: 70, axes: false}).svg}<p class="ck-chart-hint">Click for the full chart</p>`;
         const box = card.getBoundingClientRect(), folio = root.querySelector(".folio").getBoundingClientRect();
-        const left = Math.min(box.left - folio.left, folio.width - 250);
+        // Over the card's own picture, centred on the card, so it hides nothing but the card being pointed at.
+        const left = Math.min(box.left - folio.left + (box.width - 240) / 2, folio.width - 248);
         peek.style.left = `${Math.max(left, 8)}px`;
-        peek.style.top = `${box.bottom - folio.top + 6}px`;
+        peek.style.top = `${box.top - folio.top + 6}px`;
         peek.hidden = false;
       }, 350);
     });
