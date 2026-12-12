@@ -1,6 +1,6 @@
 # Cedent No. 6 · Editorial, interface and Frameworks review
 
-**[Approved desktop and mobile designs for Claude](designs/README.md)** · [Recurring layout rules](designs/Layout-rules.md) · [Short daily Grok brief](designs/Frameworks-Grok-Daily.txt)
+**[Approved desktop and mobile designs for Claude](designs/README.md)** · **[Frameworks for Claude](designs/frameworks/README.md)** · [Recurring layout rules](designs/Layout-rules.md) · [Earlier daily Grok brief](designs/Frameworks-Grok-Daily.txt)
 
 **Saturday 12 December 2026** · [Edition](https://woeman.github.io/oddly-enough/#news/cedent/no-6) · [Audited revision](https://github.com/woeman/oddly-enough/tree/2241cc954ba2d7e3bd47cf539599cd1423580abb) · [Original 15-page PDF](Cedent-No-6-Review.pdf) · [Proposed Grok brief](Frameworks-Grok-Editor.txt)
 
