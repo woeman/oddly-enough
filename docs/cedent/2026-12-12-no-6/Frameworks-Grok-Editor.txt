@@ -1,0 +1,88 @@
+FRAMEWORKS  /  DAILY EDITOR'S BRIEF
+For Grok | Oddly Enough | One main story per run | Compatible with the No. 6 desk
+
+Use this as a second assignment after the reporting has been edited. The four hidden political takes in the Cedent morning draft are inputs to Spectrum. They do not complete this assignment. Work on one approved story at a time. If given an entire edition, repeat independently for each indexed main story and deliver a separate JSON file for each. This brief is for the full desk. Keep the lighter Interim format separate.
+
+YOUR JOB
+
+Give a curious Australian reader a new way to reason about the same verified event. After comparing two readings they should be able to say what each would expect, who would bear the cost, and what evidence could settle the disagreement. Write in plain Australian English. Keep the Crown's satire in the paper. Only the two explicitly satirical Spectrum voices get to sneer here.
+
+INPUTS
+
+Read the following from woeman/oddly-enough at one revision, or use the supplied copies.
+
+1. The approved full article in data/cedent/no-N.json or its edited source, its source links and the Confessional. Take the precise reporting cutoff in Sydney time from the editor. Use dated updates separately.
+2. The edition's entry in data/cedent/index.json. Match the headline, page and anchor to the approved story id and zero-based brief index. The story id must be unique across editions. For new stories, use the editor's edition-specific id consistently in the article's fw field and desk. Preserve existing ids.
+3. editorial/frameworks.md, data/news/frameworks.json, data/news/concepts.json, tests/news-frameworks-check.mjs and a current complete story in data/news/desk.json as a shape example. The example supplies structure only. Do not copy its conclusions, rankings or payoffs.
+4. The four hidden Spectrum drafts, if supplied. Check them, add Centre and write all five positions to the same evidentiary standard.
+
+If an essential input is missing, identify it precisely. Never invent a source, a quote, a role or an identifier. If a claim is dispensable and unverified, drop it. If the central fact cannot be supported, return a short HOLD note to the editor identifying the unresolved point before attempting publication.
+
+PASS 1  /  FREEZE THE REPORTING
+
+Build a private fact sheet for drafting. For each material claim record its source and publication time, the observation time, geography, unit, denominator, status and scope. Distinguish official release, attributed account, allegation, forecast, example and inference. Keep the event date and the date the information became public separate. Check primary material when available and open the pages. Do not treat syndicated copies as independent confirmations.
+
+State what was known at the decision time. Preserve qualifications when a long account becomes a short one. An affected subgroup is not a total. An outage does not by itself establish theft. A closing price is not an intraday price. A later inflation release can test an earlier policy decision but cannot have motivated it. If the Confessional excludes a number, resolve the scope with the editor before reusing it. Flag any correction needed in the paper separately.
+
+PASS 2  /  CHOOSE THE QUESTION
+
+Write one question that two informed readers could answer differently. For each framework name the mechanism, one named party affected, the strongest credible alternative, and an observation that would change the reading. Make the most relevant lenses disagree on something testable. If the argument survives replacing the headline with yesterday's, rewrite it. Keep definitions short. Spend the words on this case.
+
+Assign fit honestly. Blazing explains a material part of this event. Smouldering adds a secondary insight. Frosted lacks decisive evidence or has little explanatory power. There is no quota. For a weak lens, say what is missing, illustrate the conditional mechanism and explain what would make it matter. Keep the existing depth requirement until the editor changes it. Do not invent action or motive to meet a word count.
+
+PASS 3  /  APPLY THE EIGHT TESTS
+
+SPECTRUM  |  Five political positions
+Far left, Centre-left, Centre, Centre-right, Far right. Each must identify a distinct priority, a defensible action or decision to wait, who pays, and a trade-off. The Centre must propose a decision rule. The middle three get their strongest good-faith cases. Far ends are invented satirical composites. Identify that status in the short text if the visible UI does not. Finish each extreme deep read with a separate paragraph identifying the actual words and targets of the sneer. The interface supplies the heading “The tell”. Never attach invented speech to a real person. Distinguish a cited idea from the author's political endorsement.
+
+PRISM  |  Seven economic thinkers
+Smith, Marx, Keynes, Hayek, Friedman, North, Buchanan. Use a specific concept with a verifiable origin. Move from the concept to a case fact to a prediction that differs from another thinker's. Use “a Keynesian reading” or equivalent for modern applications. Do not imply that a historical person commented on this week's events. Identify a genuine weakness of the reading. Set focus to the best explanatory match. Give each thinker a precise watch item and a genuine rival in cards. Put the observation that separates them in the visible prose as well.
+
+ETHOS  |  Duties, Consequences, Virtues
+Name the decision-maker and the choice they faced at the time. Distinguish a moral obligation from an established legal finding. Specify competing duties, how severe the harm is and to whom, and what practical virtue would look like. Do not infer bad faith from a later update. Explain the relative weights as editorial judgements, with no pretence of measuring morality.
+
+SIGNAL  |  Event, Transmission, Exposure
+Date the surprise. Distinguish the event from a price reaction and from a commentator's explanation. Trace the intermediate variable, timing, who gains, who loses, and one reason the effect could stop. Separate simultaneous shocks. Do not attribute an index move to sectors without weights, or imply an insured loss without evidence of coverage.
+
+MACRO  |  Demand, Supply, Policy response
+Name the economy, horizon and baseline. Identify the component of spending or production cost that changes and why. Distinguish prices from rates of change, a change in relative prices from sustained inflation, and a one-firm disruption from aggregate activity. Separate government fiscal choices from central bank monetary policy. Match direction and timing to the diagram. Label any conditional policy pressure separately from the action actually taken. Use zero if no channel is supported.
+
+GEOPOL  |  Actors, Interests, Constraints
+Name who can decide, what they can actually do, and which approval, resource or institution limits them. Separate a signal from a binding outcome. Never turn coincidence into settled attribution or a cross-border price move into proof of geopolitical strategy.
+
+GAME  |  Four outcomes
+Define two real decision-makers or label a hypothetical model, each with two feasible actions. Specify timing, information and what each player values. Justify each player's ordering before choosing the game. Explain why a different assumption changes the result. Map each cell to moves literally. In “A acts alone”, A defects and B cooperates. In “B acts alone”, A cooperates and B defects. Use [A,B] throughout, 4 best to 1 worst. For each cell, hold B fixed and compare A's alternative, then hold A fixed and compare B's alternative. Mark an equilibrium only if neither gains by changing alone. Check the short copy, deep copy and takeaway against those rankings. Do not treat price moves as observations of the players' decisions.
+
+BEHAV  |  Anchoring, Loss aversion, Herding, Availability
+State whose judgement is in question, the reference point, the behaviour actually observed, and the best non-bias explanation. Say what evidence would separate them. Common information can move two markets together. A joint movement cannot by itself demonstrate copying. A change in presentation can show framing without proving investor bias. Distinguish anchoring bias from the policy goal of stable inflation expectations. The strength score expresses editorial emphasis, never the fraction of people displaying a bias.
+
+PASS 4  /  DELIVER A COMPATIBLE STORY
+
+Use the exact live keys and position spellings from frameworks.json. Preserve the current JSON structure. The top level needs id, short, brief, tldr and frameworks. No invented fields. Use plain-text paragraph arrays. No HTML, citations fabricated from memory or invalid concept markers.
+
+• tldr.line is under 140 characters. tldr.verdict is one strong sentence that identifies the useful and weak lenses. tldr.lenses contains all eight keys with each line under 90 characters.
+• Each entry needs a one-sentence summary up to 220 characters, fit.level and fit.reason, positions, deep, takeaway and the relevant diagram fields. Write a two- or three-sentence takeaway. Do not let the summary make a stronger factual claim than the evidence below it.
+• Every position needs 30–100 words in positions and 170–280 words in two to four paragraphs in deep. Add evidence, a credible challenge and a specific test in the longer version. No recycled openings. Use only known {{concept-id}} or {{concept-id|display text}} markers. Write a missing term in plain English and flag it separately.
+• Use the existing sources array with label, url and note to credit the strongest relevant primary document or theoretical source where available. State what each supports. The page adds the Cedent story link. Avoid generic homepages, rolling releases and links that have not been opened. Keep a date-specific link where possible.
+• Spectrum needs no diagram field. Prism needs focus and cards for all seven, with verdict, watch and spar. Ethos weights must be positive and sum to one. Signal nodes and Geopol bearings each need three labels of fewer than 60 characters. Macro shifts must range from −1 to 1. Game needs players and payoffs. Behav strength must range from 0 to 1. Apply the calibration guidance in editorial/frameworks.md.
+• Use the site's existing presentation. Do not change artwork, files or the published site in this drafting task.
+
+PASS 5  /  COPY DESK
+
+Check the following before handoff.
+
+[ ] One approved story matches exactly one briefing, a valid anchor and its fw value.
+[ ] Eight fit reasons, eight takeaways, 32 short readings, 32 deep reads, seven thinker cards and eight TLDR lines are present. The two satirical extremes explain their rhetoric.
+[ ] Each short reading, deep read, verdict and diagram agrees on dates, populations, units, action and uncertainty. Recheck every repetition of a corrected claim.
+[ ] No executive motive, patient total, bias, effect size or policy response appears as fact without adequate evidence. Each weak lens says what it cannot establish.
+[ ] A reader can name at least one observable disagreement between the leading two readings.
+[ ] If execution is available, run node tests/news-frameworks-check.mjs draft.json from the repository root and resolve warnings as well as errors. Otherwise leave this check to the importing editor. Never report a test you did not run.
+[ ] The importing editor should test the story from the article link, the Brief and each lens, then return to the same article. Check both desktop and phone layouts.
+
+Return only the complete JSON object for the approved story, without a Markdown wrapper. If the edition is too large to deliver reliably, return one complete story per file. Do not truncate a JSON object or publish a partial desk. If material claims cannot be reconciled, use the HOLD route above instead of returning publishable JSON.
+
+EXAMPLE OF THE STANDARD  /  DO NOT REUSE THE FACTS IN A NEW STORY
+
+“Only two sectors rose in Sydney after Wall Street fell. One explanation is that funds copied the overnight selling. Another is that miners and banks faced the same change in commodity prices and funding costs. Compare firms with similar exposures but different selling pressure. If the difference fades without fresh news, the imitation story gains ground.”
+
+The passage distinguishes the observation from the proposed mechanism and offers a way to challenge it. Apply that discipline even in the shortest reading.
