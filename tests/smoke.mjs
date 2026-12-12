@@ -336,6 +336,10 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   {
     const folio = page.locator("cedent-folio");
     await folio.locator(".folio-pager span").filter({hasText: "1 / 3"}).waitFor();
+    // The market cards share one Stories entry, so the contents stay short.
+    const markets = await folio.locator(".ck-stories-list > li.here a").evaluateAll(links => links.map(a => a.textContent.trim()));
+    if (markets.filter(name => name === "Markets overview").length !== 1 || markets.some(name => /^(S&P 500|Nasdaq|Gold|Bitcoin)\b/.test(name)))
+      problems.push(`${size} ${route}: the Stories list should hold one Markets overview entry, not one per market (${markets.length} entries)`);
     const shown = () => folio.locator(".block-edition").evaluate(edition => [...edition.children].filter(el => !el.classList.contains("ck-off")).map(el => (el.classList.contains("ck-front") ? "FRONT " : "") + el.textContent.replace(/\s+/g, " ").trim().slice(0, 80)));
     const first = await shown();
     if (first.length !== 1 || !/^FRONT /.test(first[0])) problems.push(`${size} ${route}: page-by-page reading does not open on the section's front page alone (${JSON.stringify(first)})`);

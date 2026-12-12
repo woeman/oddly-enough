@@ -558,16 +558,19 @@ function storiesHTML(pages, section, id) {
   const plain = text => String(text).replace(/<[^>]+>/g, "").replace(/\s+·\s.*$/, "").replace(/\s*●\s*/g, " ").trim();
   const cut = text => text.length > 72 ? text.slice(0, 70).replace(/\s+\S*$/, "") + "…" : text;
   const href = (n, index) => `#news/cedent/${encodeURIComponent(id)}/${n}/block-${index}`;
+  const tile = (pg, index, block) => block.t === "h2" && /class="real"/.test(block.x || "") && pg.blocks?.[index + 1]?.t === "s";
   const groups = pages.map(pg => {
     // List the stories in the order the page shows them (short cards are grouped, figures first).
     const shown = new Map();
     for (const match of String(pg.html || "").matchAll(/\bid="block-(\d+)"/g)) if (!shown.has(+match[1])) shown.set(+match[1], shown.size);
     const items = (pg.blocks || []).map((block, index) => [index, block]).filter(([, block]) => block.t === "h2" || block.t === "h3" || block.t === "h4" || colophon(block))
-      .map((item, at) => [shown.get(item[0]) ?? Infinity, at, item]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(entry => entry[2]);
+      .map((item, at) => [shown.get(item[0]) ?? Infinity, at, item]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(entry => entry[2])
+      // A run of market cards (a sourced figure heading over its price line) is one entry, not one per market.
+      .filter(([index, block], at, list) => !(tile(pg, index, block) && at && tile(pg, ...list[at - 1])));
     if (!items.length) return "";
     const here = pg.n === section.n;
     return `<li${here ? ' class="here"' : ""}><a class="ck-stories-page" href="#news/cedent/${encodeURIComponent(id)}/${pg.n}"${here ? ' aria-current="page"' : ""}>${esc(pg.shortTitle || pg.title)}</a><ol>${items.map(([index, block]) =>
-      `<li${block.t === "h4" ? ' class="ck-minor"' : ""}><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
+      `<li${block.t === "h4" ? ' class="ck-minor"' : ""}><a href="${href(pg.n, index)}"${here ? ` data-jump="block-${index}"` : ""}>${esc(colophon(block) ? "The Colophon" : tile(pg, index, block) ? "Markets overview" : cut(plain(block.x)))}</a></li>`).join("")}</ol></li>`;
   }).join("");
   return `<nav class="ck-stories" aria-label="Stories in this edition"><details><summary><span class="ck-stories-label">Stories</span><span class="ck-stories-now">${esc(section.shortTitle || section.title)}</span></summary><ol class="ck-stories-list">${groups}</ol></details><a class="ck-resume" hidden></a></nav>`;
 }
