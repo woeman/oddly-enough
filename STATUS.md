@@ -2,6 +2,18 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (late afternoon): Cedent refined
+
+At Will's request ("the market tab for all prices is sloppy … nightcap is almost completely empty … why is the colophon empty? … the frameworks are super duper thin").
+
+- Market board (desktop only): every small card sits on one grid, a 96px picture column and a text column, so titles, figures and notes line up. Cards with no picture yet get a framed empty slot (`.ck-slot`, from `briefHTML(..., kind)` in `js/news.js`). Pictures for the 11 empty slots are coming from ChatGPT on `chatgpt/cedent-market-cards`.
+- Nightcap (`no-6.json`, page 3): a full closing column, about 400 words, with "The week in five lines" and "What the Crown will watch". Invented and labelled; every figure is from the edition.
+- Colophon: three paragraphs on how the edition was made, and a 37-term glossary.
+- Frameworks: all 160 deep reads written (`data/news/desk.json`, 170 to 280 words each), so no position shows "still being written". Unsourced details in a few short readings fixed. New "Meet the thinker" panel under a Prism deep read (`position.primer` in `data/news/frameworks.json`, rendered in `js/news-instruments.js`): Smith and Hayek in, drafted with Grok and checked. Grok files kept in `grok-bank/frameworks/` (Veblen kept for later; Marx, Keynes, Friedman, North and Buchanan not yet saved by Grok).
+- Minimums added to `editorial/cedent-style.md`, `editorial/cedent-pipeline.md`, `editorial/frameworks.md` and `docs/cedent-morning-grok-prompt.md` (Nightcap 300 to 450 words, Colophon 3 paragraphs and at least 25 terms, every Frameworks position a deep read).
+
+Checks: `node tools/stamp.mjs --refs`, `node tests/news-frameworks-check.mjs` (0 warnings), `node tests/doomer-check.mjs` (OK). Checked in a remote browser at 1440 and 500 wide.
+
 ## 12 December 2026 (afternoon): a fuller Cedent, every week
 
 At Will's request ("I really want Cedent looking full and good and useful every week. These aren't articles, they're paragraphs.").
