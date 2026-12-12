@@ -306,6 +306,8 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
   // Backdrop starts folded away; the reading palettes include a charcoal dark mode.
   if (await picker.locator("details.appearance-group").first().evaluate(el => el.open)) problems.push(size + ": Backdrop should start closed");
   if (!(await picker.locator('[name="palette"] option').allTextContents()).includes("Charcoal (dark mode)")) problems.push(size + ": no charcoal palette");
+  for (const label of ["Sepia & parchment", "Dusk blue-grey", "Soft sage", "Lamplight (soft dark)"])
+    if (!(await picker.locator('[name="palette"] option').allTextContents()).includes(label)) problems.push(size + ": no " + label + " palette");
   await picker.getByText("Backdrop", {exact:true}).click();
   await picker.getByText("Masthead", {exact:true}).click();
   const backdropSelect = picker.locator('[name="backdrop"]');
@@ -499,6 +501,19 @@ for (const [size, viewport] of [["phone", {width: 390, height: 844}], ["desktop"
     if (!fits) problems.push(`DOOMER masthead wraps or overflows at ${width}px`);
   }
   await page.screenshot({path: join(SHOTS, `${size}-doomer-cover.png`)});
+  // The soft reading palettes: each one applies and keeps body text readable; phone screenshots for a look.
+  for (const palette of ["sepia", "dusk", "sage", "lamplight", "charcoal"]) {
+    if (size !== "phone") break;
+    await page.setViewportSize(viewport);
+    for (const view of ["#news", "#comics"]) {
+      route = `?palette=${palette}${view}`;
+      await page.goto(base + route);
+      await page.waitForTimeout(1200);
+      if (await page.evaluate(() => document.documentElement.dataset.theme) !== palette) problems.push(`${size}: ${palette} palette did not apply`);
+      await page.screenshot({path: join(SHOTS, `${size}-palette-${palette}-${view.slice(1)}.png`)});
+    }
+  }
+  await page.evaluate(key => localStorage.removeItem(key), prefKey);
   await context.close();
 }
 await browser.close();
