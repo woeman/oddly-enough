@@ -29,7 +29,15 @@
         }
       ],
       "how": "The same facts are argued from five points between far left and far right. The two ends are written in their own derisive voice, because contempt for a target is often the quickest tell of where an argument stands.",
-      "use": "Practise spotting a stance from its tone, and see which parts of a story every side accepts as fact."
+      "use": "Practise spotting a stance from its tone, and see which parts of a story every side accepts as fact.",
+      "rows": [
+        "Priority",
+        "Response",
+        "Who pays",
+        "Best case",
+        "Objection",
+        "Side effect"
+      ]
     },
     {
       "id": "prism",
@@ -532,7 +540,15 @@
         }
       ],
       "how": "Seven economists, each from a different school, each with one big idea. Every ray asks what that idea predicts about the story.",
-      "use": "Economic stories rarely have one cause. Splitting a story into schools shows which mechanism you're assuming when you explain it."
+      "use": "Economic stories rarely have one cause. Splitting a story into schools shows which mechanism you're assuming when you explain it.",
+      "rows": [
+        "Principle",
+        "Application",
+        "Limit",
+        "Theory",
+        "Rival view",
+        "Test"
+      ]
     },
     {
       "id": "ethos",
@@ -575,7 +591,15 @@
         }
       ],
       "how": "Three classic ethical theories: duty (Kant), consequences (Bentham) and character (Aristotle). The dot in the triangle shows where the story's moral weight sits.",
-      "use": "Shows why reasonable people judge the same decision differently: they're often answering different moral questions."
+      "use": "Shows why reasonable people judge the same decision differently: they're often answering different moral questions.",
+      "rows": [
+        "Obligation",
+        "Conflict",
+        "Judgement",
+        "Justification",
+        "Other duty",
+        "Hard case"
+      ]
     },
     {
       "id": "signal",
@@ -597,7 +621,15 @@
         }
       ],
       "how": "Follows a shock in three steps: the event, the channel it travels through (a price, contract or decision), and whose balance sheet feels it.",
-      "use": "Turns 'markets reacted' into a chain you can check, so you can tell who is actually exposed."
+      "use": "Turns 'markets reacted' into a chain you can check, so you can tell who is actually exposed.",
+      "rows": [
+        "Event",
+        "Transmission",
+        "Exposure",
+        "Mechanism",
+        "Interruption",
+        "Watch"
+      ]
     },
     {
       "id": "macro",
@@ -619,7 +651,15 @@
         }
       ],
       "how": "A small aggregate demand and supply diagram. The story shifts a curve, and the lever shows the policy stance.",
-      "use": "Separates demand shocks from supply shocks. That matters because the right policy response is different for each."
+      "use": "Separates demand shocks from supply shocks. That matters because the right policy response is different for each.",
+      "rows": [
+        "Shock",
+        "Effect",
+        "Policy",
+        "Near term",
+        "Longer term",
+        "Trade-off"
+      ]
     },
     {
       "id": "geopol",
@@ -641,7 +681,15 @@
         }
       ],
       "how": "A compass of actors, interests and constraints: who decides, what they want, and what stops them getting it.",
-      "use": "Cuts through rhetoric to the leverage each side really has."
+      "use": "Cuts through rhetoric to the leverage each side really has.",
+      "rows": [
+        "Objective",
+        "Leverage",
+        "Constraint",
+        "Strategy",
+        "Countermove",
+        "Turning point"
+      ]
     },
     {
       "id": "game",
@@ -667,7 +715,15 @@
         }
       ],
       "how": "Two players, two moves each, payoffs ranked 4 (best) to 1 (worst). Ringed cells are equilibria, where neither side gains by switching alone.",
-      "use": "Explains why sensible actors can land on an outcome neither wanted, and what would change their incentives."
+      "use": "Explains why sensible actors can land on an outcome neither wanted, and what would change their incentives.",
+      "rows": [
+        "Incentive",
+        "Interaction",
+        "Stability",
+        "Payoffs",
+        "Deviation",
+        "New terms"
+      ]
     },
     {
       "id": "behav",
@@ -693,7 +749,15 @@
         }
       ],
       "how": "Four well-documented mental shortcuts, each metered for how strongly the story invites it.",
-      "use": "Helps you notice when your own reaction to a headline is a bias rather than the evidence."
+      "use": "Helps you notice when your own reaction to a headline is a bias rather than the evidence.",
+      "rows": [
+        "Possible bias",
+        "Evidence",
+        "Alternative",
+        "Best case",
+        "Rival account",
+        "Test"
+      ]
     }
   ]
 }

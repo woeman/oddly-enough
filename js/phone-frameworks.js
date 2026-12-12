@@ -1,6 +1,6 @@
 // The FRAMEWORKS page layout, built for phones (frameworks-phone.css shows it at every width;
 // desktops get the same layout in a centred column).
-// Prism keeps its own approved instrument; every other lens gets a phone instrument here.
+// Every lens gets a phone instrument here; Prism's is the crystal picture with its seven rays.
 // Each selectable part carries class "fo-part" and data-point="<position index>", so the
 // page's own select handler drives it exactly like the desktop drawings.
 import {nash} from "./framework-objects.js?v=250f546ecd";
@@ -263,7 +263,18 @@ function game(def, data) {
   </div>`;
 }
 
-const drawers = {ethos, signal, spectrum, geopol, macro, behav, game};
+// Prism: the crystal picture, its seven rays named where they end, and a button for each thinker.
+// Ray colours and the height where each ray leaves the picture (per cent of its height).
+const RAYS = ["#ff5b4f", "#ffa043", "#ffd84a", "#4fd07a", "#4fd5f0", "#6f8cff", "#c780ff"];
+const RAY_Y = [9.9, 23.5, 34.7, 45.9, 56.8, 68.3, 81.2];
+function prism(def, data) {
+  const ps = def.positions;
+  return `<div class="pi-crystal"><img src="art/frameworks/prism-crystal.webp" alt="A crystal prism splits a beam of light into seven coloured rays, one for each school of thought" width="1200" height="829" decoding="async">
+    <ol class="pi-rays" aria-hidden="true">${ps.map((p, i) => `<li class="fo-part" data-point="${i}" style="--ray:${RAYS[i % RAYS.length]};top:${RAY_Y[i] ?? 50}%"><i></i><span>${esc(p.key)}</span></li>`).join("")}</ol></div>
+    <div class="pi-seg pi-thinkers" role="group" aria-label="Thinkers">${ps.map((p, i) => `<button type="button" data-point="${i}" aria-pressed="false" style="--ray:${RAYS[i % RAYS.length]}"><i aria-hidden="true"></i>${esc(p.key)}</button>`).join("")}${data?.takeaway ? '<button type="button" data-point="fusion" aria-pressed="false" class="pi-fusion" title="All seven thinkers at once"><i aria-hidden="true"></i>Fusion</button>' : ""}</div>`;
+}
+
+const drawers = {ethos, signal, spectrum, geopol, macro, behav, game, prism};
 export const phoneObject = (def, data) => drawers[def.id] ? `<div class="pi pi-${def.id}">${drawers[def.id](def, data)}</div>` : "";
 
 // After a selection: turn needles to the selected part, name it on the dial, press its buttons.
@@ -276,5 +287,5 @@ export function phoneSync(stage, index, label) {
     n.style.transform = `rotate(${part ? part.dataset.a : 0}deg)`;
   });
   pi.querySelectorAll("[data-pi-label]").forEach(t => { t.textContent = label || ""; });
-  pi.querySelectorAll("button[data-point]").forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.point) === index)));
+  pi.querySelectorAll("button[data-point]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.point === "fusion" ? index < 0 && label === "Fusion" : Number(b.dataset.point) === index)));
 }

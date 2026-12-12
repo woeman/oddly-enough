@@ -2,7 +2,7 @@
 // Framework definitions live in data/news/frameworks.json; each story's readings live in
 // data/news/desk.json under stories[].frameworks. The spec is editorial/frameworks.md.
 import {objectHTML, glyphs, emblem, rayInk, flameMark} from "./framework-objects.js?v=250f546ecd";
-import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneSync, fitMark} from "./phone-frameworks.js?v=8f2a642bbc";
+import {phoneHead, phoneTitle, phoneObject, phoneReading, phoneHeading, phoneSync, fitMark} from "./phone-frameworks.js?v=8f2a642bbc";
 
 // The stylesheet travels with this script, so a cached index.html can never pair
 // new markup with an old news.css. Bump NEWS_CSS with every news.css change.
@@ -360,6 +360,41 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
       const key = def.positions[Number(part.dataset.point)]?.key, label = part.querySelector(".fo-ray-label");
       if (label && (hot.has(key) || clash.has(key))) label.insertAdjacentHTML("beforeend", `<tspan class="fo-hot-mark"> ${clash.has(key) ? "⚔️" : "🔥"}</tspan>`);
     });
+    stage.querySelectorAll(".pi-thinkers button[data-point]").forEach(button => {
+      const key = def.positions[Number(button.dataset.point)]?.key;
+      if (key && (hot.has(key) || clash.has(key))) button.insertAdjacentHTML("beforeend", clash.has(key) ? '<span class="pi-mark" title="Competing views" aria-label="competing views">⚔️</span>' : '<span class="pi-mark" aria-hidden="true">🔥</span>');
+    });
+    // Editions with short points (entry.rows): three numbered points, the concept they use,
+    // a Deep Read of three more, then compare, meet, sources and the full paragraphs a tap away.
+    const shortDate = edition?.dateISO ? new Date(edition.dateISO + "T12:00:00").toLocaleDateString("en-AU", {day: "numeric", month: "short", year: "numeric"}) : "";
+    const chev = '<svg class="pf-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
+    const rowsReading = (index, position, pr, facts) => {
+      const h = phoneHeading(def, position, entry);
+      const parody = def.id === "spectrum" && /^Far /.test(position.key);
+      const c = pr.concept ? concepts[pr.concept] : null;
+      const sparIndex = facts ? def.positions.findIndex(p => p.key === facts.spar) : -1;
+      const other = sparIndex >= 0 ? sparIndex : (index + 1) % def.positions.length;
+      const primer = position.primer;
+      const sources = entry?.sources || [];
+      const hasLong = Boolean(entry?.deep?.[position.key]?.length);
+      return `<div class="fr">
+        <header class="fr-head">${h.portrait ? `<img class="pf-portrait" src="${escape(h.portrait)}" alt="" width="104" height="104" loading="lazy">` : ""}<p class="pf-cat">${escape(h.cat)}</p><h3 class="pf-h">${escape(h.title)}${h.life ? ` <span>${escape(h.life)}</span>` : ""}</h3>${parody ? '<p class="fr-satire"><b>Invented satire</b> A made-up voice that shows how this end of the dial sneers. Not a real quote and not reporting.</p>' : ""}</header>
+        <div class="fr-main">
+          <ol class="fr-rows">${pr.read.map((text, i) => `<li><span class="fr-n" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><span class="fr-l">${escape(def.rows[i])}</span><p>${escape(text)}</p></li>`).join("")}</ol>
+          ${c ? `<aside class="fr-concept" aria-label="Concept in this reading"><p class="fr-k">Concept in this reading</p><h4>${escape(c.name)}</h4><p>${escape(c.gist)}</p><p class="fr-origin">${conceptOrigin(c)}${safeSource(c.url) ? ` · <a href="${safeSource(c.url)}" target="_blank" rel="noopener noreferrer">Read ↗</a>` : ""}</p></aside>` : ""}
+        </div>
+        <div class="fr-side">
+          <details class="fr-deep"${lensState.frDeep ? " open" : ""}><summary><span>Deep Read</span><span class="fr-count">${pr.deep.length} points</span>${chev}</summary><ol>${pr.deep.map((text, i) => `<li><span class="fr-l">${escape(def.rows[i + 3])}</span><p>${escape(text)}</p></li>`).join("")}</ol></details>
+          <ul class="fr-links">
+            <li><button type="button" class="fr-compare" data-point="${other}">Compare with ${escape(def.positions[other].key)} <span aria-hidden="true">→</span></button></li>
+            ${primer?.read?.length ? `<li><details class="fr-more"><summary>Meet ${escape(position.full || position.key)}${chev}</summary><div>${primer.takeaway ? `<p class="fr-take">${escape(primer.takeaway)}</p>` : ""}<p>${escape(primer.read[0])}</p></div></details></li>` : ""}
+            <li><details class="fr-more"><summary>Sources &amp; further reading${chev}</summary><ul><li><a href="${story.href}">Cedent ${escape(edition.no)}: ${escape(story.title)}</a></li>${sources.map(s => `<li>${safeSource(s.url) ? `<a href="${safeSource(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>` : escape(s.label)}${s.note ? ` <span>· ${escape(s.note)}</span>` : ""}</li>`).join("")}</ul></details></li>
+            ${hasLong ? `<li><button type="button" class="pf-deep-link" data-label="the full reading" aria-expanded="${Boolean(lensState.pfDeep)}">${lensState.pfDeep ? "Hide" : "Read"} the full reading <span aria-hidden="true">→</span></button></li>` : ""}
+          </ul>
+        </div>
+        <footer class="fr-foot"><span>Cedent · ${escape(edition.no)}${shortDate ? ` / ${escape(shortDate)}` : ""}</span><a href="${story.href}">Open story ↗</a></footer>
+      </div>`;
+    };
     const select = index => {
       const position = def.positions[index];
       lensState.position[memoryKey] = index;
@@ -387,7 +422,9 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
         `<p class="fw-question">${escape(position.question)}</p><p class="fw-missing">No reading written for this position yet.</p>`;
       stage.querySelector(".lens-reading").innerHTML = card + factsHTML + parodyNote + `<h3>${escape(position.key)}</h3>${paras}`;
       // Phones: category, title, the reading, then the deep read on request.
-      stage.querySelector(".pf-reading").innerHTML = phoneReading({def, position, data: entry, body: paras, deepOpen: Boolean(lensState.pfDeep), deepLabel: entry?.deep?.[position.key]?.length ? "the deep read" : "the takeaway and sources"});
+      const pr = def.rows?.length === 6 ? entry?.rows?.[position.key] : null;
+      stage.querySelector(".pf-reading").innerHTML = pr?.read?.length ? rowsReading(index, position, pr, facts) :
+        phoneReading({def, position, data: entry, body: paras, deepOpen: Boolean(lensState.pfDeep), deepLabel: entry?.deep?.[position.key]?.length ? "the deep read" : "the takeaway and sources"});
       phoneSync(stage, index, position.key);
       const long = entry?.deep?.[position.key];
       const sources = entry?.sources || [];
@@ -424,11 +461,17 @@ export function showFrameworks(view, stories, edition, defs, storyId, lensId, co
         return `<li style="--ray:${rayInk(i)}"><button type="button" data-point="${i}">${escape(p.key)}</button>${named ? "" : " "}${escape(named ? first.slice(p.key.length) : first)}</li>`;
       }).join("");
       stage.querySelector(".lens-reading").innerHTML = `<div class="fw-fusion-read"><p class="news-eyebrow">Fusion · all seven at once</p><p class="fw-fusion-take">${withConcepts(entry.takeaway, concepts, used)}</p><ul>${rows}</ul></div>`;
-      stage.querySelector(".pf-reading").innerHTML = `<p class="pf-cat">Fusion</p><h3 class="pf-h">All seven at once</h3><div class="fw-fusion-read"><p class="fw-fusion-take">${withConcepts(entry.takeaway, concepts, used)}</p><ul>${rows}</ul></div>`;
+      // With short points, Fusion asks one question of each thinker: their test, a tap from their reading.
+      const tests = def.rows?.length === 6 && entry?.rows ? def.positions.map((p, i) => {
+        const q = entry.rows[p.key]?.deep?.[2];
+        return q ? `<li style="--ray:${rayInk(i)}"><button type="button" data-point="${i}">${escape(p.key)}</button> ${escape(q)}</li>` : "";
+      }).join("") : "";
+      stage.querySelector(".pf-reading").innerHTML = `<p class="pf-cat">Fusion</p><h3 class="pf-h">All seven at once</h3><div class="fw-fusion-read"><p class="fw-fusion-take">${withConcepts(entry.takeaway, concepts, used)}</p>${tests ? `<p class="fr-k">The ${escape(def.rows[5].toLowerCase())} each would set</p><ul class="fr-tests">${tests}</ul>` : `<ul>${rows}</ul>`}</div>`;
       phoneSync(stage, -1, "Fusion");
       deep.innerHTML = "";
     };
     deep.addEventListener("toggle", event => { if (event.target.matches(".fw-deep-more")) lensState.deepOpen = event.target.open; }, true);
+    stage.addEventListener("toggle", event => { if (event.target.matches(".fr-deep")) lensState.frDeep = event.target.open; }, true);
     stage.querySelector(".lens-points").addEventListener("keydown", event => {
       if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
       const buttons = [...stage.querySelectorAll(".lens-points button")];
