@@ -50,7 +50,7 @@ function dateLabel(iso) {
 async function getJSON(path) {
   if (!cache.has(path)) {
     // Revalidate edition data and separate it from earlier app-shell HTTP caches.
-    cache.set(path, fetch(`${path}?v=886eaf6eb9`, {cache: "no-cache"}).then(response => { // stamp:news-data
+    cache.set(path, fetch(`${path}?v=dbb1658387`, {cache: "no-cache"}).then(response => { // stamp:news-data
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     }).catch(error => { cache.delete(path); throw error; }));
@@ -397,7 +397,7 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route =
     if (!tile(group) || group.some(([index]) => plates[index])) continue;
     const [index, block] = group[0], name = plainText(block.x).replace(/[●·].*$/, "").trim();
     const slug = MARKET_ART.find(([pattern]) => pattern.test(name))?.[1];
-    if (slug) plates[index] = { src: `art/cedent/markets/${slug}.webp`, width: 320, height: 320, alt: `Engraving for the ${name} card` };
+    if (slug) plates[index] = { src: `art/cedent/markets/${slug}-2.webp`, width: 320, height: 320, alt: `Picture for the ${name} card` };
   }
   const brief = group => {
     const art = group.filter(([index]) => plates[index]);
