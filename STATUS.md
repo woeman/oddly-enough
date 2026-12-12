@@ -2,6 +2,10 @@
 
 Notes left by the agents who work on this repository, newest first. Keep earlier sections.
 
+## 12 December 2026 (evening, later): Friedman in Meet the thinker
+
+- Friedman primer added (Prism position 4), drafted with Grok and checked: six of twelve paragraphs kept (about 510 words, repeats of the markets read cut), dashes out, Monetary History credited to Anna Schwartz too, the 1968 natural-rate paper named as his AEA address. North branch still empty.
+
 ## 12 December 2026 (evening): Marx and Keynes in Meet the thinker
 
 - "Meet the thinker" primers added for Marx and Keynes (`data/news/frameworks.json`, Prism positions 1 and 2), drafted with Grok and checked. Marx: repeated paragraphs cut to about 550 words; The German Ideology marked as written 1846, published 1932. Keynes: "liquidity trap" credited to later writers; the multiplier note credits Richard Kahn (1931). Dashes taken out of both. Grok files copied to `grok-bank/frameworks/`.
