@@ -32,6 +32,11 @@ ends that story with a link to its eight Frameworks readings.
 - Sources: one paragraph that starts with `<b>Sources</b>`, then outlet names linked to the
   pages. It is folded into a closed "Sources" toggle automatically.
 
+**How much.** Every edition meets the minimums in "How full an edition is" in
+`editorial/cedent-style.md`: five main stories of 450 to 800 words, at least 12 market cards, at
+least eight Shop Floor briefs, four or more Overheard lines, laments and letters, and "Name · value"
+key figures under each section opener.
+
 **Short items** (market figures, Overheard, Letters, the Battler's Lament, Quote of the Day,
 Briefs from the Floor): a heading, at most 700 characters of text, and one ART note. They are
 set as compact cards with a small picture beside the heading, market items together first and
@@ -83,7 +88,8 @@ that id: the page leaves the space out rather than showing a stand-in.
 
 1. Convert Grok's HTML into `data/cedent/no-N.json`: one block per element (`k` kicker, `h2`,
    `h3`, `h4`, `deck`, `by` byline, `p`, `note` for Sources and small print, `li`, `dt`/`dd`,
-   `table`, `art` for an ART note, `colophon` for the Colophon). Pictures go in each page's
+   `table`, `art` for an ART note, `colophon` for the Colophon). A cross-head inside a main story
+   (Grok's `<h4 class="cross">`) becomes `h5`, so the story stays one piece. Pictures go in each page's
    `plates`, keyed by the block they sit with, with `src`, `width`, `height`, `alt`, and
    `wide: true` for landscape story pictures.
 2. Put ChatGPT's files in `art/cedent/no-N/`.

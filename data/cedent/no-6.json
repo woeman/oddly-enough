@@ -36,7 +36,7 @@
     },
     {
      "t": "note",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures, sourced and timed · every report is sourced, with links on this page and on page 3 · only the letters, overheard lines, worked example and Nightcap are invented, and each is labelled"
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures, sourced and timed · every report is sourced, with links on this page and on page 3 · only the letters, overheard lines, laments, worked example and Nightcap are invented, and each is labelled"
     },
     {
      "t": "k",
@@ -49,7 +49,7 @@
     },
     {
      "t": "deck",
-     "x": "The S&P rose a fraction after Thursday’s rout and the Nasdaq rose more. The Dow slipped. Energy stocks paid for the oil drop, and every index still finished the week lower."
+     "x": "The S&P rose a fraction after Thursday’s rout and the chipmakers rose four per cent. The Dow slipped, energy paid for the oil drop, and every index still finished the week lower."
     },
     {
      "t": "by",
@@ -66,27 +66,59 @@
     },
     {
      "t": "p",
-     "x": "The S&P 500 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>7,066.17 on Friday 11 December in New York, up 19.60 points or 0.28% from Thursday’s 7,046.57. The Dow Jones Industrial Average finished at <span title=\"Real figure, sourced\" class=\"real\">●</span>48,993.88, down 154.71 points or 0.31%. The Nasdaq Composite rose 253.62 points, or 1.09%, to <span title=\"Real figure, sourced\" class=\"real\">●</span>23,587.96. The close was 4pm Eastern Time, 8am on Saturday in Sydney."
+     "x": "The S&P 500 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>7,066.17 on Friday 11 December in New York, up 19.60 points or 0.28%. The Nasdaq Composite rose 253.62 points, or 1.09%, to <span title=\"Real figure, sourced\" class=\"real\">●</span>23,587.96. The Dow Jones Industrial Average fell 154.71 points, or 0.31%, to <span title=\"Real figure, sourced\" class=\"real\">●</span>48,993.88, and the small-company Russell 2000 slipped 0.26%. The bell rang at 4pm in New York, 8am on Saturday in Sydney."
     },
     {
      "t": "p",
-     "x": "The session won back a little of Thursday, when the indexes fell about three per cent on fears about how the AI build-out will be paid for, after the Nvidia-backed Nscale paused a data-centre campus in West Virginia. Chipmakers bounced before the open: Micron up 3.5%, Broadcom up nearly 1.6% and Nvidia up 1.3% in premarket trade, Reuters reported."
+     "x": "It was a small win after a large loss. On Thursday the Dow fell almost 1,600 points, more than three per cent, its worst day since early November, VistaP Global reported. The S&P 500 lost 2.9% and the Nasdaq 3%. Friday won back 19.60 of the 211.50 points the S&P 500 lost on Thursday, by STL.News’s arithmetic. For the week the Dow lost <span title=\"Real figure, sourced\" class=\"real\">●</span>3.48%, the S&P 500 3.16%, the Nasdaq 2.48% and the Russell 2000 4.57%. The S&P 500 now sits about 9.6% below its 6 October closing high of 7,818.93, The Company Chronicle calculated, some 29 points short of the ten per cent fall the trade calls a correction."
+    },
+    {
+     "t": "h5",
+     "x": "The data centre that stopped"
     },
     {
      "t": "p",
-     "x": "The other half of the day was oil. Crude fell more than five per cent after the US House narrowly passed a resolution to halt military action against Iran unless Congress authorises it. The S&P energy sector fell <span title=\"Real figure, sourced\" class=\"real\">●</span>4.9%. Airlines, which buy the fuel, had less to complain about. For the week the Dow lost 3.48%, the S&P 3.16%, the Nasdaq 2.48% and the small-company Russell 2000 4.57%."
+     "x": "Thursday’s fright began in West Virginia. On Wednesday evening Nscale, a UK-based developer backed by Nvidia, said it would pause construction in stages at its Monarch Compute Campus in Mason County, because full financing was not yet secured and “current market conditions are causing it to take more time”, WV MetroNews reported. It expects the financing to close in the first quarter of 2027. Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted at Monarch, TechCrunch reported. The same day, in a delayed quarterly filing, Nvidia warned that its neocloud partners “have experienced, and may continue to experience, delays or changes in planned capital raising.”"
     },
     {
      "t": "p",
-     "x": "The subjects who own the chips will feel better on Monday. The subjects who own the oil companies will not. The subjects who own neither will open their superannuation apps and wonder whom to blame this time."
+     "x": "For the first-year student, the lesson is the funding chain. AI companies rent computing power from data-centre builders. The builders borrow to pour the concrete and buy the chips. When lenders hesitate, the builders pause, and the chipmakers’ future sales look less certain. “AI and every sector that supported AI (physically and financially) are feeling the heat of tightening financial conditions,” Ipek Ozkardeskaya of Swissquote Bank told Reuters."
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>Relative recovery is the new absolute recovery."
+     "x": "On Friday the chipmakers bounced anyway. The PHLX Semiconductor index rose <span title=\"Real figure, sourced\" class=\"real\">●</span>4.24% after Thursday’s 4.7% fall. Broadcom gained 8.7%, Micron 6.6% and Nvidia 1.6%, according to The Company Chronicle’s closing data. Technology rose 1.2%. Energy went the other way: the S&P energy sector fell <span title=\"Real figure, sourced\" class=\"real\">●</span>4.9% as oil dropped about six per cent, with Exxon down 5.3% and Chevron 5.5%. United Airlines, which buys the fuel, rose 10.8%."
+    },
+    {
+     "t": "p",
+     "x": "Bonds rallied a little. The ten-year Treasury yield closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.88%, down from 4.93%, and the two-year at 4.74%, down from 4.78%, The Company Chronicle reported from Treasury’s daily curve. Yields stay high because the Fed raised its target range by a quarter point to 4% to 4.25% on Wednesday, and its December projections point to more in 2027. Chair Kevin Warsh said inflation remained “too high”. November’s consumer price index showed annual inflation of 3.7%. Barclays’ Emmanuel Cau said the hawkish Fed weakens the case for a year-end “Santa rally”."
+    },
+    {
+     "t": "h5",
+     "x": "What it means on Monday"
+    },
+    {
+     "t": "p",
+     "x": "The ASX took Thursday’s fall on Friday and closed more than two per cent lower, with 178 of the 200 stocks down, ABC News reported. Capital.com’s Kyle Rodda called the Wall Street sell-off a “bloodbath”. Friday’s mixed New York close gives the ASX less to cheer on Monday than the Nasdaq headline suggests. Australia lists few chipmakers. It does list oil and gas producers, and their American peers fell about five per cent."
+    },
+    {
+     "t": "p",
+     "x": "Superannuation funds feel both markets. Balanced options hold overseas shares, many of them American, so a week in which every US index fell lands in the December statements. The Reserve Bank’s 4pm rate on Friday put the Australian dollar at <span title=\"Real figure, sourced\" class=\"real\">●</span>64.94 US cents. A weaker dollar softens overseas losses for members whose funds do not hedge the currency, which is the only kindness the week offered."
+    },
+    {
+     "t": "p",
+     "x": "The subjects who own the chips will feel better on Monday. The subjects who own the oil companies will not. The subjects who own neither will open their superannuation apps and wonder whom to blame this time. The Crown suggests West Virginia."
+    },
+    {
+     "t": "p",
+     "x": "What comes next: Nscale’s financing, expected in the first quarter of 2027, and the site’s holiday shutdown from 23 December to 3 January, which WV MetroNews says the pause will probably outlast. Wall Street reopens at 9.30am New York time on Monday, 1.30am on Tuesday in Sydney."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Chips up four per cent, the week down three. The Crown calls it progress."
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a> closing report, 11 Dec (US); Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>, 11 Dec"
+     "x": "<b>Sources</b><a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a> closing report, 11 Dec (US); Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>, 11 Dec; <a href=\"https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The Company Chronicle</a>, 11 Dec; <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">VistaP Global</a>, 11 Dec; <a href=\"https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/\" rel=\"noopener noreferrer\" target=\"_blank\">WV MetroNews</a>, 9 Dec; <a href=\"https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/\" rel=\"noopener noreferrer\" target=\"_blank\">TechCrunch</a>, 10 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">ABC News</a>, 11 Dec"
     },
     {
      "t": "k",
@@ -99,7 +131,7 @@
     },
     {
      "t": "deck",
-     "x": "Brent settled near $85 a barrel and lost 7.5% on the week. The war premium shrank, and the energy sector paid for it."
+     "x": "Brent settled at US$84.77, its lowest since August, and lost 7.5% on the week. Washington voted, Israel changed governments, and the war premium shrank. The bowsers will hear about it in a week or two."
     },
     {
      "t": "by",
@@ -116,11 +148,43 @@
     },
     {
      "t": "p",
-     "x": "February Brent settled at <span title=\"Real figure, sourced\" class=\"real\">●</span>$84.77 a barrel on Friday and January WTI at <span title=\"Real figure, sourced\" class=\"real\">●</span>$77.20, according to the STL.News closing report. Both fell sharply for the week: Brent by <span title=\"Real figure, sourced\" class=\"real\">●</span>7.5% and WTI by <span title=\"Real figure, sourced\" class=\"real\">●</span>7.2%."
+     "x": "February Brent settled at <span title=\"Real figure, sourced\" class=\"real\">●</span>US$84.77 a barrel on Friday 11 December, down $5.41 or <span title=\"Real figure, sourced\" class=\"real\">●</span>6%. January West Texas Intermediate settled at <span title=\"Real figure, sourced\" class=\"real\">●</span>US$77.20, down $4.71 or 5.75%. For the week Brent lost <span title=\"Real figure, sourced\" class=\"real\">●</span>7.49% and WTI 7.16%, EnergyNow reported, and both benchmarks closed at their lowest since August."
     },
     {
      "t": "p",
-     "x": "The trigger was Washington. The US House of Representatives narrowly approved a resolution seeking to halt military action against Iran unless Congress authorises it, Reuters reported, and traders took some of the war out of the price. In Israel, Gadi Eisenkot announced last weekend that he could form a government without Benjamin Netanyahu, Al Jazeera reported on 6 December; some reports on Friday tied the oil fall to that as well."
+     "x": "The trigger was Washington. On Thursday the US House of Representatives passed, 213 votes to 208, a resolution sponsored by Republican Thomas Massie that directs the president to remove US armed forces from hostilities against Iran unless Congress authorises them, ABC News in the US reported. Four Republicans joined the Democrats. It is the fourth war powers resolution the House has passed this year. The war began when the US joined Israel in strikes on Iran on 28 February. Reuters said the vote came weeks after Republican losses in the midterm elections, which reflected voter frustration with the conflict."
+    },
+    {
+     "t": "p",
+     "x": "The same Thursday, Israel’s parliament approved a fragile minority government led by the former army chief Gadi Eisenkot, ending Benjamin Netanyahu’s long hold on power, Reuters reported. Analysts told Reuters that Eisenkot may step back from Netanyahu’s frequent calls to renew strikes on Iran. The Crown notes the timing and leaves causation to the traders."
+    },
+    {
+     "t": "h5",
+     "x": "What the war premium is"
+    },
+    {
+     "t": "p",
+     "x": "A war premium is the extra a buyer pays for oil because of what might happen to supply, not what already has: tankers hit, ports shut, Hormuz disrupted. Reuters says such a premium has held oil up since March. The ACCC’s weekly figures give a rough sense of its size. On its measure Brent averaged about US$73 a barrel in the week to 20 February, before the war, and US$123 in the week to 31 March. Not all of the gap since then is premium. Supply has really been lost: the IEA’s December report said global supply fell 2.3 million barrels a day in November, to 103.1 million, Stocktwits reported."
+    },
+    {
+     "t": "p",
+     "x": "“Markets are pricing in the possibility of peace, not peace itself,” Priyanka Sachdeva of Phillip Nova told Reuters. ANZ’s Daniel Hynes said attacks on vessels had intensified since late September and spread beyond Hormuz, to a ship-to-ship transfer area near the Emirati port of Fujairah. As the premium fades, Sachdeva said, weak demand matters more. The IEA now expects a 2027 supply surplus of about 2.5 million barrels a day, down from its earlier forecast of 3.8 million, EnergyNow reported."
+    },
+    {
+     "t": "h5",
+     "x": "At the bowser, the airport and the underwriter"
+    },
+    {
+     "t": "p",
+     "x": "Motorists will not see Friday’s fall at once. The ACCC says wholesale changes reach the pump with a lag of one to two weeks in the big cities. Its report released on Friday, covering prices to 9 December, put average regular unleaded across the five largest cities at <span title=\"Real figure, sourced\" class=\"real\">●</span>192.0 cents a litre, up 2.6 cents on the week and 21.1 cents above 20 February. Diesel averaged <span title=\"Real figure, sourced\" class=\"real\">●</span>241.7 cents, down 2.3 cents but still 65.1 cents above its pre-war level. If Friday’s price holds, the ACCC’s own lag puts some relief at the bowser around Christmas."
+    },
+    {
+     "t": "p",
+     "x": "Airlines buy the fuel, so they cheered. United Airlines rose 10.8% on Friday and the JETS airline fund 7.2%, The Company Chronicle reported. On 3 November, when oil last fell seven to eight per cent overnight, Qantas shares rose 6.36% in a day, IBTimes reported, though analysts warned cheaper crude reaches jet fuel slowly. Qantas spent A$5.32 billion on fuel in the 2024 financial year, Reuters reported."
+    },
+    {
+     "t": "p",
+     "x": "Marine and energy insurers price the war differently. War-risk cover is charged per voyage, as a share of the ship’s hull value. Brokers quoted by the Financial Times in early October put a Hormuz transit at 6% to 10% of hull value, against 0.15% to 0.25% before the war, WarBrief Live reported. A House vote does not stop a tanker being hit near Fujairah. The premium in the barrel can fall in a day. The premium in the policy waits for the claims to stop."
     },
     {
      "t": "p",
@@ -128,11 +192,15 @@
     },
     {
      "t": "p",
+     "x": "What comes next: a House resolution alone does not end a war. After the House passed an earlier version in June, the AP noted it was symbolic unless the Senate also approved it, and that the president would likely reject any limit on his authority. The ACCC’s next weekly fuel report is due on Friday 18 December."
+    },
+    {
+     "t": "p",
      "x": "<b>Chaser</b>The barrel is still expensive. Just less so than on Thursday."
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>; <a href=\"https://www.moneycontrol.com/news/business/commodities/brent-crude-falls-5-to-85-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-14101951.html\" rel=\"noopener noreferrer\" target=\"_blank\">Moneycontrol</a>; <a href=\"https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel\" rel=\"noopener noreferrer\" target=\"_blank\">Al Jazeera</a>, 6 Dec"
+     "x": "<b>Sources</b><a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">EnergyNow</a>, 11 Dec; <a href=\"https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845\" rel=\"noopener noreferrer\" target=\"_blank\">GlobalEye24</a>, 11 Dec; <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>, 11 Dec; Reuters via <a href=\"https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/\" rel=\"noopener noreferrer\" target=\"_blank\">BOE Report</a>, 11 Dec; <a href=\"https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944\" rel=\"noopener noreferrer\" target=\"_blank\">ABC News (US)</a>, 10 Dec; <a href=\"https://stocktwits.com/news-articles/markets/equity/oil-falls-after-us-house-vote-indicates-potential-iran-war-de-escalation-iea-sees-demand-declining-in-q4/cN58Ba5R9yi\" rel=\"noopener noreferrer\" target=\"_blank\">Stocktwits</a>, 11 Dec; <a href=\"https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-11-december-2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">ACCC weekly fuel report</a>, 11 Dec; <a href=\"https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The Company Chronicle</a>, 11 Dec; <a href=\"https://www.ibtimes.com.au/qantas-shares-rise-oil-prices-fall-1877800\" rel=\"noopener noreferrer\" target=\"_blank\">IBTimes Australia</a>, 3 Nov; <a href=\"https://warbrief.live/war-risk-insurance-tankers-explained-december-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">WarBrief Live</a>, 7 Dec; AP via <a href=\"https://www.breakingnews.ie/world/us-house-approves-war-powers-resolution-to-halt-iran-war-1909169.html\" rel=\"noopener noreferrer\" target=\"_blank\">BreakingNews.ie</a>, 4 Jun"
     },
     {
      "t": "k",
@@ -145,7 +213,7 @@
     },
     {
      "t": "deck",
-     "x": "The ASX 200 lost 2.44% on Friday. Materials fell nearly 4%, financials 2.8%, and only two of eleven sectors rose."
+     "x": "The ASX 200 lost 2.44% on Friday, its worst day since March. Miners and banks led the fall, the dollar slipped, and the mid-year budget update arrived the same morning."
     },
     {
      "t": "by",
@@ -162,23 +230,63 @@
     },
     {
      "t": "p",
-     "x": "The S&P/ASX 200 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>8,874.80 on Friday 11 December, down <span title=\"Real figure, sourced\" class=\"real\">●</span>2.44%, or about 222 points from Thursday’s 9,096.5. Materials were the worst sector, down <span title=\"Real figure, sourced\" class=\"real\">●</span>3.98%; financials fell 2.80%. Only utilities (+0.29%) and consumer staples (+0.13%) finished higher."
+     "x": "The S&P/ASX 200 closed at <span title=\"Real figure, sourced\" class=\"real\">●</span>8,874.8 on Friday 11 December, down <span title=\"Real figure, sourced\" class=\"real\">●</span>221.7 points or <span title=\"Real figure, sourced\" class=\"real\">●</span>2.44%. IBTimes Australia reports it was the index's biggest one-day fall since 9 March, when it lost 2.8%. Twenty stocks in the top 200 rose. One hundred and seventy-eight fell. For the week the index lost <span title=\"Real figure, sourced\" class=\"real\">●</span>3.13%, Small Caps reports."
     },
     {
      "t": "p",
-     "x": "Sydney trades before New York wakes up, so Friday’s fall was Thursday’s Wall Street rout arriving a day late, on the same morning as Canberra’s mid-year budget update. The Australian dollar was <span title=\"Real figure, sourced\" class=\"real\">●</span>0.6494 US dollars on the Reserve Bank’s 4pm rate for 11 December."
+     "x": "Only two of eleven sectors finished higher: utilities, up <span title=\"Real figure, sourced\" class=\"real\">●</span>0.29%, and consumer staples, up 0.13%. Everything else was red. Materials led the way down at <span title=\"Real figure, sourced\" class=\"real\">●</span>3.98%, financials fell 2.80%, real estate 2.47% and technology 1.88%, according to The Market Online's sector table."
+    },
+    {
+     "t": "h5",
+     "x": "Who took the hit"
     },
     {
      "t": "p",
-     "x": "The subjects with superannuation will see the red on Monday. The subjects with mortgages will note that the cash rate is still 4.85% and the next meeting is not until 9 February. The Crown notes that Sydney imports its problems from New York and then improves on them."
+     "x": "The miners went first. BHP fell <span title=\"Real figure, sourced\" class=\"real\">●</span>4.22% to $56.10 and Rio Tinto 3.37% to $146.92, Swingfolio's closing table shows. Evolution Mining lost 5.30%. Champion Iron dropped 10.30% and Capstone Copper 8.16%. Copper fell 3.2% overnight to US$5.51 a pound and gold also fell, IBTimes reports, and a miner's share price follows the thing it digs up."
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>The ASX does not do half measures when the rest of the world is nervous."
+     "x": "The banks followed. Commonwealth Bank fell <span title=\"Real figure, sourced\" class=\"real\">●</span>2.80% to $167.19, Westpac 3.16%, NAB 3.39%, ANZ 3.44% and Macquarie 3.45%. Over the week the financials sector lost <span title=\"Real figure, sourced\" class=\"real\">●</span>4.77%, the worst of any sector, Small Caps reports. The insurers were quieter. In the first quarter-hour of trade QBE was down 0.3% and Suncorp 0.4%, Market Index reported; their closing moves, and IAG's, were not reported in the wraps the Crown read."
+    },
+    {
+     "t": "p",
+     "x": "The worst single stock was Ingenia Communities, down <span title=\"Real figure, sourced\" class=\"real\">●</span>25.34%. Market Index reports that AVID told Ingenia in writing it would not submit a binding offer before 15 December, the date Ingenia's right to walk away from its Peet deal for a better offer expires. A takeover hope is worth a lot until the bidder says the date out loud."
+    },
+    {
+     "t": "h5",
+     "x": "Why Sydney fell"
+    },
+    {
+     "t": "p",
+     "x": "Sydney opens while New York sleeps, so the ASX trades on what Wall Street did the night before. On Thursday in New York the Dow fell 3.13%, IBTimes reports, after the Federal Reserve's rate rise and US consumer prices up 3.7% over the year to November. Mizuho Bank put it plainly: “tighter financial conditions and doubts over AI infrastructure funding triggered another broad equity sell-off.” The Australian dollar took the same mood. The Reserve Bank's rate was <span title=\"Real figure, sourced\" class=\"real\">●</span>0.6494 US dollars on 11 December, down from 0.6591 the day before, a fall of about 1.5%."
+    },
+    {
+     "t": "p",
+     "x": "The same morning, Treasurer Jim Chalmers published the Mid-Year Economic and Fiscal Outlook. Treasury now expects an underlying cash deficit of <span title=\"Real figure, sourced\" class=\"real\">●</span>$25.1 billion this financial year, or 0.8% of GDP, smaller than the $31.5 billion forecast in May. The years after are worse: <span title=\"Real figure, sourced\" class=\"real\">●</span>$34.2 billion in 2027-28 and $46.6 billion in 2028-29, against $31.0 billion and $34.4 billion in May. Gross debt is forecast at <span title=\"Real figure, sourced\" class=\"real\">●</span>$1,026 billion by June 2027. Treasury expects growth of 1.5% this year, inflation of 3.5% by June 2027, and unemployment rising to 5.0% by then and 5.25% the year after. Chalmers called it “the most responsible mid-year budget ever because it contains a record amount of net savings”, the ABC reported. The ABC put those savings at $13.2 billion."
+    },
+    {
+     "t": "p",
+     "x": "The Crown observes that the deficit shrinks this year, when the Treasurer is in office, and grows in 2028-29, when the forecasts are somebody else's problem. This is called a glide path. Gliders also go down."
+    },
+    {
+     "t": "h5",
+     "x": "What it means for you"
+    },
+    {
+     "t": "p",
+     "x": "Most super sits in a balanced option, which holds Australian and overseas shares. A week like this one shows up on the next statement. It is one week in a working life, and the subjects who switch to cash after a bad Friday tend to sell low and buy back high. The fund managers would like that noted."
+    },
+    {
+     "t": "p",
+     "x": "For mortgage holders, nothing changed on Friday. The Reserve Bank held the cash rate at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.85% on 8 December and said inflation “will remain above 3 per cent for most of 2027”. It also said unemployment “has risen a bit more than expected and is projected to rise further”, which is the part that matters to a borrower with a job. The next decision is on <span title=\"Real figure, sourced\" class=\"real\">●</span>9 February 2027, with a new Statement on Monetary Policy. Insurers, who invest premiums in bonds and some shares until the claims arrive, feel a week like this in their investment income, not their underwriting."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The ASX imports its fear from New York duty-free, then adds the local mark-up."
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>, 11 Dec; <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a> exchange rates; <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA statement</a>, 8 Dec"
+     "x": "<b>Sources</b><a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" target=\"_blank\" rel=\"noopener noreferrer\">The Market Online</a>, 11 Dec; <a href=\"https://www.ibtimes.com.au/asx-200-worst-fall-nine-months-miners-tech-1880271\" target=\"_blank\" rel=\"noopener noreferrer\">IBTimes Australia</a>, 11 Dec; <a href=\"https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week\" target=\"_blank\" rel=\"noopener noreferrer\">Small Caps</a> weekly wrap, 11 Dec; <a href=\"https://swingfolio.com/daily/2026-12-11/afternoon\" target=\"_blank\" rel=\"noopener noreferrer\">Swingfolio</a> closing table, 11 Dec; <a href=\"https://www.marketindex.com.au/news/asx-200-live-today-friday-11th-december\" target=\"_blank\" rel=\"noopener noreferrer\">Market Index</a> live blog, 11 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> live blog, 11 Dec; <a href=\"https://budget.gov.au/content/myefo/download/01_Part_1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Treasury, MYEFO 2026-27</a> Part 1; <a href=\"https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html\" target=\"_blank\" rel=\"noopener noreferrer\">CommBank</a> MYEFO preview, 7 Dec; <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA</a> exchange rates; <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA statement</a>, 8 Dec; <a href=\"https://www.rba.gov.au/schedules-events/calendar/\" target=\"_blank\" rel=\"noopener noreferrer\">RBA calendar</a>"
     },
     {
      "t": "k",
@@ -191,7 +299,7 @@
     },
     {
      "t": "deck",
-     "x": "Bunnings, Australia Post, NAB, Boost Juice, Monash IVF and the Attorney-General’s Department are on it. The Treasurer expects attacks to become “even more automated, even more aggressive, and even more frequent”."
+     "x": "Woolworths’ online shop is still shut and its staff are logging chicken temperatures by hand. Australia Post, Bunnings, NAB, Boost Juice, Monash IVF and a Commonwealth department are on the list. Less than 1% of the world’s cyber risk is insured."
     },
     {
      "t": "by",
@@ -208,23 +316,95 @@
     },
     {
      "t": "p",
-     "x": "Woolworths’ online shop is still shut. About <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customer and loyalty records were affected, SBS reports. The Guardian reports that internal documents show the attack reached further than the company first said, into systems in the stores."
+     "x": "Woolworths’ online shop was still shut on Friday 11 December. The Woolworths and Big W websites and apps stayed offline, home delivery and Direct to Boot were unavailable, and online orders were being refunded, The Brief reported. The stores are open. Chief executive Amanda Bardwell said on Wednesday there was “no timeframe yet” for a return, the ABC reported. Police are investigating."
     },
     {
      "t": "p",
-     "x": "The rest of the list, from SBS on Friday: about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 Bunnings customer and supplier records accessed; more than <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million Australia Post customers and 300,000 staff affected; about 15,000 Boost Juice customers; a denial-of-service attack that took NAB’s online banking down for hours, with no customer data taken, the bank says. Monash IVF says the financial details of 53 patients were affected, while a hacking group claims to hold information on more than 18,000. The Attorney-General’s Department says it has been hit too."
+     "x": "It began with a database. On Friday 4 December Woolworths disclosed a breach of about <span title=\"Real figure, sourced\" class=\"real\">●</span>14 million customer and loyalty records: names, emails, phone numbers, addresses, dates of birth and Everyday Rewards card numbers, SBS reports. Card details, bank details and passwords were not affected, the company says. On Tuesday 8 December it found “potential unauthorised activity by cyber criminals across additional systems” and shut online shopping, including Big W and Milkrun."
+    },
+    {
+     "t": "h5",
+     "x": "Deeper than the shop window"
     },
     {
      "t": "p",
-     "x": "Treasurer Jim Chalmers told Australians to expect cyber attacks to become “even more automated, even more aggressive, and even more frequent”. The subjects who wanted to order groceries online this weekend cannot. The subjects whose details are for sale will find out later, by email, from a company that takes their privacy seriously."
+     "x": "The Guardian reported on Friday, from internal documents, that a staff notice sent late on 8 December listed more than <span title=\"Real figure, sourced\" class=\"real\">●</span>20 internal systems as “not operating” or “unavailable”, among them inventory, markdowns, fleet delivery and hot food production. Staff logged roast chicken temperatures by hand. Store phones were down, so staff used their own. Woolworths declined to comment; some systems have since been restored."
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>The data is out. The online store is still off. Christmas shopping will be interesting."
+     "x": "JP Morgan analyst Bryan Raymond estimated about <span title=\"Real figure, sourced\" class=\"real\">●</span>$120 million in lost sales a week and an earnings hit of $10 million to $18 million a week, the ABC reported."
+    },
+    {
+     "t": "p",
+     "x": "The rest of the list, from SBS unless noted:"
+    },
+    {
+     "t": "li",
+     "x": "<b>Australia Post</b>: more than <span title=\"Real figure, sourced\" class=\"real\">●</span>5 million customers and more than 300,000 staff, including staff salaries and super details."
+    },
+    {
+     "t": "li",
+     "x": "<b>Bunnings</b>: about <span title=\"Real figure, sourced\" class=\"real\">●</span>70,000 customer and supplier records, Wesfarmers said on Thursday night."
+    },
+    {
+     "t": "li",
+     "x": "<b>NAB</b>: a denial-of-service attack knocked out online banking for about five hours on Wednesday, Insurance Business reports. No customer data was taken, the bank says."
+    },
+    {
+     "t": "li",
+     "x": "<b>Boost Juice</b>: about 15,000 loyalty members, through an outside provider."
+    },
+    {
+     "t": "li",
+     "x": "<b>Monash IVF</b>: financial details of 53 patients affected. A hacking group claims data on more than 18,000 and wants a ransom."
+    },
+    {
+     "t": "li",
+     "x": "<b>The Attorney-General’s Department</b>: said on Friday morning it had been hit. No details."
+    },
+    {
+     "t": "p",
+     "x": "Treasurer Jim Chalmers told ABC RN Breakfast on Friday to expect attacks to become “even more automated, even more aggressive, and even more frequent”. Home Affairs Minister Tony Burke says frontier AI has cut the time to find a weakness in a system from up to two years to as little as 31 minutes."
+    },
+    {
+     "t": "p",
+     "x": "The Australian Signals Directorate warned on Thursday that hackers were exploiting a new Microsoft flaw in Australian organisations. ASIC and APRA, with ASD, called banks, insurers and super funds to an emergency briefing. Privacy Commissioner Carly Kind said attacks would become “part of the landscape”, which “doesn’t mean it’s acceptable”."
+    },
+    {
+     "t": "h5",
+     "x": "Cyber insurance, in plain English"
+    },
+    {
+     "t": "p",
+     "x": "A cyber policy has two halves, broker Marsh explains. <b>First-party</b> cover pays the business’s own bills: investigation, notifying customers, restoring data, ransoms and <b>business interruption</b>, the income lost while operations are down. <b>Third-party</b> cover pays when others come after you: legal defence, regulators and claims from customers whose data walked out."
+    },
+    {
+     "t": "p",
+     "x": "Switching yourself off is the grey zone. Coalition Australia’s Trent Nihill told insuranceNEWS that business interruption cover can include lost online sales, refunds and running warehouses by hand, but a shutdown like Woolworths’ “would be considered a voluntary shutdown”, and most policies want the insurer’s approval first. Nothing the Crown has read says whether Woolworths holds cyber cover."
+    },
+    {
+     "t": "p",
+     "x": "Few hold any. Munich Re’s finance chief Andrew Buchanan said “probably less than <span title=\"Real figure, sourced\" class=\"real\">●</span>1% of all cyber risk out there is insured”, against 30% to 40% of big natural catastrophe losses, Reinsurance News reported on 10 December. APRA counts about <span title=\"Real figure, sourced\" class=\"real\">●</span>28,000 insured cyber risks in Australia against more than 2.8 million trading businesses, the Insurance Council says. Two complications, Insurance Business reports: a wave hitting many policyholders at once is hard to model, and an attack later pinned on a foreign state can trigger war exclusions."
+    },
+    {
+     "t": "p",
+     "x": "The subjects have insured their cars, homes and pets, and left their birthdays to the mercy of strangers. The strangers are grateful."
+    },
+    {
+     "t": "p",
+     "x": "What to do: do not click links in unexpected emails or texts, however much they look like Woolworths or Australia Post; open the official app or call the official number, SBS advises. Woolworths says it will never ask for your password or banking details. Change reused passwords, turn on two-factor sign-in and report scams to Scamwatch."
+    },
+    {
+     "t": "p",
+     "x": "The refund will arrive in your account. So, the Crown predicts, will an email offering you a second one."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>Fourteen million records gone, and the roast chickens are still checked by hand. Standards are standards."
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>, 11 Dec; <a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>, 11 Dec"
+     "x": "<b>Sources</b><a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" target=\"_blank\" rel=\"noopener noreferrer\">SBS News</a>, 11 Dec; <a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" target=\"_blank\" rel=\"noopener noreferrer\">The Guardian</a> via <a href=\"https://www.thebrief.news/en/standard/article/52593/woolworths-cyber-attack-reached-far-more-internal-systems-than-first-reported\" target=\"_blank\" rel=\"noopener noreferrer\">The Brief</a>, 11 Dec; <a href=\"https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a>, 9 Dec; <a href=\"https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a>, 10 Dec; <a href=\"https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html\" target=\"_blank\" rel=\"noopener noreferrer\">Woolworths Group</a> statement; <a href=\"https://www.insurancenews.com.au/local/minister-holds-talks-as-hacks-rock-woolworths-aus-post\" target=\"_blank\" rel=\"noopener noreferrer\">insuranceNEWS</a>, 9 Dec; <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/after-woolworths-cyber-insurers-still-price-one-breach-at-a-time-600231.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Insurance Business</a>, 8 Dec; <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Insurance Business</a>, 10 Dec; <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/insurance-council-urges-smes-to-check-cyber-cover-after-week-of-major-attacks-600835.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Insurance Business</a>, 11 Dec; <a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" target=\"_blank\" rel=\"noopener noreferrer\">Reinsurance News</a>, 10 Dec; <a href=\"https://www.au.marsh.com/products-services/cyber-insurance/insights/cyber-first-party-vs-third-party-liability.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marsh</a> cyber cover explainer"
     },
     {
      "t": "k",
@@ -237,7 +417,7 @@
     },
     {
      "t": "deck",
-     "x": "Wednesday’s rise took the target range to 4–4.25%, by 12 votes to none. The next meeting is 26–27 January."
+     "x": "Wednesday's rise took the target range to 4 to 4.25%, by 12 votes to none. Fed officials now see two more rises in 2027. The next meeting is 26 to 27 January."
     },
     {
      "t": "by",
@@ -254,55 +434,83 @@
     },
     {
      "t": "p",
-     "x": "The Federal Open Market Committee raised the target range for the federal funds rate by a quarter point to <span title=\"Real figure, sourced\" class=\"real\">●</span>4–4.25% on 9 December, by 12 votes to none. Fed Chair Kevin Warsh has said inflation remains “too high”, and on Friday investors weighed higher rates in 2027, Reuters reported."
+     "x": "The Federal Open Market Committee raised the target range for the federal funds rate by a quarter of a percentage point on Wednesday 9 December, to <span title=\"Real figure, sourced\" class=\"real\">●</span>4 to 4.25%. The vote was <span title=\"Real figure, sourced\" class=\"real\">●</span>12 to 0. It was the second rise of 2026, NPR reports. The statement was short: “Inflation remains elevated.” Activity “is expanding at a strong pace”, and the Committee “will deliver price stability”."
     },
     {
      "t": "p",
-     "x": "November’s consumer prices, out on Thursday, fell <span title=\"Real figure, sourced\" class=\"real\">●</span>0.1% for the month, as petrol fell, but the annual rate stayed at <span title=\"Real figure, sourced\" class=\"real\">●</span>3.7%. The next FOMC meeting is on 26–27 January 2027. The RBA, which held at 4.85% on Tuesday, meets on 9 February."
+     "x": "Chair Kevin Warsh said it more bluntly at his press conference. “Inflation, meanwhile, has remained too high,” he said, and “the trends going into today's meeting showed that further action was needed.” He described a labour market “close to full employment”. On what comes next he gave a test, not a date: “We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed.” Warsh dislikes forward guidance and does not submit a projection of his own, Reuters and NPR report."
+    },
+    {
+     "t": "h5",
+     "x": "The numbers behind the hike"
     },
     {
      "t": "p",
-     "x": "The American subjects will open their accounts and wonder about the cost of money. The Australian subjects already know the feeling."
+     "x": "The Fed's own projections do the forward guidance for him. The median official now sees the funds rate at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.6% at the end of 2027, up from 4.1% in September's projections. From today's midpoint of about 4.1%, that is two more quarter-point rises. Eight of 18 officials expect a third, Reuters reports. The same projections have PCE inflation, the Fed's preferred measure, falling from <span title=\"Real figure, sourced\" class=\"real\">●</span>3.7% this year to 2.4% in 2027, with core PCE at 2.7% and unemployment at 4.2%. Growth is put at 2.9% for 2026, up from 2.3% three months ago. An economy growing that fast, with inflation that high, is the textbook case for dearer money."
     },
     {
      "t": "p",
-     "x": "<b>Chaser</b>Restrictive is the word of the season on both sides of the Pacific."
+     "x": "The day after the decision, the Bureau of Labor Statistics published November's consumer prices. The index fell <span title=\"Real figure, sourced\" class=\"real\">●</span>0.1% in the month, seasonally adjusted, because petrol fell 8.6% and energy 4.6%. Over the year it was still up <span title=\"Real figure, sourced\" class=\"real\">●</span>3.7%. Strip out food and energy and core prices rose 0.2% in the month and <span title=\"Real figure, sourced\" class=\"real\">●</span>2.9% over the year. Food rose 0.5% and shelter 0.4% in the month. A cheap tank of petrol is good news. It is also the kind of good news a central bank looks straight through."
+    },
+    {
+     "t": "h5",
+     "x": "What the market is pricing"
+    },
+    {
+     "t": "p",
+     "x": "On decision day, CME Group futures put the odds of another quarter-point rise in January at about <span title=\"Real figure, sourced\" class=\"real\">●</span>70%, with roughly even odds of a third in March, Reuters reported. A Reuters survey of brokerages published on 10 December shows how wide the views are. Morgan Stanley and the Wells Fargo Investment Institute expect three hikes in 2027. BofA, Deutsche Bank, J.P. Morgan, Nomura, UBS Global Research and Barclays expect two, in January and March. HSBC and Standard Chartered expect none. Citigroup expects one hike in January and then three cuts. On Friday, investors were weighing “the prospect of higher US interest rates in 2027”, Reuters reported."
+    },
+    {
+     "t": "p",
+     "x": "President Trump wrote on Truth Social that the Fed “is doing everything possible to kill the potentially Greatest Economy in the History of America”, Reuters reported. The Committee raised rates anyway, unanimously. The Crown, which also has opinions about the cost of money, has never once been asked."
+    },
+    {
+     "t": "h5",
+     "x": "Why Sydney should care"
+    },
+    {
+     "t": "p",
+     "x": "Money moves to where it is paid best. When US rates rise and Australian rates stand still, the gap narrows and the Australian dollar tends to weaken. This week it did, helped by Thursday's Wall Street sell-off. The Reserve Bank's rate was <span title=\"Real figure, sourced\" class=\"real\">●</span>0.6591 US dollars on 10 December and 0.6494 on 11 December, a fall of about 1.5%. A weaker dollar makes imports, petrol and overseas holidays dearer, which is inflation the RBA then has to deal with."
+    },
+    {
+     "t": "p",
+     "x": "Bond yields travel together too. Late on Friday the US 10-year yield was <span title=\"Real figure, sourced\" class=\"real\">●</span>4.88% and Australia's about 4.7%, the ABC reported. Fixed mortgage rates follow longer-term market rates, not just the cash rate, so a firmer US yield can lean on Australian fixed rates even when the RBA does nothing. Insurers and super funds hold bonds, so they feel it in their portfolios too."
+    },
+    {
+     "t": "p",
+     "x": "The RBA held at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.85% on 8 December and said inflation “will remain above 3 per cent for most of 2027”. Its cash rate sits above the Fed's range for now. The diary: US December CPI on <span title=\"Real figure, sourced\" class=\"real\">●</span>13 January, the next FOMC decision on <span title=\"Real figure, sourced\" class=\"real\">●</span>26 to 27 January, and the RBA on 9 February, with a new Statement on Monetary Policy."
+    },
+    {
+     "t": "p",
+     "x": "<b>Chaser</b>The Fed will not tell you where rates are going. It will only show you a chart of eighteen people who think they know."
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" rel=\"noopener noreferrer\" target=\"_blank\">FOMC calendar</a>; <a href=\"https://www.bls.gov/cpi/news.htm\" rel=\"noopener noreferrer\" target=\"_blank\">BLS</a> CPI release; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>, 11 Dec"
-    },
-    {
-     "t": "k",
-     "x": "S&P 500, close · real · 11 Dec (US)"
-    },
-    {
-     "t": "s",
-     "x": "7,066.17"
-    },
-    {
-     "t": "s",
-     "x": "<span class=\"up\">▲ 0.28%</span> · up 19.60 points"
-    },
-    {
-     "t": "p",
-     "x": "4pm ET Friday, STL.News. A recovery of a fraction of a per cent is still a recovery, of a sort."
+     "x": "<b>Sources</b><a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Federal Reserve statement</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Fed press conference transcript</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Fed Summary of Economic Projections</a>, 9 Dec; <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener noreferrer\">FOMC calendar</a>; Reuters via <a href=\"https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/\" target=\"_blank\" rel=\"noopener noreferrer\">Honolulu Star-Advertiser</a>, 9 Dec; NPR via <a href=\"https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/\" target=\"_blank\" rel=\"noopener noreferrer\">OPB</a>, 9 Dec; Reuters factbox via <a href=\"https://srnnews.com/factbox-wall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists/\" target=\"_blank\" rel=\"noopener noreferrer\">SRN News</a>, 10 Dec; <a href=\"https://www.bls.gov/news.release/pdf/cpi.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">BLS</a> CPI release, 10 Dec; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>, 11 Dec; <a href=\"https://www.ibtimes.com.au/asx-200-worst-fall-nine-months-miners-tech-1880271\" target=\"_blank\" rel=\"noopener noreferrer\">IBTimes Australia</a>, 11 Dec; <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a>, 11 Dec; <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA</a> exchange rates; <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA statement</a>, 8 Dec; <a href=\"https://www.rba.gov.au/schedules-events/calendar/\" target=\"_blank\" rel=\"noopener noreferrer\">RBA calendar</a>"
     },
     {
      "t": "h2",
-     "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
+     "x": "S&P 500 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
     },
     {
-     "t": "li",
-     "x": "<q>The dollar is soft because the rest of the world is soft and so are we.</q><span>a bond trader, between coffees · invented</span>"
+     "t": "s",
+     "x": "7,066.17 <span class=\"up\">▲0.28%</span>"
     },
     {
-     "t": "li",
-     "x": "<q>If the chips recover any more we’ll have to invent a new reason to sell them.</q><span>an equities desk, already inventing · invented</span>"
+     "t": "p",
+     "x": "Up 19.60. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
     },
     {
-     "t": "li",
-     "x": "<q>Oil fell five per cent on a vote. I’ve seen committees move slower than that.</q><span>a commodities broker, impressed · invented</span>"
+     "t": "h2",
+     "x": "Nasdaq <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "23,587.96 <span class=\"up\">▲1.09%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Up 253.62, led by the chipmakers. Close Fri 11 Dec (US), 4pm ET, <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
     },
     {
      "t": "h2",
@@ -326,7 +534,43 @@
     },
     {
      "t": "p",
-     "x": "Close Fri 11 Dec, about 222 points lower, <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>."
+     "x": "Down 221.7, the worst day since March. Close Fri 11 Dec, <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Nikkei 225 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "57,564.61 <span class=\"down\">▼3.8%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 2,249.43. Close Fri 11 Dec (Tokyo), <a href=\"https://tradingeconomics.com/japan/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>; <a href=\"https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/\" rel=\"noopener noreferrer\" target=\"_blank\">AP</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Hang Seng <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "22,227 <span class=\"down\">▼0.9%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down about 197. Close Fri 11 Dec (Hong Kong), <a href=\"https://tradingeconomics.com/hong-kong/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
+    },
+    {
+     "t": "h2",
+     "x": "FTSE 100 <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "10,790.92 <span class=\"down\">▼0.8%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Down 86.40 as oil fell. Close Fri 11 Dec (London), <a href=\"https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85/\" rel=\"noopener noreferrer\" target=\"_blank\">Share Talk</a>."
     },
     {
      "t": "h2",
@@ -334,11 +578,23 @@
     },
     {
      "t": "s",
-     "x": "64.94¢"
+     "x": "64.94¢ <span class=\"down\">▼1.5%</span>"
     },
     {
      "t": "p",
-     "x": "RBA 4pm rate, 11 Dec, <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a>. The battler is soft, in good company."
+     "x": "RBA 4pm rate, 11 Dec, from 65.91¢ the day before. Also ¥104.98, €0.6028, £0.5032. <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">Reserve Bank of Australia</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Gold <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$3,725.9 <span class=\"up\">▲1.2%</span>"
+    },
+    {
+     "t": "p",
+     "x": "An ounce, spot, close Fri 11 Dec (US), <a href=\"https://tradingeconomics.com/commodity/gold\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat\" rel=\"noopener noreferrer\" target=\"_blank\">Kitco</a> had US$3,726.70 at 8:32am ET."
     },
     {
      "t": "h2",
@@ -346,11 +602,71 @@
     },
     {
      "t": "s",
-     "x": "$84.77 <span class=\"down\">▼7.5% on the week</span>"
+     "x": "$84.77 <span class=\"down\">▼6.0%</span>"
     },
     {
      "t": "p",
-     "x": "February contract, settle Fri 11 Dec (US), <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>."
+     "x": "February contract, settle Fri 11 Dec (US), down $5.41 and 7.5% on the week. WTI (Jan) settled at $77.20. <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>; <a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">EnergyNow</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Iron ore <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$88.10 <span class=\"down\">▼1.0%</span>"
+    },
+    {
+     "t": "p",
+     "x": "A tonne, Singapore futures, at 11:29am Singapore time Fri 11 Dec, a three-week low. Intraday, not a close. <a href=\"https://dailystar.co.za/2026/12/11/iron-ore-falls-to-three-week-low-due-to-weak-demand-for-steel-in-china/\" rel=\"noopener noreferrer\" target=\"_blank\">Daily Star</a> (Bloomberg)."
+    },
+    {
+     "t": "h2",
+     "x": "VIX <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "23.29 <span class=\"down\">▼11.2%</span>"
+    },
+    {
+     "t": "p",
+     "x": "Wall Street’s fear gauge, close Fri 11 Dec (US), <a href=\"https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719\" rel=\"noopener noreferrer\" target=\"_blank\">ad-hoc-news</a>. Lower means calmer."
+    },
+    {
+     "t": "h2",
+     "x": "Australia 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "4.69% <span class=\"down\">▼0.06 pt</span>"
+    },
+    {
+     "t": "p",
+     "x": "Commonwealth bond yield, Fri 11 Dec, the lowest since early March. <a href=\"https://tradingeconomics.com/australia/government-bond-yield\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>."
+    },
+    {
+     "t": "h2",
+     "x": "US 10-year <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "4.88% <span class=\"down\">▼0.05 pt</span>"
+    },
+    {
+     "t": "p",
+     "x": "Treasury yield, close Fri 11 Dec (US), <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>."
+    },
+    {
+     "t": "h2",
+     "x": "Bitcoin <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+    },
+    {
+     "t": "s",
+     "x": "US$46,632 <span class=\"down\">▼1.5%</span>"
+    },
+    {
+     "t": "p",
+     "x": "About 5pm ET Fri 11 Dec, <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>. It trades all weekend, so it has moved since."
     },
     {
      "t": "note",
@@ -382,6 +698,30 @@
     },
     {
      "t": "h2",
+     "x": "Overheard on the Bond Desk <span class=\"sample\">· satire, all of it; the voices are invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>The dollar is soft because the rest of the world is soft and so are we.</q><span>a bond trader, between coffees · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>If the chips recover any more we’ll have to invent a new reason to sell them.</q><span>an equities desk, already inventing · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Oil fell five per cent on a vote. I’ve seen committees move slower than that.</q><span>a commodities broker, impressed · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Gold up, bonds up, oil down. The only thing that didn’t move was my bonus.</q><span>a fixed-income salesman, reviewing his year · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Iron ore at a three-week low. Canberra will want a name by Monday.</q><span>a resources analyst, list already drafted · invented</span>"
+    },
+    {
+     "t": "h2",
      "x": "The Battler’s Lament <span class=\"sample\">· satire; voices invented</span>"
     },
     {
@@ -391,6 +731,18 @@
     {
      "t": "li",
      "x": "<q>The Fed hikes, we hold, and my super falls anyway. Fair dinkum.</q><span>a retired plumber in Geelong · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Home and contents went up again. The letter says claims inflation. I say robbery.</q><span>a newly minted home owner in Penrith · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>Two heatwaves in a fortnight. The air conditioner is earning more than I am.</q><span>a bus driver in Dubbo · invented</span>"
+    },
+    {
+     "t": "li",
+     "x": "<q>The cash rate didn’t move, and neither did my repayments. Small mercies.</q><span>a first home buyer in Ipswich · invented</span>"
     },
     {
      "t": "h2",
@@ -425,16 +777,40 @@
      "x": "<b>The Crown replies:</b> Yes. The shops are open; it is the website that is shut. Bring a bag, and do not click on any email offering you a refund."
     },
     {
+     "t": "p",
+     "x": "Your majesty, if reinsurance is getting cheaper, why did my home insurance go up? <i>Out of pocket, Bendigo.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Because reinsurance is only one part of what you pay for, subject. The <a href=\"https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-june2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">ACCC</a> found home insurers’ reinsurance costs in northern Australia fell 21% in 2024–25, mostly because insurers kept more of the risk themselves. Elsewhere the average home and contents premium still rose 10%, to $2,310, as claims costs climbed. Cheaper reinsurance helps the insurer first. Your renewal notice is last in the queue."
+    },
+    {
+     "t": "p",
+     "x": "Sire, America raised its rates and we kept ours. Which of us is right? <i>Confused, Parramatta.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Each by its own lights. The <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Fed</a> raised its target range a quarter point to 4.00–4.25% on 9 December because it still finds inflation too high. The <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA</a> held at 4.85% on 8 December and said its job was not done either. Ours is already the higher of the two. Each bank answers to its own prices, and the RBA meets next on 9 February."
+    },
+    {
+     "t": "p",
+     "x": "Your grace, after this week, should I buy cyber insurance for my household? <i>Cautious, Hobart.</i>"
+    },
+    {
+     "t": "note",
+     "x": "<b>The Crown replies:</b> Few households hold it, subject, and the cyber report on this page explains what a policy covers and what it leaves out. The cheapest cover is still free: a different strong password for each account, two-step sign-in, and no clicking on emails that promise a refund."
+    },
+    {
      "t": "h2",
      "x": "Inside Today"
     },
     {
      "t": "li",
-     "x": "<span class=\"pg\">p.2</span> · <a href=\"#news/cedent/no-6/2\">The Penthouse: renewals and cyber, the loss ratio sum, the briefs</a>"
+     "x": "<span class=\"pg\">p.2</span> · <a href=\"#news/cedent/no-6/2\">The Penthouse: the 1 January renewals in full, cat bonds, Swiss Re and the rating agencies; the Shop Floor’s twelve briefs</a>"
     },
     {
      "t": "li",
-     "x": "<span class=\"pg\">p.3</span> · <a href=\"#news/cedent/no-6/3\">Markets, sources, the Confessional and the Colophon</a>"
+     "x": "<span class=\"pg\">p.3</span> · <a href=\"#news/cedent/no-6/3\">The Closing Bell, every price sourced and timed; the sources, the Confessional and the Colophon</a>"
     },
     {
      "t": "li",
@@ -455,77 +831,77 @@
      "alt": "A cracked oil barrel spills onto ticker tape while workmen on scaffolding patch a giant computer chip and a small crown watches through a spyglass.",
      "wide": true
     },
-    "20": {
+    "28": {
      "src": "art/cedent/no-6/p1-b20.webp",
      "width": 1500,
      "height": 1000,
      "alt": "An oil barrel rolls downhill spilling crude, a domed legislature on the hill behind, while a small crown watches from a safe rock.",
      "wide": true
     },
-    "30": {
+    "47": {
      "src": "art/cedent/no-6/p1-b30.webp",
      "width": 1500,
      "height": 1000,
      "alt": "A kangaroo in a waistcoat studies a falling chart on an easel while a crown points across the sea to a skyline of towers.",
      "wide": true
     },
-    "40": {
+    "67": {
      "src": "art/cedent/no-6/p1-b40.webp",
      "width": 1500,
      "height": 1000,
      "alt": "A full supermarket trolley locked with a giant padlock while a crown unrolls a list that runs away across the ground.",
      "wide": true
     },
-    "50": {
+    "95": {
      "src": "art/cedent/no-6/p1-b50.webp",
      "width": 1500,
      "height": 1000,
      "alt": "A raised hand comes out of a marble temple stacked with coins while a crown checks a wall calendar with one date circled.",
      "wide": true
     },
-    "60": {
-     "src": "art/cedent/no-6/p1-b60.webp",
-     "width": 800,
-     "height": 800,
-     "alt": "Two invented bond traders in bowler hats whisper behind a giant open ledger."
-    },
-    "64": {
+    "116": {
      "src": "art/cedent/no-6/p1-b64.webp",
      "width": 800,
      "height": 800,
      "alt": "A stately old steam locomotive inching along a level track."
     },
-    "67": {
+    "119": {
      "src": "art/cedent/no-6/p1-b67.webp",
      "width": 800,
      "height": 800,
      "alt": "A kangaroo in a waistcoat tumbles down a short flight of stone steps."
     },
-    "70": {
+    "131": {
      "src": "art/cedent/no-6/p1-b70.webp",
      "width": 800,
      "height": 800,
      "alt": "A small coin with a kangaroo is lifted high on a seesaw by a heavier coin with an eagle."
     },
-    "73": {
+    "137": {
      "src": "art/cedent/no-6/p1-b73.webp",
      "width": 800,
      "height": 800,
      "alt": "An oil barrel faints onto a chaise longue, hand to its brow."
     },
-    "79": {
+    "158": {
+     "src": "art/cedent/no-6/p1-b60.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Two invented bond traders in bowler hats whisper behind a giant open ledger."
+    },
+    "164": {
      "src": "art/cedent/no-6/p1-b79.webp",
      "width": 800,
      "height": 800,
      "alt": "A nurse with shopping bags smiles up at a petrol pump's dial."
     },
-    "82": {
+    "170": {
      "src": "art/cedent/no-6/p1-b82.webp",
      "width": 800,
      "height": 800,
      "alt": "An angry gavel hovers over a long to-do scroll with every box unticked."
     },
-    "85": {
+    "173": {
      "src": "art/cedent/no-6/p1-b85.webp",
      "width": 800,
      "height": 800,
@@ -548,6 +924,30 @@
      "x": "1/1 renewals · cyber · plain English"
     },
     {
+     "t": "li",
+     "x": "Renewal date · 1 January"
+    },
+    {
+     "t": "li",
+     "x": "Property-cat cut talked of · 10–15%"
+    },
+    {
+     "t": "li",
+     "x": "Cut at 1 Jan 2026 (global) · 12%"
+    },
+    {
+     "t": "li",
+     "x": "Reinsurance capital, 2026 · US$705bn (proj.)"
+    },
+    {
+     "t": "li",
+     "x": "Cat bonds outstanding · US$66.4bn"
+    },
+    {
+     "t": "li",
+     "x": "Cyber risk insured · Under 1%"
+    },
+    {
      "t": "k",
      "x": "Reinsurance · 1 January"
     },
@@ -557,7 +957,7 @@
     },
     {
      "t": "deck",
-     "x": "Renewal talks have widened from price to terms and conditions. Munich Re’s systems are coming back in stages. Its finance chief says less than 1% of the world’s cyber risk is insured."
+     "x": "Brokers and analysts expect property-catastrophe prices to fall again at 1 January, by 10–15% or more. Casualty is holding. Munich Re, still restarting after a cyber attack, says the renewals are safe and that less than 1% of the world’s cyber risk is insured."
     },
     {
      "t": "by",
@@ -574,15 +974,55 @@
     },
     {
      "t": "p",
-     "x": "A reinsurance programme is a stack: the insurer keeps the first slice of any loss, and reinsurers take the layers above it, each paying only once the loss reaches its starting point. At 1 January much of the world’s stack is repriced at once, and analysts expect property-catastrophe prices to ease after a quiet year for storms."
+     "x": "On 1 January, while the subjects sleep off the prawns, much of the world’s reinsurance is renewed at once. This year the buyers hold the whip. After meetings with insurers in London, RBC Capital Markets reported on 7 December that several companies expect property-catastrophe price cuts of <span title=\"Real figure, sourced\" class=\"real\">●</span>10–15%, the gloomier ones 15–20%. TD Cowen, back from Bermuda, puts early indications at about 15%. It would be the third January cut running: Guy Carpenter’s global index fell <span title=\"Real figure, sourced\" class=\"real\">●</span>12% at 1 January 2026."
+    },
+    {
+     "t": "h5",
+     "x": "How the stack works"
     },
     {
      "t": "p",
-     "x": "Munich Re, one of the largest reinsurers, was itself hit by a cyber attack. Its systems have been restarting in a controlled way since Monday, finance chief Andrew Buchanan said, and the company does not expect the outage to affect the 1 January renewals. Renewal talks have broadened to terms and conditions more than last year, he said. On cyber, he called the market softer than Munich Re would like, and said “probably less than <span title=\"Real figure, sourced\" class=\"real\">●</span>1% of all cyber risk out there is insured”."
+     "x": "An insurer does not carry every storm alone. It buys reinsurance, insurance for insurers, arranged as a stack of layers. The insurer keeps the first slice of any loss, the <b>retention</b>. Each layer above starts paying at its <b>attachment point</b> and stops at its limit. IAG’s tower, renewed in January, pays for two events of up to <span title=\"Real figure, sourced\" class=\"real\">●</span>$10 billion each above a <span title=\"Real figure, sourced\" class=\"real\">●</span>$500 million retention, Artemis reported. Suncorp’s main tower, renewed on 1 July, covers losses between $500 million and $6.4 billion."
     },
     {
      "t": "p",
-     "x": "The Crown notes that the people who insure the unexpected are dealing with the expected: the computers stop and the data walks out. The other 99% of cyber risk is insured by you, subject, at no charge."
+     "x": "Each layer is priced as a <b>rate on line</b>: premium divided by limit. A $100 million layer costing $5 million has a 5% rate on line. Low layers are hit often and cost more; high layers are rarely touched and cost less. The knife is sharpest up high, where reinsurers compete with catastrophe bonds. One market participant told TD Cowen that layers at a 4–8% rate on line could fall 20% or more, and the lower, structured layers by less."
+    },
+    {
+     "t": "p",
+     "x": "Why so cheap? Too much money, too few storms. AM Best projects dedicated reinsurance capital at a record <span title=\"Real figure, sourced\" class=\"real\">●</span>US$705 billion in 2026. Hannover Re told its investor day that early data shows “no slowdown in rate reductions”, ProgramBusiness reported on 30 November. SCOR’s chief executive, Thierry Léger, describes “overcapacity in the market, a lot of competition, pressure on prices”."
+    },
+    {
+     "t": "p",
+     "x": "Price is only half the haggle. Reinsurers have kept the higher attachment points won in 2023, TD Cowen says, but buyers now want aggregate covers, second-event covers and free reinstatements. Casualty, the liability business, is not following property down: AM Best warns that bigger jury awards keep loss costs climbing. Cyber has softened for four years; Howden Re puts its 2026 risk-adjusted rate change at <span title=\"Real figure, sourced\" class=\"real\">●</span>−5.4%."
+    },
+    {
+     "t": "p",
+     "x": "Then there is the reinsurer that got hacked. Munich Re said on 7 December it had taken all its internet-facing systems offline worldwide after cyber attacks on several group entities, hitting Munich Re, its primary insurer ERGO and its asset manager MEAG. It has not confirmed whether data was taken, SecurityWeek reports. Finance chief Andrew Buchanan told analysts a controlled restart has run since Monday and numerous applications are back, though full restoration could take considerable time. He does not expect the shutdown to affect the 1 January renewals, Reinsurance News reported on 10 December, and it is too early to assess losses."
+    },
+    {
+     "t": "p",
+     "x": "Buchanan called the cyber market “softer than we would like it to be”, and passed on his colleagues’ point: “probably less than <span title=\"Real figure, sourced\" class=\"real\">●</span>1% of all cyber risk out there is insured”, against 30–40% for major natural catastrophes. Renewal talks have broadened to terms and conditions more than last year."
+    },
+    {
+     "t": "h5",
+     "x": "What it means for your premium"
+    },
+    {
+     "t": "p",
+     "x": "Cheaper reinsurance does not mean cheaper home insurance on 2 January. The ACCC reported in June that home insurers’ reinsurance costs in northern Australia fell <span title=\"Real figure, sourced\" class=\"real\">●</span>21% in 2024–25, mostly because insurers kept more risk and the global market softened. In the same report, the average home and contents premium in the rest of Australia had risen 10%, to $2,310."
+    },
+    {
+     "t": "p",
+     "x": "IAG, whose next major renewal is 1 January, told investors in August it expects non-quota-share reinsurance costs to be “fairly stable” in FY27, while home claims inflation of about 15% leaves a home rate need in the “high single digit”. Motor is brighter, with claims inflation falling. Suncorp won better pricing on its main catastrophe cover in July but expects its total reinsurance bill to rise, because it bought new aggregate cover. Cheaper layers help insurers’ margins first and your renewal notice later, weather permitting."
+    },
+    {
+     "t": "p",
+     "x": "Next: the brokers’ 1 January reports in the first days of the new year, and final cyclone-pool rates, due by 31 December for 1 July 2027."
+    },
+    {
+     "t": "p",
+     "x": "The Crown notes that the people who insure the unexpected spent the week dealing with the expected: the computers stopped. The other 99% of cyber risk is insured by you, subject, at no charge, with no reinstatement."
     },
     {
      "t": "p",
@@ -590,7 +1030,43 @@
     },
     {
      "t": "note",
-     "x": "<b>Sources</b><a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a>, 10 Dec"
+     "x": "<b>Sources</b><a href=\"https://www.reinsurancene.ws/munich-re-cyber-attacks-will-not-impact-jan-renewals-cfo/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a>, 10 Dec; <a href=\"https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (RBC), 7 Dec; <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (TD Cowen), 7 Dec; <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\" rel=\"noopener noreferrer\" target=\"_blank\">SecurityWeek</a>, 9 Dec; <a href=\"https://www.reinsurancene.ws/scor-sees-stable-january-renewals-amid-pockets-of-rising-demand/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (SCOR), 3 Dec; <a href=\"https://programbusiness.com/news/hannover-re-sees-continued-property-catastrophe-rate-softening-at-jan-1-renewals/\" rel=\"noopener noreferrer\" target=\"_blank\">ProgramBusiness</a> (Hannover Re), 30 Nov; <a href=\"https://www.reinsurancene.ws/us-cyber-pricing-stabilising-but-tech-risks-and-privacy-claims-loom-howden-re/\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance News</a> (Howden Re), 5 Nov; <a href=\"https://www.artemis.bm/news/property-catastrophe-rates-fall-12-globally-in-the-us-and-apac-15-in-europe-guy-carpenter/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (Guy Carpenter), 31 Dec 2025; <a href=\"https://www.artemis.bm/news/iag-renews-10bn-catastrophe-reinsurance-tower-expands-quota-share-to-35/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (IAG), 6 Jan; <a href=\"https://www.artemis.bm/news/suncorp-gets-improved-reinsurance-renewal-pricing-lifts-top-of-tower-to-6-4bn/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a> (Suncorp), 3 Jul; <a href=\"https://www.investing.com/news/transcripts/earnings-call-transcript-iag-posts-stronger-fy-2026-results-but-shares-fall-55-93CH-4856499\" rel=\"noopener noreferrer\" target=\"_blank\">Investing.com</a> (IAG results call), 12 Aug; <a href=\"https://www.globalreinsurance.com/home/record-capital-tests-reinsurer-discipline-as-softening-goes-on-am-best/1459360.article\" rel=\"noopener noreferrer\" target=\"_blank\">Global Reinsurance</a> (AM Best), 11 Aug; <a href=\"https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-june2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">ACCC</a> insurance monitoring report, June; <a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/draft-cyclone-pool-rates-cut-premiums-for-highrisk-homes-but-raise-them-for-lowrisk-ones-591940.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a> (cyclone pool), 1 Oct"
+    },
+    {
+     "t": "h4",
+     "x": "Cat bonds: a record year, nearly"
+    },
+    {
+     "t": "p",
+     "x": "The catastrophe bond market passed <span title=\"Real figure, sourced\" class=\"real\">●</span>US$66 billion outstanding for the first time in November, reaching $66.4 billion, Artemis reported on 17 November. A cat bond lets investors take a slice of disaster risk for a fat coupon, and lose their money if the storm comes. Artemis projected 144A issuance for 2026 at almost US$25.1 billion, just above 2025’s record of almost $24.98 billion, and the outstanding market at just over $69.6 billion by year end. Cat bonds sold in the final weeks of 2026 priced lower, in line with softer reinsurance, Artemis reports. The investors are queueing to be paid less to hold more."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.artemis.bm/news/cat-bond-issuance-hits-20bn-at-fastest-pace-in-2026-market-size-exceeds-66bn-for-first-time/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 17 Nov; <a href=\"https://www.artemis.bm/news/144a-catastrophe-bond-issuance-set-to-break-annual-issuance-record-in-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">Artemis</a>, 23 Nov"
+    },
+    {
+     "t": "h4",
+     "x": "Swiss Re aims lower for 2027"
+    },
+    {
+     "t": "p",
+     "x": "Swiss Re guided to 2027 net income of more than <span title=\"Real figure, sourced\" class=\"real\">●</span>US$4.2 billion on 4 December, below the US$4.54 billion analysts expected, Reuters reported via MarketScreener. It now targets a combined ratio below 87% in 2027, against below 85% for 2026, and announced a US$1 billion extraordinary buyback. The shares fell 5.77% to CHF 143.80 on the day. In October, Jefferies cut the stock to underperform, expecting reinsurance price declines to run until 2030 unless a major catastrophe intervenes. Swiss Re is handing back the capital it cannot find storms for."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.marketscreener.com/news/reinsurer-swiss-re-s-2027-net-income-outlook-misses-expectations-ce7851d2d98ef32d\" rel=\"noopener noreferrer\" target=\"_blank\">MarketScreener (Reuters)</a>, 4 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "The rating agencies: stable, with a frown"
+    },
+    {
+     "t": "p",
+     "x": "S&P keeps a stable outlook on global reinsurance but, Insurance Business reports, forecasts return on equity falling to <span title=\"Real figure, sourced\" class=\"real\">●</span>10–13% in 2027, from 19.1% in 2025, and expects 2027 rate cuts to match 2026’s even if large losses reach budget. Fitch projects the combined ratio rising from 88.1% in 2025 to 94.2% in 2026, Atlas Magazine reports. Moody’s and AM Best both hold stable outlooks. More than half of the 40 primary insurers Moody’s surveyed expect aggregate covers to become easier to buy at January 2027. Stable, in agency language, means the decline is orderly."
+    },
+    {
+     "t": "note",
+     "x": "<b>Sources</b><a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/soft-market-will-deepen-in-2027-regardless-of-losses-sandp-warns-588637.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 4 Sep; <a href=\"https://www.atlas-mag.net/en/articles/reinsurance-market-2027-outlook-rating-agencies\" rel=\"noopener noreferrer\" target=\"_blank\">Atlas Magazine</a>, 16 Nov; <a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-renewals-set-to-soften-further-moodys-warns-588322.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 2 Sep"
     },
     {
      "t": "h4",
@@ -640,6 +1116,30 @@
     {
      "t": "p",
      "x": "Briefs · plain English"
+    },
+    {
+     "t": "li",
+     "x": "Woolworths records · 14 million"
+    },
+    {
+     "t": "li",
+     "x": "Australia Post customers · 5 million+"
+    },
+    {
+     "t": "li",
+     "x": "Bunnings records · 70,000"
+    },
+    {
+     "t": "li",
+     "x": "ASX sectors up Friday · 2 of 11"
+    },
+    {
+     "t": "li",
+     "x": "NRMA December thefts · 33% above average"
+    },
+    {
+     "t": "li",
+     "x": "Sydney forecast, Monday · 40C"
     },
     {
      "t": "h3",
@@ -750,6 +1250,78 @@
     {
      "t": "note",
      "x": "<b>Sources</b><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\" rel=\"noopener noreferrer\" target=\"_blank\">The Guardian</a>; <a href=\"https://www.sbs.com.au/news/article/australia-cyber-attacks-explained/mr9aows1t\" rel=\"noopener noreferrer\" target=\"_blank\">SBS News</a>; <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>; Reuters via <a href=\"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html\" rel=\"noopener noreferrer\" target=\"_blank\">Yahoo Finance</a>"
+    },
+    {
+     "t": "h4",
+     "x": "Home premiums: still double digits"
+    },
+    {
+     "t": "p",
+     "x": "General inflation is running at about 4 to 5 per cent, but the costs that drive household premiums are “often double digit”, Envest chair Colin Fagen told Insurance Business at the brokers’ convention on the Gold Coast. “Premium affordability has been a top concern for a while, but it’s getting pretty acute,” he said. The cash rate sits at <span title=\"Real figure, sourced\" class=\"real\">●</span>4.85%, after several rises earlier this year, the RBA says. The subjects who pay the premium will note that their wages are not running double digit, and never were."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/sme/household-premium-inflation-still-running-double-digit-fagen-says-600757.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 12 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "The bill rose. Nobody said why."
+    },
+    {
+     "t": "p",
+     "x": "A Guardian Australia analysis finds IAG, Suncorp and QBE, about two-thirds of the market, widened their margins through the cost-of-living crisis, Insurance Business reports. ASIC found in August that no insurer in its sample explained the key factors behind its premiums. One NSW family’s home premium went from $2,893 in 2016 to $10,690 last year; its 2026 renewal quote is <span title=\"Real figure, sourced\" class=\"real\">●</span>$17,496. Suncorp says prices followed “significant inflation in claims costs”. IAG’s premium revenue rose 7.6% to $18.4 billion last financial year, while its profit fell 24.8% on natural disasters."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/property/asic-finds-no-insurer-explained-premium-rises-as-analysis-reveals-margin-expansion-600487.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 10 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "Second heatwave in a fortnight"
+    },
+    {
+     "t": "p",
+     "x": "The Bureau of Meteorology forecasts severe to extreme heatwave conditions across all of NSW and much of Victoria, South Australia and southern Queensland. Sydney could reach <span title=\"Real figure, sourced\" class=\"real\">●</span>40C on Monday 14 December, Penrith 44C on Sunday, Insurance Business reports. Fire agencies see higher bushfire potential in the Hunter and much of Victoria. Smaller, frequent fires often sit below the point where reinsurance pays, so a bad summer lands mostly on insurers’ own books. The Crown suggests the subjects check what their policy says about ember damage before the embers do."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/second-heatwave-in-a-fortnight-tests-insurers-as-heat-spreads-across-eastern-states-600834.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 11 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "Merry Christmas, says the burglar"
+    },
+    {
+     "t": "p",
+     "x": "December is the busiest month for home theft claims at NRMA Insurance, <span title=\"Real figure, sourced\" class=\"real\">●</span>33% above average, with January 24% above, Insurance Business reports. NRMA had more than 2,100 home theft claims in the year to November. Garages were the way in for 22% of break-ins where the entry point was known, ahead of windows. “Garages and sheds can be an overlooked weak spot,” said claims manager Nick Kirkovski. The subjects who keep a bicycle and a power drill behind a roller door have been warned: the roller door is not a vault."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/property/december-tops-nrma-home-theft-claims-600669.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 11 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "Charleville’s levee finally counts"
+    },
+    {
+     "t": "p",
+     "x": "Suncorp and Murweh Shire Council have updated Charleville’s flood maps to recognise the levee built in 2011, Insurance Business reports; the maps had not been updated since 2015. Homes moved into a lower risk band could save more than <span title=\"Real figure, sourced\" class=\"real\">●</span>$1,500 a year on average, Suncorp says, though it has not said how many. No home inside the levee has flooded since, the council says. Mayor Shaun Radnedge says the town remains exposed and wants it higher. The levee worked for fifteen years. The paperwork took nearly as long."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/suncorp-says-flood-mapping-could-save-charleville-homes-1500-a-year-600376.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 9 Dec"
+    },
+    {
+     "t": "h4",
+     "x": "Default super cover, the wrong shape"
+    },
+    {
+     "t": "p",
+     "x": "Total and permanent disability cover in super pays a lump sum for someone who will never work again, but mental ill health often comes and goes, Insurance Business reports. For some funds “well over half of the claims are mental health claims,” said Christine Cupitt of the Council of Australian Life Insurers, calling the product “a square peg in a round hole”. Claims disputes rose <span title=\"Real figure, sourced\" class=\"real\">●</span>34% to 13,748 in the year to June 2026, APRA figures compiled by MNC Actuaries show. Every worker with a default super account is paying for the peg."
+    },
+    {
+     "t": "note",
+     "x": "<b>Source</b><a href=\"https://www.insurancebusinessmag.com/au/news/life-insurance/mental-health-claims-expose-a-design-fault-in-default-super-cover-600391.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Business</a>, 10 Dec"
     }
    ],
    "plates": {
@@ -759,56 +1331,56 @@
      "height": 800,
      "alt": "A glass penthouse sits on a tower of bound insurance ledgers, a padlocked cabinet in its corner."
     },
-    "6": {
+    "12": {
      "src": "art/cedent/no-6/p2-b6.webp",
      "width": 1500,
      "height": 1000,
      "alt": "A tiered cake of bound ledgers with a crown on top, a crack in the bottom layer and a padlock on its side.",
      "wide": true
     },
-    "20": {
+    "45": {
      "src": "art/cedent/no-6/p2-b20.webp",
      "width": 800,
      "height": 800,
      "alt": "A pie on a stand cut into a large slice marked CLAIMS and a smaller one marked EXPENSES, a crown guarding the thin wedge left over."
     },
-    "21": {
+    "46": {
      "src": "art/cedent/no-6/p2-b21.webp",
      "width": 800,
      "height": 800,
      "alt": "A shopkeeper at a counter with a brass bell and a clipboard of pinned notes."
     },
-    "26": {
+    "57": {
      "src": "art/cedent/no-6/p2-b26.webp",
      "width": 800,
      "height": 800,
      "alt": "A shopfront shuttered with a chain and padlock, and a roast chicken under a glass dome holding a thermometer."
     },
-    "29": {
+    "60": {
      "src": "art/cedent/no-6/p2-b29.webp",
      "width": 800,
      "height": 800,
      "alt": "A tradie's apron with a padlock on its pocket hangs beside a sausage on a fork."
     },
-    "32": {
+    "63": {
      "src": "art/cedent/no-6/p2-b32.webp",
      "width": 800,
      "height": 800,
      "alt": "A red post box with a padlock on its slot, letters spilling out of the back."
     },
-    "35": {
+    "66": {
      "src": "art/cedent/no-6/p2-b35.webp",
      "width": 800,
      "height": 800,
      "alt": "A grand government doorway left ajar, a crown peering in through the gap."
     },
-    "38": {
+    "69": {
      "src": "art/cedent/no-6/p2-b38.webp",
      "width": 800,
      "height": 800,
      "alt": "Nine boats sinking in rows, and two small boats afloat carrying a light bulb and a loaf of bread."
     },
-    "41": {
+    "72": {
      "src": "art/cedent/no-6/p2-b41.webp",
      "width": 800,
      "height": 800,
@@ -866,6 +1438,12 @@
        "−4.9%"
       ],
       [
+       "VIX (fear gauge)",
+       "23.29",
+       "·",
+       "−11.2%"
+      ],
+      [
        "Week to Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
       ],
       [
@@ -881,19 +1459,76 @@
        "−4.57%"
       ],
       [
+       "Bond yields · Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "US 10-year Treasury, close (US)",
+       "4.88%",
+       "−0.05",
+       "·"
+      ],
+      [
+       "Australia 10-year",
+       "4.69%",
+       "−0.06",
+       "·"
+      ],
+      [
        "Oil · settle Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
       ],
       [
        "Brent (Feb), US$/bbl",
        "84.77",
-       "·",
-       "−7.5% on the week"
+       "−5.41",
+       "−6.0% · −7.5% week"
       ],
       [
        "WTI (Jan), US$/bbl",
        "77.20",
+       "−4.71",
+       "−5.75% · −7.2% week"
+      ],
+      [
+       "Metals · Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "Gold spot, US$/oz, close (US)",
+       "3,725.9",
+       "+42.37",
+       "+1.15%"
+      ],
+      [
+       "Iron ore, Singapore futures, US$/t, 11:29am SGT (intraday)",
+       "88.10",
        "·",
-       "−7.2% on the week"
+       "about −1%"
+      ],
+      [
+       "Asia and Europe · close Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "Nikkei 225",
+       "57,564.61",
+       "−2,249.43",
+       "−3.8%"
+      ],
+      [
+       "Hang Seng",
+       "22,227",
+       "about −197",
+       "−0.9%"
+      ],
+      [
+       "Shanghai Composite",
+       "3,629.10",
+       "·",
+       "−0.65%"
+      ],
+      [
+       "FTSE 100",
+       "10,790.92",
+       "−86.40",
+       "−0.8%"
       ],
       [
        "Australia · close Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
@@ -917,16 +1552,52 @@
        "+0.29% · +0.13%"
       ],
       [
-       "AUD/USD, RBA 4pm, 11 Dec",
+       "Australian dollar · RBA 4pm, 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "AUD/USD",
        "0.6494",
+       "−0.0097",
+       "−1.5%"
+      ],
+      [
+       "AUD/JPY",
+       "104.98",
+       "−1.19",
+       "−1.1%"
+      ],
+      [
+       "AUD/EUR",
+       "0.6028",
+       "−0.0032",
+       "−0.5%"
+      ],
+      [
+       "AUD/GBP",
+       "0.5032",
+       "−0.0026",
+       "−0.5%"
+      ],
+      [
+       "AUD/CNY",
+       "4.3396",
+       "−0.0575",
+       "−1.3%"
+      ],
+      [
+       "Crypto <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+      ],
+      [
+       "Bitcoin, US$, about 5pm ET Fri 11 Dec",
+       "46,632",
        "·",
-       "·"
+       "−1.5%"
       ]
      ]
     },
     {
      "t": "note",
-     "x": "US closes and oil: <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>. ASX: <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>. AUD: <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA</a>. Gold and bitcoin are left out: see the Confessional."
+     "x": "US closes and oil: <a href=\"https://www.stl.news/stock-market-closing-report-december-11-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">STL.News</a>, <a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">EnergyNow</a>. VIX: <a href=\"https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719\" rel=\"noopener noreferrer\" target=\"_blank\">ad-hoc-news</a>. US 10-year and bitcoin: <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Vista Partners</a>. Australia 10-year: <a href=\"https://tradingeconomics.com/australia/government-bond-yield\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. Gold: <a href=\"https://tradingeconomics.com/commodity/gold\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>, <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat\" rel=\"noopener noreferrer\" target=\"_blank\">Kitco</a>. Iron ore: <a href=\"https://dailystar.co.za/2026/12/11/iron-ore-falls-to-three-week-low-due-to-weak-demand-for-steel-in-china/\" rel=\"noopener noreferrer\" target=\"_blank\">Daily Star</a> (Bloomberg). Nikkei: <a href=\"https://tradingeconomics.com/japan/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>, <a href=\"https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/\" rel=\"noopener noreferrer\" target=\"_blank\">AP</a>. Hang Seng: <a href=\"https://tradingeconomics.com/hong-kong/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. Shanghai: <a href=\"https://tradingeconomics.com/china/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Trading Economics</a>. FTSE 100: <a href=\"https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85/\" rel=\"noopener noreferrer\" target=\"_blank\">Share Talk</a>. ASX: <a href=\"https://themarketonline.com.au/market-close-asx-slides-2-44-as-selling-spreads-across-the-market-2026-12-11/\" rel=\"noopener noreferrer\" target=\"_blank\">The Market Online</a>. Australian dollar: <a href=\"https://www.rba.gov.au/statistics/frequency/exchange-rates.html\" rel=\"noopener noreferrer\" target=\"_blank\">RBA</a>. Copper and an iron ore close are left out: see the Confessional."
     },
     {
      "t": "h2",
@@ -993,8 +1664,296 @@
      "x": "<b>Wikipedia</b> · reference pages for the thinkers in Frameworks · <i>opened 12 Dec 2026</i>"
     },
     {
+     "t": "li",
+     "x": "<b>The Company Chronicle</b> · <a href=\"https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026\" rel=\"noopener noreferrer\" target=\"_blank\">Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>VistaP Global</b> · <a href=\"https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/\" rel=\"noopener noreferrer\" target=\"_blank\">Weekly Market Summary: Wall Street Ends a Turbulent Week</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>WV MetroNews</b> · <a href=\"https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/\" rel=\"noopener noreferrer\" target=\"_blank\">Nscale temporarily pausing construction at sprawling Monarch Compute Campus</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>TechCrunch</b> · <a href=\"https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/\" rel=\"noopener noreferrer\" target=\"_blank\">Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News</b> · <a href=\"https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372\" rel=\"noopener noreferrer\" target=\"_blank\">As it happened: David Jones final store closure dates announced, ASX down 2pc</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>EnergyNow</b> · <a href=\"https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes, WTI and Brent Lose More Than 7% for the Week</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>GlobalEye24</b> · <a href=\"https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845\" rel=\"noopener noreferrer\" target=\"_blank\">Oil settles about 6% lower on Friday</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reuters via BOE Report</b> · <a href=\"https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/\" rel=\"noopener noreferrer\" target=\"_blank\">Oil falls after US House vote to curb Iran war, Netanyahu ouster</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News (US)</b> · <a href=\"https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944\" rel=\"noopener noreferrer\" target=\"_blank\">Iran live updates: House again passes war powers resolution on Iran</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Stocktwits</b> · <a href=\"https://stocktwits.com/news-articles/markets/equity/oil-falls-after-us-house-vote-indicates-potential-iran-war-de-escalation-iea-sees-demand-declining-in-q4/cN58Ba5R9yi\" rel=\"noopener noreferrer\" target=\"_blank\">Oil Falls After US House Vote Indicates Potential Iran War De-Escalation, IEA Sees Demand Declining In Q4</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ACCC</b> · <a href=\"https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-11-december-2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Weekly fuel price monitoring report, 11 December 2026</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>IBTimes Australia</b> · <a href=\"https://www.ibtimes.com.au/qantas-shares-rise-oil-prices-fall-1877800\" rel=\"noopener noreferrer\" target=\"_blank\">Qantas Shares Climb 6% to Two-Month High as Oil Prices Tumble</a> · <i>3 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>WarBrief Live</b> · <a href=\"https://warbrief.live/war-risk-insurance-tankers-explained-december-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">How War-Risk Insurance for Tankers Works, and Why It Now Costs Millions</a> · <i>7 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>AP via BreakingNews.ie</b> · <a href=\"https://www.breakingnews.ie/world/us-house-approves-war-powers-resolution-to-halt-iran-war-1909169.html\" rel=\"noopener noreferrer\" target=\"_blank\">US House approves war powers resolution to halt Iran war</a> · <i>4 Jun 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>IBTimes Australia</b> · <a href=\"https://www.ibtimes.com.au/asx-200-worst-fall-nine-months-miners-tech-1880271\" rel=\"noopener noreferrer\" target=\"_blank\">ASX 200 Suffers Worst Day Since March as Miners Crash and AI Funding Fears Hammer Australian Share Market</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Small Caps</b> · <a href=\"https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week\" rel=\"noopener noreferrer\" target=\"_blank\">Weekly Wrap: Large-Stock Selling Drives ASX 200 Down 3.13% For The Week</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Swingfolio</b> · <a href=\"https://swingfolio.com/daily/2026-12-11/afternoon\" rel=\"noopener noreferrer\" target=\"_blank\">ASX 200 -2.44% to 8,874.8 on Wall St AI sell-off</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Market Index</b> · <a href=\"https://www.marketindex.com.au/news/asx-200-live-today-friday-11th-december\" rel=\"noopener noreferrer\" target=\"_blank\">ASX 200 Live Today - Friday, 11th December</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Australian Treasury</b> · <a href=\"https://budget.gov.au/content/myefo/download/01_Part_1.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Mid-Year Economic and Fiscal Outlook 2026-27, Part 1</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>CommBank Newsroom</b> · <a href=\"https://www.commbank.com.au/articles/newsroom/2026/12/myefo-2026-preview-do-no-harm.html\" rel=\"noopener noreferrer\" target=\"_blank\">'Do no harm': MYEFO to avoid adding to the RBA's challenge</a> · <i>7 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reserve Bank of Australia</b> · <a href=\"https://www.rba.gov.au/schedules-events/calendar/\" rel=\"noopener noreferrer\" target=\"_blank\">Calendar</a> · <i></i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>The Brief (citing Guardian Australia)</b> · <a href=\"https://www.thebrief.news/en/standard/article/52593/woolworths-cyber-attack-reached-far-more-internal-systems-than-first-reported\" rel=\"noopener noreferrer\" target=\"_blank\">Woolworths cyber-attack reached far more internal systems than first reported</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News</b> · <a href=\"https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420\" rel=\"noopener noreferrer\" target=\"_blank\">Woolworths has no timeframe for restoration of services after cyber attack, as it happened</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ABC News</b> · <a href=\"https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302\" rel=\"noopener noreferrer\" target=\"_blank\">Australia cyber attacks: Vulnerability found in Microsoft, as it happened</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Woolworths Group</b> · <a href=\"https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html\" rel=\"noopener noreferrer\" target=\"_blank\">Woolworths Group cyber incident</a> · <i>Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>insuranceNEWS.com.au</b> · <a href=\"https://www.insurancenews.com.au/local/minister-holds-talks-as-hacks-rock-woolworths-aus-post\" rel=\"noopener noreferrer\" target=\"_blank\">Minister holds talks as hacks rock Woolworths, Aus Post</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/after-woolworths-cyber-insurers-still-price-one-breach-at-a-time-600231.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">After Woolworths, cyber insurers still price one breach at a time</a> · <i>8 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Aussie insurers called in for emergency cyber briefing from regulators</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/cyber/insurance-council-urges-smes-to-check-cyber-cover-after-week-of-major-attacks-600835.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance Council urges SMEs to check cyber cover after week of major attacks</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Marsh Australia</b> · <a href=\"https://www.au.marsh.com/products-services/cyber-insurance/insights/cyber-first-party-vs-third-party-liability.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cyber first party vs third party liability</a> · <i>undated explainer</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Federal Reserve</b> · <a href=\"https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Transcript of Chair Warsh's Press Conference</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Federal Reserve</b> · <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Summary of Economic Projections</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reuters via Honolulu Star-Advertiser</b> · <a href=\"https://www.staradvertiser.com/2026/12/09/breaking-news/fed-raises-rates-signals-more-hikes-in-2027/\" rel=\"noopener noreferrer\" target=\"_blank\">Fed raises rates, signals more hikes in 2027</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>NPR via OPB</b> · <a href=\"https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/\" rel=\"noopener noreferrer\" target=\"_blank\">The Federal Reserve raises key interest rate despite pressure from Trump to cut</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reuters via SRN News</b> · <a href=\"https://srnnews.com/factbox-wall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists/\" rel=\"noopener noreferrer\" target=\"_blank\">Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>US Bureau of Labor Statistics</b> · <a href=\"https://www.bls.gov/news.release/pdf/cpi.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Consumer Price Index - November 2026</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/\" rel=\"noopener noreferrer\" target=\"_blank\">Downside risk to P&C reinsurance rates at 1/1 2027: RBC Capital Markets</a> · <i>7 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/\" rel=\"noopener noreferrer\" target=\"_blank\">Upper reinsurance layers where cat bonds compete expected to see most softening at Jan 1: TD Cowen</a> · <i>7 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>SecurityWeek</b> · <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\" rel=\"noopener noreferrer\" target=\"_blank\">Cyberattacks hit several Munich Re Group companies</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/scor-sees-stable-january-renewals-amid-pockets-of-rising-demand/\" rel=\"noopener noreferrer\" target=\"_blank\">SCOR sees stable January renewals amid pockets of rising demand</a> · <i>3 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ProgramBusiness</b> · <a href=\"https://programbusiness.com/news/hannover-re-sees-continued-property-catastrophe-rate-softening-at-jan-1-renewals/\" rel=\"noopener noreferrer\" target=\"_blank\">Hannover Re sees continued property catastrophe rate softening at Jan. 1 renewals</a> · <i>30 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/us-cyber-pricing-stabilising-but-tech-risks-and-privacy-claims-loom-howden-re/\" rel=\"noopener noreferrer\" target=\"_blank\">US cyber pricing stabilising, but tech risks and privacy claims loom: Howden Re</a> · <i>5 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/property-catastrophe-rates-fall-12-globally-in-the-us-and-apac-15-in-europe-guy-carpenter/\" rel=\"noopener noreferrer\" target=\"_blank\">Property catastrophe rates fall 12% globally, in the US and APAC. 15% in Europe: Guy Carpenter</a> · <i>31 Dec 2025</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/iag-renews-10bn-catastrophe-reinsurance-tower-expands-quota-share-to-35/\" rel=\"noopener noreferrer\" target=\"_blank\">IAG renews $10bn catastrophe reinsurance tower, expands quota share to 35%</a> · <i>6 Jan 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/suncorp-gets-improved-reinsurance-renewal-pricing-lifts-top-of-tower-to-6-4bn/\" rel=\"noopener noreferrer\" target=\"_blank\">Suncorp gets improved reinsurance renewal pricing, lifts top of tower to $6.4bn</a> · <i>3 Jul 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Investing.com</b> · <a href=\"https://www.investing.com/news/transcripts/earnings-call-transcript-iag-posts-stronger-fy-2026-results-but-shares-fall-55-93CH-4856499\" rel=\"noopener noreferrer\" target=\"_blank\">Earnings call transcript: IAG posts stronger FY 2026 results</a> · <i>12 Aug 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Global Reinsurance</b> · <a href=\"https://www.globalreinsurance.com/home/record-capital-tests-reinsurer-discipline-as-softening-goes-on-am-best/1459360.article\" rel=\"noopener noreferrer\" target=\"_blank\">Record capital tests reinsurer discipline as softening goes on: AM Best</a> · <i>11 Aug 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/soft-market-will-deepen-in-2027-regardless-of-losses-sandp-warns-588637.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Soft market will deepen in 2027 regardless of losses, S&P warns</a> · <i>4 Sep 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ACCC</b> · <a href=\"https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-june2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Insurance monitoring report, June 2026</a> · <i>Jun 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/draft-cyclone-pool-rates-cut-premiums-for-highrisk-homes-but-raise-them-for-lowrisk-ones-591940.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Draft cyclone pool rates cut premiums for high-risk homes but raise them for low-risk ones</a> · <i>1 Oct 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/cat-bond-issuance-hits-20bn-at-fastest-pace-in-2026-market-size-exceeds-66bn-for-first-time/\" rel=\"noopener noreferrer\" target=\"_blank\">Cat bond issuance hits $20bn at fastest pace in 2026, market size exceeds $66bn for first time</a> · <i>17 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Artemis</b> · <a href=\"https://www.artemis.bm/news/144a-catastrophe-bond-issuance-set-to-break-annual-issuance-record-in-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">144A catastrophe bond issuance set to break annual issuance record in 2026</a> · <i>23 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>MarketScreener (Reuters)</b> · <a href=\"https://www.marketscreener.com/news/reinsurer-swiss-re-s-2027-net-income-outlook-misses-expectations-ce7851d2d98ef32d\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurer Swiss Re's 2027 net income outlook misses expectations</a> · <i>4 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Reinsurance News</b> · <a href=\"https://www.reinsurancene.ws/sp-maintains-stable-global-reinsurance-outlook-despite-further-pricing-pressure/\" rel=\"noopener noreferrer\" target=\"_blank\">S&P maintains stable global reinsurance outlook despite further pricing pressure</a> · <i>2 Sep 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Atlas Magazine</b> · <a href=\"https://www.atlas-mag.net/en/articles/reinsurance-market-2027-outlook-rating-agencies\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance market in 2027: The outlook of rating agencies</a> · <i>16 Nov 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-renewals-set-to-soften-further-moodys-warns-588322.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Reinsurance renewals set to soften further, Moody's warns</a> · <i>2 Sep 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/sme/household-premium-inflation-still-running-double-digit-fagen-says-600757.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Household premium inflation still running double digit, Fagen says</a> · <i>12 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/property/asic-finds-no-insurer-explained-premium-rises-as-analysis-reveals-margin-expansion-600487.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">ASIC finds no insurer explained premium rises as analysis reveals margin expansion</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/second-heatwave-in-a-fortnight-tests-insurers-as-heat-spreads-across-eastern-states-600834.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Second heatwave in a fortnight tests insurers as heat spreads across eastern states</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/property/december-tops-nrma-home-theft-claims-600669.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">December tops NRMA home theft claims</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/catastrophe/suncorp-says-flood-mapping-could-save-charleville-homes-1500-a-year-600376.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Suncorp says flood mapping could save Charleville homes $1,500 a year</a> · <i>9 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Insurance Business</b> · <a href=\"https://www.insurancebusinessmag.com/au/news/life-insurance/mental-health-claims-expose-a-design-fault-in-default-super-cover-600391.aspx\" rel=\"noopener noreferrer\" target=\"_blank\">Mental health claims expose a design fault in default super cover</a> · <i>10 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/commodity/gold\" rel=\"noopener noreferrer\" target=\"_blank\">Gold</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Kitco</b> · <a href=\"https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat\" rel=\"noopener noreferrer\" target=\"_blank\">Gold and silver rebound; crude oil, US dollar and Treasury yields retreat</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Daily Star (Bloomberg)</b> · <a href=\"https://dailystar.co.za/2026/12/11/iron-ore-falls-to-three-week-low-due-to-weak-demand-for-steel-in-china/\" rel=\"noopener noreferrer\" target=\"_blank\">Iron ore falls to three-week low on weak steel demand in China</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/australia/government-bond-yield\" rel=\"noopener noreferrer\" target=\"_blank\">Australia 10-year government bond yield</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/japan/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Japan stock market (Nikkei 225)</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>AP</b> · <a href=\"https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/\" rel=\"noopener noreferrer\" target=\"_blank\">Asian shares sink after inflation report sends US stocks tumbling</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Share Talk</b> · <a href=\"https://www.share-talk.com/ftse-100-falls-86-points-as-oil-prices-slump-below-85/\" rel=\"noopener noreferrer\" target=\"_blank\">FTSE 100 falls 86 points as oil prices slump below $85</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/hong-kong/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">Hong Kong stock market (Hang Seng)</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>Trading Economics</b> · <a href=\"https://tradingeconomics.com/china/stock-market\" rel=\"noopener noreferrer\" target=\"_blank\">China stock market (Shanghai Composite)</a> · <i>11 Dec 2026</i>"
+    },
+    {
+     "t": "li",
+     "x": "<b>ad-hoc-news</b> · <a href=\"https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719\" rel=\"noopener noreferrer\" target=\"_blank\">VIX closes Friday at 23.29, down 11.21%</a> · <i>11 Dec 2026</i>"
+    },
+    {
      "t": "p",
-     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Friday 11 December, New York, which is Saturday morning in Sydney. Only the letters, the overheard lines, the worked loss-ratio example and the Nightcap are invented, and each is labelled."
+     "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks a real figure; each carries its as-at time. US closes are Friday 11 December, New York, which is Saturday morning in Sydney. Only the letters, the overheard lines, the laments, the worked loss-ratio example and the Nightcap are invented, and each is labelled."
     },
     {
      "t": "h3",
@@ -1002,7 +1961,23 @@
     },
     {
      "t": "li",
-     "x": "<b>Left out, no linked source:</b> gold and bitcoin. The draft’s figures came without links, and the gold figure did not match another source, so neither card runs today."
+     "x": "<b>Left out, not confirmed:</b> copper (the one page we read contradicted itself) and the Comex gold settlement (no page stated Friday’s; the spot price runs instead)."
+    },
+    {
+     "t": "li",
+     "x": "<b>Intraday only:</b> iron ore. We found a Singapore futures price at 11:29am local time and no close, so that runs, labelled."
+    },
+    {
+     "t": "li",
+     "x": "<b>Sources that disagreed:</b> the ASX close (ABC 8,879, down 2.39%; four others 8,874.8, down 2.44%, which we used); Australia Post staff affected (300,000 to 388,000 by outlet; we say more than 300,000); Brent (one intraday “near $82” against a US$84.77 settle, which we used)."
+    },
+    {
+     "t": "li",
+     "x": "<b>Read second hand:</b> the Guardian’s Woolworths and insurer-margin reports, which this browser could not open; we used Insurance Business’s and The Brief’s accounts of them, attributed."
+    },
+    {
+     "t": "li",
+     "x": "<b>Not yet published:</b> the brokers’ 1 January renewal reports, which normally appear in the first days of January. The Penthouse runs on pre-renewal views until then."
     },
     {
      "t": "li",
@@ -1055,13 +2030,13 @@
      "height": 800,
      "alt": "A crown reads a newspaper in a leather armchair, surrounded by stacks of papers."
     },
-    "27": {
+    "103": {
      "src": "art/cedent/no-6/p3-b27.webp",
      "width": 800,
      "height": 800,
      "alt": "A sleepy crown rests on folded newspapers beside a brandy glass and a low candle."
     },
-    "29": {
+    "105": {
      "src": "art/cedent/no-6/p3-b29.webp",
      "width": 800,
      "height": 800,

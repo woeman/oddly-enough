@@ -349,7 +349,7 @@ function issuePlate(plate, caption = "", beside = false) {
 
 // Illustrated block editions: group the flat block list into stories, and set runs of short
 // illustrated items (market figures, quotes, briefs) side by side as cards on wider screens.
-function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
+function blocksHTML(blocks, plates = null, mailbag = "", backPages = "", route = "") {
   if (!plates) return blockRunHTML(blocks.map((block, index) => [index, block]), null);
   // A short note that only names the table under it (the Royal Gazette of Rate Decisions) is that table's own
   // section heading, so it starts a section instead of reading as a footnote to the card above it.
@@ -370,9 +370,13 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
     if (!groups.length || heading(block, index) || spotNote(block, index) || colophon(block)) groups.push([]);
     groups[groups.length - 1].push([index, block]);
   }
+  // A market tile (a figure heading, its price line and an as-at line) is a card even without a picture.
+  const tile = group => group[0][1].t === "h2" && /class="real"/.test(group[0][1].x || "") && group.some(([, block]) => block.t === "s") &&
+    group.length <= 4 && !group.some(([, block]) => ["h3", "h4", "table", "art", "li"].includes(block.t));
   const brief = group => {
     const art = group.filter(([index]) => plates[index]);
     const text = group.map(([, block]) => block.x || "").join(" ").replace(/<[^>]+>/g, "");
+    if (!art.length) return tile(group) && text.length <= 400;
     return art.length === 1 && !plates[art[0][0]].wide && !plates[art[0][0]].preview && !plates[art[0][0]].lead && text.length <= 700 &&
       !group.some(([, block]) => ["h3", "table", "art"].includes(block.t));
   };
@@ -381,13 +385,13 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
   // A card shows a small picture beside its heading (tap it for the full picture), then its text,
   // so several cards fit on a phone screen.
   const briefHTML = (group, small = true) => {
-    const [artIndex] = group.find(([index]) => plates[index]);
+    const [artIndex] = group.find(([index]) => plates[index]) || [];
     let head = 0;
     while (head < group.length && ["k", "h2", "h4"].includes(group[head][1].t)) head++;
     if (!head) head = 1;
-    const rest = { ...plates, [artIndex]: null };
+    const rest = artIndex === undefined ? plates : { ...plates, [artIndex]: null };
     const body = blockRunHTML(group.slice(head), rest);
-    return `<section class="ck-brief${small ? "" : " ck-wide"}"><div class="ck-brief-head">${issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
+    return `<section class="ck-brief${small ? "" : " ck-wide"}${artIndex === undefined ? " ck-noart" : ""}"><div class="ck-brief-head">${artIndex === undefined ? "" : issuePlate(plates[artIndex])}<div class="ck-brief-title">${blockRunHTML(group.slice(0, head), rest)}</div></div>${body ? `<div class="ck-brief-rest">${body}</div>` : ""}</section>`;
   };
   // A longer short item (a rates table, the letters) can join a run of cards as a full-width card.
   const member = i => card(i) || (groups[i].some(([index]) => plates[index] && !plates[index].wide && !plates[index].preview && !plates[index].lead) &&
@@ -427,9 +431,16 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
       if (end < group.length) html += ckStoryHTML(group.slice(end), plates, stories++ === 0);
       i++;
     } else {
-      // Short opinion pieces with no pictures are set two to a row on a desktop.
+      // A section's opening banner (its name, a line under it and its picture) gets, on a desktop, the
+      // section's contents and its key figures beside the picture, so it opens on useful facts.
+      if (opener(groups[i], groups[i + 1], plates)) {
+        html += openerHTML(groups[i], groups.slice(i + 1), plates, route, stories++ === 0);
+        i++;
+        continue;
+      }
+      // Short pieces and briefs (each with at most one small picture) are set two to a row on a desktop.
       let j = i;
-      while (j < groups.length && pairable(groups[j])) j++;
+      while (j < groups.length && pairable(groups[j], plates)) j++;
       if (j - i >= 2) {
         html += `<div class="ck-pair">${groups.slice(i, j).map(group => ckStoryHTML(group, plates, false)).join("")}</div>`;
         stories += j - i;
@@ -447,7 +458,38 @@ function blocksHTML(blocks, plates = null, mailbag = "", backPages = "") {
 
 // The section that lists the edition's sources: an h2 that starts "Sources", then one line per source.
 const readingList = group => group[0][1].t === "h2" && /^\s*Sources\b/i.test(plainText(group[0][1].x)) && group.filter(([, block]) => block.t === "li").length >= 3;
-const pairable = group => group[0][1].t === "h4" && group.length <= 4 && !group.some(([, block]) => ["table", "art", "dt", "li"].includes(block.t));
+const smallPlate = plate => plate && !plate.wide && !plate.preview && !plate.lead;
+const pairable = (group, plates = {}) => group[0][1].t === "h4" && group.length <= 4 &&
+  !group.some(([index, block]) => ["table", "dt", "li"].includes(block.t) || (block.t === "art" && !smallPlate(plates?.[index]))) &&
+  group.filter(([index]) => plates?.[index]).length <= 1 && !group.some(([index, block]) => plates?.[index] && block.t !== "art");
+
+// A section banner: an h2 with its own picture, a line or two under it (and any "Name · value" lines, its key
+// figures), followed by the section's first kicker or headline.
+const opener = (group, next, plates) => group[0][1].t === "h2" && smallPlate(plates?.[group[0][0]]) && ["k", "h3"].includes(next?.[0][1].t) &&
+  group.slice(1).every(([, block]) => ["p", "li"].includes(block.t));
+function openerHTML(group, after, plates, route, first) {
+  const [[h2Index, h2Block]] = group;
+  const intro = group.slice(1).filter(([, block]) => block.t === "p");
+  const facts = group.slice(1).filter(([, block]) => block.t === "li").map(([, block]) => figureLine(block.x)).filter(Boolean);
+  // The section's contents: every headline and brief up to the next section banner.
+  const items = [];
+  for (const g of after) {
+    const [index, block] = g[0];
+    if (block.t === "h2" && smallPlate(plates?.[index])) break;
+    const head = g.find(([, b]) => ["h3", "h4"].includes(b.t));
+    if (head && !(block.t === "h2" && /class="real"/.test(block.x || ""))) items.push(head);
+  }
+  const shown = items.slice(0, 10);
+  const plain = x => plainText(cleanHead(x)).replace(/\s+·\s.*$/, "");
+  const toc = shown.length ? `<nav class="ck-open-toc ck-d" aria-label="In this section"><p class="ck-open-label">In this section</p><ol>${shown.map(([index, block]) =>
+    `<li${block.t === "h3" ? ' class="ck-open-lead"' : ""}><a href="${route ? `${route}/block-${index}` : `#block-${index}`}" data-jump="block-${index}">${esc(plain(block.x))}</a></li>`).join("")}</ol>${items.length > shown.length ? `<p class="ck-open-more">and ${items.length - shown.length} more below</p>` : ""}</nav>` : "";
+  const glance = facts.length ? `<aside class="ck-open-glance ck-d" aria-label="At a glance"><p class="ck-open-label">At a glance</p><ul class="ck-figs">${facts.map(([name, value]) =>
+    `<li><span class="ck-fig-name">${name}</span><span class="ck-fig-val">${value}</span></li>`).join("")}</ul></aside>` : "";
+  const sub = intro.map(([, block]) => `<p class="ck-open-sub">${block.x}</p>`).join("");
+  const plate = issuePlate(plates[h2Index]);
+  const kind = [toc ? "has-toc" : "", glance ? "has-glance" : ""].filter(Boolean).join(" ");
+  return `<section class="ck-story ck-opener ${kind}">${firstPlate(blockRunHTML([[h2Index, h2Block]], { ...plates, [h2Index]: null }) + plate, first)}${sub}${toc}${glance}</section>`;
+}
 
 // A story: its headline group (kicker, headline, deck, byline, title picture) and then its body. On a desktop
 // (cedent-blocks.css, min-width 1024px) the headline runs the full width, the body is set in two columns with
@@ -630,6 +672,7 @@ function backPagesHTML(pool, seed) {
 
 function blockRunHTML(entries, plates, inStory = false) {
   let html = "", list = null, dl = null;
+  const hoisted = new Set();
   const close = () => {
     if (list) { html += listHTML(list); list = null; }
     if (dl) { html += `<dl>${dl}</dl>`; dl = null; }
@@ -648,12 +691,18 @@ function blockRunHTML(entries, plates, inStory = false) {
     // beside the text it belongs to (.ck-d); the phone keeps it on its own line after the text (.ck-m).
     const spot = inStory && plate && !plate.wide && !plate.preview && !plate.lead && !colophon(block) && ["p", "note", "s", "q", "deck"].includes(block.t);
     if (spot) html += issuePlate({ ...plate, only: "ck-d" });
+    // A small engraving that follows a paragraph (a brief's picture) is also written before that paragraph, so
+    // on a desktop it sits beside the text (.ck-d); the phone keeps it on its own line after the text (.ck-m).
+    const nextIndex = entries[at + 1]?.[0], nextPlate = plates?.[nextIndex];
+    const besideNext = inStory && !plate && ["p", "note"].includes(block.t) && !sourcesNote(block.x) && next?.t === "art" && smallPlate(nextPlate);
+    if (besideNext) { html += issuePlate({ ...nextPlate, only: "ck-d" }, next.x); hoisted.add(nextIndex); }
     if (plate && block.t === "art") {
-      html += issuePlate(plate, block.x, wraps(plate, next));
+      html += issuePlate(hoisted.has(index) ? { ...plate, only: "ck-m" } : plate, block.x, wraps(plate, next));
       continue;
     }
     if (block.t === "h2") html += `<h2 ${plates ? `data-block="block-${index}"` : ""} class="ck-sec" id="block-${index}" tabindex="-1">${subtitled(cleanHead(block.x))}</h2>`;
     else if (block.t === "h3") html += `<h3 ${plates ? `data-block="block-${index}"` : ""} class="ck-title" id="block-${index}" tabindex="-1">${cleanHead(block.x)}</h3>`;
+    else if (block.t === "h4" && plates) html += `<h4 data-block="block-${index}" id="block-${index}" tabindex="-1">${cleanHead(block.x)}</h4>`;
     else if (block.t === "h4" || block.t === "h5") html += `<h4>${cleanHead(block.x)}</h4>`;
     else if (block.t === "k") html += `<p class="ck-kicker">${cleanHead(block.x)}</p>`;
     else if (block.t === "deck") html += `<p class="ck-deck">${block.x}</p>`;
@@ -757,7 +806,7 @@ export async function showNews(view, rest = [], {isCurrent = () => true} = {}) {
         const backPages = backPagesHTML(extras, metadata.dateISO || metadata.id);
         const backAt = Math.max(0, edition.pages.findIndex(pg => (pg.blocks || []).some(colophon)));
         const backPage = edition.pages.some(pg => (pg.blocks || []).some(colophon)) ? backAt : edition.pages.length - 1;
-        for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "")}</div>`;
+        for (const [at, section] of edition.pages.entries()) section.html = `<div class="block-edition">${blocksHTML(section.blocks, section.plates, mailbag, at === backPage ? backPages : "", `#news/cedent/${encodeURIComponent(metadata.id)}/${section.n}`)}</div>`;
         for (const section of edition.pages) section.stories = storiesHTML(edition.pages, section, metadata.id);
       }
       if (illustrated) renderFolio(view, ced, {...edition, dateISO:metadata.dateISO}, page, anchor);

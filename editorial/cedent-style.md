@@ -31,12 +31,35 @@ page 3, folded.
 Cedent is pure satire. Left-right opinion takes belong in Frameworks (the Spectrum lens), never on a
 Cedent page: no Four Benches.
 
-1. Front page: the Crown's proclamation, the lead story, then the other main stories, the market
-   cards (prices first), the Rate Decisions table, Overheard, the Battler's Lament, Quote of the Day,
-   Letters.
-2. The Penthouse & The Shop Floor: reinsurance by layer, the loss ratio worked example, briefs.
+1. Front page: the Crown's proclamation, the five main stories, the market board (prices first),
+   the Rate Decisions table, Overheard, the Battler's Lament, Quote of the Day, Letters.
+2. The Penthouse & The Shop Floor: the reinsurance article, Penthouse briefs, the loss ratio worked
+   example, then the Shop Floor briefs.
 3. Markets & The Record: The Closing Bell (prices first, the picture beside them), the Crown's
    Confessional, The Colophon, and Sources, folded, at the very back (the template moves them there).
+
+## How full an edition is (the minimums, every week)
+
+Set 12 Dec 2026 after No. 6 came out thin ("these aren't articles, they're paragraphs"). An
+edition that misses one of these is not ready; fill it from real reporting, never by padding.
+
+| Part | Minimum |
+| --- | --- |
+| Main stories (front page) | Five, each 450 to 800 words in 8 to 14 paragraphs |
+| Each main story holds | What happened with the figures; the background (why it happened); what it means for insurers and for an ordinary reader's super, mortgage or bills; what comes next, with dates; one or two cross-heads; a Chaser; Sources |
+| Market board (front page) | At least 12 sourced, timed figures: S&P 500, Nasdaq, Dow, ASX 200, Nikkei, Hang Seng, FTSE 100, AUD/USD, gold, Brent, iron ore, Australian 10-year; add US 10-year, VIX and bitcoin when found. Each card: price, change, the time it was taken, a linked source, one line on what moved it |
+| Section openers (The Penthouse, The Shop Floor) | A line under the name and 4 to 6 "Name · value" key figures from the section, each sourced in the section |
+| The Penthouse | One full article (450 to 800 words, as above) plus at least two briefs, plus the worked example |
+| The Shop Floor | At least eight briefs, 60 to 120 words each, each with a fact and a source |
+| Overheard on the Bond Desk | At least four lines |
+| The Battler's Lament | At least four lines, each a different place and job |
+| Letters to the Crown | At least four letters, each with a Crown reply of two to four sentences whose facts are real and sourced |
+| The Closing Bell | Every figure on the board, plus the week's moves, bond yields and the dollar against yen, euro, pound and yuan |
+| The Confessional | Every figure looked for and left out, every place sources disagreed, and what is coming next |
+
+- A figure that cannot be confirmed is left out and named in the Confessional; it is never guessed
+  to fill a slot. A price taken during trading says so ("11:29am Singapore time, intraday").
+- Cross-heads inside a main story are `h5` blocks in the JSON (an `h4` would start a new card).
 
 ## The Back Pages
 
@@ -88,7 +111,13 @@ More Terms (the rest of the glossary folded). The picks change with the edition'
   two columns with a hairline rule; short pieces stay one column.
 - Small pictures float right and the text wraps; title pictures span the column above the text.
 - Each main story ends with a small link to its eight readings in Frameworks.
-- Market cards sit in a three-column grid with the price first.
+- Market cards sit in a three-column grid with the price first. A card with no picture yet still
+  shows as a card.
+- A section opener (The Penthouse, The Shop Floor) shows, beside its picture, "In this section" (a
+  list of its stories and briefs that jumps to each) and "At a glance" (its "Name · value" lines).
+  On a phone the opener stays as it was.
+- Short pieces with at most one small picture (Penthouse briefs, the newer Shop Floor briefs) sit
+  two to a row; a small picture that follows a paragraph sits beside that paragraph.
 - Sources are folded everywhere, at the end of each story and at the back of page 3.
 
 ## Phone layout
