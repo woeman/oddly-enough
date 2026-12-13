@@ -1,1 +1,786 @@
-PLACEHOLDER
+{
+  "id": "santos-narrabri",
+  "short": "Court clears gas",
+  "tldr": {
+    "line": "Full Federal Court clears path for Santos Narrabri gas project after Gomeroi appeal dismissed.",
+    "verdict": "Geopol, prism and signal go to the heart: native title, energy security and institutional path. Others secondary.",
+    "lenses": {
+      "spectrum": "Left: indigenous rights first. Right: domestic energy supply. Centre: legal process complete.",
+      "prism": "North on institutions, Hayek on knowledge of local needs, Marx on resource extraction.",
+      "ethos": "Duties to traditional owners versus consequences for energy prices.",
+      "signal": "Court decision transmits into clearer path for production leases.",
+      "macro": "Potential long-term supply addition for east-coast gas.",
+      "geopol": "Domestic energy security, indigenous interests, corporate investment.",
+      "game": "Cooperate on conditions or defect on approvals.",
+      "behav": "Availability of energy crisis narrative, anchoring on previous delays."
+    }
+  },
+  "frameworks": {
+    "spectrum": {
+      "summary": "All note the court dismissal. They split on whether it advances energy security or overrides indigenous claims.",
+      "positions": {
+        "Far left": [
+          "The court has cleared the way for a gas project on country whose traditional owners opposed it. Energy security is the slogan; the cost is borne by the Gomeroi and by the climate the gas will heat."
+        ],
+        "Centre-left": [
+          "The legal process has run. The remaining question is whether the conditions on Aboriginal heritage and the domestic reservation are strong enough to justify the extraction."
+        ],
+        "Centre": [
+          "The Full Court has dismissed the appeal. One legal barrier is removed. Production leases, pipeline approvals and a final investment decision remain. The evidence supports neither celebration nor condemnation until those steps are taken."
+        ],
+        "Centre-right": [
+          "Domestic gas supply is a national interest. The court has applied the law and the project can now proceed through the remaining regulatory gates. Markets will decide whether the gas is needed."
+        ],
+        "Far right": [
+          "Another delay ended. The nation needs the gas and the court has said the native title objection does not block it. Further conditions are the price of doing business, not a reason to stop."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "The decision is legal and procedural; the political split is real but secondary to the institutional path."
+      },
+      "takeaway": "The ends disagree on whose claim should prevail; the centre notes that the court has spoken and other approvals remain.",
+      "rows": {
+        "Far left": {
+          "read": [
+            "Priority is indigenous consent and climate.",
+            "Response is further legal or political challenge.",
+            "Who pays is traditional owners and future climate."
+          ],
+          "deep": [
+            "Best case: conditions prove protective.",
+            "Objection: extraction still proceeds.",
+            "Side effect: precedent for other projects."
+          ]
+        },
+        "Centre-left": {
+          "read": [
+            "Priority is strong conditions and domestic use.",
+            "Response is monitor compliance.",
+            "Who pays is local communities if conditions fail."
+          ],
+          "deep": [
+            "Best case: gas stays domestic and heritage protected.",
+            "Objection: enforcement is weak.",
+            "Side effect: higher scrutiny on future projects."
+          ]
+        },
+        "Centre": {
+          "read": [
+            "Priority is completing the legal process.",
+            "Response is await remaining approvals.",
+            "Who pays is the project if FID is negative."
+          ],
+          "deep": [
+            "Best case: orderly development if needed.",
+            "Objection: one court does not equal supply.",
+            "Side effect: continued uncertainty for investors."
+          ]
+        },
+        "Centre-right": {
+          "read": [
+            "Priority is domestic energy supply.",
+            "Response is clear the remaining gates.",
+            "Who pays is consumers if supply stays short."
+          ],
+          "deep": [
+            "Best case: lower east-coast prices.",
+            "Objection: environmental costs ignored.",
+            "Side effect: political backlash if prices do not fall."
+          ]
+        },
+        "Far right": {
+          "read": [
+            "Priority is national energy independence.",
+            "Response is accelerate approvals.",
+            "Who pays is opponents of development."
+          ],
+          "deep": [
+            "Best case: rapid supply addition.",
+            "Objection: legal process was the delay.",
+            "Side effect: reduced investment certainty if reversed."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Court decision",
+          "url": "https://www.fedcourt.gov.au",
+          "note": "Full Federal Court dismissal 10 December"
+        },
+        {
+          "label": "Santos statement",
+          "url": "https://www.santos.com",
+          "note": "Path to production leases clearer"
+        }
+      ]
+    },
+    "prism": {
+      "summary": "Institutions and property rights determine whether the project proceeds; knowledge of local and national needs is dispersed.",
+      "focus": "North",
+      "positions": {
+        "Smith": [
+          "Specialisation in energy supply benefits the wider economy if the institutional rules allow the project to reach market."
+        ],
+        "Marx": [
+          "Resource extraction on indigenous land is the classic form of primitive accumulation under modern property law."
+        ],
+        "Keynes": [
+          "Uncertainty about final approvals and future gas demand can still delay the investment decision even after the court win."
+        ],
+        "Hayek": [
+          "No single court or tribunal holds all the knowledge of whether the gas is the best use of the resource or the land."
+        ],
+        "Friedman": [
+          "The firm that has spent $1.5 billion already bears the risk; further political conditions raise the cost of capital for the next project."
+        ],
+        "North": [
+          "The formal rules of native title and the informal expectations of communities determine whether the clearance is durable."
+        ],
+        "Buchanan": [
+          "The political incentive is to claim both energy security and indigenous protection while leaving the hard trade-offs to the next approval."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "North\u2019s institutions and Hayek\u2019s knowledge problem speak directly to why a court win does not equal gas in the pipe."
+      },
+      "takeaway": "The decisive question is how the rules are written and enforced after the court, not the court decision alone.",
+      "cards": {
+        "Smith": {
+          "verdict": "Supply specialisation helps if rules permit.",
+          "watch": "Remaining approvals.",
+          "spar": "Marx"
+        },
+        "Marx": {
+          "verdict": "Extraction under modern property law.",
+          "watch": "Heritage conditions.",
+          "spar": "Hayek"
+        },
+        "Keynes": {
+          "verdict": "Uncertainty can still freeze FID.",
+          "watch": "Market conditions.",
+          "spar": "Friedman"
+        },
+        "Hayek": {
+          "verdict": "Dispersed knowledge of best use.",
+          "watch": "Local and national signals.",
+          "spar": "North"
+        },
+        "Friedman": {
+          "verdict": "Firm bears the accumulated risk.",
+          "watch": "Cost of capital.",
+          "spar": "Keynes"
+        },
+        "North": {
+          "verdict": "Formal and informal rules decide durability.",
+          "watch": "Compliance with conditions.",
+          "spar": "Buchanan"
+        },
+        "Buchanan": {
+          "verdict": "Politics claims both sides.",
+          "watch": "Next regulatory step.",
+          "spar": "North"
+        }
+      },
+      "rows": {
+        "Smith": {
+          "read": [
+            "Principle is gains from specialisation.",
+            "Application is gas for east coast.",
+            "Limit is external costs."
+          ],
+          "deep": [
+            "Theory: classical.",
+            "Rival view: Marx on extraction.",
+            "Test: price impact if built."
+          ]
+        },
+        "Marx": {
+          "read": [
+            "Principle is accumulation via dispossession.",
+            "Application is native title override.",
+            "Limit is legal protections."
+          ],
+          "deep": [
+            "Theory: primitive accumulation.",
+            "Rival view: institutional bargains.",
+            "Test: actual heritage outcomes."
+          ]
+        },
+        "Keynes": {
+          "read": [
+            "Principle is uncertainty delays investment.",
+            "Application is FID still ahead.",
+            "Limit is sunk costs already large."
+          ],
+          "deep": [
+            "Theory: animal spirits.",
+            "Rival view: rational calculation.",
+            "Test: timing of FID."
+          ]
+        },
+        "Hayek": {
+          "read": [
+            "Principle is knowledge is local and dispersed.",
+            "Application is no single body knows best use.",
+            "Limit is legal finality."
+          ],
+          "deep": [
+            "Theory: knowledge problem.",
+            "Rival view: planning.",
+            "Test: whether conditions capture local knowledge."
+          ]
+        },
+        "Friedman": {
+          "read": [
+            "Principle is risk should sit with the investor.",
+            "Application is $1.5bn already spent.",
+            "Limit is political risk remains."
+          ],
+          "deep": [
+            "Theory: private risk-bearing.",
+            "Rival view: socialised conditions.",
+            "Test: required return on capital."
+          ]
+        },
+        "North": {
+          "read": [
+            "Principle is institutions shape transaction costs.",
+            "Application is native title process.",
+            "Limit is enforcement."
+          ],
+          "deep": [
+            "Theory: new institutional.",
+            "Rival view: pure politics.",
+            "Test: durability of clearance."
+          ]
+        },
+        "Buchanan": {
+          "read": [
+            "Principle is politicians maximise support.",
+            "Application is dual claims of security and protection.",
+            "Limit is independent court."
+          ],
+          "deep": [
+            "Theory: public choice.",
+            "Rival view: public interest.",
+            "Test: rhetoric versus conditions."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Native title appeal",
+          "url": "https://www.fedcourt.gov.au",
+          "note": "Gomeroi appeal dismissed"
+        },
+        {
+          "label": "Project scale",
+          "url": "https://www.santos.com",
+          "note": "$3.6bn, up to 50% of NSW gas"
+        }
+      ]
+    },
+    "ethos": {
+      "summary": "Duties to traditional owners conflict with consequences for energy users; virtues of reliability and respect are both claimed.",
+      "weights": {
+        "Duties": 0.4,
+        "Consequences": 0.4,
+        "Virtues": 0.2
+      },
+      "positions": {
+        "Duties": [
+          "There is a duty to respect native title processes and to ensure energy supply for households. The court has resolved one conflict; others remain."
+        ],
+        "Consequences": [
+          "If the project proceeds and supplies domestic gas, prices may ease; if conditions fail, heritage and environment bear the cost."
+        ],
+        "Virtues": [
+          "Reliability of energy and respect for prior occupation are both virtues. The decision tests which is embedded in the rules."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Clear competing duties exist, but the story is primarily institutional rather than a pure ethical dilemma."
+      },
+      "takeaway": "The ethical tension is real; the court has not dissolved it.",
+      "rows": {
+        "Duties": {
+          "read": [
+            "Obligation is dual: heritage and supply.",
+            "Conflict is between them.",
+            "Judgement is court resolved one part."
+          ],
+          "deep": [
+            "Justification is legal process.",
+            "Other duty is climate.",
+            "Hard case is future similar projects."
+          ]
+        },
+        "Consequences": {
+          "read": [
+            "Obligation is minimise net harm.",
+            "Conflict is short-term extraction versus long-term price.",
+            "Judgement is uncertain until built."
+          ],
+          "deep": [
+            "Justification is forecast shortfall.",
+            "Other duty is intergenerational.",
+            "Hard case is if prices do not fall."
+          ]
+        },
+        "Virtues": {
+          "read": [
+            "Obligation is embody reliability and respect.",
+            "Conflict is which virtue the rules serve.",
+            "Judgement is incomplete."
+          ],
+          "deep": [
+            "Justification is process followed.",
+            "Other duty is transparency.",
+            "Hard case is weak enforcement."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Court outcome",
+          "url": "https://www.fedcourt.gov.au",
+          "note": "Appeal dismissed"
+        },
+        {
+          "label": "Domestic commitment",
+          "url": "https://www.santos.com",
+          "note": "All gas to domestic market"
+        }
+      ]
+    },
+    "signal": {
+      "summary": "The court event transmits into a clearer regulatory path; exposure remains in remaining approvals and FID.",
+      "nodes": {
+        "Event": "Full Federal Court dismisses Gomeroi appeal",
+        "Transmission": "Path to production leases and other approvals opens",
+        "Exposure": "FID, pipeline licences and market conditions still required"
+      },
+      "positions": {
+        "Event": [
+          "The event is the 10 December dismissal of the appeal against the native title determination."
+        ],
+        "Transmission": [
+          "The decision transmits by removing one legal barrier and clarifying the institutional path."
+        ],
+        "Exposure": [
+          "Residual exposure is the set of remaining regulatory and commercial gates before gas flows."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The story is precisely a signal of reduced legal risk transmitting into a still-conditional development path."
+      },
+      "takeaway": "Track the transmission from court to the next approval; that is where the signal strength will be tested.",
+      "rows": {
+        "Event": {
+          "read": [
+            "Event is court dismissal.",
+            "Transmission starts with clearer path.",
+            "Exposure is remaining gates."
+          ],
+          "deep": [
+            "Mechanism is legal finality.",
+            "Interruption is further appeals or politics.",
+            "Watch is lease grant."
+          ]
+        },
+        "Transmission": {
+          "read": [
+            "Event is past.",
+            "Transmission is institutional clarification.",
+            "Exposure is FID timing."
+          ],
+          "deep": [
+            "Mechanism is reduced uncertainty.",
+            "Interruption is new conditions.",
+            "Watch is Santos announcements."
+          ]
+        },
+        "Exposure": {
+          "read": [
+            "Event and transmission complete for this step.",
+            "Exposure is commercial decision.",
+            "Watch is market and policy."
+          ],
+          "deep": [
+            "Mechanism is option value.",
+            "Interruption is price or policy change.",
+            "Watch is east-coast gas forecasts."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Court date",
+          "url": "https://www.fedcourt.gov.au",
+          "note": "10 December decision"
+        },
+        {
+          "label": "Remaining steps",
+          "url": "https://www.santos.com",
+          "note": "Leases, pipelines, FID still ahead"
+        }
+      ]
+    },
+    "macro": {
+      "summary": "A potential long-term supply addition to the east-coast gas market; near-term macro effect is negligible.",
+      "shifts": {
+        "Demand": 0.0,
+        "Supply": 0.3,
+        "Policy response": 0.1
+      },
+      "positions": {
+        "Demand": [
+          "No immediate demand effect; the project is years from production."
+        ],
+        "Supply": [
+          "If built, it could supply up to half of NSW gas needs and ease forecast shortfalls beyond 2030."
+        ],
+        "Policy response": [
+          "The decision may influence the design of the domestic gas reservation scheme."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Supply potential is real but distant; the macro impact is not the core of today\u2019s story."
+      },
+      "takeaway": "Treat as a long-term supply option, not a near-term macro event.",
+      "rows": {
+        "Demand": {
+          "read": [
+            "Shock is none near term.",
+            "Effect is zero.",
+            "Policy is irrelevant for demand."
+          ],
+          "deep": [
+            "Near term: no change.",
+            "Longer term: possible substitution.",
+            "Trade-off: none yet."
+          ]
+        },
+        "Supply": {
+          "read": [
+            "Shock is potential future addition.",
+            "Effect is lower shortage risk post-2030.",
+            "Policy is reservation design."
+          ],
+          "deep": [
+            "Near term: zero.",
+            "Longer term: up to 50% NSW.",
+            "Trade-off: extraction versus alternatives."
+          ]
+        },
+        "Policy response": {
+          "read": [
+            "Shock is legal clarity.",
+            "Effect is possible scheme adjustment.",
+            "Policy is domestic commitment."
+          ],
+          "deep": [
+            "Near term: rhetoric.",
+            "Longer term: rule design.",
+            "Trade-off: security versus climate."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Supply potential",
+          "url": "https://www.santos.com",
+          "note": "Up to 50% of NSW needs"
+        },
+        {
+          "label": "Shortfall forecasts",
+          "url": "https://www.aemo.com.au",
+          "note": "East-coast beyond 2030"
+        }
+      ]
+    },
+    "geopol": {
+      "summary": "Domestic actors\u2014company, traditional owners, state and federal regulators\u2014negotiate energy security against indigenous and environmental constraints.",
+      "bearings": {
+        "Actors": "Santos, Gomeroi, Federal Court, NSW and federal regulators",
+        "Interests": "Energy supply, heritage protection, investment return",
+        "Constraints": "Native title law, remaining approvals, market conditions"
+      },
+      "positions": {
+        "Actors": [
+          "The key actors are Santos, the Gomeroi appellants, the court, and the regulators who still hold the remaining gates."
+        ],
+        "Interests": [
+          "Santos seeks a return on sunk capital and domestic supply contracts; traditional owners seek protection of country; governments seek both energy security and legal compliance."
+        ],
+        "Constraints": [
+          "Native title legislation, environmental approvals, pipeline licences and the final investment decision constrain the outcome."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The story is a domestic geopolitical bargain over resource development, indigenous rights and energy security."
+      },
+      "takeaway": "Map the actors and the remaining constraints; the court removed one, not all.",
+      "rows": {
+        "Actors": {
+          "read": [
+            "Objective is development or protection.",
+            "Leverage is legal and political.",
+            "Constraint is court finality."
+          ],
+          "deep": [
+            "Strategy is sequential approvals.",
+            "Countermove is further challenge.",
+            "Turning point is lease grant."
+          ]
+        },
+        "Interests": {
+          "read": [
+            "Objective is balanced claims.",
+            "Leverage is conditions.",
+            "Constraint is enforcement."
+          ],
+          "deep": [
+            "Strategy is domestic reservation.",
+            "Countermove is export pressure.",
+            "Turning point is FID."
+          ]
+        },
+        "Constraints": {
+          "read": [
+            "Objective is orderly process.",
+            "Leverage is regulatory gates.",
+            "Constraint is multiple."
+          ],
+          "deep": [
+            "Strategy is clear conditions.",
+            "Countermove is delay.",
+            "Turning point is next approval."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Parties",
+          "url": "https://www.fedcourt.gov.au",
+          "note": "Gomeroi v Santos"
+        },
+        {
+          "label": "Domestic gas",
+          "url": "https://www.santos.com",
+          "note": "All production committed domestic"
+        }
+      ]
+    },
+    "game": {
+      "summary": "Santos and regulators (or traditional owners) face a game over the strength of conditions versus speed of approval.",
+      "players": [
+        {
+          "name": "Santos",
+          "cooperate": "Accept strong heritage and domestic conditions",
+          "defect": "Minimise conditions and accelerate"
+        },
+        {
+          "name": "Regulators / Gomeroi",
+          "cooperate": "Grant clear path with enforceable conditions",
+          "defect": "Impose open-ended delays or blocks"
+        }
+      ],
+      "payoffs": {
+        "Both cooperate": [
+          3,
+          3
+        ],
+        "A acts alone": [
+          2,
+          1
+        ],
+        "B acts alone": [
+          1,
+          2
+        ],
+        "Both defect": [
+          1,
+          1
+        ]
+      },
+      "positions": {
+        "Both cooperate": [
+          "Agreed conditions that are clear and enforceable allow the project to proceed with reduced legal risk."
+        ],
+        "A acts alone": [
+          "Santos pushes for minimal conditions; residual political and legal risk remains high."
+        ],
+        "B acts alone": [
+          "Strong conditions or delays are imposed; the project\u2019s economics worsen."
+        ],
+        "Both defect": [
+          "Prolonged conflict produces neither reliable supply nor protected heritage."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "A cooperation problem exists around conditions, but the immediate fact is the court outcome."
+      },
+      "takeaway": "The court moved the game forward; the next moves are on the remaining conditions.",
+      "rows": {
+        "Both cooperate": {
+          "read": [
+            "Incentive is shared certainty.",
+            "Interaction is negotiated conditions.",
+            "Stability is higher."
+          ],
+          "deep": [
+            "Payoffs are mutual if enforced.",
+            "Deviation is weak monitoring.",
+            "New terms are lease conditions."
+          ]
+        },
+        "A acts alone": {
+          "read": [
+            "Incentive is speed.",
+            "Interaction is unilateral push.",
+            "Stability is low."
+          ],
+          "deep": [
+            "Payoffs favour firm short term.",
+            "Deviation is political cost.",
+            "New terms are tighter rules."
+          ]
+        },
+        "B acts alone": {
+          "read": [
+            "Incentive is protection.",
+            "Interaction is imposed delay.",
+            "Stability is contested."
+          ],
+          "deep": [
+            "Payoffs favour objectors.",
+            "Deviation is investor exit.",
+            "New terms are revised law."
+          ]
+        },
+        "Both defect": {
+          "read": [
+            "Incentive is zero-sum.",
+            "Interaction is conflict.",
+            "Stability is none."
+          ],
+          "deep": [
+            "Payoffs are mutual loss.",
+            "Deviation is court again.",
+            "New terms are stalemate."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Conditions attached",
+          "url": "https://www.santos.com",
+          "note": "Strengthened Aboriginal conditions"
+        },
+        {
+          "label": "Sunk cost",
+          "url": "https://www.santos.com",
+          "note": "More than $1.5bn already spent"
+        }
+      ]
+    },
+    "behav": {
+      "summary": "Availability of past energy shortages and anchoring on previous project delays shape reactions to the court win.",
+      "strength": {
+        "Anchoring": 0.6,
+        "Loss aversion": 0.5,
+        "Herding": 0.4,
+        "Availability": 0.7
+      },
+      "positions": {
+        "Anchoring": [
+          "Observers anchor on years of delay and treat the court win as larger than the remaining steps justify."
+        ],
+        "Loss aversion": [
+          "Fear of future shortages or of heritage loss outweighs the probabilistic nature of both."
+        ],
+        "Herding": [
+          "Commentary clusters around either 'energy security win' or 'indigenous rights loss'."
+        ],
+        "Availability": [
+          "Recent east-coast gas warnings make the supply narrative highly available."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Behavioural framing is present in public reaction but secondary to the institutional facts."
+      },
+      "takeaway": "The court decision will be remembered through the available narratives of shortage or dispossession.",
+      "rows": {
+        "Anchoring": {
+          "read": [
+            "Possible bias is over-weighting the win.",
+            "Evidence is 'path clearer' headlines.",
+            "Alternative is list remaining gates."
+          ],
+          "deep": [
+            "Best case: measured reaction.",
+            "Rival account: genuine progress.",
+            "Test: FID timing versus rhetoric."
+          ]
+        },
+        "Loss aversion": {
+          "read": [
+            "Possible bias is fear of shortage or loss.",
+            "Evidence is dual narratives.",
+            "Alternative is base-rate of project completion."
+          ],
+          "deep": [
+            "Best case: balanced assessment.",
+            "Rival account: real risks.",
+            "Test: price forecasts."
+          ]
+        },
+        "Herding": {
+          "read": [
+            "Possible bias is narrative clustering.",
+            "Evidence is polarised commentary.",
+            "Alternative is technical detail."
+          ],
+          "deep": [
+            "Best case: diverse views.",
+            "Rival account: genuine disagreement.",
+            "Test: specialist versus general media."
+          ]
+        },
+        "Availability": {
+          "read": [
+            "Possible bias is recent shortage warnings.",
+            "Evidence is AEMO forecasts cited.",
+            "Alternative is long-term alternatives."
+          ],
+          "deep": [
+            "Best case: contextualised.",
+            "Rival account: structural shortfall.",
+            "Test: actual versus forecast demand."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Energy forecasts",
+          "url": "https://www.aemo.com.au",
+          "note": "East-coast shortfall warnings"
+        },
+        {
+          "label": "Project history",
+          "url": "https://www.santos.com",
+          "note": "Long approval path"
+        }
+      ]
+    }
+  }
+}

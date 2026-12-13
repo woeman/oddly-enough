@@ -1,0 +1,818 @@
+{
+ "id": "woolworths-ops",
+ "short": "Woolworths Sheets",
+ "tldr": {
+  "line": "Woolworths is ordering Christmas stock on Google Sheets after a second cyber attack emptied shelves and forced farmers to dump produce.",
+  "verdict": "Signal and Behav do the work on the outage cascade; Prism and Spectrum argue who pays; Ethos and Geopol sit quieter.",
+  "lenses": {
+   "spectrum": "Left: workers and shoppers bear the empty shelves. Right: the firm adapts.",
+   "prism": "Hayek sees prices of risk; Marx sees capital's fragility.",
+   "ethos": "Duty to keep the food flowing, or just the consequence of thin systems.",
+   "signal": "A cyber event transmits to shelves, suppliers and insurers within days.",
+   "macro": "A demand shock for groceries and a supply hit for some farmers.",
+   "geopol": "State actors or criminals; the constraint is the firm's own systems.",
+   "game": "Cooperate on security or defect into thin margins.",
+   "behav": "Anchoring on 'digital' makes the spreadsheet feel like failure."
+  }
+ },
+ "frameworks": {
+  "spectrum": {
+   "summary": "All sides see the empty shelves. They split on whether the firm, the state or the shoppers should have prepared better.",
+   "positions": {
+    "Far left": [
+     "The supermarket that feeds the nation is running on a free spreadsheet while workers check chicken temperatures by hand. Owners kept the systems thin; the rest of us get the empty aisle and the dumped lettuce."
+    ],
+    "Centre-left": [
+     "Ordinary households lose time and choice while a listed company recovers. Clearer rules on essential-service resilience would have forced thicker systems before the second attack."
+    ],
+    "Centre": [
+     "The systems failed and the firm adapted with what it had. Hold the shares if you own them, shop around, and wait for the official update before drawing a lesson."
+    ],
+    "Centre-right": [
+     "A private firm found a workaround and kept distribution centres open. Markets price the risk; governments should not rewrite the rule book after every outage."
+    ],
+    "Far right": [
+     "Foreign code and thin Australian systems let criminals shut the food chain. Build local capacity and stop treating critical retail as just another app."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "A corporate outage has clear distributional edges but limited policy levers."
+   },
+   "takeaway": "The ends argue who should have paid for thicker systems; the centre waits for the recovery report.",
+   "rows": {
+    "Far left": {
+     "read": [
+      "Priority is workers and shoppers.",
+      "Public ownership or stronger mandates.",
+      "Shoppers and suppliers pay."
+     ],
+     "deep": [
+      "Systems restored quickly.",
+      "Ignores firm adaptation.",
+      "Higher costs passed on."
+     ],
+     "concept": null
+    },
+    "Centre-left": {
+     "read": [
+      "Households lose time.",
+      "Disclosure and resilience rules.",
+      "Super holders and shoppers."
+     ],
+     "deep": [
+      "Rules prevent next one.",
+      "Rules slow and costly.",
+      "Compliance burden on small."
+     ],
+     "concept": null
+    },
+    "Centre": {
+     "read": [
+      "Weigh the evidence.",
+      "Wait and diversify.",
+      "Both sides roughly equal."
+     ],
+     "deep": [
+      "Recovery without panic.",
+      "Misses systemic risk.",
+      "Status quo continues."
+     ],
+     "concept": null
+    },
+    "Centre-right": {
+     "read": [
+      "Firm adapted fast.",
+      "No new intervention.",
+      "Owners bear share hit."
+     ],
+     "deep": [
+      "Markets handle it.",
+      "Understates household cost.",
+      "Moral hazard if no cost."
+     ],
+     "concept": null
+    },
+    "Far right": {
+     "read": [
+      "Foreign systems failed us.",
+      "Local capacity first.",
+      "The nation pays."
+     ],
+     "deep": [
+      "Stronger local systems.",
+      "Coarsens into blame.",
+      "Higher import costs."
+     ],
+     "concept": null
+    }
+   },
+   "sources": [
+    {
+     "label": "The Guardian on internal systems",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+     "note": "More than 20 systems offline including CCTV and temperature checks."
+    },
+    {
+     "label": "SMH on Google Sheets",
+     "url": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html",
+     "note": "Running ordering and supplier talk on spreadsheets."
+    }
+   ]
+  },
+  "prism": {
+   "summary": "Hayek sees the spreadsheet as a price signal of missing redundancy; Marx sees fictitious claims on a fragile supply chain.",
+   "focus": "Hayek",
+   "positions": {
+    "Smith": [
+     "Specialisation left the chain thin. One firm's outage is another's chance to sell. Competition should fill the shelves if margins allow."
+    ],
+    "Marx": [
+     "The capital that claimed to have digitised grocery is revealed as a claim on systems that can be switched off. Workers and farmers absorb the real loss."
+    ],
+    "Keynes": [
+     "Animal spirits of management cut the resilience budget. Confidence that 'it won't happen twice' is now being tested."
+    ],
+    "Hayek": [
+     "Prices of cyber insurance and share prices are gathering the knowledge that the systems were too thin. No planner needed to discover that."
+    ],
+    "Friedman": [
+     "This is a relative shock to one firm, not a monetary event. Inflation stays the central bank's problem."
+    ],
+    "North": [
+     "The rules on data protection and essential services set the incentives for how much redundancy the firm bought."
+    ],
+    "Buchanan": [
+     "Managers face incentives to cut costs until an outage; shareholders face incentives to demand recovery plans."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "A live test of how prices, incentives and institutions handle a systems failure."
+   },
+   "takeaway": "Hayek and North read the incentives; Marx reads the fragility; Friedman keeps it local.",
+   "cards": {
+    "Smith": {
+     "verdict": "Watch competition",
+     "watch": "Whether rivals fill the shelves",
+     "spar": "Marx"
+    },
+    "Marx": {
+     "verdict": "Told you",
+     "watch": "Who eats the dumped produce cost",
+     "spar": "Hayek"
+    },
+    "Keynes": {
+     "verdict": "Nervous",
+     "watch": "Next resilience budget",
+     "spar": "Hayek"
+    },
+    "Hayek": {
+     "verdict": "Working",
+     "watch": "Insurance and share prices",
+     "spar": "Keynes"
+    },
+    "Friedman": {
+     "verdict": "Not macro",
+     "watch": "CPI not this outage",
+     "spar": "Keynes"
+    },
+    "North": {
+     "verdict": "Rules matter",
+     "watch": "Regulator response",
+     "spar": "Buchanan"
+    },
+    "Buchanan": {
+     "verdict": "Follow incentives",
+     "watch": "Management pay and board",
+     "spar": "North"
+    }
+   },
+   "rows": {
+    "Smith": {
+     "read": [
+      "Specialisation and prices.",
+      "Rivals can fill gaps.",
+      "Mood more than production."
+     ],
+     "deep": [
+      "Competition refills shelves.",
+      "Ignores thin chain risk.",
+      "Margins may not allow."
+     ],
+     "concept": null
+    },
+    "Marx": {
+     "read": [
+      "Claims on future systems.",
+      "Outage questions the claim.",
+      "Worker-owner awkward."
+     ],
+     "deep": [
+      "Fragility exposed.",
+      "Hayek sees price signal.",
+      "Who absorbs the loss."
+     ],
+     "concept": null
+    },
+    "Keynes": {
+     "read": [
+      "Animal spirits cut buffer.",
+      "Second attack after first.",
+      "Explains swings after."
+     ],
+     "deep": [
+      "Confidence restored.",
+      "Hayek asks sorting.",
+      "More pauses possible."
+     ],
+     "concept": null
+    },
+    "Hayek": {
+     "read": [
+      "Prices gather knowledge.",
+      "Shares and insurance reprice.",
+      "Looks like mood too."
+     ],
+     "deep": [
+      "Thinness priced in.",
+      "Keynes calls it mood.",
+      "Official override risk."
+     ],
+     "concept": null
+    },
+    "Friedman": {
+     "read": [
+      "Relative not monetary.",
+      "Local shock only.",
+      "Weak where wages follow."
+     ],
+     "deep": [
+      "CPI unaffected.",
+      "Keynes worries confidence.",
+      "Watch money growth."
+     ],
+     "concept": null
+    },
+    "North": {
+     "read": [
+      "Rules shape choices.",
+      "Data and essential rules set buffer.",
+      "Rules change slowly."
+     ],
+     "deep": [
+      "Better rules next.",
+      "Buchanan asks motives.",
+      "Tightening takes time."
+     ],
+     "concept": null
+    },
+    "Buchanan": {
+     "read": [
+      "Incentives for managers.",
+      "Cut costs until outage.",
+      "Guessing motives weak."
+     ],
+     "deep": [
+      "Pay aligns recovery.",
+      "North looks at rules.",
+      "Incentives shift slow."
+     ],
+     "concept": null
+    }
+   },
+   "sources": [
+    {
+     "label": "Guardian on systems",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+     "note": "Internal systems including inventory and temperature offline."
+    },
+    {
+     "label": "SMH on sheets",
+     "url": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html",
+     "note": "Ordering and supplier communication via spreadsheets."
+    }
+   ]
+  },
+  "ethos": {
+   "summary": "Duties to keep food available clash with the consequences of a thin digital layer and the virtues of quick improvisation.",
+   "positions": {
+    "Duties": [
+     "A firm that feeds millions has a duty to keep the systems that order the food running. Spreadsheets are a breach of that duty."
+    ],
+    "Consequences": [
+     "The workaround kept some stock moving and distribution centres open. The net harm is the empty shelves and dumped produce, not the method."
+    ],
+    "Virtues": [
+     "Staff checking temperatures by hand show practical virtue. The firm that planned only for the happy path showed none."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "Moral weight is real for food supply but the facts are still unfolding."
+   },
+   "takeaway": "Duty demands thicker systems; consequence counts the shelves still stocked; virtue notes the hand-checks.",
+   "rows": {
+    "Duties": {
+     "read": [
+      "Duty to continuous supply.",
+      "Invest in redundancy.",
+      "Firm pays first."
+     ],
+     "deep": [
+      "Systems never fail.",
+      "Scope hard to define.",
+      "Duty becomes open-ended."
+     ],
+     "concept": null
+    },
+    "Consequences": {
+     "read": [
+      "Count actual harm.",
+      "Workaround reduced it.",
+      "Shoppers and farmers."
+     ],
+     "deep": [
+      "Net harm smaller.",
+      "Future risk remains.",
+      "Calculation incomplete."
+     ],
+     "concept": null
+    },
+    "Virtues": {
+     "read": [
+      "Improvisation is virtue.",
+      "Planning failure is vice.",
+      "Staff show character."
+     ],
+     "deep": [
+      "Hand checks work.",
+      "Virtue not scalable.",
+      "Character vs systems."
+     ],
+     "concept": null
+    }
+   },
+   "weights": {
+    "Duties": 0.4,
+    "Consequences": 0.4,
+    "Virtues": 0.2
+   },
+   "sources": [
+    {
+     "label": "Guardian on impact",
+     "url": "https://www.theguardian.com/business/2026/dec/11/woolworths-cyber-attack-impact-elderly-vunerable-australia-hacks",
+     "note": "Vulnerable shoppers and delivery failures."
+    },
+    {
+     "label": "SBS on shortages",
+     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1",
+     "note": "Warnings of gaps in several states."
+    }
+   ]
+  },
+  "signal": {
+   "summary": "The cyber event transmitted quickly to operations, suppliers, shelves and insurers.",
+   "positions": {
+    "Event": [
+     "Second cyber attack took more than 20 systems offline, including inventory and temperature checks."
+    ],
+    "Transmission": [
+     "Google Sheets became the ordering channel; farmers dumped produce; insurers watched business interruption."
+    ],
+    "Exposure": [
+     "Households face thinner shelves; super funds hold the equity; cyber policies face claims."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "A clean cascade from system failure to real-economy effects."
+   },
+   "takeaway": "Event clear, transmission fast, exposure wide across shoppers, farmers and capital.",
+   "rows": {
+    "Event": {
+     "read": [
+      "Second attack this month.",
+      "Systems listed offline.",
+      "Online still shut."
+     ],
+     "deep": [
+      "Contained to firm.",
+      "Attribution unclear.",
+      "Ongoing risk."
+     ],
+     "concept": null
+    },
+    "Transmission": {
+     "read": [
+      "Sheets replace systems.",
+      "Suppliers cancelled.",
+      "Insurers watching."
+     ],
+     "deep": [
+      "Fast workaround.",
+      "Regional hit harder.",
+      "Manual limits."
+     ],
+     "concept": null
+    },
+    "Exposure": {
+     "read": [
+      "Shoppers miss items.",
+      "Farmers dump.",
+      "Equity and cyber cover."
+     ],
+     "deep": [
+      "Christmas peak limited.",
+      "Buffer thinning.",
+      "Claims size unknown."
+     ],
+     "concept": null
+    }
+   },
+   "nodes": {
+    "Event": "Second cyber attack isolates systems",
+    "Transmission": "Ordering, inventory, CCTV, hot-food checks offline",
+    "Exposure": "Shelves empty, farmers turn trucks, vulnerable miss deliveries"
+   },
+   "sources": [
+    {
+     "label": "Guardian exclusive",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+     "note": "Internal documents on 20+ systems including temperature and CCTV."
+    },
+    {
+     "label": "SMH on sheets and shortages",
+     "url": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html",
+     "note": "Spreadsheets for ordering; patchy stock."
+    }
+   ]
+  },
+  "macro": {
+   "summary": "A local supply disruption to grocery and a small demand shift; not a broad macro event.",
+   "positions": {
+    "Demand": [
+     "Households may delay or switch shops; Christmas demand still has to be met somehow."
+    ],
+    "Supply": [
+     "Ordering and some distribution disrupted; farmers lose sales on perishable goods."
+    ],
+    "Policy response": [
+     "No immediate macro lever; any response is regulatory or firm-level."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "Visible but contained; CPI impact likely small."
+   },
+   "takeaway": "Supply hit is real for some produce; policy stays outside the monetary realm.",
+   "rows": {
+    "Demand": {
+     "read": [
+      "Switching and delay.",
+      "Christmas still coming.",
+      "Online refunds."
+     ],
+     "deep": [
+      "Demand resilient.",
+      "Time cost real.",
+      "Not economy-wide."
+     ],
+     "concept": null
+    },
+    "Supply": {
+     "read": [
+      "Ordering broken.",
+      "Dumped produce.",
+      "DCs partly open."
+     ],
+     "deep": [
+      "Recovery fast.",
+      "Perishables hit.",
+      "Not all categories."
+     ],
+     "concept": null
+    },
+    "Policy response": {
+     "read": [
+      "No rate move.",
+      "Possible inquiry.",
+      "Firm first."
+     ],
+     "deep": [
+      "Rules tighten.",
+      "Slow to act.",
+      "Moral hazard risk."
+     ],
+     "concept": null
+    }
+   },
+   "shifts": {
+    "Demand": -0.1,
+    "Supply": -0.6,
+    "Policy response": 0.2
+   },
+   "sources": [
+    {
+     "label": "SBS shortages",
+     "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1",
+     "note": "Gaps in QLD, VIC, SA, NT."
+    },
+    {
+     "label": "SMH curfews",
+     "url": "https://www.smh.com.au/business/companies/how-woolworths-and-rivals-are-racing-to-stock-up-as-shelves-empty-out-20261211-p61luk.html",
+     "note": "Governments considering overnight truck access."
+    }
+   ]
+  },
+  "geopol": {
+   "summary": "Actors are the firm, possible criminal groups and regulators; interests are recovery versus resilience; constraints are the firm's own architecture.",
+   "positions": {
+    "Actors": [
+     "Woolworths management, cyber attackers (unknown), staff, suppliers, regulators."
+    ],
+    "Interests": [
+     "Firm wants systems back and share price stable; shoppers want full shelves; attackers want disruption or data."
+    ],
+    "Constraints": [
+     "Legacy systems, the second attack after a data breach, limited public information."
+    ]
+   },
+   "fit": {
+    "level": "smouldering",
+    "reason": "Attribution unclear; mostly a domestic corporate story."
+   },
+   "takeaway": "Domestic actors dominate; foreign attribution remains unconfirmed.",
+   "rows": {
+    "Actors": {
+     "read": [
+      "Firm and attackers.",
+      "Staff and suppliers.",
+      "Regulators watching."
+     ],
+     "deep": [
+      "Domestic focus.",
+      "Attribution open.",
+      "Wave of attacks."
+     ],
+     "concept": null
+    },
+    "Interests": {
+     "read": [
+      "Recovery vs resilience.",
+      "Shareholders vs shoppers.",
+      "Attackers unknown."
+     ],
+     "deep": [
+      "Aligns long term.",
+      "Short-term cut.",
+      "Trust loss."
+     ],
+     "concept": null
+    },
+    "Constraints": {
+     "read": [
+      "Own systems.",
+      "Second attack.",
+      "Info limited."
+     ],
+     "deep": [
+      "Architecture fixable.",
+      "Christmas timing.",
+      "Public pressure."
+     ],
+     "concept": null
+    }
+   },
+   "bearings": {
+    "Actors": "Criminal groups, possibly others",
+    "Interests": "Data sale, disruption, ransomware",
+    "Constraints": "Attribution, jurisdiction, response time"
+   },
+   "sources": [
+    {
+     "label": "Guardian on wave",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis",
+     "note": "Wave hitting Woolworths and many others."
+    },
+    {
+     "label": "BBC on shutdown",
+     "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+     "note": "No timeline for online return."
+    }
+   ]
+  },
+  "game": {
+   "summary": "Firms face a prisoners' dilemma on cyber spend: cooperate on standards or defect into thinner margins.",
+   "positions": {
+    "Both cooperate": [
+     "Industry and regulators set thicker minimum standards; everyone pays a bit more and outages fall."
+    ],
+    "A acts alone": [
+     "One firm spends heavily on resilience while rivals free-ride on the safety of the sector."
+    ],
+    "B acts alone": [
+     "Rivals spend; this firm cuts and hopes the attackers go elsewhere."
+    ],
+    "Both defect": [
+     "Everyone cuts resilience spend; the wave of attacks continues and shoppers pay."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "Classic under-investment incentive in shared infrastructure risk."
+   },
+   "takeaway": "Defect is privately rational until the outage hits; cooperation needs rules or repeated play.",
+   "rows": {
+    "Both cooperate": {
+     "read": [
+      "Shared standards.",
+      "Everyone pays.",
+      "Outages fall."
+     ],
+     "deep": [
+      "Public good achieved.",
+      "Enforcement hard.",
+      "Free-rider remains."
+     ],
+     "concept": null
+    },
+    "A acts alone": {
+     "read": [
+      "One firm overspends.",
+      "Rivals free-ride.",
+      "Cost disadvantage."
+     ],
+     "deep": [
+      "Reputation gain.",
+      "Hard to sustain.",
+      "Visible today."
+     ],
+     "concept": null
+    },
+    "B acts alone": {
+     "read": [
+      "This firm cuts.",
+      "Others spend.",
+      "Hope attackers leave."
+     ],
+     "deep": [
+      "Short-term save.",
+      "Risk concentrates.",
+      "Second attack."
+     ],
+     "concept": null
+    },
+    "Both defect": {
+     "read": [
+      "All cut spend.",
+      "Wave continues.",
+      "Shoppers pay."
+     ],
+     "deep": [
+      "Observed pattern.",
+      "Insurance rises.",
+      "Trust falls."
+     ],
+     "concept": null
+    }
+   },
+   "players": [
+    {
+     "name": "Woolworths",
+     "cooperate": "Keep sheets accurate and pay promptly",
+     "defect": "Delay payments or ignore supplier constraints"
+    },
+    {
+     "name": "Suppliers",
+     "cooperate": "Accept sheets and deliver",
+     "defect": "Divert stock elsewhere or discard"
+    }
+   ],
+   "payoffs": {
+    "Both cooperate": [
+     3,
+     3
+    ],
+    "A acts alone": [
+     2,
+     1
+    ],
+    "B acts alone": [
+     1,
+     2
+    ],
+    "Both defect": [
+     1,
+     1
+    ]
+   },
+   "sources": [
+    {
+     "label": "Guardian farmers",
+     "url": "https://www.theguardian.com/business/2026/dec/12/woolworths-cyber-attack-impact-farmers-scramble-to-sell-discounted-fresh-produce",
+     "note": "Trucks turned around, produce discarded."
+    },
+    {
+     "label": "SMH sheets",
+     "url": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html",
+     "note": "Ordering via spreadsheets to suppliers."
+    }
+   ]
+  },
+  "behav": {
+   "summary": "Anchoring on seamless digital service makes the spreadsheet feel like collapse; loss aversion hits shoppers harder than the share price.",
+   "positions": {
+    "Anchoring": [
+     "Shoppers anchored on full shelves and one-click orders; the gap feels larger than the actual stock shortfall."
+    ],
+    "Loss aversion": [
+     "Missing items and extra travel hurt more than the equivalent gain from any price cut would help."
+    ],
+    "Herding": [
+     "Other retailers and the public amplify the story; staff and suppliers copy the spreadsheet workaround."
+    ],
+    "Availability": [
+     "Recent high-profile hacks make this outage feel more probable and more severe."
+    ]
+   },
+   "fit": {
+    "level": "blazing",
+    "reason": "The lived experience of empty shelves is pure availability and loss aversion."
+   },
+   "takeaway": "The spreadsheet is memorable because it violates the digital anchor; the economic hit may be smaller.",
+   "rows": {
+    "Anchoring": {
+     "read": [
+      "Digital expectation.",
+      "Sheets feel failure.",
+      "Gap seems large."
+     ],
+     "deep": [
+      "Recovery judged harshly.",
+      "Anchor hard to shift.",
+      "Some stock moved."
+     ],
+     "concept": null
+    },
+    "Loss aversion": {
+     "read": [
+      "Missing hurts more.",
+      "Extra time costly.",
+      "Dumped produce visible."
+     ],
+     "deep": [
+      "Trust loss sticky.",
+      "Gains less salient.",
+      "Shoppers notice gaps."
+     ],
+     "concept": null
+    },
+    "Herding": {
+     "read": [
+      "Story amplifies.",
+      "Workaround copies.",
+      "Other firms hit."
+     ],
+     "deep": [
+      "Media focus.",
+      "Supplier panic.",
+      "Wave this month."
+     ],
+     "concept": null
+    },
+    "Availability": {
+     "read": [
+      "Recent hacks salient.",
+      "Feels more likely.",
+      "Severity overstated."
+     ],
+     "deep": [
+      "Memory lasts.",
+      "Multiple firms.",
+      "Christmas timing."
+     ],
+     "concept": null
+    }
+   },
+   "strength": {
+    "Anchoring": 0.7,
+    "Loss aversion": 0.8,
+    "Herding": 0.6,
+    "Availability": 0.75
+   },
+   "sources": [
+    {
+     "label": "Guardian vulnerable",
+     "url": "https://www.theguardian.com/business/2026/dec/11/woolworths-cyber-attack-impact-elderly-vunerable-australia-hacks",
+     "note": "Emotional and practical hit on vulnerable shoppers."
+    },
+    {
+     "label": "SMH empty shelves",
+     "url": "https://www.smh.com.au/business/companies/how-woolworths-and-rivals-are-racing-to-stock-up-as-shelves-empty-out-20261211-p61luk.html",
+     "note": "Visible empty shelves driving the narrative."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-13",
+  "page": {
+    "title": "Markets & The Record",
+    "shortTitle": "Markets & Record",
+    "blurb": "The numbers, with their times; the sources, with their dates; and the Crown’s confession of everything it could not stand up.",
+    "front": {
+      "lead": {
+        "ref": "p3-the-closing-bell",
+        "kicker": "Markets · Friday 11 December",
+        "headline": "The Closing Bell",
+        "deck": "The Nasdaq gained 1.09% on Friday but the week was red. In Sydney the ASX 200 lost 3.13% over the week after MYEFO and the cyber list."
+      },
+      "record": {
+        "ref": "p3-the-crowns-confessional",
+        "kicker": "The Record",
+        "headline": "The Crown’s Confessional",
+        "teaser": "What we left out: exact live weekend quotes and some second-hand claims."
+      },
+      "dates": [
+        [
+          "9 Feb 2027",
+          "RBA cash rate decision"
+        ],
+        [
+          "26–27 Jan 2027",
+          "US Federal Reserve meeting"
+        ],
+        [
+          "1 Jan 2027",
+          "Reinsurance renewals"
+        ]
+      ],
+      "elsewhere": [
+        {
+          "ref": "p3-the-nightcap",
+          "kicker": "The Nightcap",
+          "headline": "The week in five lines",
+          "teaser": "The Crown goes over the week once the bell has rung."
+        }
+      ],
+      "elsewhereTitle": "After the bell",
+      "also": [
+        "p3-s-p-500",
+        "p3-sources"
+      ],
+      "alsoTitle": "Also on this page",
+      "alsoNames": {
+        "p3-s-p-500": "The market board and rate decisions",
+        "p3-sources": "Sources · the reading list"
+      },
+      "prices": [
+        "S&P 500",
+        "ASX 200",
+        "Brent crude",
+        "AUD/USD"
+      ]
+    },
+    "blocks": [
+      {
+        "t": "h2",
+        "ref": "p3-the-closing-bell",
+        "x": "The Closing Bell <span class=\"sample\">· every price is real, with the time it was taken</span>"
+      },
+      {
+        "t": "art",
+        "id": "cedent-13-closing-bell",
+        "size": "800x800",
+        "scene": "A crown rings a large brass bell at dusk above a falling chart.",
+        "x": "The bell rings. The week does not.",
+        "alt": "A crown rings a large brass bell at dusk."
+      },
+      {
+        "t": "table",
+        "rows": [
+          [
+            "Instrument",
+            "Last",
+            "Change",
+            "%"
+          ],
+          [
+            "US equities · close Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+          ],
+          [
+            "S&P 500",
+            "7,066.17",
+            "+19.60",
+            "+0.28%"
+          ],
+          [
+            "Dow Jones",
+            "48,993.88",
+            "−154.71",
+            "−0.31%"
+          ],
+          [
+            "Nasdaq Composite",
+            "23,587.96",
+            "+253.62",
+            "+1.09%"
+          ],
+          [
+            "Week to Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+          ],
+          [
+            "S&P 500 · Nasdaq · Dow",
+            "·",
+            "·",
+            "−3.16% · −2.48% · −3.48%"
+          ],
+          [
+            "Oil · settle Fri 11 Dec (US) <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+          ],
+          [
+            "Brent (Feb), US$/bbl",
+            "84.77",
+            "−5.41",
+            "−6.0%"
+          ],
+          [
+            "WTI (Jan), US$/bbl",
+            "77.20",
+            "−4.71",
+            "−5.75%"
+          ],
+          [
+            "Australia · close Fri 11 Dec <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+          ],
+          [
+            "S&P/ASX 200",
+            "8,874.80",
+            "−221.7",
+            "−2.44% · −3.13% week"
+          ],
+          [
+            "Australian dollar · RBA 4pm approx <span title=\"Real figure, sourced\" class=\"real\">●</span>"
+          ],
+          [
+            "AUD/USD",
+            "0.6494",
+            "−0.0097",
+            "−1.5%"
+          ]
+        ]
+      },
+      {
+        "t": "note",
+        "x": "<b>Sources</b> Multiple market reports including STL.News, EnergyNow, Swingfolio, ABC, AFR. ● marks real figures with times."
+      },
+      {
+        "t": "h2",
+        "ref": "p3-s-p-500",
+        "x": "S&P 500 ●"
+      },
+      {
+        "t": "s",
+        "x": "7,066.17 ▲0.28%"
+      },
+      {
+        "t": "p",
+        "x": "Closed Friday 11 December (US) up 0.28% after Thursday’s sell-off. Weekly loss about 3.16%. Source: market closes."
+      },
+      {
+        "t": "h2",
+        "x": "Nasdaq ●"
+      },
+      {
+        "t": "s",
+        "x": "23,587.96 ▲1.09%"
+      },
+      {
+        "t": "p",
+        "x": "Friday rebound +1.09%, week still −2.48%. Chips recovered. Source: closes."
+      },
+      {
+        "t": "h2",
+        "x": "Dow ●"
+      },
+      {
+        "t": "s",
+        "x": "48,993.88 ▼0.31%"
+      },
+      {
+        "t": "p",
+        "x": "Friday −0.31%, week −3.48%. Source: closes."
+      },
+      {
+        "t": "h2",
+        "x": "ASX 200 ●"
+      },
+      {
+        "t": "s",
+        "x": "8,874.80 ▼2.44%"
+      },
+      {
+        "t": "p",
+        "x": "Sydney close Friday 11 December −2.44%, week −3.13%. MYEFO and Wall Street. Source: market reports."
+      },
+      {
+        "t": "h2",
+        "x": "Brent crude ●"
+      },
+      {
+        "t": "s",
+        "x": "84.77 ▼6.0%"
+      },
+      {
+        "t": "p",
+        "x": "Settled Friday 11 December (US) at 84.77, down sharply on Iran war powers vote and Netanyahu ouster. Source: EnergyNow, market reports."
+      },
+      {
+        "t": "h2",
+        "x": "AUD/USD ●"
+      },
+      {
+        "t": "s",
+        "x": "0.6494 ▼1.5%"
+      },
+      {
+        "t": "p",
+        "x": "Around RBA 4pm Friday, down 1.5%. Source: market reports."
+      },
+      {
+        "t": "note",
+        "x": "The Royal Gazette of Rate Decisions"
+      },
+      {
+        "t": "table",
+        "rows": [
+          [
+            "Court",
+            "Rate",
+            "Decree"
+          ],
+          [
+            "RBA",
+            "●4.85%",
+            "Held 8 December 2026. Next 9 February 2027."
+          ],
+          [
+            "Fed",
+            "●4.00–4.25%",
+            "Raised 9 December 2026. Next 26–27 January 2027."
+          ]
+        ]
+      },
+      {
+        "t": "note",
+        "x": "<b>Sources</b> RBA and Federal Reserve statements."
+      },
+      {
+        "t": "h2",
+        "ref": "p3-sources",
+        "x": "Sources · the Crown's reading list, opened this morning"
+      },
+      {
+        "t": "art",
+        "id": "cedent-13-sources",
+        "size": "800x800",
+        "scene": "A pile of newspapers with a crown on top.",
+        "x": "The reading list.",
+        "alt": "A pile of newspapers with a crown on top."
+      },
+      {
+        "t": "li",
+        "x": "ABC News · <a href='https://www.abc.net.au/news/business'>Business</a> · 13 Dec"
+      },
+      {
+        "t": "li",
+        "x": "AFR · ASX poised · 13 Dec"
+      },
+      {
+        "t": "p",
+        "x": "● marks a real figure; each carries its as-at time."
+      },
+      {
+        "t": "h3",
+        "ref": "p3-the-crowns-confessional",
+        "x": "The Crown’s Confessional · what we could not confirm"
+      },
+      {
+        "t": "li",
+        "x": "Exact weekend live quotes left out; markets closed."
+      },
+      {
+        "t": "li",
+        "x": "Some cyber impact figures are company estimates."
+      },
+      {
+        "t": "li",
+        "x": "Coming next (AEDT): RBA 9 February 2027; Fed late January."
+      },
+      {
+        "t": "h4",
+        "ref": "p3-the-nightcap",
+        "x": "The Nightcap · invented"
+      },
+      {
+        "t": "p",
+        "x": "The Crown sits with the week’s figures after the bell."
+      },
+      {
+        "t": "art",
+        "id": "cedent-13-nightcap",
+        "size": "800x800",
+        "scene": "A crown with a nightcap on a ledger.",
+        "x": "After the bell.",
+        "alt": "A crown with a nightcap."
+      },
+      {
+        "t": "h5",
+        "x": "The week in five lines"
+      },
+      {
+        "t": "li",
+        "x": "ASX −3.13% for the week. — invented"
+      },
+      {
+        "t": "li",
+        "x": "Oil fell hard on Friday. — invented"
+      },
+      {
+        "t": "li",
+        "x": "Cyber list keeps growing. — invented"
+      },
+      {
+        "t": "li",
+        "x": "MYEFO inflation path higher. — invented"
+      },
+      {
+        "t": "li",
+        "x": "RBA holds at 4.85%. — invented"
+      },
+      {
+        "t": "p",
+        "x": "The Crown notes that risk was handed on, as usual."
+      },
+      {
+        "t": "h5",
+        "x": "What the Crown will watch"
+      },
+      {
+        "t": "p",
+        "x": "Next RBA 9 February, Fed late January, and the 1 January renewals."
+      },
+      {
+        "t": "p",
+        "x": "Signed, the Crown."
+      },
+      {
+        "t": "art",
+        "id": "cedent-13-colophon",
+        "size": "800x800",
+        "scene": "A small crown on a book.",
+        "x": "How it was made.",
+        "alt": "A small crown on a book."
+      },
+      {
+        "t": "colophon",
+        "x": "<h2>The Colophon <span>how this edition was made</span></h2><p>Written for pitiful subjects from the sources listed. Figures checked where possible.</p><p>Invented material is labelled. Pictures are invented scenes.</p><p>Edition in numbers: three pages, five main stories.</p><dl><div><dt>Cash rate</dt><dd>4.85% held, restrictive for a time.</dd></div><div><dt>MYEFO</dt><dd>Mid-year update with higher inflation path.</dd></div></dl><p>Written with AI from the sources listed. Not financial advice.</p>"
+      }
+    ]
+  }
+}

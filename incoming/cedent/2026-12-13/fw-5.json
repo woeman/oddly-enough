@@ -1,0 +1,786 @@
+{
+  "id": "david-jones",
+  "short": "David Jones",
+  "tldr": {
+    "line": "David Jones in administration closes stores and reports cyber access to customer names, emails, addresses, DOB and purchase history.",
+    "verdict": "Signal and Ethos go to the heart of the data exposure during closures; others useful.",
+    "lenses": {
+      "spectrum": "Left: workers and customers lose. Right: necessary exit. Centre: process running.",
+      "prism": "North on administration rules, Hayek on residual value, Friedman on private risk.",
+      "ethos": "Duties to staff and customers versus orderly realisation for creditors.",
+      "signal": "Closures and 11 December access transmit into jobs and data exposure.",
+      "macro": "Firm-specific failure; negligible aggregate effect beyond local jobs.",
+      "geopol": "Domestic retail and privacy rules; no external dimension.",
+      "game": "Receivers and buyers coordinate or defect on residual brand value.",
+      "behav": "Anchoring on brand history and loss aversion on exposed personal data."
+    }
+  },
+  "frameworks": {
+    "spectrum": {
+      "summary": "All accept the closures and the breach. They split on responsibility for customer data during administration.",
+      "positions": {
+        "Far left": [
+          "An iconic retailer that entered voluntary administration on 5 November is now closing 19 of its 38 stores while a cyber incident on 11 December has already exposed customer names, emails, addresses, dates of birth and purchase history. The 1,600 workers facing redundancy and the households whose data is compromised bear the cost; creditors and the estate are protected first."
+        ],
+        "Centre-left": [
+          "Workers will lose jobs before Christmas as 19 of 38 stores close, and customers whose names, emails, addresses, dates of birth and purchase history were accessed on 11 December must now protect themselves. Clear redundancy terms and rapid, complete notification are the minimum required while the firm remains in administration since 5 November."
+        ],
+        "Centre": [
+          "David Jones entered voluntary administration on 5 November. Receivers have confirmed that 19 of 38 stores will close, with final trade dates running through December and early January. On 11 December a customer system was accessed, exposing names, emails, addresses, dates of birth and purchase history, though no card details were stored there. The process continues; a buyer for the remaining stores is still being sought."
+        ],
+        "Centre-right": [
+          "An unviable department-store model that has been in administration since 5 November is exiting in an orderly way. Nineteen of 38 stores are closing. The separate cyber incident on 11 December that accessed names, emails, addresses, dates of birth and purchase history (no card details) is an operational matter the receivers must manage alongside the realisation of the estate."
+        ],
+        "Far right": [
+          "The market has decided. A 188-year-old retailer in administration since 5 November is closing 19 of 38 stores. The cyber access on 11 December to names, emails, addresses, dates of birth and purchase history is regrettable but does not change the fact that an inefficient model is finally being wound down."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Political framing exists but the core is the dual hit of closures and breach."
+      },
+      "takeaway": "The ends argue who failed; the centre notes both doors and data are closing.",
+      "rows": {
+        "Far left": {
+          "read": [
+            "Customers exposed twice.",
+            "Admin leaves vulnerable.",
+            "Data and stores lost."
+          ],
+          "deep": [
+            "Best case: stronger data rules.",
+            "Objection: business already failed.",
+            "Side effect: higher retail costs."
+          ]
+        },
+        "Centre-left": {
+          "read": [
+            "Closures hurt staff.",
+            "Breach adds risk.",
+            "Better management needed."
+          ],
+          "deep": [
+            "Best case: customer support.",
+            "Objection: timing unavoidable.",
+            "Side effect: further job losses."
+          ]
+        },
+        "Centre": {
+          "read": [
+            "19 stores closing.",
+            "Data accessed 11 Dec.",
+            "No card details."
+          ],
+          "deep": [
+            "Best case: contained breach.",
+            "Objection: purchase history useful.",
+            "Side effect: trust loss."
+          ]
+        },
+        "Centre-right": {
+          "read": [
+            "Exit necessary.",
+            "Data one more cost.",
+            "Market sorting."
+          ],
+          "deep": [
+            "Best case: clean wind-down.",
+            "Objection: customer harm.",
+            "Side effect: sector caution."
+          ]
+        },
+        "Far right": {
+          "read": [
+            "PE risks shown.",
+            "Customers self-protect.",
+            "Admin reveals failure."
+          ],
+          "deep": [
+            "Best case: faster exit.",
+            "Objection: data duty remains.",
+            "Side effect: lower loyalty."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters on breach",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Customer data accessed; no card details."
+        },
+        {
+          "label": "West Australian",
+          "url": "https://thewest.com.au/business/retail/david-jones-reveals-it-has-also-fallen-victim-to-cyber-attack-c-23288119",
+          "note": "In administration; stores closing."
+        }
+      ]
+    },
+    "prism": {
+      "summary": "Administration institutions and data protection rules are tested by simultaneous store closures and a customer-system breach.",
+      "focus": "North",
+      "positions": {
+        "Smith": [
+          "Specialisation has moved on from the classic department-store form. With the firm in administration since 5 November and 19 of 38 stores now closing, the residual demand is better met elsewhere. The 11 December access to names, emails, addresses, dates of birth and purchase history simply adds an operational cost to an already unviable model."
+        ],
+        "Marx": [
+          "The closures of 19 of 38 stores and the exposure of customer names, emails, addresses, dates of birth and purchase history on 11 December represent the final extraction of value from both labour and customer relationships. Administration since 5 November protects the claims of capital while workers and data subjects absorb the loss."
+        ],
+        "Keynes": [
+          "Uncertainty about whether any buyer will emerge for the remaining stores, combined with the unknown scale of the 11 December data access (names, emails, addresses, dates of birth and purchase history, no card details), can freeze whatever residual brand value still exists. The firm has been in administration since 5 November."
+        ],
+        "Hayek": [
+          "No single receiver or regulator possesses all the local knowledge of which of the remaining stores still have a viable market or how customers will react to the exposure of their names, emails, addresses, dates of birth and purchase history on 11 December. The administration that began on 5 November cannot centralise that dispersed information."
+        ],
+        "Friedman": [
+          "The commercial risk of the failed model sits with the owners and creditors. The firm entered administration on 5 November; 19 of 38 stores are closing. The separate cyber access on 11 December to customer names, emails, addresses, dates of birth and purchase history (no card details) is an operational failure whose cost should not be shifted onto others."
+        ],
+        "North": [
+          "The formal rules of voluntary administration (entered 5 November) and of notifiable data breaches determine how the dual failure is resolved. Nineteen of 38 stores are closing and the 11 December access exposed names, emails, addresses, dates of birth and purchase history. Those rules, not political concern, set the order of claims and the notification timetable."
+        ],
+        "Buchanan": [
+          "Politicians can express sympathy for the workers losing jobs as 19 of 38 stores close and for the customers whose names, emails, addresses, dates of birth and purchase history were accessed on 11 December, while leaving the actual realisation of assets to the receivers who have been in control since 5 November."
+        ]
+      },
+      "cards": {
+        "Smith": {
+          "verdict": "Exit reallocates",
+          "watch": "Resource move",
+          "spar": "Marx"
+        },
+        "Marx": {
+          "verdict": "Extraction leaves losses",
+          "watch": "Staff and data",
+          "spar": "Hayek"
+        },
+        "Keynes": {
+          "verdict": "Uncertainty rises",
+          "watch": "Demand soft",
+          "spar": "Friedman"
+        },
+        "Hayek": {
+          "verdict": "Local knowledge limited",
+          "watch": "Customer impact",
+          "spar": "North"
+        },
+        "Friedman": {
+          "verdict": "Rules enable process",
+          "watch": "Insolvency path",
+          "spar": "Keynes"
+        },
+        "North": {
+          "verdict": "Institutions strained",
+          "watch": "Admin and privacy",
+          "spar": "Buchanan"
+        },
+        "Buchanan": {
+          "verdict": "Creditor incentives",
+          "watch": "Data priority",
+          "spar": "Smith"
+        }
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Institutional strain is real but the immediate story is the data exposure and closures."
+      },
+      "takeaway": "North and Buchanan differ on whether administration incentives protect customer data.",
+      "rows": {
+        "Smith": {
+          "read": [
+            "Exit reallocates.",
+            "Private cost.",
+            "Market works."
+          ],
+          "deep": [
+            "Theory: reallocation.",
+            "Rival view: Marx sees extraction.",
+            "Test: do resources move cleanly?"
+          ]
+        },
+        "Marx": {
+          "read": [
+            "PE leaves losses.",
+            "Workers and customers.",
+            "Extraction complete."
+          ],
+          "deep": [
+            "Theory: surplus extraction.",
+            "Rival view: Hayek on knowledge.",
+            "Test: do staff and data suffer?"
+          ]
+        },
+        "Keynes": {
+          "read": [
+            "Demand soft.",
+            "Uncertainty added.",
+            "Closures hurt."
+          ],
+          "deep": [
+            "Theory: effective demand.",
+            "Rival view: Friedman on rules.",
+            "Test: does retail spending fall further?"
+          ]
+        },
+        "Hayek": {
+          "read": [
+            "Admins lack local knowledge.",
+            "Customer impacts scattered.",
+            "Central limits."
+          ],
+          "deep": [
+            "Theory: knowledge problem.",
+            "Rival view: North trusts institutions.",
+            "Test: do local effects surprise?"
+          ]
+        },
+        "Friedman": {
+          "read": [
+            "Rules clear the path.",
+            "Insolvency runs.",
+            "Data rules apply."
+          ],
+          "deep": [
+            "Theory: rule of law.",
+            "Rival view: Keynes on uncertainty.",
+            "Test: is process orderly?"
+          ]
+        },
+        "North": {
+          "read": [
+            "Institutions strained.",
+            "Admin and privacy.",
+            "Credibility tested."
+          ],
+          "deep": [
+            "Theory: institutional path.",
+            "Rival view: Buchanan on incentives.",
+            "Test: do data duties hold?"
+          ]
+        },
+        "Buchanan": {
+          "read": [
+            "Creditor incentives.",
+            "Data secondary.",
+            "Costs externalised."
+          ],
+          "deep": [
+            "Theory: public choice.",
+            "Rival view: Smith trusts market.",
+            "Test: is data prioritised?"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "iTnews",
+          "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
+          "note": "Breach details and admin context."
+        },
+        {
+          "label": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/david-jones-hit-by-hackers-as-troubled-australian-department-store-chain-seeks-buyer",
+          "note": "Seeking buyer; debts and closures."
+        }
+      ]
+    },
+    "ethos": {
+      "summary": "Duty to protect customer data conflicts with the consequences of rapid store closures during administration.",
+      "weights": {
+        "Duties": 0.45,
+        "Consequences": 0.4,
+        "Virtues": 0.15
+      },
+      "positions": {
+        "Duties": [
+          "There is a clear duty to give workers proper notice as 19 of 38 stores close and to notify customers promptly that their names, emails, addresses, dates of birth and purchase history were accessed on 11 December. At the same time the receivers, in control since 5 November, operate under statutory duties to maximise the estate for creditors."
+        ],
+        "Consequences": [
+          "An orderly wind-down of the stores may preserve more value than a disorderly collapse, yet the 11 December exposure of customer names, emails, addresses, dates of birth and purchase history (no card details) adds a separate harm whose full scale and cost are still unknown. The firm has been in administration since 5 November."
+        ],
+        "Virtues": [
+          "Honesty about the closing dates for 19 of 38 stores and about the precise data accessed on 11 December is the relevant virtue. Nostalgia for the 188-year-old brand does not override the facts of administration since 5 November or the need to inform affected customers."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The simultaneous store closures and customer-data access create a clear conflict of duties and consequences."
+      },
+      "takeaway": "The hard case is whether data security ranks above creditor recovery in administration.",
+      "rows": {
+        "Duties": {
+          "read": [
+            "Obligation is to give clear notice to workers and full notification to customers.",
+            "Conflict is between those duties and the priority of creditor claims.",
+            "Judgement is that the statutory process is already under way."
+          ],
+          "deep": [
+            "Justification rests on the Corporations Act and the Notifiable Data Breaches scheme.",
+            "Other duty is fairness to long-serving staff facing Christmas redundancy.",
+            "Hard case is the timing of closures so close to the holiday period."
+          ]
+        },
+        "Consequences": {
+          "read": [
+            "Obligation is to minimise the net harm from the dual failure.",
+            "Conflict is between speed of realisation and support for affected people.",
+            "Judgement remains uncertain until the scale of the data access is known."
+          ],
+          "deep": [
+            "Justification is maximising recovery for the estate under administration.",
+            "Other duty is protecting customers whose personal data was exposed.",
+            "Hard case is the risk of subsequent class actions adding further cost."
+          ]
+        },
+        "Virtues": {
+          "read": [
+            "Obligation is honesty about both the store closures and the data breach.",
+            "Conflict is between brand narrative and the plain facts of failure.",
+            "Judgement is that transparency has so far been incomplete."
+          ],
+          "deep": [
+            "Justification is the public interest in accurate information.",
+            "Other duty is respect for the customers and employees affected.",
+            "Hard case is residual customer loyalty that may not survive the news."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Data accessed and precautions."
+        },
+        {
+          "label": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+          "note": "Admin timing and cyber wave."
+        }
+      ]
+    },
+    "signal": {
+      "summary": "The cyber incident is the event that transmits customer data exposure while stores are already closing.",
+      "nodes": {
+        "Event": "Unauthorised access to customer information system 11 December",
+        "Transmission": "Names, emails, addresses, DOB and purchase history exposed",
+        "Exposure": "Loyalty customers and remaining store staff"
+      },
+      "positions": {
+        "Event": [
+          "The events are the confirmation that 19 of 38 stores will close with final trade dates through December and January, and the report that a customer system was accessed on 11 December, exposing names, emails, addresses, dates of birth and purchase history (no card details). The firm has been in administration since 5 November."
+        ],
+        "Transmission": [
+          "The decisions transmit through redundancy notices issued to approximately 1,600 workers, through the published schedules of final trade dates for the 19 stores that are closing, and through the mandatory customer-notification process required after the 11 December access to names, emails, addresses, dates of birth and purchase history. Administration has been in place since 5 November."
+        ],
+        "Exposure": [
+          "Residual exposure lies in the commercial fate of the stores that are not among the 19 scheduled to close, in the ongoing search for a buyer, in the still-unfolding scale of the customer data accessed on 11 December, and in any litigation that may follow. The company has been in voluntary administration since 5 November."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The data exposure is the precise signal that lands on customers already losing stores."
+      },
+      "takeaway": "The signal is the breach; the exposure is personal data in an exiting retailer.",
+      "rows": {
+        "Event": {
+          "read": [
+            "Event is the dual announcement of store closures and the cyber access.",
+            "Transmission begins with redundancy notices and customer notification.",
+            "Exposure is the remaining uncertainty over surviving stores and data scale."
+          ],
+          "deep": [
+            "Mechanism is the legal power of the receivers under administration.",
+            "Interruption could come from a credible buyer emerging quickly.",
+            "Watch is the next formal update from the receivers."
+          ]
+        },
+        "Transmission": {
+          "read": [
+            "Event is already public.",
+            "Transmission occurs through statutory notices and closure timetables.",
+            "Exposure includes the still-unknown full extent of the data accessed."
+          ],
+          "deep": [
+            "Mechanism is the operation of administration and privacy law.",
+            "Interruption could arise from litigation that slows the process.",
+            "Watch is the completeness and speed of customer notifications."
+          ]
+        },
+        "Exposure": {
+          "read": [
+            "Events and initial transmission are under way.",
+            "Exposure centres on residual brand value and the data-breach consequences.",
+            "Watch points are any buyer interest and possible class-action filings."
+          ],
+          "deep": [
+            "Mechanism is the option value still attached to the remaining stores.",
+            "Interruption could be further revelations about the scope of the access.",
+            "Watch is actual trading performance at the stores that stay open."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Exact data types accessed."
+        },
+        {
+          "label": "iTnews",
+          "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
+          "note": "System and precautions."
+        }
+      ]
+    },
+    "macro": {
+      "summary": "Retail under pressure from soft demand; administration and cyber add costs and uncertainty.",
+      "shifts": {
+        "Demand": -0.3,
+        "Supply": -0.2,
+        "Policy response": 0.1
+      },
+      "positions": {
+        "Demand": [
+          "There is no material aggregate demand effect. The closure of 19 of 38 stores reflects weakness that already existed in the department-store segment; the 11 December data access and the administration that began on 5 November are firm-specific."
+        ],
+        "Supply": [
+          "The immediate supply effect is a modest reduction in department-store floor space as 19 of 38 stores close. Other retailers are expected to absorb the residual demand. The cyber incident on 11 December does not alter the physical supply picture."
+        ],
+        "Policy response": [
+          "No macroeconomic policy response is indicated. The events sit inside existing insolvency law (administration since 5 November) and the Notifiable Data Breaches scheme that covers the 11 December access to names, emails, addresses, dates of birth and purchase history."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Sector pressure is background; the story is the specific closures and breach."
+      },
+      "takeaway": "Demand is soft; the supply shock is the dual hit of exits and data costs.",
+      "rows": {
+        "Demand": {
+          "read": [
+            "Shock to aggregate demand is negligible.",
+            "Effect is confined to the local retail labour market.",
+            "Policy response at the macro level is not required."
+          ],
+          "deep": [
+            "Near term there is no measurable change in national consumption.",
+            "Longer term the department-store segment continues its structural decline.",
+            "Trade-off between inflation and activity is unaffected by this single firm."
+          ]
+        },
+        "Supply": {
+          "read": [
+            "Shock is a small reduction in specialised retail floor space.",
+            "Effect is readily absorbed by competing formats.",
+            "Policy response remains irrelevant in the short term."
+          ],
+          "deep": [
+            "Near term the impact on total retail supply is minor.",
+            "Longer term further consolidation in the segment is likely.",
+            "Trade-off is none at the macroeconomic level."
+          ]
+        },
+        "Policy response": {
+          "read": [
+            "Shock does not call for new macro policy.",
+            "Effect is handled entirely by existing legal frameworks.",
+            "Policy settings on rates and fiscal stance are unchanged."
+          ],
+          "deep": [
+            "Near term there is no adjustment to monetary or fiscal policy.",
+            "Longer term privacy or insolvency rules may be reviewed separately.",
+            "Trade-off between growth and inflation is not engaged by this case."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "West Australian",
+          "url": "https://thewest.com.au/business/retail/david-jones-reveals-it-has-also-fallen-victim-to-cyber-attack-c-23288119",
+          "note": "Admin and closures."
+        },
+        {
+          "label": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/david-jones-hit-by-hackers-as-troubled-australian-department-store-chain-seeks-buyer",
+          "note": "Debts and buyer search."
+        }
+      ]
+    },
+    "geopol": {
+      "summary": "Domestic actors in administration and a cyber wave; limited external dimension.",
+      "bearings": {
+        "Actors": "David Jones administrators, customers, cyber actors",
+        "Interests": "Creditor recovery versus customer data",
+        "Constraints": "Insolvency rules and cyber containment"
+      },
+      "positions": {
+        "Actors": [
+          "The key actors are the receivers appointed after the firm entered administration on 5 November, the approximately 1,600 workers affected by the closure of 19 of 38 stores, the customers whose names, emails, addresses, dates of birth and purchase history were accessed on 11 December, any prospective buyer, and the regulators overseeing notification."
+        ],
+        "Interests": [
+          "Receivers seek to maximise the estate; workers seek fair redundancy as stores close; customers seek security for the personal data accessed on 11 December; a potential buyer seeks residual brand value at a discount. These interests have been in tension since administration began on 5 November."
+        ],
+        "Constraints": [
+          "The Corporations Act provisions that govern voluntary administration (entered on 5 November), the Notifiable Data Breaches scheme that applies to the customer information accessed on 11 December, and the limited number of potential buyers for the remaining department-store assets together constrain the range of possible outcomes."
+        ]
+      },
+      "fit": {
+        "level": "frosted",
+        "reason": "Primarily domestic retail and cyber; little geopolitical leverage."
+      },
+      "takeaway": "The actors are local; the constraint is the administration process.",
+      "rows": {
+        "Actors": {
+          "read": [
+            "Objective is either rapid realisation or protection of residual value and people.",
+            "Leverage lies in the legal priority rules of administration.",
+            "Constraint is the statute that has governed the process since 5 November."
+          ],
+          "deep": [
+            "Strategy is the sequential closure of 19 of 38 stores.",
+            "Countermove would be a credible bid for the surviving stores.",
+            "Turning point is either a sale agreement or final closure of the last sites."
+          ]
+        },
+        "Interests": {
+          "read": [
+            "Objective is the balancing of competing claims on a shrinking estate.",
+            "Leverage is information about the true scale of the data access.",
+            "Constraint is the statutory order of priority among creditors and others."
+          ],
+          "deep": [
+            "Strategy centres on timely and complete customer notification.",
+            "Countermove could be class-action litigation by affected customers.",
+            "Turning point is public disclosure of the full extent of the 11 December access."
+          ]
+        },
+        "Constraints": {
+          "read": [
+            "Objective is an orderly process under existing law.",
+            "Leverage is the residual assets still held by the company.",
+            "Constraint is the combination of insolvency and privacy rules."
+          ],
+          "deep": [
+            "Strategy is a clear public timetable for the remaining closures.",
+            "Countermove is any attempt to delay or reopen decided matters.",
+            "Turning point is the next report by the receivers or any court direction."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+          "note": "Admin since 5 November."
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Breach announcement."
+        }
+      ]
+    },
+    "game": {
+      "summary": "Administrators, customers and attackers face a game of containment versus exploitation during wind-down.",
+      "players": [
+        {
+          "name": "Administrators",
+          "cooperate": "Secure data and notify fully",
+          "defect": "Prioritise creditors over data"
+        },
+        {
+          "name": "Customers",
+          "cooperate": "Reset passwords and monitor",
+          "defect": "Ignore notices or share more"
+        }
+      ],
+      "payoffs": {
+        "Both cooperate": [
+          3,
+          3
+        ],
+        "A acts alone": [
+          2,
+          1
+        ],
+        "B acts alone": [
+          1,
+          2
+        ],
+        "Both defect": [
+          1,
+          1
+        ]
+      },
+      "positions": {
+        "Both cooperate": [
+          "Clear information from the receivers and a credible bid from a buyer allow some of the remaining stores, or the brand itself, to continue under new ownership. The firm has been in administration since 5 November; 19 of 38 stores are already scheduled to close and the 11 December data access must still be managed."
+        ],
+        "A acts alone": [
+          "Receivers push rapid closure of the 19 stores to cut costs regardless of residual brand value. The administration that began on 5 November proceeds on a pure realisation basis while the consequences of the 11 December access to customer data remain unaddressed in any sale."
+        ],
+        "B acts alone": [
+          "A potential buyer or representatives of the workforce delay the process in an attempt to extract better terms. Holding costs rise, the estate shrinks, and uncertainty around the 11 December exposure of names, emails, addresses, dates of birth and purchase history persists."
+        ],
+        "Both defect": [
+          "Prolonged conflict between rapid liquidation and hold-out tactics produces neither a sale of the remaining stores nor an orderly exit. The dual problems of the closures and the data access that occurred on 11 December are left unresolved."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Interaction around the breach is relevant but secondary to the fact of access."
+      },
+      "takeaway": "Cooperation on notice and response limits damage; defection raises it.",
+      "rows": {
+        "Both cooperate": {
+          "read": [
+            "Incentive is to preserve and share any residual going-concern value.",
+            "Interaction takes the form of open information exchange with serious buyers.",
+            "Stability of the outcome is higher when both sides engage constructively."
+          ],
+          "deep": [
+            "Payoffs are mutually improved if a credible bid is accepted.",
+            "Deviation occurs if data about the breach or the stores is withheld.",
+            "New terms would be set out in a sale and purchase agreement."
+          ]
+        },
+        "A acts alone": {
+          "read": [
+            "Incentive for receivers is rapid cost reduction through store closures.",
+            "Interaction is a unilateral timetable imposed on the remaining assets.",
+            "Stability is low because residual brand value is destroyed."
+          ],
+          "deep": [
+            "Payoffs favour the estate in the short term through lower holding costs.",
+            "Deviation is the permanent loss of any going-concern premium.",
+            "New terms become those of a pure asset liquidation."
+          ]
+        },
+        "B acts alone": {
+          "read": [
+            "Incentive is to hold out for better redundancy or sale terms.",
+            "Interaction takes the form of delay or the threat of litigation.",
+            "Stability is contested and holding costs continue to mount."
+          ],
+          "deep": [
+            "Payoffs may favour the hold-out party if concessions are won.",
+            "Deviation raises the overall cost and shrinks the estate for everyone.",
+            "New terms could include revised priority or additional compensation."
+          ]
+        },
+        "Both defect": {
+          "read": [
+            "Incentive on both sides becomes zero-sum conflict.",
+            "Interaction is prolonged dispute without agreement.",
+            "Stability disappears and value continues to erode."
+          ],
+          "deep": [
+            "Payoffs are mutually worse as costs rise and options close.",
+            "Deviation leads to further court applications or regulatory intervention.",
+            "New terms are those of stalemate and eventual forced closure."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Precautions taken."
+        },
+        {
+          "label": "iTnews",
+          "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
+          "note": "Temporary measures."
+        }
+      ]
+    },
+    "behav": {
+      "summary": "Availability of the wider cyber wave and loss aversion over personal data shape reactions to the David Jones breach.",
+      "strength": {
+        "Anchoring": 0.5,
+        "Loss aversion": 0.85,
+        "Herding": 0.6,
+        "Availability": 0.8
+      },
+      "positions": {
+        "Anchoring": [
+          "Observers anchor on the 188-year history of the brand and treat the closure of 19 of 38 stores as more surprising than the long decline and the administration that began on 5 November would justify. The 11 December data access adds to the sense of sudden shock."
+        ],
+        "Loss aversion": [
+          "The pain of job losses among the 1,600 affected workers and the fear that personal data (names, emails, addresses, dates of birth and purchase history) accessed on 11 December is now exposed outweigh rational assessment of the scale of either harm."
+        ],
+        "Herding": [
+          "Commentary quickly clusters around either nostalgia for the department-store era or resignation that such models must fail. The concrete facts of administration since 5 November and the specific data accessed on 11 December receive less attention."
+        ],
+        "Availability": [
+          "Recent cyber incidents reported at other large Australian retailers make the narrative surrounding the 11 December access to customer names, emails, addresses, dates of birth and purchase history highly available to commentators, while the longer commercial decline that led to administration on 5 November and the closure of 19 of 38 stores is less immediately salient."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "Loss aversion on personal data and availability of the cyber wave explain the public weight given to the breach."
+      },
+      "takeaway": "Availability of the wave and loss aversion on data make the breach the headline over the closures.",
+      "rows": {
+        "Anchoring": {
+          "read": [
+            "Possible bias is overweighting the long brand history relative to recent performance.",
+            "Evidence appears in language that calls the closures a shock to an iconic name.",
+            "Alternative account is the multi-year sales decline that preceded administration."
+          ],
+          "deep": [
+            "Best case is a measured public reaction based on the actual numbers.",
+            "Rival account is that the dual announcement genuinely surprised even informed observers.",
+            "Test is comparison with the company\u2019s published results in the years before 5 November."
+          ]
+        },
+        "Loss aversion": {
+          "read": [
+            "Possible bias is exaggerated fear of both job loss and data exposure.",
+            "Evidence is the dual focus on redundancies and the 11 December breach in coverage.",
+            "Alternative account is that both harms are real and appropriately weighted."
+          ],
+          "deep": [
+            "Best case is a balanced assessment of scale and probability.",
+            "Rival account is that the harms are as large as the initial reaction suggests.",
+            "Test is the eventual numbers of redundancies paid and customers successfully notified."
+          ]
+        },
+        "Herding": {
+          "read": [
+            "Possible bias is rapid clustering around one of two simple narratives.",
+            "Evidence is polarised commentary that ignores the administrative detail.",
+            "Alternative account is genuine and well-founded disagreement about causes."
+          ],
+          "deep": [
+            "Best case is diverse specialist analysis of both the insolvency and the breach.",
+            "Rival account is that the disagreement reflects real uncertainty.",
+            "Test is the difference between general media and insolvency or privacy specialists."
+          ]
+        },
+        "Availability": {
+          "read": [
+            "Possible bias is the high availability of recent retail cyber incidents.",
+            "Evidence is the framing of this breach as part of a wider wave.",
+            "Alternative account is that firm-specific commercial failure is the dominant cause."
+          ],
+          "deep": [
+            "Best case is coverage that places the 11 December access in proper context.",
+            "Rival account is that systemic cyber weakness in retail is the real story.",
+            "Test is comparison of this incident\u2019s technical details with those of peer firms."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/",
+          "note": "Breach amid wave."
+        },
+        {
+          "label": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+          "note": "Joins the hit list."
+        }
+      ]
+    }
+  }
+}
