@@ -517,7 +517,61 @@
      "x": "<a href=\"#p1-david-jones-closes\">David Jones closes and is hacked</a> — closing dates and a data breach"
     }
    ],
-   "plates": {},
+   "plates": {
+    "1": {
+     "src": "art/cedent/no-7/cedent-07-proclamation.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crowned monarch on a trolley throne holds a spreadsheet amid empty supermarket shelves and a gas well."
+    },
+    "9": {
+     "src": "art/cedent/no-7/cedent-07-woolworths.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A supermarket logo built from spreadsheet cells stands behind empty shelves while a farmer dumps produce for cows.",
+     "wide": true
+    },
+    "22": {
+     "src": "art/cedent/no-7/myefo-path.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "An open budget document with rising arrows beside a house with a cooling chimney.",
+     "wide": true
+    },
+    "38": {
+     "src": "art/cedent/no-7/narrabri-court.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A gas well pump jack in a forest with a large gavel on the equipment.",
+     "wide": true
+    },
+    "54": {
+     "src": "art/cedent/no-7/auctions-under-50.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "An auctioneer’s gavel on a quiet street lined with for-sale signs.",
+     "wide": true
+    },
+    "72": {
+     "src": "art/cedent/no-7/david-jones-close.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A closed department store with a padlock and a damaged data folder floating nearby.",
+     "wide": true
+    },
+    "86": {
+     "src": "art/cedent/no-7/overheard.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Bond traders whispering around a spreadsheet."
+    },
+    "92": {
+     "src": "art/cedent/no-7/battlers-lament.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Ordinary Australians facing empty shelves, quiet auctions and closed stores."
+    }
+   },
    "front": {
     "lead": {
      "block": 6,

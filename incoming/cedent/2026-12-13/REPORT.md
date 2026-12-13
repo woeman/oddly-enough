@@ -11,6 +11,7 @@
 - fw-3.json: Frameworks for "santos-narrabri" ready (61 small warnings).
 - fw-4.json: Frameworks for "auctions" ready (64 small warnings).
 - fw-5.json: Frameworks for "david-jones" ready (32 small warnings).
+- 8 new pictures converted into art/cedent/no-7/.
 - Edition no-7 written: 118 blocks, 77 blocks, 46 blocks; 5,281 words.
 - Frameworks desk: 5 of 5 stories.
-- Pictures: 0 of 24 slots drawn; the rest are listed in art-briefs/today.md.
+- Pictures: 8 of 24 slots drawn; the rest are listed in art-briefs/today.md.

@@ -9,7 +9,38 @@
   "size": "1500x1000",
   "brief": "A giant green supermarket logo made of spreadsheet cells, with empty shelves and a farmer dumping produce into a cow trough in the foreground."
  },
- "leadArts": [],
+ "leadArts": [
+  {
+   "src": "art/cedent/no-7/cedent-07-woolworths.webp",
+   "alt": "A supermarket logo built from spreadsheet cells stands behind empty shelves while a farmer dumps produce for cows.",
+   "title": "Woolworths orders Christmas stock on Google Sheets",
+   "page": 1
+  },
+  {
+   "src": "art/cedent/no-7/myefo-path.webp",
+   "alt": "An open budget document with rising arrows beside a house with a cooling chimney.",
+   "title": "Does the higher inflation path mean rates stay high longer?",
+   "page": 1
+  },
+  {
+   "src": "art/cedent/no-7/narrabri-court.webp",
+   "alt": "A gas well pump jack in a forest with a large gavel on the equipment.",
+   "title": "Does the court win mean gas sooner for NSW?",
+   "page": 1
+  },
+  {
+   "src": "art/cedent/no-7/auctions-under-50.webp",
+   "alt": "An auctioneer’s gavel on a quiet street lined with for-sale signs.",
+   "title": "Most homes go unsold for a fifth week",
+   "page": 1
+  },
+  {
+   "src": "art/cedent/no-7/david-jones-close.webp",
+   "alt": "A closed department store with a padlock and a damaged data folder floating nearby.",
+   "title": "Will the department store close before the data is secured?",
+   "page": 1
+  }
+ ],
  "metrics": [
   {
    "id": "asx",
