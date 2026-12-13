@@ -1,31 +1,31 @@
 {
   "about": "The day's glossary and quote for the NEWS dashboard. Each term is a phrase that appears in the stories of data/news/desk.json for the same edition; the definitions are the paper's own satirical opinion, not reporting. Shown only when \"edition\" matches desk.json.",
-  "edition": "no-6",
+  "edition": "no-7",
   "glossary": [
     {
-      "term": "war powers",
-      "story": "oil",
-      "define": "The constitutional right of a legislature to be consulted about a war after it has started. Exercised rarely, and mostly by the oil price, which takes the vote more seriously than the people who cast it."
-    },
-    {
-      "term": "imported",
-      "story": "asx",
-      "define": "How a small open market describes a loss it made nothing of and still has to pay for. Australia imports its bad days from New York a day late, duty free, and finds the materials sector has already signed for the parcel."
-    },
-    {
-      "term": "even more automated",
-      "story": "cyber-wave",
-      "define": "The Treasurer's forecast for the hackers, which is also the one productivity gain in the economy nobody needed a review to find. The criminals have automated; the incident response is still a form letter."
+      "term": "google sheets",
+      "story": "woolworths-ops",
+      "define": "The spreadsheet software a $30bn retailer uses when its ordering system is offline. Apparently good enough for Christmas stock, provided the farmer still has a phone."
     },
     {
       "term": "restrictive",
-      "story": "fed-2027",
-      "define": "The season's favourite word for a policy rate, meaning high enough to hurt and not yet high enough to admit it. Central bankers say it the way doctors say “a little pressure”."
+      "story": "myefo-7",
+      "define": "What the RBA calls a 4.85% cash rate that has already lifted unemployment and is forecast to lift it further. Restrictive means it hurts, and the Board has decided the hurt is not yet enough."
+    },
+    {
+      "term": "future act",
+      "story": "santos-narrabri",
+      "define": "The legal step that lets a mining company ask a tribunal whether it may dig on native title land. The Full Federal Court has now said the tribunal got the step right."
+    },
+    {
+      "term": "clearance rate",
+      "story": "auctions",
+      "define": "The share of homes that sell under the hammer. Below 50% for a fifth week means most sellers are leaving with the same house they arrived with."
     }
   ],
   "quote": {
-    "text": "A market that cheers a day of cheaper oil after a week of losses has mistaken a cough drop for a cure.",
-    "story": "wall-street",
-    "note": "Cedent No. 6 · The Crown, on Friday's relief"
+    "text": "A supermarket that orders its Christmas stock on Google Sheets has discovered the difference between a system and a spreadsheet.",
+    "story": "woolworths-ops",
+    "note": "The Crown, on the cyber fallout"
   }
 }

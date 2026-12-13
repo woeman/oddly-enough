@@ -3,6 +3,65 @@
  "about": "Money, risk and the people who pass it on: the satirical reinsurance paper.",
  "editions": [
   {
+   "id": "no-7",
+   "format": "illustrated",
+   "layout": "blocks",
+   "no": "No. 7",
+   "date": "Sunday 13 December 2026",
+   "dateISO": "2026-12-13",
+   "pages": [
+    "Front page",
+    "The Penthouse & The Shop Floor",
+    "Markets & The Record"
+   ],
+   "words": 5281,
+   "lead": "Woolworths orders Christmas stock on Google Sheets",
+   "topics": [
+    "economy",
+    "technology",
+    "energy",
+    "property",
+    "politics"
+   ],
+   "briefings": [
+    {
+     "title": "Woolworths runs on sheets",
+     "summary": "Woolworths is ordering stock with Google Sheets after its second cyber attack, with empty shelves and farmers dumping produce.",
+     "reason": "Supermarket shortages hit household budgets and test how long a big retailer can run without its systems.",
+     "page": 1,
+     "anchor": "block-6"
+    },
+    {
+     "title": "MYEFO’s softer path",
+     "summary": "Treasury sees inflation at 3.5% to mid-2027, unemployment peaking at 5.25%, and growth of 1.5% next year after $13.2bn of savings.",
+     "reason": "The forecasts shape how long high rates stay and what happens to jobs, mortgages and the budget.",
+     "page": 1,
+     "anchor": "block-19"
+    },
+    {
+     "title": "Narrabri clears the court",
+     "summary": "The Federal Court dismissed the Gomeroi appeal against Santos’s $3.6bn Narrabri Gas Project, clearing the way for production leases.",
+     "reason": "Domestic gas supply matters for energy prices and for whether the east coast can avoid shortfalls after 2030.",
+     "page": 1,
+     "anchor": "block-35"
+    },
+    {
+     "title": "Auctions stay under 50%",
+     "summary": "Capital-city clearance rates were a preliminary 45.5% this weekend, the fifth week under 50%, on 31% fewer auctions than last year.",
+     "reason": "A weak housing market affects household wealth, construction jobs and how far rates can fall.",
+     "page": 1,
+     "anchor": "block-51"
+    },
+    {
+     "title": "David Jones closes and is hacked",
+     "summary": "The retailer in administration has set final closing dates for stores and reported a cyber incident affecting customer data.",
+     "reason": "Store closures and a data breach hit jobs, suppliers and the already fragile department-store model.",
+     "page": 1,
+     "anchor": "block-69"
+    }
+   ]
+  },
+  {
    "id": "no-6",
    "format": "illustrated",
    "layout": "blocks",

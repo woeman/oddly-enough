@@ -1,1 +1,786 @@
-PLACEHOLDER
+{
+  "id": "auctions",
+  "short": "Clearance under 50",
+  "tldr": {
+    "line": "Capital-city auction clearance rates stay below 50% for a fifth week on lower volumes.",
+    "verdict": "Macro, signal and spectrum do the work: the clearance rate is a real-time price signal under restrictive rates. Others secondary.",
+    "lenses": {
+      "spectrum": "Left: buyers locked out. Right: necessary correction. Centre: the numbers show weak demand.",
+      "prism": "Hayek on prices as knowledge, Keynes on animal spirits, Friedman on monetary tightness.",
+      "ethos": "Duties to would-be buyers versus consequences of an orderly adjustment.",
+      "signal": "Clearance rate transmits the state of demand into seller and buyer behaviour.",
+      "macro": "Restrictive rates and higher inflation path weigh on housing demand.",
+      "geopol": "Domestic monetary and housing policy; no external dimension.",
+      "game": "Buyers and sellers coordinate or defect on price expectations.",
+      "behav": "Anchoring on past prices, loss aversion among sellers."
+    }
+  },
+  "frameworks": {
+    "spectrum": {
+      "summary": "All read the sub-50% clearance. They split on whether it is a healthy correction or a failure of access.",
+      "positions": {
+        "Far left": [
+          "Another week of failed auctions shows the cost of high rates. Ordinary buyers are locked out while asset owners wait for the next easing. The numbers protect the already-housed."
+        ],
+        "Centre-left": [
+          "Clearance below 50% for five weeks means more households cannot buy. The case is for targeted support or clearer communication on the rate path so people can plan."
+        ],
+        "Centre": [
+          "The preliminary clearance was 45.5% on 2,019 auctions, the fifth week under 50% and on 31% fewer auctions than a year ago. The data show weak demand under restrictive policy. The next prints will test whether it is temporary."
+        ],
+        "Centre-right": [
+          "Prices and volumes are adjusting to higher rates. A clearance under 50% is the market doing its job. Further intervention would only delay the necessary correction."
+        ],
+        "Far right": [
+          "The housing market is finally responding to the cost of money. Weak clearance is evidence that policy is working. The alternative is another round of inflated prices."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The clearance rate is a political fact that every position must treat as evidence of success or failure of current settings."
+      },
+      "takeaway": "The ends fight over whether the weak clearance is a problem or a solution; the centre notes the volume is also lower.",
+      "rows": {
+        "Far left": {
+          "read": [
+            "Priority is buyer access.",
+            "Response is ease or support.",
+            "Who pays is locked-out households."
+          ],
+          "deep": [
+            "Best case: rates fall and access returns.",
+            "Objection: easing restarts inflation.",
+            "Side effect: higher future prices."
+          ]
+        },
+        "Centre-left": {
+          "read": [
+            "Priority is household balance sheets.",
+            "Response is communication plus targeted help.",
+            "Who pays is would-be buyers."
+          ],
+          "deep": [
+            "Best case: soft adjustment.",
+            "Objection: help delays clearing.",
+            "Side effect: expectations of support."
+          ]
+        },
+        "Centre": {
+          "read": [
+            "Priority is the evidence.",
+            "Response is wait for confirmation.",
+            "Who pays is whoever the prices hit."
+          ],
+          "deep": [
+            "Best case: temporary weakness.",
+            "Objection: structural lock-out.",
+            "Side effect: construction slowdown."
+          ]
+        },
+        "Centre-right": {
+          "read": [
+            "Priority is completing the adjustment.",
+            "Response is hold rates.",
+            "Who pays is excess demand."
+          ],
+          "deep": [
+            "Best case: sustainable prices.",
+            "Objection: over-correction.",
+            "Side effect: political pressure."
+          ]
+        },
+        "Far right": {
+          "read": [
+            "Priority is market clearing.",
+            "Response is no intervention.",
+            "Who pays is inflated expectations."
+          ],
+          "deep": [
+            "Best case: efficient allocation.",
+            "Objection: social cost ignored.",
+            "Side effect: further volume drop."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Cotality clearance data",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "45.5% preliminary on 2,019 auctions"
+        },
+        {
+          "label": "RBA rate hold",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+          "note": "Cash rate held at 4.85% on 8 December"
+        }
+      ]
+    },
+    "prism": {
+      "summary": "The clearance rate is a price signal; the question is whether it conveys knowledge of true demand or is distorted by monetary conditions.",
+      "focus": "Hayek",
+      "positions": {
+        "Smith": [
+          "The lower clearance shows that demand has not yet adjusted to the supply of homes at current rates."
+        ],
+        "Marx": [
+          "Housing as an asset class extracts value from labour; the weak clearance is a temporary pause in that extraction."
+        ],
+        "Keynes": [
+          "Animal spirits among buyers have turned; the low clearance can become self-reinforcing if sellers also withdraw."
+        ],
+        "Hayek": [
+          "The clearance rate is the market\u2019s knowledge of what buyers will actually pay under present conditions. Policy that ignores it loses that information."
+        ],
+        "Friedman": [
+          "Tight money is doing its work. The clearance will not recover until the monetary path is consistent with stable prices."
+        ],
+        "North": [
+          "The institutional rules of the RBA and of auction practice determine how quickly the signal is acted upon."
+        ],
+        "Buchanan": [
+          "The political incentive is to treat the weak clearance as a problem requiring action rather than as information."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "Hayek\u2019s knowledge problem and Friedman\u2019s monetary view give sharply different readings of the same clearance number."
+      },
+      "takeaway": "The useful disagreement is whether the clearance is information to be respected or a distortion to be corrected.",
+      "cards": {
+        "Smith": {
+          "verdict": "Demand still adjusting.",
+          "watch": "Next week\u2019s volume.",
+          "spar": "Keynes"
+        },
+        "Marx": {
+          "verdict": "Temporary pause in extraction.",
+          "watch": "Wage versus price data.",
+          "spar": "Hayek"
+        },
+        "Keynes": {
+          "verdict": "Spirits turned; risk of feedback.",
+          "watch": "Seller withdrawals.",
+          "spar": "Friedman"
+        },
+        "Hayek": {
+          "verdict": "Price signal conveys knowledge.",
+          "watch": "Passed-in rates.",
+          "spar": "Keynes"
+        },
+        "Friedman": {
+          "verdict": "Monetary tightness working.",
+          "watch": "Credit growth.",
+          "spar": "Keynes"
+        },
+        "North": {
+          "verdict": "Rules shape response speed.",
+          "watch": "RBA language.",
+          "spar": "Buchanan"
+        },
+        "Buchanan": {
+          "verdict": "Politics may override the signal.",
+          "watch": "Policy commentary.",
+          "spar": "North"
+        }
+      },
+      "rows": {
+        "Smith": {
+          "read": [
+            "Principle is market clearing.",
+            "Application is sub-50% clearance.",
+            "Limit is sticky expectations."
+          ],
+          "deep": [
+            "Theory: classical.",
+            "Rival view: Keynesian spirits.",
+            "Test: volume recovery."
+          ]
+        },
+        "Marx": {
+          "read": [
+            "Principle is housing as capital.",
+            "Application is pause in turnover.",
+            "Limit is political response."
+          ],
+          "deep": [
+            "Theory: extraction.",
+            "Rival view: price signal.",
+            "Test: ownership concentration."
+          ]
+        },
+        "Keynes": {
+          "read": [
+            "Principle is animal spirits.",
+            "Application is buyer caution.",
+            "Limit is monetary constraint."
+          ],
+          "deep": [
+            "Theory: uncertainty.",
+            "Rival view: rational adjustment.",
+            "Test: confidence surveys."
+          ]
+        },
+        "Hayek": {
+          "read": [
+            "Principle is prices convey knowledge.",
+            "Application is clearance as signal.",
+            "Limit is policy lag."
+          ],
+          "deep": [
+            "Theory: knowledge problem.",
+            "Rival view: aggregate demand.",
+            "Test: relative price moves."
+          ]
+        },
+        "Friedman": {
+          "read": [
+            "Principle is monetary path.",
+            "Application is tightness visible in housing.",
+            "Limit is lags."
+          ],
+          "deep": [
+            "Theory: quantity.",
+            "Rival view: cost-push.",
+            "Test: money versus clearance."
+          ]
+        },
+        "North": {
+          "read": [
+            "Principle is institutions.",
+            "Application is auction and rate rules.",
+            "Limit is override risk."
+          ],
+          "deep": [
+            "Theory: institutional.",
+            "Rival view: pure politics.",
+            "Test: consistency of response."
+          ]
+        },
+        "Buchanan": {
+          "read": [
+            "Principle is public choice.",
+            "Application is pressure to ease.",
+            "Limit is independent bank."
+          ],
+          "deep": [
+            "Theory: public choice.",
+            "Rival view: public interest.",
+            "Test: rhetoric versus action."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Cotality results",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "Fifth week under 50%"
+        },
+        {
+          "label": "MYEFO inflation path",
+          "url": "https://budget.gov.au/myefo",
+          "note": "Higher inflation keeps rates restrictive"
+        }
+      ]
+    },
+    "ethos": {
+      "summary": "Duties to households seeking housing conflict with the consequences of allowing prices to adjust under restrictive policy.",
+      "weights": {
+        "Duties": 0.3,
+        "Consequences": 0.5,
+        "Virtues": 0.2
+      },
+      "positions": {
+        "Duties": [
+          "There is a duty to maintain stable prices and a duty to consider access to housing. The clearance rate makes the tension visible."
+        ],
+        "Consequences": [
+          "An orderly adjustment now may avoid a sharper correction later; forced support risks reigniting inflation."
+        ],
+        "Virtues": [
+          "Prudence in monetary policy and honesty about the numbers are the relevant virtues."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Competing duties exist, but the story is primarily a market signal under known policy settings."
+      },
+      "takeaway": "The ethical tension is real; the data do not resolve it.",
+      "rows": {
+        "Duties": {
+          "read": [
+            "Obligation is dual: stability and access.",
+            "Conflict is visible in clearance.",
+            "Judgement is incomplete."
+          ],
+          "deep": [
+            "Justification is mandate.",
+            "Other duty is fairness.",
+            "Hard case is first-home buyers."
+          ]
+        },
+        "Consequences": {
+          "read": [
+            "Obligation is minimise net harm.",
+            "Conflict is now versus later.",
+            "Judgement is uncertain."
+          ],
+          "deep": [
+            "Justification is forecast path.",
+            "Other duty is intergenerational.",
+            "Hard case is prolonged weakness."
+          ]
+        },
+        "Virtues": {
+          "read": [
+            "Obligation is prudence.",
+            "Conflict is with political ease.",
+            "Judgement is process."
+          ],
+          "deep": [
+            "Justification is independence.",
+            "Other duty is transparency.",
+            "Hard case is communication."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Clearance rate",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "45.5% preliminary"
+        },
+        {
+          "label": "Rate setting",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+          "note": "Restrictive conditions"
+        }
+      ]
+    },
+    "signal": {
+      "summary": "The clearance rate is a high-frequency signal of demand that transmits into seller pricing and buyer behaviour.",
+      "nodes": {
+        "Event": "Preliminary clearance 45.5% on lower volumes",
+        "Transmission": "Passed-in homes and withdrawn listings rise",
+        "Exposure": "Construction pipeline and household balance sheets"
+      },
+      "positions": {
+        "Event": [
+          "The event is the fifth consecutive week of capital-city clearance below 50%."
+        ],
+        "Transmission": [
+          "The signal transmits through higher passed-in rates, seller price cuts and buyer caution."
+        ],
+        "Exposure": [
+          "Exposure is in the construction sector, in household wealth, and in the RBA\u2019s reading of demand."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The clearance rate is precisely a real-time transmission of demand conditions into observable behaviour."
+      },
+      "takeaway": "Track the transmission from clearance to listings and to construction approvals; that is the signal\u2019s strength.",
+      "rows": {
+        "Event": {
+          "read": [
+            "Event is sub-50% print.",
+            "Transmission starts with passed-ins.",
+            "Exposure is pipeline."
+          ],
+          "deep": [
+            "Mechanism is price discovery.",
+            "Interruption is rate cut expectations.",
+            "Watch is next weekend."
+          ]
+        },
+        "Transmission": {
+          "read": [
+            "Event is known.",
+            "Transmission is behavioural response.",
+            "Exposure is volumes."
+          ],
+          "deep": [
+            "Mechanism is expectation revision.",
+            "Interruption is policy signal.",
+            "Watch is listing withdrawals."
+          ]
+        },
+        "Exposure": {
+          "read": [
+            "Signal underway.",
+            "Exposure is sectoral.",
+            "Watch is approvals."
+          ],
+          "deep": [
+            "Mechanism is lagged construction.",
+            "Interruption is migration.",
+            "Watch is building approvals."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Cotality weekend",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "2,019 auctions, 45.5%"
+        },
+        {
+          "label": "Year-ago comparison",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "57.1% a year earlier on higher volumes"
+        }
+      ]
+    },
+    "macro": {
+      "summary": "Restrictive monetary policy and a higher inflation path are weighing on housing turnover; the effect is visible in clearance and volumes.",
+      "shifts": {
+        "Demand": -0.4,
+        "Supply": -0.1,
+        "Policy response": 0.3
+      },
+      "positions": {
+        "Demand": [
+          "Higher rates and the revised inflation path have reduced effective demand for housing."
+        ],
+        "Supply": [
+          "New supply is slow to respond; the immediate effect is on existing-home turnover."
+        ],
+        "Policy response": [
+          "The RBA has held rates and described conditions as restrictive; the clearance is consistent with that stance."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The clearance rate is a direct, high-frequency reading of the demand effect of current policy settings."
+      },
+      "takeaway": "The macro constraint is binding in the housing market; the next data will show whether it is tightening further.",
+      "rows": {
+        "Demand": {
+          "read": [
+            "Shock is rate tightness.",
+            "Effect is lower clearance.",
+            "Policy is hold."
+          ],
+          "deep": [
+            "Near term: continued weakness.",
+            "Longer term: depends on path.",
+            "Trade-off: inflation versus activity."
+          ]
+        },
+        "Supply": {
+          "read": [
+            "Shock is none immediate.",
+            "Effect is on turnover not stock.",
+            "Policy is irrelevant short term."
+          ],
+          "deep": [
+            "Near term: listings adjust.",
+            "Longer term: construction lags.",
+            "Trade-off: none yet."
+          ]
+        },
+        "Policy response": {
+          "read": [
+            "Shock is none new.",
+            "Effect is confirmation.",
+            "Policy is restrictive."
+          ],
+          "deep": [
+            "Near term: hold.",
+            "Longer term: data dependent.",
+            "Trade-off: growth versus prices."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "RBA decision",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+          "note": "Held 4.85%, conditions restrictive"
+        },
+        {
+          "label": "MYEFO",
+          "url": "https://budget.gov.au/myefo",
+          "note": "Inflation 3.5%, unemployment rising"
+        }
+      ]
+    },
+    "geopol": {
+      "summary": "Domestic monetary and housing policy; no significant external or interstate dimension.",
+      "bearings": {
+        "Actors": "RBA, buyers, sellers, state governments",
+        "Interests": "Price stability, housing access, construction activity",
+        "Constraints": "Independent central bank, supply inelasticity"
+      },
+      "positions": {
+        "Actors": [
+          "The relevant actors are the RBA, households on both sides of the market, and state planning authorities."
+        ],
+        "Interests": [
+          "The bank seeks disinflation; buyers seek access; sellers seek price; states seek construction activity."
+        ],
+        "Constraints": [
+          "Monetary independence and the slow response of housing supply constrain the outcome."
+        ]
+      },
+      "fit": {
+        "level": "frosted",
+        "reason": "The story is domestic and monetary; it does not engage core geopolitical questions."
+      },
+      "takeaway": "No external actors or leverage points; the constraint is internal policy settings.",
+      "rows": {
+        "Actors": {
+          "read": [
+            "Objective is stability or access.",
+            "Leverage is rate setting.",
+            "Constraint is independence."
+          ],
+          "deep": [
+            "Strategy is data dependence.",
+            "Countermove is political pressure.",
+            "Turning point is next decision."
+          ]
+        },
+        "Interests": {
+          "read": [
+            "Objective is competing domestic claims.",
+            "Leverage is numbers.",
+            "Constraint is mandate."
+          ],
+          "deep": [
+            "Strategy is hold.",
+            "Countermove is fiscal.",
+            "Turning point is inflation print."
+          ]
+        },
+        "Constraints": {
+          "read": [
+            "Objective is orderly adjustment.",
+            "Leverage is communication.",
+            "Constraint is supply."
+          ],
+          "deep": [
+            "Strategy is restrictive stance.",
+            "Countermove is easing calls.",
+            "Turning point is clearance trend."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Domestic focus",
+          "url": "https://www.rba.gov.au",
+          "note": "No external dimension"
+        },
+        {
+          "label": "Clearance data",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "Capital-city only"
+        }
+      ]
+    },
+    "game": {
+      "summary": "Buyers and sellers face a coordination game over price expectations under restrictive rates.",
+      "players": [
+        {
+          "name": "Buyers",
+          "cooperate": "Bid at levels consistent with current rates",
+          "defect": "Wait for further price falls"
+        },
+        {
+          "name": "Sellers",
+          "cooperate": "Price realistically and proceed",
+          "defect": "Hold out for previous peaks"
+        }
+      ],
+      "payoffs": {
+        "Both cooperate": [
+          3,
+          3
+        ],
+        "A acts alone": [
+          2,
+          1
+        ],
+        "B acts alone": [
+          1,
+          2
+        ],
+        "Both defect": [
+          1,
+          1
+        ]
+      },
+      "positions": {
+        "Both cooperate": [
+          "Realistic pricing and bidding produce turnover at lower but clearing prices."
+        ],
+        "A acts alone": [
+          "Buyers wait; sellers cut further or withdraw."
+        ],
+        "B acts alone": [
+          "Sellers hold out; clearance stays low and volumes fall."
+        ],
+        "Both defect": [
+          "Mutual waiting produces the fifth week under 50% and falling volumes."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "A coordination problem on expectations is visible, but the dominant force is the monetary constraint."
+      },
+      "takeaway": "The clearance shows the current equilibrium of the game; a rate signal could shift the payoffs.",
+      "rows": {
+        "Both cooperate": {
+          "read": [
+            "Incentive is transaction.",
+            "Interaction is realistic bids.",
+            "Stability is higher."
+          ],
+          "deep": [
+            "Payoffs are mutual clearing.",
+            "Deviation is further rate news.",
+            "New terms are lower prices."
+          ]
+        },
+        "A acts alone": {
+          "read": [
+            "Incentive is waiting.",
+            "Interaction is buyer caution.",
+            "Stability is low."
+          ],
+          "deep": [
+            "Payoffs favour buyers if falls continue.",
+            "Deviation is forced sales.",
+            "New terms are deeper cuts."
+          ]
+        },
+        "B acts alone": {
+          "read": [
+            "Incentive is holding peak.",
+            "Interaction is seller resistance.",
+            "Stability is contested."
+          ],
+          "deep": [
+            "Payoffs favour hold-outs short term.",
+            "Deviation is withdrawal.",
+            "New terms are lower listings."
+          ]
+        },
+        "Both defect": {
+          "read": [
+            "Incentive is mutual wait.",
+            "Interaction is low turnover.",
+            "Stability is none."
+          ],
+          "deep": [
+            "Payoffs are mutual delay.",
+            "Deviation is policy shift.",
+            "New terms are stalemate."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Volume drop",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "31% fewer auctions than year ago"
+        },
+        {
+          "label": "Passed-in implication",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "More homes passed in than sold"
+        }
+      ]
+    },
+    "behav": {
+      "summary": "Anchoring on previous peak prices and loss aversion among sellers help explain the low clearance and falling volumes.",
+      "strength": {
+        "Anchoring": 0.8,
+        "Loss aversion": 0.7,
+        "Herding": 0.5,
+        "Availability": 0.4
+      },
+      "positions": {
+        "Anchoring": [
+          "Sellers anchor on 2021\u201322 peak prices and resist the levels that would clear under current rates."
+        ],
+        "Loss aversion": [
+          "The pain of selling below the mental peak outweighs the cost of holding or withdrawing."
+        ],
+        "Herding": [
+          "Buyers herd into waiting once clearance falls below 50% for several weeks."
+        ],
+        "Availability": [
+          "Recent rate-hold announcements make the restrictive stance highly available."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Behavioural factors help explain the stickiness, but the monetary fundamental is primary."
+      },
+      "takeaway": "Anchoring and loss aversion slow the adjustment the clearance rate is signalling.",
+      "rows": {
+        "Anchoring": {
+          "read": [
+            "Possible bias is peak-price anchor.",
+            "Evidence is resistance to cuts.",
+            "Alternative is rational hold."
+          ],
+          "deep": [
+            "Best case: gradual adjustment.",
+            "Rival account: fundamentals.",
+            "Test: price-cut frequency."
+          ]
+        },
+        "Loss aversion": {
+          "read": [
+            "Possible bias is aversion to realised loss.",
+            "Evidence is withdrawals.",
+            "Alternative is option value."
+          ],
+          "deep": [
+            "Best case: sellers reprice.",
+            "Rival account: genuine uncertainty.",
+            "Test: time-on-market."
+          ]
+        },
+        "Herding": {
+          "read": [
+            "Possible bias is buyer waiting cascade.",
+            "Evidence is multi-week pattern.",
+            "Alternative is common information."
+          ],
+          "deep": [
+            "Best case: diverse bidding.",
+            "Rival account: shared fundamentals.",
+            "Test: bid depth."
+          ]
+        },
+        "Availability": {
+          "read": [
+            "Possible bias is recent rate news.",
+            "Evidence is commentary focus.",
+            "Alternative is longer trend."
+          ],
+          "deep": [
+            "Best case: contextualised.",
+            "Rival account: dominant factor.",
+            "Test: clearance versus rate path."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Clearance trend",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "Fifth consecutive week under 50%"
+        },
+        {
+          "label": "Volume comparison",
+          "url": "https://www.cotality.com/au/insights/articles/auction-results-13-december-2026",
+          "note": "Significantly lower than year ago"
+        }
+      ]
+    }
+  }
+}

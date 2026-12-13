@@ -1,1 +1,818 @@
-PLACEHOLDER
+{
+  "id": "myefo",
+  "short": "MYEFO Path",
+  "tldr": {
+    "line": "Treasury sees inflation at 3.5% to mid-2027, unemployment peaking at 5.25%, and growth of 1.5% after $13.2bn savings.",
+    "verdict": "Macro and Prism do the work on the forecasts; Spectrum argues who pays; Signal and Behav watch the reaction.",
+    "lenses": {
+      "spectrum": "Left: workers pay via higher unemployment. Right: the path is necessary.",
+      "prism": "Keynes watches demand; Friedman watches the money and the forecast.",
+      "ethos": "Duty to hit the target or consequence of past stimulus.",
+      "signal": "Forecast transmits to rate expectations and bond yields.",
+      "macro": "Demand softens, supply constrained, policy stays restrictive.",
+      "geopol": "Domestic fiscal actors; global rates constrain.",
+      "game": "Treasury and RBA coordinate or diverge on the path.",
+      "behav": "Anchoring on 3.5% makes the peak feel distant."
+    }
+  },
+  "frameworks": {
+    "spectrum": {
+      "summary": "All sides accept the numbers. They split on whether the higher unemployment and longer high rates are the right price.",
+      "positions": {
+        "Far left": [
+          "Unemployment peaks at 5.25% so the inflation target can be hit. Workers lose jobs and hours while asset owners keep the gains from the earlier boom."
+        ],
+        "Centre-left": [
+          "Ordinary households face higher mortgage costs for longer. The $13.2bn savings protect the budget but the employment path needs a clearer cushion."
+        ],
+        "Centre": [
+          "The forecasts are what they are. Hold diversified super, watch the next CPI, and wait for more data before deciding the path is wrong."
+        ],
+        "Centre-right": [
+          "Restrictive policy is doing its job. The market will reprice yields; governments should not ease fiscal just because the path is uncomfortable."
+        ],
+        "Far right": [
+          "The earlier spending created this. Now the same Treasury that overspent asks households to bear the higher unemployment."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Clear distributional costs but the numbers are forecasts, not yet outcomes."
+      },
+      "takeaway": "The ends fight over who pays the disinflation; the centre waits for the data.",
+      "rows": {
+        "Far left": {
+          "read": [
+            "Priority is workers.",
+            "More stimulus or slower path.",
+            "Workers and borrowers pay."
+          ],
+          "deep": [
+            "Soft landing possible.",
+            "Ignores inflation risk.",
+            "Higher future taxes."
+          ],
+          "concept": null
+        },
+        "Centre-left": {
+          "read": [
+            "Households bear longer rates.",
+            "Cushion employment.",
+            "Mortgage holders."
+          ],
+          "deep": [
+            "Target still met.",
+            "Cushion costs the budget.",
+            "Delay risks higher rates."
+          ],
+          "concept": null
+        },
+        "Centre": {
+          "read": [
+            "Weigh the forecasts.",
+            "Wait for data.",
+            "Both sides roughly."
+          ],
+          "deep": [
+            "Path as written.",
+            "Misses turning point.",
+            "Status quo."
+          ],
+          "concept": null
+        },
+        "Centre-right": {
+          "read": [
+            "Policy working.",
+            "No fiscal ease.",
+            "Borrowers and workers."
+          ],
+          "deep": [
+            "Inflation falls.",
+            "Understates job cost.",
+            "Credibility gain."
+          ],
+          "concept": null
+        },
+        "Far right": {
+          "read": [
+            "Past spending caused it.",
+            "Cut now.",
+            "Taxpayers and workers."
+          ],
+          "deep": [
+            "Discipline restored.",
+            "Coarsens blame.",
+            "Growth slower."
+          ],
+          "concept": null
+        }
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "prism": {
+      "summary": "Keynes sees weak demand and the employment cost; Friedman sees the monetary path that produced the inflation; North sees the fiscal rules.",
+      "focus": "Friedman",
+      "positions": {
+        "Smith": [
+          "Specialisation and trade continue. The higher unemployment is the cost of restoring relative prices after the earlier excess."
+        ],
+        "Marx": [
+          "The surplus is extracted via higher unemployment so the rate of profit can recover. Workers pay for the previous accumulation."
+        ],
+        "Keynes": [
+          "Animal spirits are weak. The 1.5% growth and 5.25% peak show demand still soft; tighter policy risks a deeper slowdown."
+        ],
+        "Hayek": [
+          "Prices of credit are telling firms to wait. The forecasts are the knowledge the system has gathered; do not override them."
+        ],
+        "Friedman": [
+          "Inflation is monetary. The path to 3.5% reflects past money growth; the RBA must stay the course regardless of the unemployment number."
+        ],
+        "North": [
+          "The fiscal rules and the MYEFO process shape what Treasury can forecast and what the government can spend."
+        ],
+        "Buchanan": [
+          "Politicians face incentives to spend earlier and claim credit later. The savings of $13.2bn are the current constraint."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "Forecasts are where monetary, fiscal and institutional readings collide."
+      },
+      "takeaway": "Friedman keeps the focus on money; Keynes on the employment cost; North on the rules that produced the numbers.",
+      "cards": {
+        "Smith": {
+          "verdict": "Relative prices",
+          "watch": "Whether unemployment stays structural",
+          "spar": "Marx"
+        },
+        "Marx": {
+          "verdict": "Told you",
+          "watch": "Who absorbs the 5.25%",
+          "spar": "Friedman"
+        },
+        "Keynes": {
+          "verdict": "Nervous",
+          "watch": "Next growth revision",
+          "spar": "Friedman"
+        },
+        "Hayek": {
+          "verdict": "Working",
+          "watch": "Any attempt to ease",
+          "spar": "Keynes"
+        },
+        "Friedman": {
+          "verdict": "Stay the course",
+          "watch": "Money growth not the forecast",
+          "spar": "Keynes"
+        },
+        "North": {
+          "verdict": "Rules matter",
+          "watch": "Next budget rules",
+          "spar": "Buchanan"
+        },
+        "Buchanan": {
+          "verdict": "Follow incentives",
+          "watch": "Spending after the election",
+          "spar": "North"
+        }
+      },
+      "rows": {
+        "Smith": {
+          "read": [
+            "Relative price adjustment.",
+            "Unemployment as cost.",
+            "Trade continues."
+          ],
+          "deep": [
+            "Prices restore.",
+            "Ignores demand weakness.",
+            "Structural risk."
+          ],
+          "concept": null
+        },
+        "Marx": {
+          "read": [
+            "Surplus via unemployment.",
+            "Workers pay.",
+            "Prior accumulation."
+          ],
+          "deep": [
+            "Class cost clear.",
+            "Friedman sees money.",
+            "Who owns the gains."
+          ],
+          "concept": null
+        },
+        "Keynes": {
+          "read": [
+            "Soft demand.",
+            "1.5% growth weak.",
+            "Tighter risks more."
+          ],
+          "deep": [
+            "Stimulus possible.",
+            "Hayek sees malinvestment.",
+            "Confidence still low."
+          ],
+          "concept": null
+        },
+        "Hayek": {
+          "read": [
+            "Credit prices sort.",
+            "Forecasts are knowledge.",
+            "Do not override."
+          ],
+          "deep": [
+            "Path correct.",
+            "Keynes calls it demand.",
+            "Official ease risk."
+          ],
+          "concept": null
+        },
+        "Friedman": {
+          "read": [
+            "Inflation monetary.",
+            "Stay restrictive.",
+            "Unemployment secondary."
+          ],
+          "deep": [
+            "Target hit.",
+            "Keynes worries jobs.",
+            "Watch money not CPI."
+          ],
+          "concept": null
+        },
+        "North": {
+          "read": [
+            "Fiscal rules shape.",
+            "MYEFO process.",
+            "Rules slow."
+          ],
+          "deep": [
+            "Better rules.",
+            "Buchanan asks motives.",
+            "Change takes time."
+          ],
+          "concept": null
+        },
+        "Buchanan": {
+          "read": [
+            "Incentives to spend.",
+            "$13.2bn constraint.",
+            "Claim credit later."
+          ],
+          "deep": [
+            "Discipline now.",
+            "North looks at rules.",
+            "Incentives persist."
+          ],
+          "concept": null
+        }
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "ethos": {
+      "summary": "Duty to return inflation to target clashes with the consequence of higher unemployment and the virtue of sticking to the forecast.",
+      "positions": {
+        "Duties": [
+          "The RBA has a duty to return inflation to target. The 3.5% path to mid-2027 is the duty being met, whatever the employment cost."
+        ],
+        "Consequences": [
+          "The net result is higher unemployment for longer and slower growth. The savings protect the budget; the households pay the interest."
+        ],
+        "Virtues": [
+          "Sticking to the published path shows the virtue of consistency. Changing the forecast for political comfort would show none."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Moral weight on the employment cost but the numbers are still forecasts."
+      },
+      "takeaway": "Duty keeps the target; consequence counts the jobs; virtue notes the consistency.",
+      "rows": {
+        "Duties": {
+          "read": [
+            "Duty to the target.",
+            "Stay the path.",
+            "Borrowers pay."
+          ],
+          "deep": [
+            "Target met.",
+            "Scope of duty open.",
+            "Employment ignored."
+          ],
+          "concept": null
+        },
+        "Consequences": {
+          "read": [
+            "Count jobs and growth.",
+            "Savings help budget.",
+            "Households pay."
+          ],
+          "deep": [
+            "Net better later.",
+            "Short-term harm.",
+            "Calculation hard."
+          ],
+          "concept": null
+        },
+        "Virtues": {
+          "read": [
+            "Consistency is virtue.",
+            "No political shift.",
+            "Forecast sticks."
+          ],
+          "deep": [
+            "Credibility kept.",
+            "Virtue not flexible.",
+            "Character of policy."
+          ],
+          "concept": null
+        }
+      },
+      "weights": {
+        "Duties": 0.35,
+        "Consequences": 0.45,
+        "Virtues": 0.2
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "signal": {
+      "summary": "The forecast transmits into rate expectations, bond yields and household planning.",
+      "positions": {
+        "Event": [
+          "MYEFO revises inflation to 3.5% to mid-2027 and unemployment peak to 5.25%."
+        ],
+        "Transmission": [
+          "Markets reprice the path of rates; mortgage holders adjust; the $13.2bn savings are noted."
+        ],
+        "Exposure": [
+          "Households with variable mortgages, workers near the margin, and super funds holding bonds."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "A clean forecast-to-prices transmission."
+      },
+      "takeaway": "Event is the revision; transmission is to yields and plans; exposure is mortgages and jobs.",
+      "rows": {
+        "Event": {
+          "read": [
+            "Inflation 3.5%.",
+            "Unemployment 5.25%.",
+            "Growth 1.5%."
+          ],
+          "deep": [
+            "Numbers as written.",
+            "Forecasts revise.",
+            "Still forecasts."
+          ],
+          "concept": null
+        },
+        "Transmission": {
+          "read": [
+            "Yields reprice.",
+            "Mortgage plans.",
+            "Savings noted."
+          ],
+          "deep": [
+            "Fast market move.",
+            "Household lag.",
+            "Credibility signal."
+          ],
+          "concept": null
+        },
+        "Exposure": {
+          "read": [
+            "Variable mortgages.",
+            "Marginal workers.",
+            "Bond holders."
+          ],
+          "deep": [
+            "Christmas rates.",
+            "Peak delayed.",
+            "Size of hit unknown."
+          ],
+          "concept": null
+        }
+      },
+      "nodes": {
+        "Event": "MYEFO revises inflation and unemployment higher",
+        "Transmission": "RBA and markets reassess restrictive settings",
+        "Exposure": "Mortgage holders face longer high rates"
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "macro": {
+      "summary": "Demand is soft, supply is constrained by the earlier excess, and policy stays restrictive until the path is met.",
+      "positions": {
+        "Demand": [
+          "Growth of 1.5% and the unemployment peak show demand still weak after the earlier boom."
+        ],
+        "Supply": [
+          "Capacity constraints and the prior stimulus keep inflation higher for longer."
+        ],
+        "Policy response": [
+          "RBA holds at 4.85%; Treasury delivers $13.2bn savings. Both stay restrictive."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "The core macro debate on the path."
+      },
+      "takeaway": "Demand soft, supply sticky, policy stays tight until mid-2027.",
+      "rows": {
+        "Demand": {
+          "read": [
+            "1.5% growth soft.",
+            "Unemployment peaks.",
+            "Boom faded."
+          ],
+          "deep": [
+            "Soft landing.",
+            "Risk of deeper.",
+            "Not yet recession."
+          ],
+          "concept": null
+        },
+        "Supply": {
+          "read": [
+            "Constraints linger.",
+            "Prior excess.",
+            "Inflation sticky."
+          ],
+          "deep": [
+            "Capacity returns.",
+            "Structural or not.",
+            "Time needed."
+          ],
+          "concept": null
+        },
+        "Policy response": {
+          "read": [
+            "RBA holds 4.85%.",
+            "Savings $13.2bn.",
+            "Both restrictive."
+          ],
+          "deep": [
+            "Path credible.",
+            "Over-tight risk.",
+            "Coordination holds."
+          ],
+          "concept": null
+        }
+      },
+      "shifts": {
+        "Demand": -0.4,
+        "Supply": -0.3,
+        "Policy response": 0.3
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "geopol": {
+      "summary": "Domestic fiscal and monetary actors set the path; global rates and the election constrain the room.",
+      "positions": {
+        "Actors": [
+          "Treasury, the RBA, the government, households and bond markets."
+        ],
+        "Interests": [
+          "Government wants a credible path into the election; RBA wants the target; households want lower rates."
+        ],
+        "Constraints": [
+          "Global rate environment, the prior spending, and the election calendar."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Mostly domestic; global constraints are background."
+      },
+      "takeaway": "Domestic actors dominate; the election and global rates limit the options.",
+      "rows": {
+        "Actors": {
+          "read": [
+            "Treasury and RBA.",
+            "Government.",
+            "Households."
+          ],
+          "deep": [
+            "Coordination holds.",
+            "Election pressure.",
+            "Markets watch."
+          ],
+          "concept": null
+        },
+        "Interests": {
+          "read": [
+            "Credible path.",
+            "Target hit.",
+            "Lower rates wanted."
+          ],
+          "deep": [
+            "Align short term.",
+            "Election risk.",
+            "Household lag."
+          ],
+          "concept": null
+        },
+        "Constraints": {
+          "read": [
+            "Global rates.",
+            "Prior spending.",
+            "Election calendar."
+          ],
+          "deep": [
+            "Room limited.",
+            "Spending locked.",
+            "Timing tight."
+          ],
+          "concept": null
+        }
+      },
+      "bearings": {
+        "Actors": "Treasury, RBA, global oil markets",
+        "Interests": "Lower inflation versus growth",
+        "Constraints": "Elevated oil and external rates"
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "game": {
+      "summary": "Treasury and the RBA can coordinate on the restrictive path or diverge if the employment cost rises.",
+      "positions": {
+        "Both cooperate": [
+          "Both stick to the restrictive path; inflation falls on the forecast and credibility is kept."
+        ],
+        "A acts alone": [
+          "RBA eases while Treasury keeps the savings; the mix becomes looser."
+        ],
+        "B acts alone": [
+          "Treasury spends while RBA holds; the fiscal impulse fights the monetary one."
+        ],
+        "Both defect": [
+          "Both ease; the path is abandoned and inflation stays higher."
+        ]
+      },
+      "fit": {
+        "level": "smouldering",
+        "reason": "Coordination is the current equilibrium but can shift."
+      },
+      "takeaway": "Cooperation keeps the path; defection would reopen the inflation problem.",
+      "rows": {
+        "Both cooperate": {
+          "read": [
+            "Both restrictive.",
+            "Path kept.",
+            "Credibility."
+          ],
+          "deep": [
+            "Target met.",
+            "Employment cost.",
+            "Hard to sustain."
+          ],
+          "concept": null
+        },
+        "A acts alone": {
+          "read": [
+            "RBA eases.",
+            "Treasury holds.",
+            "Mix looser."
+          ],
+          "deep": [
+            "Jobs helped.",
+            "Inflation risk.",
+            "Credibility hit."
+          ],
+          "concept": null
+        },
+        "B acts alone": {
+          "read": [
+            "Treasury spends.",
+            "RBA holds.",
+            "Impulse fights."
+          ],
+          "deep": [
+            "Growth helped.",
+            "Rates stay high.",
+            "Conflict."
+          ],
+          "concept": null
+        },
+        "Both defect": {
+          "read": [
+            "Both ease.",
+            "Path abandoned.",
+            "Inflation higher."
+          ],
+          "deep": [
+            "Short relief.",
+            "Credibility lost.",
+            "Longer pain."
+          ],
+          "concept": null
+        }
+      },
+      "players": [
+        {
+          "name": "Treasury",
+          "cooperate": "Deliver the $13.2bn savings",
+          "defect": "Back-load or dilute saves"
+        },
+        {
+          "name": "RBA",
+          "cooperate": "Hold restrictive until data improve",
+          "defect": "Ease early"
+        }
+      ],
+      "payoffs": {
+        "Both cooperate": [
+          3,
+          3
+        ],
+        "A acts alone": [
+          2,
+          1
+        ],
+        "B acts alone": [
+          1,
+          2
+        ],
+        "Both defect": [
+          1,
+          1
+        ]
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    },
+    "behav": {
+      "summary": "Anchoring on the 3.5% figure makes the mid-2027 date feel distant; loss aversion hits mortgage holders.",
+      "positions": {
+        "Anchoring": [
+          "Households anchor on the current 4.85% and the 3.5% forecast; the mid-2027 date feels far."
+        ],
+        "Loss aversion": [
+          "The prospect of higher unemployment and longer high rates hurts more than the eventual lower inflation helps."
+        ],
+        "Herding": [
+          "Markets and commentators herd on the revised path; the $13.2bn number becomes the story."
+        ],
+        "Availability": [
+          "Recent CPI prints make the 3.5% forecast feel more or less plausible."
+        ]
+      },
+      "fit": {
+        "level": "blazing",
+        "reason": "Forecasts are classic anchoring and availability events."
+      },
+      "takeaway": "The 3.5% anchors expectations; the employment number triggers loss aversion.",
+      "rows": {
+        "Anchoring": {
+          "read": [
+            "4.85% current.",
+            "3.5% to mid-2027.",
+            "Date feels far."
+          ],
+          "deep": [
+            "Expectations sticky.",
+            "Anchor hard.",
+            "Path judged against it."
+          ],
+          "concept": null
+        },
+        "Loss aversion": {
+          "read": [
+            "Jobs and rates hurt.",
+            "Eventual gain less.",
+            "Mortgage pain."
+          ],
+          "deep": [
+            "Trust in path.",
+            "Gains discounted.",
+            "Households notice."
+          ],
+          "concept": null
+        },
+        "Herding": {
+          "read": [
+            "Markets reprice.",
+            "Commentators follow.",
+            "$13.2bn story."
+          ],
+          "deep": [
+            "Consensus forms.",
+            "Herd can reverse.",
+            "Number dominates."
+          ],
+          "concept": null
+        },
+        "Availability": {
+          "read": [
+            "Recent CPI salient.",
+            "Forecast feels real.",
+            "Or less."
+          ],
+          "deep": [
+            "Memory of prints.",
+            "Next data.",
+            "Availability shifts."
+          ],
+          "concept": null
+        }
+      },
+      "strength": {
+        "Anchoring": 0.65,
+        "Loss aversion": 0.7,
+        "Herding": 0.4,
+        "Availability": 0.6
+      },
+      "sources": [
+        {
+          "label": "Treasury MYEFO",
+          "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+          "note": "Official forecasts and savings"
+        },
+        {
+          "label": "RBA statement",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "note": "Cash rate held at 4.85%"
+        }
+      ]
+    }
+  }
+}

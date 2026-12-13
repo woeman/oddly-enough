@@ -1,1 +1,427 @@
-PLACEHOLDER_FOR_CONTENT2
+{
+ "date": "2026-12-13",
+ "page": {
+  "title": "The Penthouse & The Shop Floor",
+  "shortTitle": "Penthouse & Shop Floor",
+  "blurb": "January reinsurance renewals soften while Australian cyber capacity holds amid the wave of attacks.",
+  "front": {
+   "lead": {
+    "ref": "p2-reinsurance-softening",
+    "kicker": "Reinsurance",
+    "headline": "Will January renewals cut property rates again?",
+    "deck": "Property catastrophe rates face mid-teens declines at 1 January as capacity remains abundant."
+   },
+   "sum": {
+    "ref": "p2-the-sum-slowly",
+    "title": "The Sum, Slowly",
+    "text": "How a mid-teens rate cut compounds",
+    "caption": "Illustrative effect of successive rate reductions on a tower",
+    "prefix": "",
+    "unit": "%",
+    "parts": [
+     "2026 cut",
+     "2027 cut"
+    ],
+    "ratio": "15"
+   },
+   "briefs": {
+    "title": "The Shop Floor",
+    "count": 8,
+    "ref": "p2-shop-floor-briefs",
+    "items": [
+     {
+      "ref": "p2-sme-cyber-gap",
+      "kicker": "Small business · Cyber",
+      "headline": "Small businesses still mostly uninsured for cyber"
+     },
+     {
+      "ref": "p2-claims-tail",
+      "kicker": "Cyber claims"
+     },
+     {
+      "ref": "p2-do-cover",
+      "kicker": "Directors and officers"
+     }
+    ]
+   },
+   "also": [
+    "p2-cyber-cessions",
+    "p2-capital-record",
+    "p2-attachment-holds"
+   ],
+   "alsoTitle": "Also in the Penthouse",
+   "alsoNames": {
+    "p2-cyber-cessions": "Cyber buyers explore higher cessions",
+    "p2-capital-record": "Reinsurance capital at record levels",
+    "p2-attachment-holds": "Attachment points still hold"
+   }
+  },
+  "blocks": [
+   {
+    "t": "h2",
+    "x": "The Penthouse"
+   },
+   {
+    "t": "art",
+    "id": "penthouse-overview",
+    "size": "800x800",
+    "scene": "A high-rise boardroom table with falling rate arrows and a large reinsurance treaty document, big simple shapes.",
+    "x": "",
+    "alt": "A boardroom with falling arrows over a reinsurance document."
+   },
+   {
+    "t": "p",
+    "x": "The January 1 2027 reinsurance renewals are expected to bring further rate reductions in property catastrophe, with cyber capacity remaining available."
+   },
+   {
+    "t": "li",
+    "x": "Property cat rates · mid-teens decline expected"
+   },
+   {
+    "t": "li",
+    "x": "Dedicated reinsurance capital · record $705bn projected"
+   },
+   {
+    "t": "li",
+    "x": "Cyber combined ratio · rising toward 98%"
+   },
+   {
+    "t": "li",
+    "x": "Australian cyber GWP · under 0.2% of industry"
+   },
+   {
+    "t": "li",
+    "x": "SME cyber uptake · 3.7%"
+   },
+   {
+    "t": "k",
+    "x": "Reinsurance · January renewals"
+   },
+   {
+    "t": "h3",
+    "x": "Will January renewals cut property rates again?",
+    "ref": "p2-reinsurance-softening"
+   },
+   {
+    "t": "deck",
+    "x": "Property catastrophe reinsurance rates face mid-teens declines at the 1 January 2027 renewals as abundant capacity and a benign loss year give buyers leverage. Attachment points are holding. The question for Australian premiums is how much of the saving reaches the primary market."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Reinsurance Desk"
+   },
+   {
+    "t": "art",
+    "id": "reinsurance-softening",
+    "size": "1500x1000",
+    "scene": "A large falling arrow over a city skyline with a reinsurance tower of stacked layers, big simple shapes.",
+    "x": "The tower is cheaper. The attachment is not lower.",
+    "alt": "A falling arrow over a city with a stacked reinsurance tower."
+   },
+   {
+    "t": "p",
+    "x": "Cedants are entering the 1 January 2027 renewals with more negotiating room. Property catastrophe rates are expected to fall by around 15% on a risk-adjusted basis, according to early indications from Bermuda meetings and broker reports. Retrocession pricing may fall further. The driver is abundant capacity after several profitable years and a light catastrophe year in 2026."
+   },
+   {
+    "t": "p",
+    "x": "Dedicated reinsurance capital is projected to reach a record $705 billion by the end of 2026. Traditional reinsurers have retained strong earnings. Alternative capital has continued to expand. Buyers can afford to wait, and some expect the declines to deepen as placements are finalised. Upper layers, where catastrophe bonds compete, are seeing the steepest pressure."
+   },
+   {
+    "t": "h5",
+    "x": "What holds and what softens"
+   },
+   {
+    "t": "p",
+    "x": "Attachment points raised in 2023 are largely holding. Terms and structures remain more restrictive than before the step change. Reinsurers are reluctant to give back frequency cover or lower the point at which they begin to pay. The softening is mainly in price, not in the shape of the cover. For primary insurers the saving is real but limited by the higher retentions they still carry."
+   },
+   {
+    "t": "p",
+    "x": "On the cyber side the picture is different. Buyers are exploring higher cessions at the January renewals. Capacity is available and growth has moderated but remains healthy. Some reinsurers remain on the sidelines waiting for better pricing. The Australian primary cyber market is small—under 0.2% of industry premium—and the current wave of large breaches has not yet moved overall capacity or pricing, according to local brokers."
+   },
+   {
+    "t": "h5",
+    "x": "What it means for Australian premiums"
+   },
+   {
+    "t": "p",
+    "x": "For an Australian household or small business the reinsurance saving does not appear automatically in the premium. Primary insurers must first absorb their own retentions and the cost of any higher cyber claims that emerge from the current attacks. Superannuation funds that own the large general insurers will watch whether the rate reductions support earnings or are offset by higher losses. The ordinary Australian who pays a home or business policy may see only a fraction of the mid-teens cut, and only after the primary renewal."
+   },
+   {
+    "t": "p",
+    "x": "What comes next is the finalisation of the January placements and the first primary renewals that reflect them. The Crown will watch whether attachment points hold and whether the cyber claims tail from the recent Australian breaches begins to appear in the numbers."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> A market that can cut rates by mid-teens while keeping the attachment points raised has discovered that capacity is not the same as willingness to take the first loss."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://www.bermudareinsurancemagazine.com/property-cat-rates-face-mid-teens-cuts-at-11-renewals-retro-under-greater-pressure'>Bermuda Re</a>, 10 December; <a href='https://www.reinsurancene.ws/reinsurers-face-narrower-margin-for-error-ahead-of-1-1-as-property-softening-continues-am-bests-lagomarsino/'>Reinsurance News / AM Best</a>, 4 December; <a href='https://www.reinsurancene.ws/cyber-reinsurance-buyers-willing-to-explore-higher-cessions-at-jan-1-renewals-marsh-res-cordonnier/'>Marsh Re</a>, September."
+   },
+   {
+    "t": "h4",
+    "x": "Cyber buyers explore higher cessions",
+    "ref": "p2-cyber-cessions"
+   },
+   {
+    "t": "p",
+    "x": "Some cyber reinsurance buyers are willing to explore higher cessions at the 1 January renewals, according to Marsh Re. The market has broadened its toolkit with combined property/cyber covers and new risk XL structures. Capacity is available for programmes that are well structured and analytically credible. The Australian primary market remains small and the current breaches have not yet forced a broad repricing."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> Marsh Re commentary, September 2026; local broker reports."
+   },
+   {
+    "t": "h4",
+    "x": "Reinsurance capital at record levels",
+    "ref": "p2-capital-record"
+   },
+   {
+    "t": "p",
+    "x": "Dedicated reinsurance capital is projected to grow 6% to a record $705 billion by the end of 2026, fuelled by retained earnings and alternative capital. The strong results in 2026 were driven more by a benign catastrophe year than by pricing. Morningstar DBRS expects 2027 to test earnings power rather than capital strength if losses return to normal."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> AM Best; Morningstar DBRS, 10 December."
+   },
+   {
+    "t": "h4",
+    "x": "Attachment points still hold",
+    "ref": "p2-attachment-holds"
+   },
+   {
+    "t": "p",
+    "x": "The attachment points raised in 2023 are largely holding even as headline rates soften. Reinsurers are showing little appetite to give back frequency cover. Any lowering of attachments or return of aggregate covers is expected to remain cedent-driven and not broad-based. Terms remain more restrictive than before the 2023 step change."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> Moody’s survey; AM Best commentary."
+   },
+   {
+    "t": "h4",
+    "x": "The Sum, Slowly · successive rate cuts · illustrative",
+    "ref": "p2-the-sum-slowly"
+   },
+   {
+    "t": "p",
+    "x": "A tower that sees a 15% rate reduction in 2026 and another 15% in 2027 compounds to roughly a 28% lower rate on the original base (1 − 0.85 × 0.85)."
+   },
+   {
+    "t": "p",
+    "x": "The calculation is illustrative only. Actual outcomes depend on risk-adjusted measures, changes in exposure, and whether attachment points or limits also move. The sample figures below are not market rates."
+   },
+   {
+    "t": "li",
+    "x": "Original rate on line (sample) · 10%"
+   },
+   {
+    "t": "li",
+    "x": "After 2026 cut (sample) · 8.5%"
+   },
+   {
+    "t": "li",
+    "x": "After 2027 cut (sample) · 7.2%"
+   },
+   {
+    "t": "note",
+    "x": "Illustrative compounding only. Not a forecast or a market rate."
+   },
+   {
+    "t": "art",
+    "id": "sum-slowly-cuts",
+    "size": "800x800",
+    "scene": "Two successive falling arrows compounding on a simple bar, big shapes only.",
+    "x": "",
+    "alt": "Two falling arrows showing compounded rate reductions."
+   },
+   {
+    "t": "h2",
+    "x": "The Shop Floor"
+   },
+   {
+    "t": "art",
+    "id": "shop-floor-overview",
+    "size": "800x800",
+    "scene": "A shop counter with insurance forms, a laptop and a small Australian house, big simple shapes.",
+    "x": "",
+    "alt": "A shop counter with insurance papers and a laptop."
+   },
+   {
+    "t": "p",
+    "x": "Briefs · plain English"
+   },
+   {
+    "t": "li",
+    "x": "Cyber risks insured · ~28,000"
+   },
+   {
+    "t": "li",
+    "x": "Trading businesses · 2.8 million"
+   },
+   {
+    "t": "li",
+    "x": "SME cyber uptake · 3.7%"
+   },
+   {
+    "t": "li",
+    "x": "Cyber premiums · down ~10% in 2025"
+   },
+   {
+    "t": "li",
+    "x": "Claims tail expected · 6–12 months"
+   },
+   {
+    "t": "h3",
+    "x": "Briefs from the Floor",
+    "ref": "p2-shop-floor-briefs"
+   },
+   {
+    "t": "h4",
+    "x": "Small businesses still mostly uninsured for cyber",
+    "ref": "p2-sme-cyber-gap"
+   },
+   {
+    "t": "p",
+    "x": "The Insurance Council of Australia is urging small businesses to check their cyber cover after the recent wave of attacks on large organisations. About 28,000 cyber risks are insured against 2.8 million trading businesses. SME uptake fell to 3.7% in 2025. Premiums fell about 10% through 2025 and the class has been profitable. For a small business owner the immediate question is whether the policy, if it exists, covers notification, forensic work and business interruption when a supplier or customer is breached."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> <a href='https://www.insurancebusinessmag.com/au/news/cyber/insurance-council-urges-smes-to-check-cyber-cover-after-week-of-major-attacks-600835.aspx'>Insurance Business</a>, 11 December."
+   },
+   {
+    "t": "art",
+    "id": "sme-cyber",
+    "size": "800x800",
+    "scene": "A small shop with a laptop and a large unlocked padlock, big simple shapes.",
+    "x": "",
+    "alt": "A small shop with a laptop and an unlocked padlock."
+   },
+   {
+    "t": "h4",
+    "x": "Claims from the current wave may take months to appear",
+    "ref": "p2-claims-tail"
+   },
+   {
+    "t": "p",
+    "x": "Brokers expect a six-to-twelve-month claims tail from the data now in circulation after the large breaches. The initial event itself may not move pricing, but resultant claims from other insureds that were never directly breached could appear later. For a local business that holds customer data the practical step is to review notification and credit-monitoring cover now."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> <a href='https://www.insurancebusinessmag.com/au/news/cyber/woolworths-data-sale-signals-6-to-12-month-cyber-claims-tail-600042.aspx'>Insurance Business</a>, 8 December."
+   },
+   {
+    "t": "art",
+    "id": "claims-tail",
+    "size": "800x800",
+    "scene": "A calendar with months marked and a small claims folder, big simple shapes.",
+    "x": "",
+    "alt": "A calendar with a claims folder beside it."
+   },
+   {
+    "t": "h4",
+    "x": "Directors and officers cover is the safety net if governance is questioned",
+    "ref": "p2-do-cover"
+   },
+   {
+    "t": "p",
+    "x": "The large breaches have put directors and officers cover in focus. A governance failure, rather than the breach itself, could open the door to claims. D&O policies are the safety net if directors are pursued. For a company director the immediate question is whether the policy responds to regulatory investigations and any class action that follows."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> <a href='https://www.insurancebusinessmag.com/nz/news/cyber/woolworths-cyberattack-puts-directors-and-officers-cover-in-focus-600416.aspx'>Insurance Business</a>, 9 December."
+   },
+   {
+    "t": "art",
+    "id": "do-cover",
+    "size": "800x800",
+    "scene": "A boardroom table with a single safety net under it, big simple shapes.",
+    "x": "",
+    "alt": "A boardroom table with a safety net underneath."
+   },
+   {
+    "t": "h4",
+    "x": "Home and contents policies still exclude most cyber losses"
+   },
+   {
+    "t": "p",
+    "x": "Most standard home and contents policies do not cover cyber-related losses such as identity theft or ransomware on a home computer. Separate cyber cover for individuals remains limited. For a household the practical consequence is that the cost of restoring accounts or monitoring credit after a data breach usually falls outside the main policy."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> Industry practice and ICA commentary."
+   },
+   {
+    "t": "art",
+    "id": "home-cyber",
+    "size": "800x800",
+    "scene": "A house with a laptop outside the door and a policy document with a large X, big simple shapes.",
+    "x": "",
+    "alt": "A house with a laptop and a crossed-out policy document."
+   },
+   {
+    "t": "h4",
+    "x": "Construction slowdown may lift some liability claims"
+   },
+   {
+    "t": "p",
+    "x": "The weak auction clearance rates and lower housing turnover may eventually reduce new construction starts. Fewer new builds can mean fewer new public-liability and workers-compensation claims in the medium term, but existing projects that stall can still generate disputes. For a builder the immediate issue is cash flow; the insurance consequence is secondary."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> Cotality auction data; industry pattern."
+   },
+   {
+    "t": "art",
+    "id": "construction-liability",
+    "size": "800x800",
+    "scene": "A half-built house with a hard hat and a claims folder, big simple shapes.",
+    "x": "",
+    "alt": "A half-built house with a hard hat and a claims folder."
+   },
+   {
+    "t": "h4",
+    "x": "Retail closures raise questions about stock and liability cover"
+   },
+   {
+    "t": "p",
+    "x": "Department-store closures and reduced trading hours can affect stock throughput and public-liability exposure inside remaining stores. Insurers of retail tenants will watch vacancy and reduced foot traffic. For a shopping-centre landlord the practical issue is the lease; for the insurer it is whether the risk has changed."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> Company announcements on store closures."
+   },
+   {
+    "t": "art",
+    "id": "retail-cover",
+    "size": "800x800",
+    "scene": "A closed shop shutter with a stock box and a liability form, big simple shapes.",
+    "x": "",
+    "alt": "A closed shop shutter with a stock box and a form."
+   },
+   {
+    "t": "h4",
+    "x": "Gas project progress may affect energy-related insurance capacity"
+   },
+   {
+    "t": "p",
+    "x": "The court decision clearing a path for the Narrabri gas project removes one legal risk for the developer. Insurers of large energy projects will still price construction, environmental and operational risks. For a local contractor the opportunity is future work; the insurance consequence is the availability of project cover if the investment decision is made."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> Federal Court decision, 10 December."
+   },
+   {
+    "t": "h4",
+    "x": "Higher unemployment forecasts may lift workers-compensation costs"
+   },
+   {
+    "t": "p",
+    "x": "Treasury’s higher unemployment path could eventually increase workers-compensation claims if more people are out of work and returning with residual injuries. The effect is slow. For an employer the immediate cost is the premium; for the scheme it is the long-term claims experience."
+   },
+   {
+    "t": "note",
+    "x": "<b>Source</b> MYEFO forecasts, 11 December."
+   }
+  ]
+ }
+}

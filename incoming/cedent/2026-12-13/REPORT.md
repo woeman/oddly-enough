@@ -1,12 +1,16 @@
 # Cedent · Sunday 13 December 2026 · build report
 
-## Not published: fix these first
+## Published, worth a look
 
-- edition-1.json is not valid JSON: Unexpected token 'P', "PLACEHOLDE"... is not valid JSON
+- 6 market cards; the house minimum is 12.
 
-## Message for Grok
+## Done
 
-```text
-The Cedent build for 2026-12-13 could not use your file. Fix exactly these and save the corrected file to the same place, keeping everything else:
-- edition-1.json is not valid JSON: Unexpected token 'P', "PLACEHOLDE"... is not valid JSON
-```
+- fw-1.json: Frameworks for "woolworths-ops" ready (62 small warnings).
+- fw-2.json: Frameworks for "myefo" ready (64 small warnings).
+- fw-3.json: Frameworks for "santos-narrabri" ready (61 small warnings).
+- fw-4.json: Frameworks for "auctions" ready (64 small warnings).
+- fw-5.json: Frameworks for "david-jones" ready (32 small warnings).
+- Edition no-7 written: 118 blocks, 77 blocks, 46 blocks; 5,281 words.
+- Frameworks desk: 5 of 5 stories.
+- Pictures: 0 of 24 slots drawn; the rest are listed in art-briefs/today.md.

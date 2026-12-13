@@ -2,11 +2,40 @@
  "about": "Every edition with Frameworks readings, newest first. Written by tools/cedent-daily.mjs.",
  "desks": [
   {
+   "edition": "no-7",
+   "no": "No. 7",
+   "date": "Sunday 13 December 2026",
+   "dateISO": "2026-12-13",
+   "file": "data/news/desk.json",
+   "stories": [
+    {
+     "id": "woolworths-ops",
+     "title": "Woolworths runs on sheets"
+    },
+    {
+     "id": "myefo-7",
+     "title": "MYEFO’s softer path"
+    },
+    {
+     "id": "santos-narrabri",
+     "title": "Narrabri clears the court"
+    },
+    {
+     "id": "auctions",
+     "title": "Auctions stay under 50%"
+    },
+    {
+     "id": "david-jones",
+     "title": "David Jones closes and is hacked"
+    }
+   ]
+  },
+  {
    "edition": "no-6",
    "no": "No. 6",
    "date": "Saturday 12 December 2026",
    "dateISO": "2026-12-12",
-   "file": "data/news/desk.json",
+   "file": "data/news/desks/no-6.json",
    "stories": [
     {
      "id": "wall-street",

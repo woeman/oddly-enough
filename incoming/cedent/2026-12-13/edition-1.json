@@ -1,1 +1,730 @@
-PLACEHOLDER_WILL_REPLACE
+{
+ "date": "2026-12-13",
+ "price": "Price: a little less than yesterday’s barrel",
+ "standfirst": "Money, risk & the people who pass it on. By royal command.",
+ "tagline": "Risk, handed on daily",
+ "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
+ "topics": [
+  "economy",
+  "technology",
+  "energy",
+  "property",
+  "politics"
+ ],
+ "briefings": [
+  {
+   "story": "woolworths-ops",
+   "title": "Woolworths runs on sheets",
+   "summary": "Woolworths is ordering stock with Google Sheets after its second cyber attack, with empty shelves and farmers dumping produce.",
+   "reason": "Supermarket shortages hit household budgets and test how long a big retailer can run without its systems."
+  },
+  {
+   "story": "myefo",
+   "title": "MYEFO’s softer path",
+   "summary": "Treasury sees inflation at 3.5% to mid-2027, unemployment peaking at 5.25%, and growth of 1.5% next year after $13.2bn of savings.",
+   "reason": "The forecasts shape how long high rates stay and what happens to jobs, mortgages and the budget."
+  },
+  {
+   "story": "santos-narrabri",
+   "title": "Narrabri clears the court",
+   "summary": "The Federal Court dismissed the Gomeroi appeal against Santos’s $3.6bn Narrabri Gas Project, clearing the way for production leases.",
+   "reason": "Domestic gas supply matters for energy prices and for whether the east coast can avoid shortfalls after 2030."
+  },
+  {
+   "story": "auctions",
+   "title": "Auctions stay under 50%",
+   "summary": "Capital-city clearance rates were a preliminary 45.5% this weekend, the fifth week under 50%, on 31% fewer auctions than last year.",
+   "reason": "A weak housing market affects household wealth, construction jobs and how far rates can fall."
+  },
+  {
+   "story": "david-jones",
+   "title": "David Jones closes and is hacked",
+   "summary": "The retailer in administration has set final closing dates for stores and reported a cyber incident affecting customer data.",
+   "reason": "Store closures and a data breach hit jobs, suppliers and the already fragile department-store model."
+  }
+ ],
+ "metrics": [
+  {
+   "id": "asx",
+   "label": "ASX 200 index",
+   "short": "ASX 200",
+   "tag": "ASX",
+   "value": "8,874.80",
+   "change": "Down 2.44% Friday, 3.13% for the week",
+   "asOf": "11 Dec 2026 · Sydney close",
+   "source": "Multiple market reports",
+   "url": "https://www.abc.net.au/news/business",
+   "story": "woolworths-ops",
+   "lens": "signal"
+  },
+  {
+   "id": "rba",
+   "label": "Australian cash rate target",
+   "short": "RBA cash rate",
+   "tag": "RBA",
+   "value": "4.85%",
+   "change": "Held steady · an 18-year high",
+   "asOf": "8 Dec 2026 · Australian decision",
+   "source": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+   "story": "myefo",
+   "lens": "macro"
+  },
+  {
+   "id": "clearance",
+   "label": "Capital-city auction clearance",
+   "short": "Auction clearance",
+   "tag": "Auctions",
+   "value": "45.5%",
+   "change": "Fifth week under 50%",
+   "asOf": "13 Dec 2026 · preliminary weekend",
+   "source": "Cotality via AFR and Bloomberg",
+   "url": "https://www.afr.com/property/residential/auction-clearance-rate-less-than-50pc-again-in-weak-finish-to-year-20261213-p61m0c",
+   "story": "auctions",
+   "lens": "behav"
+  },
+  {
+   "id": "myefo-cpi",
+   "label": "Treasury inflation forecast",
+   "short": "MYEFO CPI",
+   "tag": "CPI",
+   "value": "3.5%",
+   "change": "To mid-2027",
+   "asOf": "11 Dec 2026 · MYEFO",
+   "source": "Australian Treasury",
+   "url": "http://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/2026-27-mid-year-economic-and-fiscal-outlook",
+   "story": "myefo",
+   "lens": "macro"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "google sheets",
+   "story": "woolworths-ops",
+   "define": "The spreadsheet software a $30bn retailer uses when its ordering system is offline. Apparently good enough for Christmas stock, provided the farmer still has a phone."
+  },
+  {
+   "term": "restrictive",
+   "story": "myefo",
+   "define": "What the RBA calls a 4.85% cash rate that has already lifted unemployment and is forecast to lift it further. Restrictive means it hurts, and the Board has decided the hurt is not yet enough."
+  },
+  {
+   "term": "future act",
+   "story": "santos-narrabri",
+   "define": "The legal step that lets a mining company ask a tribunal whether it may dig on native title land. The Full Federal Court has now said the tribunal got the step right."
+  },
+  {
+   "term": "clearance rate",
+   "story": "auctions",
+   "define": "The share of homes that sell under the hammer. Below 50% for a fifth week means most sellers are leaving with the same house they arrived with."
+  }
+ ],
+ "quote": {
+  "text": "A supermarket that orders its Christmas stock on Google Sheets has discovered the difference between a system and a spreadsheet.",
+  "story": "woolworths-ops",
+  "note": "The Crown, on the cyber fallout"
+ },
+ "page": {
+  "title": "Front page",
+  "shortTitle": "Front page",
+  "blurb": "Woolworths on sheets, MYEFO’s forecasts, Narrabri’s court win, weak auctions and David Jones.",
+  "front": {
+   "lead": {
+    "ref": "p1-woolworths-on-sheets",
+    "kicker": "Cyber · food supply"
+   },
+   "elsewhere": [
+    {
+     "ref": "p1-myefo-softer-path",
+     "kicker": "Economy",
+     "headline": "Treasury sees higher unemployment",
+     "teaser": "Inflation stays at 3.5% to mid-2027 and unemployment peaks at 5.25%."
+    },
+    {
+     "ref": "p1-narrabri-clears-court",
+     "kicker": "Energy",
+     "headline": "Narrabri gas project clears the court",
+     "teaser": "Federal Court dismisses the Gomeroi appeal against the $3.6bn project."
+    },
+    {
+     "ref": "p1-auctions-under-50",
+     "kicker": "Property",
+     "headline": "Most homes go unsold again",
+     "teaser": "Preliminary clearance of 45.5% marks a fifth week under 50%."
+    },
+    {
+     "ref": "p1-david-jones-closes",
+     "kicker": "Retail",
+     "headline": "David Jones sets closing dates and is hacked",
+     "teaser": "Stores shut from 19 December; customer data accessed."
+    }
+   ],
+   "lens": {
+    "story": "woolworths-ops",
+    "lens": "signal",
+    "label": "Frameworks · Signal",
+    "question": "How far does a supermarket hack travel?",
+    "reading": "A systems outage becomes empty shelves and dumped produce within days.",
+    "evidence": "Woolworths is using Google Sheets after its second attack shut online services.",
+    "test": "Do shelves refill and farmers’ orders resume once the core systems are restored?"
+   },
+   "quote": {
+    "ref": "p1-if-the-sheets-fail"
+   },
+   "also": [
+    "p1-the-battlers-lament-satire-voices",
+    "p1-quote-of-the-day",
+    "p1-letters-to-the-crown"
+   ],
+   "alsoNames": {
+    "p1-the-battlers-lament-satire-voices": "The Battler’s Lament",
+    "p1-quote-of-the-day": "Quote of the day",
+    "p1-letters-to-the-crown": "Letters to the Crown"
+   }
+  },
+  "blocks": [
+   {
+    "t": "k",
+    "x": "By Order of the Crown"
+   },
+   {
+    "t": "h2",
+    "x": "A Seventh Proclamation to Our Pitiful Human Race, Which Orders Its Christmas Stock on Spreadsheets"
+   },
+   {
+    "t": "art",
+    "id": "cedent-07-proclamation",
+    "size": "800x800",
+    "scene": "A crowned monarch sits on a supermarket trolley throne holding a giant spreadsheet while empty shelves and a gas well loom behind.",
+    "x": "",
+    "alt": "A crowned monarch on a trolley throne holds a spreadsheet amid empty supermarket shelves and a gas well."
+   },
+   {
+    "t": "deck",
+    "x": "Woolworths is running on Google Sheets. Treasury has raised its unemployment forecast. The Narrabri gas project has cleared the Federal Court. Auction clearances stay under 50%. David Jones is closing stores and has been hacked."
+   },
+   {
+    "t": "p",
+    "x": "We, the Crown, this thirteenth day of December, proclaim that <b>Woolworths</b> is ordering stock with Google Sheets after its second cyber attack, with shelves thin and farmers dumping produce. The <b>MYEFO</b> sees inflation at <span title=\"Real figure, sourced\" class=\"real\">●</span>3.5% to mid-2027 and unemployment peaking at <span title=\"Real figure, sourced\" class=\"real\">●</span>5.25%. The Federal Court has dismissed the appeal against Santos’s Narrabri Gas Project. Capital-city auction clearances were a preliminary <span title=\"Real figure, sourced\" class=\"real\">●</span>45.5% this weekend. And David Jones has set closing dates while reporting a cyber incident. The Crown counts the empty shelves and the unsold houses."
+   },
+   {
+    "t": "note",
+    "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures, sourced and timed · News to 3:00pm AEDT, Sunday 13 December"
+   },
+   {
+    "t": "k",
+    "x": "Cyber · food supply"
+   },
+   {
+    "t": "h3",
+    "x": "Woolworths orders Christmas stock on Google Sheets",
+    "fw": "woolworths-ops",
+    "ref": "p1-woolworths-on-sheets"
+   },
+   {
+    "t": "deck",
+    "x": "After a second cyber attack shut its systems, the supermarket is using spreadsheets to talk to suppliers while shelves empty and farmers scramble."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Food Desk"
+   },
+   {
+    "t": "art",
+    "id": "cedent-07-woolworths",
+    "size": "1500x1000",
+    "scene": "A giant green supermarket logo made of spreadsheet cells, with empty shelves and a farmer dumping produce into a cow trough in the foreground.",
+    "x": "When the system fails, the spreadsheet becomes the system.",
+    "alt": "A supermarket logo built from spreadsheet cells stands behind empty shelves while a farmer dumps produce for cows."
+   },
+   {
+    "t": "p",
+    "x": "Woolworths is still offline online. Its website and apps remain shut after the second cyber attack of the month, and the company is ordering stock and talking to suppliers with Google Sheets. Distribution centres are open and some stock is moving, but shelves are thin in several states, and farmers report cancelled orders and produce being dumped or fed to animals. The attack began earlier in the month with a data breach affecting up to 14 million customers; the second attack on about 8 December took down internal systems including inventory, CCTV centrally, and hot-food temperature checks."
+   },
+   {
+    "t": "h5",
+    "x": "Sheets instead of systems"
+   },
+   {
+    "t": "p",
+    "x": "Internal documents and staff accounts reported by The Guardian show more than 20 systems listed as not operating after the second attack. Staff have been told to use their own phones. Temperature checks on hot chickens are being done by hand. The company says distribution centres are receiving and dispatching some stock, and it made about 1,500 deliveries to more than 1,000 stores on one recent day. Gift cards can be used in stores again. Everyday Rewards can be scanned in stores. Online shopping and home delivery remain unavailable, and unfulfilled orders are being refunded. The Crown notes that a retailer with 40% of the grocery market is discovering what its systems were for."
+   },
+   {
+    "t": "p",
+    "x": "For an ordinary Australian the consequence is simpler: the usual supermarket is missing items, especially in regional areas and some states including Queensland, Victoria, South Australia and the Northern Territory. Christmas shopping that used to be a click is now a drive and a hope. The company has said it stocked up before the attack, but the buffer is thinning. Suppliers are being paid manually. One estimate put the sales hit in the hundreds of millions. The joke is the spreadsheet. The fact is the empty shelf."
+   },
+   {
+    "t": "h5",
+    "x": "What it means for insurers and for bills"
+   },
+   {
+    "t": "p",
+    "x": "Cyber insurers are watching. A wave that has hit Woolworths, Australia Post, Bunnings, NAB, Monash IVF, David Jones and others tests both the policies that cover business interruption and the policies that cover notification and data. For superannuation funds that own the big retailers, the hit is to earnings and to the value of the shares. For households the hit is to the weekly shop and to the time spent finding what is missing. The next test is whether the systems come back before Christmas demand peaks, and whether the dumped produce is a one-week story or a longer disruption to the food chain."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> A supermarket that can still sell you a roast chicken only if someone remembers to write the temperature down by hand has found the limit of its digital transformation."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff'>The Guardian</a>, 11 December; <a href='https://www.smh.com.au/business/companies/how-woolworths-and-rivals-are-racing-to-stock-up-as-shelves-empty-out-20261211-p61luk.html'>Sydney Morning Herald</a>, 11 December; company updates and staff accounts reported across outlets."
+   },
+   {
+    "t": "k",
+    "x": "Economy · Canberra"
+   },
+   {
+    "t": "h3",
+    "x": "Does the higher inflation path mean rates stay high longer?",
+    "fw": "myefo",
+    "ref": "p1-myefo-softer-path"
+   },
+   {
+    "t": "deck",
+    "x": "Treasury’s mid-year update raises the inflation forecast to ●3.5% through the year to mid-2027 and sees unemployment peaking at ●5.25% in 2028. Growth softens to 1.5%. The RBA will read these numbers."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Economy Desk"
+   },
+   {
+    "t": "art",
+    "id": "myefo-path",
+    "size": "1500x1000",
+    "scene": "A large open budget book with rising red arrows and a small house with a cooling chimney, big simple shapes, no words.",
+    "x": "The numbers the board will read next.",
+    "alt": "An open budget document with rising arrows beside a house with a cooling chimney."
+   },
+   {
+    "t": "p",
+    "x": "The Mid-Year Economic and Fiscal Outlook, released on 11 December, has raised the inflation forecast. Treasury now expects consumer prices to peak in the December quarter 2026 and then run at ●3.5% through the year to the June quarter 2027, a percentage point higher than the May Budget. Unemployment is forecast to reach ●5% in 2026-27 and peak at ●5.25% in the June quarter 2028. Real GDP growth is cut to ●1.5% in 2026-27 and ●1.75% the year after."
+   },
+   {
+    "t": "p",
+    "x": "The government has identified ●$13.2 billion in net savings over four years, lowering the 2026-27 underlying cash deficit to ●$25.1 billion from the previous $31.5 billion. The deficit is still expected to widen later, peaking near $46.6 billion in 2028-29. Household consumption growth is seen at 1.25% next year. The shape is higher inflation and slower growth with rising unemployment."
+   },
+   {
+    "t": "h5",
+    "x": "What the RBA will read"
+   },
+   {
+    "t": "p",
+    "x": "The Reserve Bank held the cash rate at ●4.85% on 8 December and said financial conditions are restrictive. Governor Michele Bullock has said the board is not yet sure they are restrictive enough. Higher Treasury inflation forecasts and a still-elevated path make an early cut less likely. Markets had begun pricing a first cut in May; the MYEFO numbers push that further out. The next RBA meeting is 9 February 2027."
+   },
+   {
+    "t": "p",
+    "x": "For an ordinary Australian with a mortgage, the consequence is that the high rate stays longer. Superannuation funds that hold equities face slower growth in company earnings if unemployment rises and consumption stays soft. The budget savings reduce the near-term deficit, but the outer years still show large gaps."
+   },
+   {
+    "t": "h5",
+    "x": "What comes next"
+   },
+   {
+    "t": "p",
+    "x": "Jobs data for November is due on Thursday 17 December. A higher unemployment print would confirm the MYEFO path. The Crown will watch whether the RBA’s February statement still calls policy restrictive, and whether the 3.5% inflation forecast survives the next CPI release in January."
+   },
+   {
+    "t": "p",
+    "x": "The higher inflation path also lifts the cost of indexation on government payments and the interest bill on the debt. Commonwealth gross debt is forecast to reach $1.268 trillion by June 2030. For an ordinary household the immediate channel is the mortgage rate, which is unlikely to fall while the Treasury forecast sits at 3.5%. Superannuation balances that track the share market will feel slower company earnings if unemployment rises as projected."
+   },
+   {
+    "t": "p",
+    "x": "The government has described the $13.2 billion in net savings as the biggest net save ever delivered in a MYEFO. The savings are real in the near years. The outer years still show larger deficits than the May Budget. The ordinary Australian who pays tax and receives services will see the difference in the budget papers long before it appears in a lower mortgage rate."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> The Crown notes that “restrictive” now appears more often in the statements than any promise of an early cut."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://budget.gov.au/content/myefo/index.htm'>Treasury MYEFO</a>, 11 December; <a href='https://www.newsquawk.com/headlines/australia-raises-cpi-forecast-in-myefo-to-35-in-202627-before-easing-to-25-through-202930-raises-unemployment-forecasts-to-50-in-202627-and-525-in-202728-while-it-cuts-gdp-growth-forecasts-to-15-and-175-respectively'>Newsquawk</a>; <a href='https://www.rba.gov.au/media-releases/2026/mr-26-33.html'>RBA statement</a>, 8 December."
+   },
+   {
+    "t": "k",
+    "x": "Energy · Narrabri"
+   },
+   {
+    "t": "h3",
+    "x": "Does the court win mean gas sooner for NSW?",
+    "fw": "santos-narrabri",
+    "ref": "p1-narrabri-clears-court"
+   },
+   {
+    "t": "deck",
+    "x": "The Full Federal Court dismissed the Gomeroi appeal against Santos’s $3.6 billion Narrabri Gas Project on 10 December. The path to production leases is clearer. A final investment decision is still ahead."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Energy Desk"
+   },
+   {
+    "t": "art",
+    "id": "narrabri-court",
+    "size": "1500x1000",
+    "scene": "A large gas well pump jack in a forest clearing with a judge’s gavel resting on the wellhead, big simple shapes only, no text.",
+    "x": "The court has spoken. The wells have not yet.",
+    "alt": "A gas well pump jack in a forest with a large gavel on the equipment."
+   },
+   {
+    "t": "p",
+    "x": "On 10 December the Full Federal Court dismissed the appeal by the Gomeroi people against the National Native Title Tribunal’s determination for Santos’s Narrabri Gas Project. The project is valued at $3.6 billion. Santos said it has already spent more than $1.5 billion on the path to development. The ruling clears the way for the NSW Government to grant four petroleum production leases."
+   },
+   {
+    "t": "h5",
+    "x": "What the project is for"
+   },
+   {
+    "t": "p",
+    "x": "Santos says the project could supply up to 50 per cent of New South Wales’ natural gas needs and help address forecast shortfalls on the east coast beyond 2030. All gas produced is to be committed to the domestic market. Conditions attached to the tribunal determination include strengthened Aboriginal cultural heritage protections and a ranger program in the Pilliga Forest. The company remains open to negotiating a voluntary agreement with the Gomeroi."
+   },
+   {
+    "t": "p",
+    "x": "A final investment decision still depends on the grant of the production leases, pipeline approvals and licences, other regulatory steps, corporate approvals, future market conditions and the design of the federal domestic gas reservation scheme. The Crown notes that a court win removes one barrier; it does not put gas in the pipe."
+   },
+   {
+    "t": "h5",
+    "x": "What it means for bills and insurers"
+   },
+   {
+    "t": "p",
+    "x": "For households in New South Wales the long-term hope is downward pressure on gas and energy prices if the project proceeds and supplies local demand. For insurers of large energy projects the decision reduces one legal risk, though construction, environmental and operational risks remain. Superannuation funds that hold Santos shares will watch the next regulatory and investment steps."
+   },
+   {
+    "t": "p",
+    "x": "The ordinary Australian who heats a house or cooks a meal may eventually see a different price if the gas arrives. The timing is measured in years. The next dates are the grant of the leases and the company’s investment decision."
+   },
+   {
+    "t": "p",
+    "x": "The project area covers about 95,000 hectares in the Pilliga and Bibblewindi state forests. Santos has said the final investment decision will also depend on the federal domestic gas reservation scheme now under discussion. For the east coast gas market the project is one of the larger remaining undeveloped sources that can be dedicated to domestic supply. The Crown notes that the legal path has been long; the physical path has not yet begun."
+   },
+   {
+    "t": "p",
+    "x": "Gomeroi Elder Polly Cutmore told NITV that the community had voted 160 to two against the proposal and would continue to protect Country and water. The court decision does not end the political argument. It does remove one barrier to the grant of production leases. The next observable step is whether the NSW Government issues the leases and whether Santos then commits capital."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> The Crown observes that native title appeals can delay a project for a decade, but the molecules still have to come out of the ground."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268'>ABC News</a>, 10 December; Santos media release, 10 December; <a href='https://www.reuters.com/legal/litigation/santos-narrabri-gas-project-clears-court-hurdle-paving-way-government-licenses-2026-12-10/'>Reuters</a>."
+   },
+   {
+    "t": "k",
+    "x": "Property · auctions"
+   },
+   {
+    "t": "h3",
+    "x": "Most homes go unsold for a fifth week",
+    "fw": "auctions",
+    "ref": "p1-auctions-under-50"
+   },
+   {
+    "t": "deck",
+    "x": "Capital-city clearance rates were a preliminary ●45.5% this weekend, the fifth week under 50%, on 31% fewer auctions than last year."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Property Desk"
+   },
+   {
+    "t": "art",
+    "id": "auctions-under-50",
+    "size": "1500x1000",
+    "scene": "A large auctioneer’s gavel resting on an empty suburban street with rows of unsold house signs, big simple shapes, no text.",
+    "x": "The hammer falls. Most houses stay.",
+    "alt": "An auctioneer’s gavel on a quiet street lined with for-sale signs."
+   },
+   {
+    "t": "p",
+    "x": "Across the capital cities this weekend, 2,019 homes went under the hammer and the preliminary clearance rate was ●45.5%, according to Cotality. That is up slightly from 44.4% the previous week but still the fifth consecutive week below 50%. A year ago the same weekend cleared 57.1% on far more auctions. Volumes were 31% lower than last year."
+   },
+   {
+    "t": "p",
+    "x": "The last major selling weekend of 2026 ends with most vendors leaving with the same house they arrived with. Final rates the week before were revised down to around 40.8%, the twelfth week under 50% on some counts, and the weakest finish since the pandemic. Melbourne has held up better than the other capitals; Sydney, Brisbane and Adelaide have been weaker."
+   },
+   {
+    "t": "h5",
+    "x": "What the weak clearance means"
+   },
+   {
+    "t": "p",
+    "x": "A clearance rate below 50% means more homes are passed in than sold under the hammer. Buyers are waiting or bidding lower. Sellers who need to move are cutting expectations or withdrawing. The RBA held the cash rate at ●4.85% on 8 December, still restrictive, and the MYEFO has raised the inflation path. Mortgage rates stay high. Household wealth that sits in housing is not growing as it did."
+   },
+   {
+    "t": "p",
+    "x": "For construction jobs and for the building materials suppliers the lower turnover means fewer new projects started from the sales that do not happen. Superannuation funds that hold property or property-related equities see slower capital growth. The ordinary Australian who wants to buy watches the auction and often walks away."
+   },
+   {
+    "t": "h5",
+    "x": "What comes next"
+   },
+   {
+    "t": "p",
+    "x": "Auction volumes drop further into the Christmas and New Year period. The next test is whether clearance rates lift once the RBA’s February decision is known, or whether the higher unemployment path in the MYEFO keeps buyers cautious. Prices in some cities have already eased. The Crown will watch the final clearance for this weekend and the early January listings."
+   },
+   {
+    "t": "p",
+    "x": "Sydney’s preliminary clearance was nearer 40-44% in some counts. Brisbane and Adelaide were lower still. Melbourne has been the relative bright spot, clearing above 50% in several recent weekends. The national volume of 2,019 auctions is the lowest for a final major weekend in several years. Sellers who can afford to wait are waiting. Sellers who cannot are accepting lower prices or withdrawing."
+   },
+   {
+    "t": "p",
+    "x": "Established housing prices have already fallen from their peak earlier in 2026. The RBA noted the housing market has weakened significantly when it held the cash rate. For construction employment the lower turnover means fewer contracts flowing from the sales that do not happen. The ordinary Australian who is not buying or selling still lives with the conversation about house prices and the jobs that depend on them."
+   },
+   {
+    "t": "p",
+    "x": "The pattern has held through spring and into summer. Buyers who could stretch a year ago are now calculating the repayments on a 4.85% cash rate and deciding the auction is not worth the weekend. Sellers who listed hoping for last year’s prices are discovering the room is quieter. In some suburbs the clearance has been under 40% for weeks. The Crown counts the passed-in homes and notes that a market can stay soft for a long time without collapsing."
+   },
+   {
+    "t": "p",
+    "x": "For the building industry the low turnover is already visible in fewer off-the-plan sales and quieter enquiry for new projects. Materials suppliers and tradespeople feel the pause. Superannuation funds with exposure to residential property or to the big construction names see the same softness in the numbers. The ordinary Australian who is trying to buy or sell is simply waiting for a clearer signal on rates."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> A market in which most auctions end with the same owner leaving as arrived has discovered that high rates eventually reach the hammer."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://www.afr.com/property/residential/auction-clearance-rate-less-than-50pc-again-in-weak-finish-to-year-20261213-p61m0c'>Australian Financial Review</a>, 13 December; <a href='https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row'>Bloomberg</a>, 13 December; Cotality via multiple reports."
+   },
+   {
+    "t": "k",
+    "x": "Retail · Sydney"
+   },
+   {
+    "t": "h3",
+    "x": "Will the department store close before the data is secured?",
+    "fw": "david-jones",
+    "ref": "p1-david-jones-closes"
+   },
+   {
+    "t": "deck",
+    "x": "David Jones, already in voluntary administration, has confirmed final closing dates for remaining stores and reported a cyber incident that accessed customer names, emails, addresses and purchase history."
+   },
+   {
+    "t": "by",
+    "x": "By Order of the Crown · The Crown’s Retail Desk"
+   },
+   {
+    "t": "art",
+    "id": "david-jones-close",
+    "size": "1500x1000",
+    "scene": "A shuttered department store facade with a large padlock on the door and a floating customer data folder with a hole in it, big simple shapes.",
+    "x": "The doors close. The data is already gone.",
+    "alt": "A closed department store with a padlock and a damaged data folder floating nearby."
+   },
+   {
+    "t": "p",
+    "x": "David Jones entered voluntary administration on 5 November. Receivers have confirmed that 19 of its 38 stores will close. Final trade dates for the remaining stores include several on 19, 22 and 28 December, and others in early January. About 1,600 jobs are expected to end by 30 December. The 188-year-old retailer is seeking a new owner while the closures proceed."
+   },
+   {
+    "t": "h5",
+    "x": "The cyber incident"
+   },
+   {
+    "t": "p",
+    "x": "On 11 December the company said it was investigating unauthorised access to a customer information system. Data accessed included names, email addresses, postal addresses, phone numbers, dates of birth and historical purchase details. Credit card details stored separately were not accessed. As a precaution, in-store redemptions of email rewards vouchers were suspended and customers were asked to reset passwords. Online voucher redemptions continue."
+   },
+   {
+    "t": "p",
+    "x": "The breach adds to a wave that has already hit Woolworths, Australia Post, Bunnings, NAB and others. For a retailer already in administration the timing is awkward. Suppliers and staff face both the closures and the data questions."
+   },
+   {
+    "t": "h5",
+    "x": "What it means for jobs, insurers and shoppers"
+   },
+   {
+    "t": "p",
+    "x": "For the people who work in the stores the closures mean redundancy. For insurers the event is another cyber notification and possible class-action risk on top of the business failure. For the ordinary Australian who still shops at David Jones the immediate issues are which stores remain open through Christmas and whether their loyalty data is now in the wrong hands."
+   },
+   {
+    "t": "p",
+    "x": "What comes next is the remaining store closures through December and January, the search for a buyer for the surviving stores, and further updates on the data breach. The Crown will watch whether the last department-store model can survive both administration and a hack."
+   },
+   {
+    "t": "p",
+    "x": "The first round of closures includes Woden in Canberra and Garden City in Perth on 19 December, Carousel in Perth on 22 December, and West Lakes in Adelaide and Maitland in New South Wales on 28 December. Other stores continue into early January. About 1,600 jobs are expected to end by 30 December. The remaining stores are still trading while administrators and receivers seek a buyer."
+   },
+   {
+    "t": "p",
+    "x": "For customers the practical questions are which local store remains open through the Christmas period and whether their name, address and purchase history are now in the hands of others. The company has said it will contact impacted customers. Gift cards remain usable for now. The Crown advises redeeming them sooner rather than later while the stores that remain are still open."
+   },
+   {
+    "t": "p",
+    "x": "<b>Chaser</b> The Crown notes that a store that is already closing does not need a cyber attack to lose customers, but the attack arrived anyway."
+   },
+   {
+    "t": "note",
+    "x": "<b>Sources</b> <a href='https://www.reuters.com/legal/litigation/australias-david-jones-reports-cyber-incident-affecting-customer-information-2026-12-11/'>Reuters</a>, 11 December; company statements and multiple reports on store closures."
+   },
+   {
+    "t": "h2",
+    "x": "Overheard on the Bond Desk"
+   },
+   {
+    "t": "note",
+    "x": "satire, all of it; the lines are invented"
+   },
+   {
+    "t": "art",
+    "id": "overheard",
+    "size": "800x800",
+    "scene": "Five bond traders in suits whispering around a large spreadsheet on a trading floor, big simple shapes.",
+    "x": "",
+    "alt": "Bond traders whispering around a spreadsheet."
+   },
+   {
+    "t": "li",
+    "x": "If the sheets fail the chicken still needs a temperature. — junior bond trader · invented",
+    "ref": "p1-if-the-sheets-fail"
+   },
+   {
+    "t": "li",
+    "x": "Treasury raised the unemployment path and called it responsible. — senior desk · invented"
+   },
+   {
+    "t": "li",
+    "x": "A gas project that clears court still needs a well. — energy trader · invented"
+   },
+   {
+    "t": "li",
+    "x": "Fifth week under 50% and the gavel is getting lonely. — property desk · invented"
+   },
+   {
+    "t": "li",
+    "x": "David Jones is closing and the data is already shopping elsewhere. — retail credit · invented"
+   },
+   {
+    "t": "h2",
+    "x": "The Battler’s Lament",
+    "ref": "p1-the-battlers-lament-satire-voices"
+   },
+   {
+    "t": "art",
+    "id": "battlers-lament",
+    "size": "800x800",
+    "scene": "Five ordinary Australians from different jobs standing in front of empty shelves, a quiet auction, a closed store and a gas well, big simple shapes.",
+    "x": "",
+    "alt": "Ordinary Australians facing empty shelves, quiet auctions and closed stores."
+   },
+   {
+    "t": "li",
+    "x": "Parramatta nurse: the shelves are empty and the mortgage is not. — invented"
+   },
+   {
+    "t": "li",
+    "x": "Toowoomba farmer: the order was cancelled and the cow is full. — invented"
+   },
+   {
+    "t": "li",
+    "x": "Geelong teacher: the auction was quiet and the rate is not. — invented"
+   },
+   {
+    "t": "li",
+    "x": "Hobart builder: the gas might come but the jobs are not. — invented"
+   },
+   {
+    "t": "li",
+    "x": "Cairns shop assistant: the store is closing and the data is gone. — invented"
+   },
+   {
+    "t": "h2",
+    "x": "Quote of the Day",
+    "ref": "p1-quote-of-the-day"
+   },
+   {
+    "t": "art",
+    "id": "quote-day",
+    "size": "800x800",
+    "scene": "A large open book with a single highlighted sentence and a crown stamp, big simple shapes.",
+    "x": "",
+    "alt": "An open book with a highlighted quote and a crown stamp."
+   },
+   {
+    "t": "p",
+    "x": "“Financial conditions are restrictive and the Board is not yet sure they are restrictive enough.”"
+   },
+   {
+    "t": "note",
+    "x": "Michele Bullock, RBA Governor, 8 December 2026 · <a href='https://www.rba.gov.au/media-releases/2026/mr-26-33.html'>RBA statement</a>"
+   },
+   {
+    "t": "h2",
+    "x": "Letters to the Crown",
+    "ref": "p1-letters-to-the-crown"
+   },
+   {
+    "t": "art",
+    "id": "letters",
+    "size": "800x800",
+    "scene": "Five sealed letters with crowns on them arriving at a throne made of supermarket trolleys, big simple shapes.",
+    "x": "",
+    "alt": "Letters with crowns arriving at a trolley throne."
+   },
+   {
+    "t": "p",
+    "x": "Your highness, the shelves at my local Woolworths are thinner than the excuses. When will the systems return?"
+   },
+   {
+    "t": "note",
+    "x": "The Crown replies: The company says distribution centres are open and some stock is moving. Online remains shut. The next test is Christmas demand."
+   },
+   {
+    "t": "p",
+    "x": "Your highness, the MYEFO says unemployment will rise. Does that mean my mortgage rate stays high?"
+   },
+   {
+    "t": "note",
+    "x": "The Crown replies: The cash rate is held at ●4.85%. Higher inflation forecasts make an early cut less likely. Next meeting is 9 February."
+   },
+   {
+    "t": "p",
+    "x": "Your highness, the court cleared Narrabri. Will my gas bill fall next winter?"
+   },
+   {
+    "t": "note",
+    "x": "The Crown replies: A final investment decision is still ahead. Production is years away. All gas is to be domestic."
+   },
+   {
+    "t": "p",
+    "x": "Your highness, we went to auction and no one bid. Is the market finished?"
+   },
+   {
+    "t": "note",
+    "x": "The Crown replies: Clearance was a preliminary ●45.5%, the fifth week under 50%. Volumes are down. Buyers are cautious while rates stay high."
+   },
+   {
+    "t": "p",
+    "x": "Your highness, David Jones is closing and now my data is gone. What do I do?"
+   },
+   {
+    "t": "note",
+    "x": "The Crown replies: Reset your password. In-store email vouchers are suspended. Credit cards were not in that system. Closures continue through December."
+   },
+   {
+    "t": "h2",
+    "x": "Inside Today"
+   },
+   {
+    "t": "li",
+    "x": "<a href='#p1-woolworths-on-sheets'>Woolworths on sheets</a> — empty shelves and dumped produce"
+   },
+   {
+    "t": "li",
+    "x": "<a href='#p1-myefo-softer-path'>MYEFO’s softer path</a> — higher inflation, higher unemployment"
+   },
+   {
+    "t": "li",
+    "x": "<a href='#p1-narrabri-clears-court'>Narrabri clears the court</a> — gas project advances"
+   },
+   {
+    "t": "li",
+    "x": "<a href='#p1-auctions-under-50'>Auctions stay under 50%</a> — a fifth weak weekend"
+   },
+   {
+    "t": "li",
+    "x": "<a href='#p1-david-jones-closes'>David Jones closes and is hacked</a> — closing dates and a data breach"
+   }
+  ]
+ }
+}
