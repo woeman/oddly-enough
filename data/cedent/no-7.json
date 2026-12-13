@@ -1023,6 +1023,30 @@
      "width": 800,
      "height": 800,
      "alt": "A calendar with a claims folder beside it."
+    },
+    "58": {
+     "src": "art/cedent/no-7/do-cover.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A boardroom table with a safety net underneath."
+    },
+    "62": {
+     "src": "art/cedent/no-7/home-cyber.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A house with a laptop and a crossed-out policy document."
+    },
+    "66": {
+     "src": "art/cedent/no-7/construction-liability.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A half-built house with a hard hat and a claims folder."
+    },
+    "70": {
+     "src": "art/cedent/no-7/retail-cover.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A closed shop shutter with a stock box and a form."
     }
    },
    "art": {
@@ -1362,7 +1386,35 @@
      "x": "<h2>The Colophon <span>how this edition was made</span></h2><p>Written for pitiful subjects from the sources listed. Figures checked where possible.</p><p>Invented material is labelled. Pictures are invented scenes.</p><p>Edition in numbers: three pages, five main stories.</p><dl><div><dt>Cash rate</dt><dd>4.85% held, restrictive for a time.</dd></div><div><dt>MYEFO</dt><dd>Mid-year update with higher inflation path.</dd></div></dl><p>Written with AI from the sources listed. Not financial advice.</p>"
     }
    ],
-   "plates": {},
+   "plates": {
+    "0": {
+     "src": "art/cedent/no-7/cedent-13-closing-bell.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crown rings a large brass bell at dusk."
+    },
+    "24": {
+     "src": "art/cedent/no-7/cedent-13-sources.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A pile of newspapers with a crown on top."
+    },
+    "34": {
+     "src": "art/cedent/no-7/cedent-13-nightcap.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A crown with a nightcap."
+    },
+    "45": {
+     "src": "art/cedent/no-7/cedent-13-colophon.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A small crown on a book."
+    }
+   },
+   "art": {
+    "desk": "art/cedent/no-7/cedent-13-closing-bell.webp"
+   },
    "front": {
     "lead": {
      "block": 0,

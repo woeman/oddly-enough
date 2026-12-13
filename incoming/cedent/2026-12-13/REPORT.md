@@ -14,4 +14,4 @@
 - 8 new pictures converted into art/cedent/no-7/.
 - Edition no-7 written: 118 blocks, 77 blocks, 46 blocks; 5,281 words.
 - Frameworks desk: 5 of 5 stories.
-- Pictures: 16 of 24 slots drawn; the rest are listed in art-briefs/today.md.
+- Pictures: 24 of 24 slots drawn; the rest are listed in art-briefs/today.md.
