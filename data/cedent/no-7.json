@@ -570,6 +570,18 @@
      "width": 800,
      "height": 800,
      "alt": "Ordinary Australians facing empty shelves, quiet auctions and closed stores."
+    },
+    "98": {
+     "src": "art/cedent/no-7/quote-day.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "An open book with a highlighted quote and a crown stamp."
+    },
+    "101": {
+     "src": "art/cedent/no-7/letters.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Letters with crowns arriving at a trolley throne."
     }
    },
    "front": {
@@ -974,7 +986,48 @@
      "x": "<b>Source</b> MYEFO forecasts, 11 December."
     }
    ],
-   "plates": {},
+   "plates": {
+    "0": {
+     "src": "art/cedent/no-7/penthouse-overview.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A boardroom with falling arrows over a reinsurance document."
+    },
+    "11": {
+     "src": "art/cedent/no-7/reinsurance-softening.webp",
+     "width": 1500,
+     "height": 1000,
+     "alt": "A falling arrow over a city with a stacked reinsurance tower.",
+     "wide": true
+    },
+    "38": {
+     "src": "art/cedent/no-7/sum-slowly-cuts.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "Two falling arrows showing compounded rate reductions."
+    },
+    "39": {
+     "src": "art/cedent/no-7/shop-floor-overview.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A shop counter with insurance papers and a laptop."
+    },
+    "50": {
+     "src": "art/cedent/no-7/sme-cyber.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A small shop with a laptop and an unlocked padlock."
+    },
+    "54": {
+     "src": "art/cedent/no-7/claims-tail.webp",
+     "width": 800,
+     "height": 800,
+     "alt": "A calendar with a claims folder beside it."
+    }
+   },
+   "art": {
+    "desk": "art/cedent/no-7/penthouse-overview.webp"
+   },
    "front": {
     "lead": {
      "block": 8,
