@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-15",
+  "page": {
+    "title": "News in Brief",
+    "shortTitle": "News in Brief",
+    "blurb": "Five stories from the day: rates, markets, two cyber hits, and oil.",
+    "front": {
+      "lead": {
+        "ref": "nab-rates",
+        "kicker": "Rates",
+        "headline": "NAB brings the cuts forward",
+        "deck": "First cut in May, 100 basis points in all, cash rate to 3.85% by early 2027."
+      },
+      "sum": {
+        "ref": "asx-slide",
+        "title": "ASX opens lower",
+        "text": "Following Wall Street.",
+        "caption": "S&P 500 closed −1.15%.",
+        "prefix": "",
+        "unit": "%",
+        "parts": [
+          ["S&P 500", -1.15],
+          ["ASX open", -0.5]
+        ],
+        "ratio": "risk-off"
+      },
+      "briefs": {
+        "title": "Also today",
+        "count": 5,
+        "ref": "briefs",
+        "items": [
+          {"ref": "woolworths-cyber", "kicker": "Retail", "headline": "Woolworths lost sales hit $180m"},
+          {"ref": "origin-1bill", "kicker": "Energy", "headline": "Origin takes 1Bill offline"},
+          {"ref": "oil-steady", "kicker": "Commodities", "headline": "Brent holds near $84.50"}
+        ]
+      },
+      "also": ["woolworths-cyber", "origin-1bill", "oil-steady"],
+      "alsoTitle": "The five",
+      "alsoNames": {
+        "nab-rates": "NAB rate call",
+        "asx-slide": "ASX lower",
+        "woolworths-cyber": "Woolworths cyber",
+        "origin-1bill": "Origin 1Bill",
+        "oil-steady": "Oil steady"
+      }
+    },
+    "blocks": [
+      {"t": "h2", "x": "News in Brief · 15 December 2026"},
+      {"t": "p", "x": "Five stories from the day. Each stands on its own."},
+      {"t": "h3", "x": "NAB brings the cuts forward", "ref": "nab-rates"},
+      {"t": "k", "x": "Rates · Economy"},
+      {"t": "deck", "x": "The bank now expects the first cut in May, then 100 basis points in total, taking the cash rate to 3.85% by early 2027."},
+      {"t": "by", "x": "By Order of the Crown · The Crown’s Rates Desk"},
+      {"t": "p", "x": "NAB has moved its rate-cut call forward. The bank now sees the first reduction in May 2027, followed by further cuts totalling 100 basis points. That would take the cash rate from its current level down to 3.85% by early 2027."},
+      {"t": "p", "x": "The call rests on a softening in the labour market and a clearer path for inflation back inside the Reserve Bank’s target band. Markets had already priced some easing; NAB’s timing is earlier than several of its peers."},
+      {"t": "p", "x": "For households with variable-rate mortgages the difference is real, though not immediate. A 100-basis-point reduction, once fully passed through, would lower monthly repayments on a typical $600,000 loan by roughly $380. The Crown notes that the first cut is still five months away."},
+      {"t": "note", "x": "<b>Source</b> NAB research note, 15 December 2026."},
+      {"t": "art", "id": "cedent-15-nab", "size": "800x800", "scene": "A large interest-rate chart falling gently, a small crown sitting on the 3.85% line.", "x": "The path is drawn.", "alt": "Falling rate chart with crown at 3.85%."},
+      {"t": "h3", "x": "ASX opens lower after Wall Street slide", "ref": "asx-slide"},
+      {"t": "k", "x": "Markets"},
+      {"t": "deck", "x": "The S&P 500 closed down 1.15%. Local futures pointed to a softer open."},
+      {"t": "by", "x": "By Order of the Crown · The Crown’s Market Desk"},
+      {"t": "p", "x": "The Australian share market opened lower on Tuesday, tracking an overnight fall on Wall Street. The S&P 500 closed down 1.15% as investors digested mixed economic signals and continued to price the path of US interest rates."},
+      {"t": "p", "x": "Local futures had indicated a decline of around 0.5% at the open. Materials and energy names were among the early soft spots. The Crown notes that a single session does not rewrite the year; it does set the tone for the morning."},
+      {"t": "note", "x": "<b>Source</b> ASX data, overnight US closes, 15 December 2026."},
+      {"t": "art", "id": "cedent-15-asx", "size": "800x800", "scene": "A downward-sloping chart of the ASX with a small crown watching from the side.", "x": "Lower at the open.", "alt": "Downward ASX chart with crown."},
+      {"t": "h3", "x": "Woolworths lost sales reach $180 million", "ref": "woolworths-cyber"},
+      {"t": "k", "x": "Retail · Cyber"},
+      {"t": "deck", "x": "Group sales lower by approximately $180 million between 8 and 13 December. Online remains closed."},
+      {"t": "by", "x": "By Order of the Crown · The Crown’s Retail Desk"},
+      {"t": "p", "x": "Woolworths has told the market that group sales from 8 to 13 December were lower by approximately $180 million, of which about $140 million was in Australian Food. Online shopping remains suspended while the company continues to restore systems after the cyber incident."},
+      {"t": "p", "x": "Stores are open. Supply is uneven in some states. The company has said the full financial impact will depend on how long the disruption lasts. Insurers have been notified. The Crown notes that a supermarket without its online channel has lost the convenience it spent years selling."},
+      {"t": "note", "x": "<b>Source</b> Woolworths ASX announcement, 14 December 2026."},
+      {"t": "art", "id": "cedent-15-wool", "size": "800x800", "scene": "An empty online shopping basket next to a supermarket aisle, a small padlock on the basket.", "x": "Online remains closed.", "alt": "Empty basket with padlock."},
+      {"t": "h3", "x": "Origin takes 1Bill systems offline", "ref": "origin-1bill"},
+      {"t": "k", "x": "Energy · Cyber"},
+      {"t": "deck", "x": "Unauthorised access identified during security testing. Systems taken offline as a precaution."},
+      {"t": "by", "x": "By Order of the Crown · The Crown’s Energy Desk"},
+      {"t": "p", "x": "Origin Energy has disclosed that unauthorised access to customer systems at its wholly owned subsidiary 1Bill was identified during security testing. The systems have been taken offline as a precaution while the investigation continues."},
+      {"t": "p", "x": "The company has not yet said how many customers are affected or what data was reached. Customers have been advised to watch for scams. Insurers have been notified. The Crown notes that a bill-management service that is offline is a service customers cannot use when they move house."},
+      {"t": "note", "x": "<b>Source</b> Origin Energy ASX release, 14 December 2026."},
+      {"t": "art", "id": "cedent-15-origin", "size": "800x800", "scene": "A household bill with a padlock and a red warning triangle, a small crown nearby.", "x": "Systems offline.", "alt": "Bill with padlock and warning."},
+      {"t": "h3", "x": "Brent holds near US$84.50", "ref": "oil-steady"},
+      {"t": "k", "x": "Commodities"},
+      {"t": "deck", "x": "Crude steadies after last week’s sharp fall. The lag to the bowser continues."},
+      {"t": "by", "x": "By Order of the Crown · The Crown’s Commodities Desk"},
+      {"t": "p", "x": "Brent crude is holding near US$84.50 a barrel after last week’s sharp decline. The market is digesting supply signals and demand expectations into the new year."},
+      {"t": "p", "x": "Australian petrol prices continue to reflect earlier levels. The lag from crude to the bowser is measured in weeks. The Crown notes that the barrel can fall on a Friday and the pump can still be high on a Tuesday."},
+      {"t": "note", "x": "<b>Source</b> Market data, 15 December 2026."},
+      {"t": "art", "id": "cedent-15-oil", "size": "800x800", "scene": "An oil barrel sitting steadily on a chart that has levelled off, a small crown on top.", "x": "Steady after the fall.", "alt": "Oil barrel on a steady chart."}
+    ]
+  }
+}
