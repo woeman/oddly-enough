@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-15",
+  "price": "Price: still less than the barrel, but the cyber bill is higher",
+  "standfirst": "Money, risk & the people who pass it on. By royal command.",
+  "tagline": "Risk, handed on daily",
+  "ribbon": "Periculum Aliis Tradimus We hand the risk to others",
+  "topics": ["economy", "world", "technology", "cyber", "rates"],
+  "briefings": [
+    {
+      "story": "nab-rates",
+      "title": "NAB doubles its easing call",
+      "summary": "NAB now sees the RBA cutting 100 basis points in 2027 starting in May, targeting 3.85%, on signs the economy is slowing faster.",
+      "reason": "Earlier and deeper cuts would ease borrowing costs for households and businesses after a year of hikes."
+    },
+    {
+      "story": "asx-slide",
+      "title": "ASX opens lower on Wall Street",
+      "summary": "The ASX 200 opened down about 0.5-0.7% after the S&P 500 fell 1.15% overnight, with the AUD around US64.5c.",
+      "reason": "Global tech and bank nerves, plus a weaker dollar, feed straight into Australian super and share portfolios."
+    },
+    {
+      "story": "woolworths-cyber",
+      "title": "Woolworths loses $180m",
+      "summary": "Woolworths puts the cyber hit at $180 million in lost sales so far, with online still offline and no restoration date.",
+      "reason": "The escalation from Sunday's story shows the operational and earnings cost of the wave of attacks."
+    },
+    {
+      "story": "origin-1bill",
+      "title": "Origin's 1Bill is hacked",
+      "summary": "Origin Energy's bill-management subsidiary 1Bill has taken systems offline after unauthorised access, its second incident this year.",
+      "reason": "Another major name joins the cyber wave, raising questions for energy customers and cyber insurers."
+    },
+    {
+      "story": "oil-steady",
+      "title": "Oil holds near $84.50",
+      "summary": "Brent is around US$84.50 after last week's sharp fall, with Hormuz tanker incidents adding a war premium back into the mix.",
+      "reason": "Cheaper oil helps inflation and petrol prices, but fresh Strait risks keep energy shares nervous."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "asx",
+      "label": "S&P/ASX 200",
+      "short": "ASX 200",
+      "tag": "ASX",
+      "value": "~8,817 early",
+      "change": "Down ~0.5%",
+      "asOf": "15 Dec 2026 · early trade",
+      "source": "Capital Brief",
+      "url": "https://www.capitalbrief.com/",
+      "story": "asx-slide",
+      "lens": "signal"
+    },
+    {
+      "id": "aud",
+      "label": "AUD/USD",
+      "short": "AUD",
+      "tag": "AUD",
+      "value": "0.645",
+      "change": "Down ~1%",
+      "asOf": "15 Dec 2026",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency",
+      "story": "asx-slide",
+      "lens": "macro"
+    },
+    {
+      "id": "rba",
+      "label": "RBA cash rate",
+      "short": "RBA",
+      "tag": "RBA",
+      "value": "4.85%",
+      "change": "Held",
+      "asOf": "8 Dec 2026",
+      "source": "RBA",
+      "url": "https://www.rba.gov.au/",
+      "story": "nab-rates",
+      "lens": "macro"
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "short": "Brent",
+      "tag": "Oil",
+      "value": "~84.50",
+      "change": "Steady after rout",
+      "asOf": "15 Dec 2026",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/",
+      "story": "oil-steady",
+      "lens": "signal"
+    }
+  ],
+  "glossary": [
+    {"term": "easing", "story": "nab-rates", "define": "The polite word for cutting rates after a year of raising them. NAB now thinks the RBA will start in May and do four of them."},
+    {"term": "imported", "story": "asx-slide", "define": "How Sydney describes a fall that started in New York the night before and arrived with the open."},
+    {"term": "offline", "story": "woolworths-cyber", "define": "The state of Woolworths online shopping, now measured in hundreds of millions of lost sales and no fixed return date."},
+    {"term": "subsidiary", "story": "origin-1bill", "define": "The part of the company that got hacked so the main brand can say its core systems are fine, for now."},
+    {"term": "war premium", "story": "oil-steady", "define": "The extra dollars the barrel keeps when tankers in the Strait start catching fire."}
+  ],
+  "quote": {
+    "text": "A market that sells the dollar and the shares on the same morning has decided the risk is both imported and local.",
+    "story": "asx-slide",
+    "note": "Cedent No. 8 · The Crown"
+  },
+  "page": {
+    "title": "Front page",
+    "shortTitle": "Front page",
+    "blurb": "Front page",
+    "front": {
+      "lead": {"ref": "p1-nab-doubles-easing", "kicker": "Rates · NAB"},
+      "elsewhere": [
+        {"ref": "p1-asx-opens-lower", "kicker": "Markets", "headline": "Sydney opens lower after New York's slide", "teaser": "ASX down early, AUD near 64.5 US cents."},
+        {"ref": "p1-woolworths-180m", "kicker": "Cyber", "headline": "Woolworths counts $180 million", "teaser": "Online still dark. No date for return."},
+        {"ref": "p1-origin-1bill", "kicker": "Energy", "headline": "Origin's bill arm is offline", "teaser": "1Bill systems taken down after unauthorised access."},
+        {"ref": "p1-oil-holds", "kicker": "Oil", "headline": "The barrel holds near $84.50", "teaser": "After last week's rout, Hormuz keeps a floor under the price."}
+      ],
+      "lens": {"story": "nab-rates", "lens": "macro", "label": "Frameworks · Macro", "question": "Will the RBA cut as soon as NAB thinks?", "reading": "NAB sees May as the start.", "evidence": "NAB note of 14 December.", "test": "Does the next labour and inflation print support earlier easing?"},
+      "quote": {"ref": "p1-quote"},
+      "also": ["p1-battler", "p1-quote", "p1-letters"],
+      "alsoNames": {"p1-battler": "The Battler's Lament", "p1-quote": "Quote of the day", "p1-letters": "Letters to the Crown"}
+    },
+    "blocks": [
+      {"t": "k", "x": "By Order of the Crown"},
+      {"t": "h2", "x": "An Eighth Proclamation to Our Pitiful Human Race, Which Sold the Dollar and Counted the Cyber Bill"},
+      {"t": "art", "x": "", "id": "cedent-08-proclamation", "size": "800x800", "scene": "A crowned figure holds a calculator showing 180 million while an oil barrel and a computer chip sit on either side of the throne.", "alt": "Crowned figure with calculator, oil barrel and chip."},
+      {"t": "deck", "x": "NAB brings the first cut forward to May. The ASX opens lower. Woolworths has lost $180 million. Origin's 1Bill is offline. Oil holds near $84.50."},
+      {"t": "p", "x": "We, the Crown, this fifteenth day of December, proclaim that NAB now expects the RBA to cut 100 basis points in 2027 starting in May. The ASX opened lower after Wall Street's slide and the Australian dollar sits near <span title=\"Real figure, sourced\" class=\"real\">●</span>US64.5c. Woolworths has put a <span title=\"Real figure, sourced\" class=\"real\">●</span>$180 million figure on lost sales so far. Origin Energy has taken 1Bill offline. Brent holds near <span title=\"Real figure, sourced\" class=\"real\">●</span>$84.50. The Crown notes the risks and pours a small one."},
+      {"t": "note", "x": "<span title=\"Real figure, sourced\" class=\"real\">●</span> marks the key real figures · News cutoff 11:00am AEDT, Tuesday 15 December 2026 · only the letters, overheard, laments and Nightcap are invented"},
+      {"t": "k", "x": "Rates · NAB"},
+      {"t": "h3", "x": "NAB doubles its easing call and pulls the first cut to May", "fw": "nab-rates", "ref": "p1-nab-doubles-easing"},
+      {"t": "deck", "x": "The bank now sees 100 basis points of cuts in 2027 starting in May, taking the cash rate to 3.85%."},
+      {"t": "by", "x": "By Order of the Crown · The Crown's Rates Desk"},
+      {"t": "art", "x": "Four cuts instead of two.", "id": "cedent-08-nab", "size": "1500x1000", "scene": "A large pair of scissors cutting a rate sign that reads 4.85, with four smaller rate signs stacked beside it.", "alt": "Scissors cutting a 4.85 rate sign with four smaller ones."},
+      {"t": "p", "x": "National Australia Bank has revised its RBA outlook. It now forecasts 100 basis points of easing in 2027, starting in May, which would take the cash rate from <span title=\"Real figure, sourced\" class=\"real\">●</span>4.85% to 3.85%. The previous call was 50 basis points beginning in August."},
+      {"t": "p", "x": "Chief economist Sally Auld cited growing downside risks and a faster slowdown in the fourth quarter. The bank expects GDP growth of only 1% in 2027 and unemployment rising toward 5.5%."},
+      {"t": "p", "x": "<b>Chaser</b> Other big banks still see only two cuts. The labour market and the next inflation prints will decide whether May is early or on time."},
+      {"t": "note", "x": "<b>Sources</b> Bloomberg, Capital Brief, NAB research notes of 14 December."}
+    ]
+  }
+}
