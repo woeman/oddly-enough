@@ -1,7 +1,8 @@
 # Cedent: the eight Grok prompts
 
 Grok writes the whole paper and its Frameworks readings. Use **one Grok chat** for all eight, in order:
-each prompt leans on what Grok wrote before it. Paste a prompt, wait for Grok to say it saved, paste the next.
+each prompt leans on what Grok wrote before it. Paste a prompt, wait for Grok to say it saved, paste the next. Grok saves one file at a time and reads
+each back before going on; it offers a download only if GitHub refuses the same file three times.
 Nothing to fill in: Grok works out today's date (Sydney) itself.
 
 - **Set 1 (the paper):** prompt 1 is page 1, prompt 2 is page 2, prompt 3 is page 3, prompt 4 is the
@@ -28,8 +29,11 @@ You are writing today's edition of Cedent, a satirical Australian finance newspa
 WHERE TO SAVE (exactly; every part the same way)
 - Repository woeman/oddly-enough. Branch grok/cedent-YYYY-MM-DD with today's Sydney date (for example grok/cedent-2026-12-13). Create it from main if it doesn't exist; reuse it if it does.
 - This part is the file incoming/cedent/YYYY-MM-DD/edition-1.json (same date). Change no other file and open no pull request. The site picks the file up by itself.
-- If you can't save to GitHub, give me the file as a download named edition-1.json. If you can't do that either, give me the whole file in one code block with nothing before or after it.
-- When done, reply in three lines: where you saved it, your news cutoff, and anything you left out.
+- ONE FILE AT A TIME. Save exactly one file per commit. Never save files in parallel, never put several files in one save, and never start a save while another is still going: GitHub refuses overlapping saves to the same branch.
+- CHECK IT LANDED. After each save, read the file back from the branch (https://raw.githubusercontent.com/woeman/oddly-enough/grok/cedent-YYYY-MM-DD/incoming/cedent/YYYY-MM-DD/edition-1.json) and confirm it is there in full before you do anything else.
+- IF GITHUB REFUSES (for example "concurrent push", a conflict or a timeout): wait about 30 seconds, take the branch's newest commit, and save that one file again on its own. Up to 3 tries for that file.
+- DOWNLOAD ONLY AS A LAST RESORT. Only after 3 failed tries for this file, give me it as a download named edition-1.json and tell me which file it is and the error GitHub gave. If you can't do that either, give me the whole file in one code block with nothing before or after it. Never offer a download for a file that saved.
+- When done, reply in three lines: where you saved it (and that you read it back), your news cutoff, and anything you left out.
 
 THE FORMAT
 - One JSON file, valid JSON: double quotes around every key and string, no comments, no trailing commas.
@@ -65,7 +69,8 @@ STORY IDS
 
 PAGE 1, "page": {"title": "Front page", "shortTitle": "Front page", "blurb": one line, "front": {...}, "blocks": [...]}, blocks in this order:
 1. The proclamation: k "By Order of the Crown"; h2 the proclamation's title ("A … Proclamation to Our Pitiful Human Race, Which …"); art 800x800; deck one sentence; p one paragraph naming every main story; note "● marks the key real figures, sourced and timed · News to …".
-2. Five main stories. Each: k (section · place), h3 headline with "fw" and a "ref", deck (one or two sentences), by ("By Order of the Crown · The Crown's … Desk"), art 1500x1000, then 8 to 14 paragraphs (450 to 800 words) with two or three h5 cross-heads, covering what happened with the figures, why, what it means for insurers and for an ordinary Australian's super, mortgage or bills, and what comes next with dates; then p starting <b>Chaser</b> (one wry line); then note starting <b>Sources</b> with the outlets linked.
+2. Five main stories, all five on this page. Each: k (section · place), h3 headline with "fw" and a "ref", deck (one or two sentences), by ("By Order of the Crown · The Crown's … Desk"), art 1500x1000, then 8 to 14 paragraphs (450 to 800 words) with two or three h5 cross-heads, covering what happened with the figures, why, what it means for insurers and for an ordinary Australian's super, mortgage or bills, and what comes next with dates; then p starting <b>Chaser</b> (one wry line); then note starting <b>Sources</b> with the outlets linked.
+   Page 1 must hold all five main stories, each with its own h3 carrying its own "fw" story id and "ref". A page 1 with fewer than five is incomplete: finish it before you save. A complete page 1 is roughly the example's size (about 60 KB).
 3. h2 "Overheard on the Bond Desk · satire, all of it; the lines are invented", art 800x800, then five li lines.
 4. h2 "The Battler's Lament · satire; voices invented" with a ref, art 800x800, five li lines (each a different suburb or town and job).
 5. h2 "Quote of the Day ●" with a ref, art 800x800, p the quote (a real quote from today's news), note who said it, where and when, linked.
@@ -83,7 +88,7 @@ PAGE 1 "front" (every line backed by its story; no new facts):
 ### Prompt 2 · page 2, The Penthouse & The Shop Floor
 
 ```text
-Part 2 of 8, same chat, same rules as part 1. Save it the same way, to the same branch, as incoming/cedent/YYYY-MM-DD/edition-2.json (download fallback: edition-2.json). Shape: https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-edition-2.json
+Part 2 of 8, same chat, same rules as part 1. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), to the same branch, as incoming/cedent/YYYY-MM-DD/edition-2.json (download fallback: edition-2.json). Shape: https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-edition-2.json
 
 The file is {"date": "YYYY-MM-DD", "page": {"title": "The Penthouse & The Shop Floor", "shortTitle": "Penthouse & Shop Floor", "blurb": one line, "front": {...}, "blocks": [...]}}.
 
@@ -95,6 +100,8 @@ Blocks, in this order:
 5. h2 "The Shop Floor", art 800x800, p "Briefs · plain English", five or six li key figures as above.
 6. h3 "Briefs from the Floor" with a ref, then at least eight briefs on Australian insurance, claims, retail, work, housing and cyber. Each: h4 (give three of them a ref), p of 60 to 120 words with a fact, a source and the consequence for someone local, note "<b>Source</b> outlet, date" linked. Give the first six briefs an art 800x800 each, placed straight after the brief's p. No brief repeats a page-1 story.
 
+The example page 2 is about 30 KB. A page 2 under about 20 KB is missing parts: finish it before you save.
+
 "front":
 - "lead": {"ref": the Penthouse article's ref, "kicker", "headline": the reader's question at most 60 characters, "deck": at most 30 words giving the answer or the stakes}.
 - "sum": {"ref": The Sum's ref, "title": "The Sum, Slowly", "text": one sentence, "caption": a short line, "prefix": "$" or "", "unit": "m" or "%" or "", "parts": [["Name", number], … two to four parts], "ratio": one line with the sum written out}.
@@ -105,7 +112,7 @@ Blocks, in this order:
 ### Prompt 3 · page 3, Markets & The Record
 
 ```text
-Part 3 of 8, same chat, same rules. Save as incoming/cedent/YYYY-MM-DD/edition-3.json on the same branch (download fallback: edition-3.json). Shape: https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-edition-3.json
+Part 3 of 8, same chat, same rules. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/edition-3.json on the same branch (download fallback: edition-3.json). The example page 3 is about 65 KB. A page 3 under about 40 KB is missing parts: finish it before you save. Shape: https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-edition-3.json
 
 The file is {"date": "YYYY-MM-DD", "page": {"title": "Markets & The Record", "shortTitle": "Markets & Record", "blurb": one line, "front": {...}, "blocks": [...]}}.
 
@@ -130,7 +137,7 @@ Blocks, in this order:
 ### Prompt 4 · Frameworks for main story 1
 
 ```text
-Part 4 of 8, same chat, same rules. Now the Frameworks reading for main story 1 (the first h3 on page 1). Frameworks reads each main story through eight lenses so a student can see how different schools of thought would judge it. Save as incoming/cedent/YYYY-MM-DD/fw-1.json on the same branch (download fallback: fw-1.json).
+Part 4 of 8, same chat, same rules. Now the Frameworks reading for main story 1 (the first h3 on page 1). Frameworks reads each main story through eight lenses so a student can see how different schools of thought would judge it. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/fw-1.json on the same branch (download fallback: fw-1.json).
 
 Open https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json and copy its shape exactly: every key, every lens, every position, the same kinds of values. Lens and position names must match it letter for letter. It is a past story; write about today's.
 
@@ -152,25 +159,25 @@ When done, reply with where you saved it and which lenses you rated blazing.
 ### Prompt 5 · Frameworks for main story 2
 
 ```text
-Part 5 of 8, same chat, same rules as part 4: the Frameworks reading for main story 2 (the second h3 on page 1), with that story's id. Save as incoming/cedent/YYYY-MM-DD/fw-2.json on the same branch (download fallback: fw-2.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
+Part 5 of 8, same chat, same rules as part 4: the Frameworks reading for main story 2 (the second h3 on page 1), with that story's id. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/fw-2.json on the same branch (download fallback: fw-2.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
 ```
 
 ### Prompt 6 · Frameworks for main story 3
 
 ```text
-Part 6 of 8, same chat, same rules as part 4: the Frameworks reading for main story 3 (the third h3 on page 1), with that story's id. Save as incoming/cedent/YYYY-MM-DD/fw-3.json on the same branch (download fallback: fw-3.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
+Part 6 of 8, same chat, same rules as part 4: the Frameworks reading for main story 3 (the third h3 on page 1), with that story's id. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/fw-3.json on the same branch (download fallback: fw-3.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
 ```
 
 ### Prompt 7 · Frameworks for main story 4
 
 ```text
-Part 7 of 8, same chat, same rules as part 4: the Frameworks reading for main story 4 (the fourth h3 on page 1), with that story's id. Save as incoming/cedent/YYYY-MM-DD/fw-4.json on the same branch (download fallback: fw-4.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
+Part 7 of 8, same chat, same rules as part 4: the Frameworks reading for main story 4 (the fourth h3 on page 1), with that story's id. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/fw-4.json on the same branch (download fallback: fw-4.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Reply with where you saved it and which lenses you rated blazing.
 ```
 
 ### Prompt 8 · Frameworks for main story 5
 
 ```text
-Part 8 of 8, same chat, same rules as part 4: the Frameworks reading for main story 5 (the fifth h3 on page 1), with that story's id. Save as incoming/cedent/YYYY-MM-DD/fw-5.json on the same branch (download fallback: fw-5.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Then reply with a short list of everything you saved today (eight files) and anything you left out.
+Part 8 of 8, same chat, same rules as part 4: the Frameworks reading for main story 5 (the fifth h3 on page 1), with that story's id. Save it exactly as part 1 says (one file per commit, read it back, retry that file alone up to 3 times, download only after 3 failed tries), as incoming/cedent/YYYY-MM-DD/fw-5.json on the same branch (download fallback: fw-5.json). Same shape as fw-1.json and https://raw.githubusercontent.com/woeman/oddly-enough/main/docs/cedent-daily/example-fw.json. Rate the lenses for this story on its own merits. Then reply with a short list of everything you saved today (eight files) and anything you left out.
 ```
 
 ## If the site reports a problem
