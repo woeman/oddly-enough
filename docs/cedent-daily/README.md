@@ -59,6 +59,8 @@ touching the site. The same test runs on every pull request (`tests/cedent-daily
 ## Files here
 
 - `GROK.md`: the eight Grok prompts, in two sets of four.
+- `calendar.md`: Gemini's dated calendar of releases, meetings and results to March 2027, with ten story
+  hooks. Prompt 1 has Grok check today and the next 7 days in it. Dates marked [unconfirmed] need checking.
 - `CHATGPT.md`: the ChatGPT pictures prompt.
 - `example-edition-1.json`, `example-edition-2.json`, `example-edition-3.json`: Cedent No. 6 written the way
   Grok delivers it; the shape Grok copies. `example-fw.json`: one Frameworks story, the same way. Rewrite
