@@ -44,7 +44,8 @@ the Frameworks page has an **Edition** menu above the story to go back to earlie
 - **A Frameworks reading is missing**: the report names the lens and position that failed the check. Paste
   that line to Grok and ask it to fix and re-save the same file.
 - **Run it now**: GitHub → Actions → Daily Cedent → Run workflow. Leave the date blank for today.
-- **If a bot can't save to GitHub**: it gives you a file instead. On GitHub, open `incoming/cedent/` on
+- **If a bot can't save to GitHub** (rare: Grok retries each file three times first, one file at a time): it
+  gives you that one file and says why. On GitHub, open `incoming/cedent/` on
   `main`, then Add file → Upload files, and upload it into a folder named with today's date (type
   `incoming/cedent/2026-12-13/` before the file name in the path box if the folder doesn't exist yet). A
   code block works too: Add file → Create new file, name it `incoming/cedent/2026-12-13/edition-1.json`

@@ -8,7 +8,7 @@
 //   node tests/cedent-daily-check.mjs
 
 import {execFileSync} from "node:child_process";
-import {cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync} from "node:fs";
+import {cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {dirname, join, resolve} from "node:path";
 import {fileURLToPath} from "node:url";
@@ -23,10 +23,21 @@ try {
   cpSync(join(REPO, "data"), join(tmp, "data"), {recursive: true});
   mkdirSync(join(tmp, "tests"));
   cpSync(join(REPO, "tests/news-frameworks-check.mjs"), join(tmp, "tests/news-frameworks-check.mjs"));
+  // Roll the copy back to the day No. 6 was the newest edition, so later live editions don't block the rebuild.
+  const num = id => Number(String(id).replace("no-", ""));
+  const idxPath = join(tmp, "data/cedent/index.json"), idx0 = load(idxPath);
+  for (const e of idx0.editions.filter(e => num(e.id) > 6)) rmSync(join(tmp, `data/cedent/${e.id}.json`), {force: true});
+  writeFileSync(idxPath, JSON.stringify({...idx0, editions: idx0.editions.filter(e => num(e.id) <= 6)}, null, 2));
+  const deskDir = join(tmp, "data/news/desks");
+  if (load(join(tmp, "data/news/desk.json")).edition !== "no-6") {
+    cpSync(join(deskDir, "no-6.json"), join(tmp, "data/news/desk.json"));
+    if (existsSync(join(deskDir, "glossary-no-6.json"))) cpSync(join(deskDir, "glossary-no-6.json"), join(tmp, "data/news/glossary.json"));
+  }
+  for (const f of readdirSync(deskDir)) { const m = f.match(/^(?:glossary-)?no-(\d+)\.json$/); if (m && Number(m[1]) >= 6) rmSync(join(deskDir, f)); }
   const parts = [1, 2, 3].map(k => load(join(REPO, `docs/cedent-daily/example-edition-${k}.json`)));
   const {page: page1, ...meta} = parts[0];
   const template = {...meta, pages: parts.map(p => p.page)};
-  const desk = load(join(REPO, "data/news/desk.json"));
+  const desk = load(join(tmp, "data/news/desk.json"));
   const original = load(join(REPO, "data/cedent/no-6.json"));
 
   // 1. No. 6 rebuilt from the template
@@ -61,7 +72,7 @@ try {
     if (JSON.stringify(p.art || null) !== JSON.stringify(q.art || null) && p.art) { /* desk art name differs by file name only */ if (!q.art) fail(`page ${p.n} lost its desk picture`); }
   });
   const ed = load(join(tmp, "data/cedent/index.json")).editions.find(e => e.id === "no-6");
-  const was = load(join(REPO, "data/cedent/index.json")).editions.find(e => e.id === "no-6");
+  const was = idx0.editions.find(e => e.id === "no-6");
   if (JSON.stringify(ed.briefings) !== JSON.stringify(was.briefings)) fail(`index briefings differ:\n  was ${JSON.stringify(was.briefings).slice(0, 300)}\n  now ${JSON.stringify(ed.briefings).slice(0, 300)}`);
   const d6 = load(join(tmp, "data/news/desk.json"));
   if (d6.stories.map(s => s.id).join() !== desk.stories.map(s => s.id).join()) fail("desk stories differ after rebuild");
